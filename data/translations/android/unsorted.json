@@ -1,4 +1,13 @@
 {
+ "AIAutoRewriteOffHint": [
+  "**Auto-Rewrite is OFF**Tap and hold to turn it on."
+ ],
+ "AIAutoRewriteOnHint": [
+  "**Auto-Rewrite is ON**Tap and hold to turn it off."
+ ],
+ "AIAutoRewriteTurnOff": [
+  "Turn Off Auto-Rewrite"
+ ],
  "AIEditorFromOther": [
   "From %s"
  ],
@@ -19,6 +28,9 @@
  ],
  "AIEditorToOther": [
   "To %s"
+ ],
+ "AIRewriteWithAI": [
+  "Rewrite with AI"
  ],
  "Abort": [
   "Abort"
@@ -121,6 +133,9 @@
  ],
  "AccDescrFingerprint": [
   "Fingerprint"
+ ],
+ "AccDescrHoldToDictate": [
+  "Hold to dictate"
  ],
  "AccDescrIVAudio": [
   "Audio"
@@ -714,6 +729,30 @@
  ],
  "AddedToDoNotTranslateOther": [
   "**%s** is added to the Do Not Translate list."
+ ],
+ "AdsInfoCompactButton": [
+  "Launch your Ad"
+ ],
+ "AdsInfoCompactLaunchText": [
+  "Anyone can launch ads — even with minimal budgets."
+ ],
+ "AdsInfoCompactLaunchTitle": [
+  "Easy to Launch"
+ ],
+ "AdsInfoCompactPowerfulText": [
+  "Reach relevant audiences based on channel topics and public search terms."
+ ],
+ "AdsInfoCompactPowerfulTitle": [
+  "Powerful"
+ ],
+ "AdsInfoCompactPrivateText": [
+  "Your messages and contact lists are never used for ads. See our **Privacy Policy**."
+ ],
+ "AdsInfoCompactPrivateTitle": [
+  "Private"
+ ],
+ "AdsInfoCompactTitle": [
+  "Telegram Ads"
  ],
  "AffiliateProgramStartAvailableIn": [
   "Available in %s"
@@ -3633,6 +3672,12 @@
  "Gift2Availability3Value": [
   "%1$d of %2$s left"
  ],
+ "Gift2BalanceGrams": [
+  "Grams"
+ ],
+ "Gift2BalanceStars": [
+  "Stars"
+ ],
  "Gift2BrowseCollectiblesInfo": [
   "Display gifts on your profile. Upgrade limited editions into tradable collectibles."
  ],
@@ -3727,6 +3772,9 @@
  "Gift2MoveToMyGiftsInfo": [
   "You can move it back onchain again at any time."
  ],
+ "Gift2NewRibbon": [
+  "new"
+ ],
  "Gift2NoUpgradeChannelForcedInfo": [
   "%s only accepts limited gifts."
  ],
@@ -3780,11 +3828,32 @@
   "**%1$d gift** removed from **%2$s**.",
   "**%1$d gifts** removed from **%2$s**."
  ],
+ "Gift2ResaleCollectionsLimit": [
+  "You can search up to %d collection at once.",
+  "You can search up to %d collections at once."
+ ],
+ "Gift2ResaleCollectionsTitle": [
+  "%d Collection",
+  "%d Collections"
+ ],
+ "Gift2ResaleFilterCollection": [
+  "Collection"
+ ],
+ "Gift2ResaleFilterCollections": [
+  "%d Collection",
+  "%d Collections"
+ ],
+ "Gift2ResaleFiltersCollectionEmpty": [
+  "No collections found."
+ ],
  "Gift2ResaleFiltersModelEmpty": [
   "No models found."
  ],
  "Gift2ResaleFiltersSymbolEmpty": [
   "No symbols found."
+ ],
+ "Gift2ResaleSearchHint": [
+  "Collections and attributes"
  ],
  "Gift2ResellTimeout": [
   "You will be able to resell this gift in %s."
@@ -4133,6 +4202,9 @@
  ],
  "GiftOnchainErrorSendFailed": [
   "The transaction wasn’t sent. Please try again."
+ ],
+ "GiftOnchainErrorSendUncertain": [
+  "The transaction may have been sent anyway. Check your wallet’s history before trying again."
  ],
  "GiftOnchainErrorTitle": [
   "Fragment"
@@ -4550,6 +4622,51 @@
  ],
  "GiftSelfTopAction": [
   "You bought this gift on **%1$s**"
+ ],
+ "GiftStarsLotConfirmText": [
+  "Buy **%1$s** for **%2$s**, paying **%3$s** from your wallet?"
+ ],
+ "GiftStarsLotConfirmTextTo": [
+  "Buy **%1$s** for **%2$s** as a gift to **%4$s**, paying **%3$s** from your wallet?"
+ ],
+ "GiftStarsLotConfirmTitle": [
+  "Pay with Gram"
+ ],
+ "GiftStarsLotErrorDisabled": [
+  "Paying for gifts with Gram is not available for your account yet."
+ ],
+ "GiftStarsLotErrorDisallowed": [
+  "%s doesn't accept gifts."
+ ],
+ "GiftStarsLotErrorGone": [
+  "This gift is no longer for sale."
+ ],
+ "GiftStarsLotErrorInProgress": [
+  "A payment for this gift has just been sent. Wait for it to complete before paying again."
+ ],
+ "GiftStarsLotErrorMessage": [
+  "This message can't be sent with the gift."
+ ],
+ "GiftStarsLotErrorPriceChanged": [
+  "The amount in Gram has changed. Please check the new amount."
+ ],
+ "GiftStarsLotErrorRecipient": [
+  "This gift can't be bought for this recipient."
+ ],
+ "GiftStarsLotNote": [
+  "Your payment is credited as %1$s, which buy the gift right away. If someone buys it first, the Stars stay on your balance."
+ ],
+ "GiftStarsLotPaid": [
+  "Payment confirmed. %s is being bought with the Stars it was credited as."
+ ],
+ "GiftStarsLotPayButton": [
+  "Pay %s"
+ ],
+ "GiftStarsLotRowPay": [
+  "You pay"
+ ],
+ "GiftStarsLotSent": [
+  "Payment sent. %s will be bought once the network confirms it."
  ],
  "GiftSubscriptionFor": [
   "Gift Subscription for %1$s"
@@ -5700,6 +5817,15 @@
  ],
  "NobodyViewsTitle": [
   "No views yet…"
+ ],
+ "NotSpamMovedText": [
+  "The chat was moved to your main list."
+ ],
+ "NotSpamMovedTitle": [
+  "Noted!"
+ ],
+ "NotSpamNoCaps": [
+  "Not Spam"
  ],
  "NotificationActionMissedCallConferenceOther": [
   "You missed a call from %2$s and %1$d other",
@@ -7556,6 +7682,27 @@
  "SomeReactions": [
   "Some reactions"
  ],
+ "SpamAutoMarkedHint": [
+  "This message was automatically marked as spam."
+ ],
+ "SpamBadge": [
+  "SPAM"
+ ],
+ "SpeechToTextAccDownloaded": [
+  "%1$s downloaded"
+ ],
+ "SpeechToTextAccDownloading": [
+  "Downloading, %1$d%%"
+ ],
+ "SpeechToTextAccNotDownloaded": [
+  "Not downloaded"
+ ],
+ "SpeechToTextAccUpdateAvailable": [
+  "Update available"
+ ],
+ "SpeechToTextAccVariants": [
+  "Choose variant"
+ ],
  "SpeechToTextAllStyles": [
   "All Styles"
  ],
@@ -7565,6 +7712,9 @@
  "SpeechToTextAutoDetect": [
   "Auto-Detect"
  ],
+ "SpeechToTextCaptionsPlateTitle": [
+  "Captions"
+ ],
  "SpeechToTextDeleteModels": [
   "Delete all models"
  ],
@@ -7573,6 +7723,12 @@
  ],
  "SpeechToTextDetecting": [
   "Detecting…"
+ ],
+ "SpeechToTextDictationHeader": [
+  "Dictation"
+ ],
+ "SpeechToTextDictationRowSubtitle": [
+  "Dictation and captions"
  ],
  "SpeechToTextDownload": [
   "Download"
@@ -7598,11 +7754,35 @@
  "SpeechToTextGoogleFallbackInfo": [
   "For other languages, the app can use system speech recognition. This might send your voice data to Google or other vendor servers."
  ],
+ "SpeechToTextInformerCaptionsText": [
+  "Automatic captions for calls, stories and videos."
+ ],
+ "SpeechToTextInformerDictationText": [
+  "Speak a voice message and send it as text."
+ ],
+ "SpeechToTextInformerPrivateText": [
+  "Everything is processed on this device."
+ ],
+ "SpeechToTextInformerPrivateTitle": [
+  "100% Private"
+ ],
+ "SpeechToTextLangDownloaded": [
+  "Downloaded"
+ ],
+ "SpeechToTextLangDownloading": [
+  "Downloading… %1$d%%"
+ ],
  "SpeechToTextLanguages": [
   "Languages"
  ],
  "SpeechToTextLearnMore": [
   "**Learn more** >"
+ ],
+ "SpeechToTextLearnMoreLink": [
+  "**Learn More** >"
+ ],
+ "SpeechToTextLearnMorePlain": [
+  "Learn More"
  ],
  "SpeechToTextListening": [
   "Listening…"
@@ -7616,14 +7796,29 @@
  "SpeechToTextLiveCaptionsOn": [
   "Enabled"
  ],
+ "SpeechToTextLiveText": [
+  "Transcribe while recording"
+ ],
+ "SpeechToTextLiveTextInfo": [
+  "Lets you send text instead of a voice message."
+ ],
  "SpeechToTextNoText": [
   "No text recognized"
  ],
  "SpeechToTextOnDevice": [
   "On-device transcription"
  ],
+ "SpeechToTextOnDevice2": [
+  "On-device voices transcription"
+ ],
  "SpeechToTextOnDeviceInfo": [
   "Voice messages are transcribed privately – nothing leaves this device. "
+ ],
+ "SpeechToTextPageTitle": [
+  "Transcription"
+ ],
+ "SpeechToTextPlateTitle": [
+  "Dictation"
  ],
  "SpeechToTextPrivacyCompact": [
   "Compact languages"
@@ -7633,6 +7828,24 @@
  ],
  "SpeechToTextPrivacyDemo": [
   "Hey! Running ten minutes late, see you at the café near the station"
+ ],
+ "SpeechToTextPrivacyFully": [
+  "Fully Private"
+ ],
+ "SpeechToTextPrivacyFullyText": [
+  "No data leaves this device. Transcription is done locally."
+ ],
+ "SpeechToTextPrivacyLanguages": [
+  "Compact Languages"
+ ],
+ "SpeechToTextPrivacyLanguagesText": [
+  "Only 30 MB per language group. Keep only the ones you need."
+ ],
+ "SpeechToTextPrivacyModels": [
+  "Models by Telegram"
+ ],
+ "SpeechToTextPrivacyModelsText": [
+  "Custom speech-to-text AI models trained in-house by Telegram."
  ],
  "SpeechToTextPrivacyNothingLeaves": [
   "Nothing leaves the device"
@@ -7663,6 +7876,21 @@
  ],
  "SpeechToTextTitle": [
   "Speech to Text"
+ ],
+ "SpeechToTextTranscriptionCloud": [
+  "Cloud-based"
+ ],
+ "SpeechToTextTranscriptionCloudPremium": [
+  "Subscribe to **Telegram Premium** to unlock cloud-based transcription."
+ ],
+ "SpeechToTextTranscriptionHeader": [
+  "Voice message transcription"
+ ],
+ "SpeechToTextTranscriptionInfo": [
+  "Cloud-based transcription (Premium only) is more accurate and supports more languages."
+ ],
+ "SpeechToTextTranscriptionOnDevice": [
+  "On Device"
  ],
  "SpeechToTextTranscriptionsDeleted": [
   "%1$d local transcription deleted",
@@ -8090,6 +8318,15 @@
  "StoriesAlbumMenuUnpin": [
   "Unpin"
  ],
+ "StoryCaptionsDownloading": [
+  "Downloading %s Model…"
+ ],
+ "StoryCaptionsDownloadingSize": [
+  "%1$s / %2$s"
+ ],
+ "StoryCaptionsFailed": [
+  "Couldn't make captions for this video."
+ ],
  "StoryChannelDisableKeep": [
   "The story will disappear after it expires."
  ],
@@ -8164,6 +8401,9 @@
  ],
  "StoryUnpinnedFromPosts": [
   "Story removed from the channel page"
+ ],
+ "StoryWidgetCaptions": [
+  "Captions"
  ],
  "Style": [
   "Style"
@@ -9185,6 +9425,15 @@
  "VideoOnceOutHint": [
   "This message will disappear after **%s** plays it once."
  ],
+ "VideoPlayerLiveCaptions": [
+  "Live Captions"
+ ],
+ "VideoPlayerLiveCaptionsOff": [
+  "Disabled"
+ ],
+ "VideoPlayerLiveCaptionsOn": [
+  "Enabled"
+ ],
  "VideoPreview": [
   "Video Preview"
  ],
@@ -9493,6 +9742,9 @@
  "WalletEnterSecretPhraseInfo": [
   "Since you disabled backups for your wallet, you have to manually enter your Secret Phrase in every new Telegram session."
  ],
+ "WalletErrorUnlockFailed": [
+  "Couldn’t unlock your wallet. Please try again."
+ ],
  "WalletFailed": [
   "Failed"
  ],
@@ -9683,6 +9935,183 @@
  "WalletSigningDataCopied": [
   "Data copied to clipboard"
  ],
+ "WalletStakeAll": [
+  "Stake All"
+ ],
+ "WalletStakeAmountButton": [
+  "Stake %1$s"
+ ],
+ "WalletStakeEarnEmptyInfo": [
+  "on the Grams you stake. Withdraw any time."
+ ],
+ "WalletStakeEarnEmptyTitle": [
+  "Up to ~%1$s per year"
+ ],
+ "WalletStakeEarnInfo": [
+  "you'll earn per year at %1$s. Withdraw any time."
+ ],
+ "WalletStakeEarnTitle": [
+  "~%1$s"
+ ],
+ "WalletStakeMinimum": [
+  "Minimum: %1$s"
+ ],
+ "WalletStakeNeedReserve": [
+  "Staking needs %1$s more for the gas reserve."
+ ],
+ "WalletStakeTitle": [
+  "Stake Grams"
+ ],
+ "WalletStakedAmount": [
+  "Staked: %1$s"
+ ],
+ "WalletStakingAprPerYear": [
+  "+%1$s (%2$s) per year"
+ ],
+ "WalletStakingCardEarn": [
+  "Earn %1$s per year"
+ ],
+ "WalletStakingCardWithdrawAnyTime": [
+  "Withdraw any time"
+ ],
+ "WalletStakingDeposit": [
+  "staking deposit"
+ ],
+ "WalletStakingDepositsClosed": [
+  "The pool doesn't accept new deposits for now. You can still unstake."
+ ],
+ "WalletStakingErrorBalanceLow": [
+  "Not enough Grams on the balance for this operation and its fee."
+ ],
+ "WalletStakingErrorDepositsClosed": [
+  "The pool doesn't accept new deposits for now."
+ ],
+ "WalletStakingErrorDisabled": [
+  "Staking isn't available for you."
+ ],
+ "WalletStakingErrorHalted": [
+  "The pool is paused. Try again later."
+ ],
+ "WalletStakingErrorMismatch": [
+  "The amount has changed. Check it and try again."
+ ],
+ "WalletStakingErrorNothing": [
+  "You have no staked Grams."
+ ],
+ "WalletStakingErrorTooSmall": [
+  "This amount is too small to stake."
+ ],
+ "WalletStakingErrorUnreachable": [
+  "The pool can't be reached right now. Try again in a minute."
+ ],
+ "WalletStakingErrorWalletUnavailable": [
+  "Your wallet isn't available right now."
+ ],
+ "WalletStakingFooterMore": [
+  "**Stake your remaining Grams** and earn %1$s per year."
+ ],
+ "WalletStakingHalted": [
+  "The pool is paused. Your Grams stay staked; staking and unstaking are unavailable for now."
+ ],
+ "WalletStakingInTime": [
+  "in %1$s"
+ ],
+ "WalletStakingIntroButton": [
+  "Stake Grams"
+ ],
+ "WalletStakingIntroEarn": [
+  "Earn"
+ ],
+ "WalletStakingIntroEarnInfo": [
+  "Get %1$s per year on staked Grams. Rewards arrive every 18 hours."
+ ],
+ "WalletStakingIntroWithdraw": [
+  "Withdraw"
+ ],
+ "WalletStakingIntroWithdrawInfo": [
+  "Unstake any time. Grams return instantly or, at the latest, when the round ends."
+ ],
+ "WalletStakingRatePerYear": [
+  "%1$s per year"
+ ],
+ "WalletStakingReasonDeposit": [
+  "Staking Deposit"
+ ],
+ "WalletStakingReasonWithdrawal": [
+  "Staking Withdrawal"
+ ],
+ "WalletStakingReasonWithdrawalRequest": [
+  "Staking Withdrawal Request"
+ ],
+ "WalletStakingReturningIn": [
+  "Returning in %1$s"
+ ],
+ "WalletStakingReturningSoon": [
+  "Returning soon"
+ ],
+ "WalletStakingRowRate": [
+  "Rate"
+ ],
+ "WalletStakingRowReason": [
+  "Reason"
+ ],
+ "WalletStakingRowRequested": [
+  "withdrawal requested"
+ ],
+ "WalletStakingRowStaked": [
+  "Staked"
+ ],
+ "WalletStakingRowStatus": [
+  "Status"
+ ],
+ "WalletStakingRowTitle": [
+  "Gram Staking"
+ ],
+ "WalletStakingSent": [
+  "Staking %1$s…"
+ ],
+ "WalletStakingSoon": [
+  "soon"
+ ],
+ "WalletStakingStakeMore": [
+  "Stake More"
+ ],
+ "WalletStakingStaked": [
+  "%1$s staked"
+ ],
+ "WalletStakingStatusUnlocksIn": [
+  "Unlocks in %1$s"
+ ],
+ "WalletStakingStatusUnlocksSoon": [
+  "Unlocks soon"
+ ],
+ "WalletStakingTitle": [
+  "Gram Staking"
+ ],
+ "WalletStakingUnlocks": [
+  "%1$s unlocks in %2$s"
+ ],
+ "WalletStakingUnlocksSoon": [
+  "%1$s unlocks soon"
+ ],
+ "WalletStakingUnstake": [
+  "Unstake"
+ ],
+ "WalletStakingUpdating": [
+  "Updating your stake…"
+ ],
+ "WalletStakingWaitTransfer": [
+  "Wait until your previous transfer is confirmed."
+ ],
+ "WalletStakingWithdrawal": [
+  "staking withdrawal"
+ ],
+ "WalletStakingWithdrawalRequested": [
+  "Withdrawal requested"
+ ],
+ "WalletStakingYourStake": [
+  "Your Stake"
+ ],
  "WalletStore": [
   "Store"
  ],
@@ -9760,6 +10189,48 @@
  ],
  "WalletUnlock": [
   "Unlock wallet"
+ ],
+ "WalletUnstakeAll": [
+  "Unstake All"
+ ],
+ "WalletUnstakeAmountButton": [
+  "Unstake %1$s"
+ ],
+ "WalletUnstakeInstantInfo": [
+  "The Grams come back to your wallet right after the transfer."
+ ],
+ "WalletUnstakeInstantTitle": [
+  "Returned instantly"
+ ],
+ "WalletUnstakeNeedFee": [
+  "Unstaking needs ~%1$s on your balance."
+ ],
+ "WalletUnstakePartLater": [
+  "%1$s %2$s"
+ ],
+ "WalletUnstakePartNow": [
+  "%1$s now"
+ ],
+ "WalletUnstakeRoundInfo": [
+  "%1$s %2$s, once the current round ends."
+ ],
+ "WalletUnstakeRoundTitle": [
+  "Returned after the round"
+ ],
+ "WalletUnstakeTitle": [
+  "Unstake Grams"
+ ],
+ "WalletUnstakeTwoPartsTitle": [
+  "Returned in 2 parts"
+ ],
+ "WalletUnstakingAllSent": [
+  "Unstaking all Grams…"
+ ],
+ "WalletUnstakingErrorTooSmall": [
+  "This amount is too small to unstake."
+ ],
+ "WalletUnstakingSent": [
+  "Unstaking %1$s…"
  ],
  "WalletUpdateSecretPhraseInfo": [
   "You'll get a new phrase to write down. Address and balance stay the same."
