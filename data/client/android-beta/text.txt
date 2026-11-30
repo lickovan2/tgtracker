@@ -1618,7 +1618,6 @@ A dialog should be displayed for missing feature:
 A frame from the server is masked.
 A frame has an unknown opcode: 0x
 A frame is already pending, dropping frame.
-A non default usage attribute is used:
 A non-control frame was detected although the existing continuation had not been closed.
 A null value was passed to recordException. Ignoring.
 A problem occurred while reading the Crashlytics log file.
@@ -1636,7 +1635,6 @@ AAC header insufficient data
 AAC header wrong Sampling Frequency Index
 AAC main
 AAGUID:
-AAudio support is currently disabled on all devices!
 AC-4 level
 ACCOUNT NOT ACTIVATED
 ACCOUNT NOT FOUND
@@ -1761,6 +1759,7 @@ Activity started without extras
 Activity started without resolution
 Activity state:
 Activity's intent is null.
+Ad · what's this?
 AdPlaybackState(adsId=null, adResumePositionUs=0, adGroups=[
 Adaptive browser colors
 Adaptive icons cannot be used in notifications. Ignoring icon id:
@@ -1921,21 +1920,18 @@ Audio input has no remaining value.
 Audio recording permission is not granted
 Audio sample size mismatch. stsd sample size:
 Audio sink error
-Audio source is changed from:
 Audio theatre
 AudioAttributesCompat: audioattributes=
 AudioCapabilities from the AudioSink are null, using default stereo output layout.
 AudioDevice: type=
 AudioManager#getActiveRecordingConfigurations() requires N or higher
 AudioOutput write failed:
-AudioRecord ctor error:
 AudioRecord read failed:
 AudioRecord started: minBufferBytes=
 AudioRecord stop failed
 AudioRecord.getMinBufferSize failed:
 AudioRecord.getMinBufferSize:
 AudioRecord.read failed:
-AudioRecord.startRecording failed - incorrect state :
 AudioRecord.startRecording failed - incorrect state:
 AudioRecord.startRecording failed:
 AudioRecord.stop failed:
@@ -2105,8 +2101,6 @@ Buffer render error:
 Buffer too small (
 Buffered channel capacity must be at least 1, but
 Build id for
-Built-in AEC is not supported on this platform
-Built-in NS is not supported on this platform
 Built-in speaker's getSpeakerLayoutChannelMask not usable, defaulting to stereo.
 Bump nesting in
 Bump nesting of
@@ -2828,8 +2822,6 @@ Default FirebaseApp failed to initialize because no default options were found. 
 Default FirebaseApp has not been initialized. Skip logging event to GA.
 Default FirebaseApp is not initialized in this process
 Default instance must be immutable.
-Default sample rate is overriden to
-Default usage attribute is changed from:
 Default value will be used.
 DefaultDrmSession accessed on the wrong thread. Current thread:
 DefaultDrmSessionManager accessed before setPlayer(), possibly on the wrong thread.
@@ -3315,7 +3307,7 @@ Failed to call newCastContextImpl
 Failed to call observer method
 Failed to check device credential. Client FragmentActivity not found.
 Failed to check feature availability
-Failed to check for beta update at null received:
+Failed to check for beta update at https://telegram.org/dl/android/apk-public-beta.json received:
 Failed to check if camera2 is supported
 Failed to close file output stream
 Failed to close key/value metadata file.
@@ -3339,7 +3331,6 @@ Failed to create EGL context: 0x
 Failed to create Firebase PNV payload
 Failed to create IDynamiteLoader.
 Failed to create IconCompat from bundle
-Failed to create a new AudioRecord instance
 Failed to create capture session.
 Failed to create directory for
 Failed to create directory:
@@ -4959,8 +4950,6 @@ Override has both \pos(x,y) and \move(x1,y1,x2,y2); using \pos values. override=
 Overriding TrackEncryptionBox parameters is unsupported.
 Overriding default behavior; now using WebRTC AEC!
 Overriding default behavior; now using WebRTC NS!
-Overriding default input behavior: setStereoInput(
-Overriding default output behavior: setStereoOutput(
 Overriding unexpected non-sync sample for format:
 Oversized DEFLATE stream
 PATHWAY-PRIORITY field is missing
@@ -5675,9 +5664,6 @@ Sessions SDK disabled through data collection. Events will not be sent.
 Sessions SDK disabled through settings API. Events will not be sent.
 Sessions SDK disabled. Not listening to lifecycle events.
 Sessions SDK has dropped this session due to sampling.
-Set error callback
-Set error callback (deprecated
-Set extended error callback
 Set metadataLoadStrategy to LOAD_STRATEGY_MANUAL to execute manual loading
 Set up MediaRouterParams based on module flag and CastOptions for Android T or above
 Set up output switcher flags: %b (from module), %b (from CastOptions)
@@ -6236,6 +6222,7 @@ Transaction contains multiple decryptable comments
 Transaction has no encrypted comment
 Transaction hash is required
 Transaction not found
+Transcription reply for msg_id=
 Transcription request sent, received final=
 Transcription update received, pending=
 Transfer amount must not be negative
@@ -7335,8 +7322,6 @@ can't update file reference:
 can't update unread messages count
 can't update unread messages count cursor trouble
 can't write to this directory =
-canUseAcousticEchoCanceler:
-canUseNoiseSuppressor:
 cancel downloading file to
 cancel lockRunnable onPasscodePause
 cancel lockRunnable onPasscodeResume
@@ -7777,6 +7762,7 @@ draw=
 drop frame startTime =
 dropped after document change
 dropped for untrusted document
+dropped: on-device now
 droppedBuffers=
 droppedInputBuffers=
 droppedToKeyframeEvents=
@@ -8360,6 +8346,7 @@ https://telegram.org/
 https://telegram.org/blog/telegram-stars
 https://telegram.org/deactivate?phone=
 https://telegram.org/dl
+https://telegram.org/dl/android/apk-public-beta.json
 https://telegram.org/embed
 https://tgb-playground.smart-glocal.com/cds/v1/tokenize/card
 https://tgb.smart-glocal.com/cds/v1/tokenize/card
@@ -8507,9 +8494,6 @@ is an invalid index for size
 is associated with more than one pathway from variants
 is attempting to register while current state is
 is bigger than
-is blacklisted for HW AEC usage!
-is blacklisted for HW NS usage!
-is blacklisted for OpenSL ES usage!
 is cancelling
 is different from fragment sample count
 is different than previous
@@ -9261,6 +9245,7 @@ peer settings loaded for
 peer_access_hash=
 peer_did =
 pending translation +
+pending while on-device now: transcribing on the device
 pendingIntent or createCredentialResponse must be specified.
 per 5 minutes
 per each minute
@@ -9489,6 +9474,7 @@ recursion limit reached
 reference can't update: fail operation
 reference updated resume download
 refillBuffer() called when
+refused
 register
 register callback = %s
 registerConnectionCallbacks(): listener
@@ -9508,7 +9494,6 @@ release without a matched acquire!
 release() called on a session that's already fully released.
 release() called on an object with refcount < 1
 release: Decoder is not running.
-releaseAudioResources
 releaseOutputBuffer failed
 reload locale because it was malformed before
 reload locale because locale file is not enough
@@ -9720,6 +9705,7 @@ sending disableBackup to server
 sending ping; last pong
 seq =
 serialized size must be non-negative, was
+server transcription of msg_id=
 serverClientId must be provided if Google ID tokens are requested
 serverContactsInPhonebook
 service descriptor mismatch:
@@ -9775,7 +9761,6 @@ setScrollingTouchSlop(): bad argument constant
 setSelectedRouteInternal: Failed to create dynamic group route controller. route=
 setSpeakerMute:
 setVisibility called on un-referenced view
-setWebRtcBasedAutomaticGainControl() is deprecated
 setting up wallet storage of
 sf mono
 sha256 needs to be exactly 32 bytes
@@ -10345,6 +10330,8 @@ wallet directory
 wallet format/address
 wallet read-back mismatch
 wallet staging cleanup
+wallet staking: getStakingInfo
+wallet staking: prepared value
 wallet too large
 wallet-engine transaction
 warm camera disconnected: id=
@@ -10398,6 +10385,7 @@ websocket disconnected; closedByServer=
 websocket error:
 webviewproxy.postEvent: no container
 what do you think about this new feature | I recorded it this morning on my way to the office
+what's this?
 which does not match what was given
 which is not a FragmentContainerView
 while other had

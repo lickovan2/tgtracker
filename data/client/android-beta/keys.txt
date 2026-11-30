@@ -29,7 +29,6 @@ actions_graph
 activate_animation
 activated_count
 active_date
-active_provider
 active_time_in_view_ms
 active_until_date
 activity_code
@@ -710,7 +709,6 @@ data_hash
 data_normal
 datastore_shared_counter
 date_active
-date_connected
 date_created
 date_modified
 day_of_week
@@ -867,7 +865,6 @@ edited_at
 effect_animation
 effect_animation_id
 effect_sticker_id
-effort_supported
 email_pattern
 email_requested
 email_to_provider
@@ -1053,6 +1050,7 @@ firebase_messaging_notification_delegation_enabled
 firebase_sessions_enabled
 firebase_sessions_sampling_rate
 firebase_sessions_sessions_restart_timeout
+first_after_posts
 first_name
 first_name_card
 first_name_native
@@ -1087,6 +1085,7 @@ for_paid_reactions
 for_personal
 for_profile
 for_select
+for_you
 force_file
 force_gif
 force_large_media
@@ -1466,10 +1465,8 @@ key_from_ecdh
 key_from_public_key
 key_generate_temporary_private_key
 key_hash
-key_last4
 key_sheet_other
 key_to_public_key
-key_url
 key_use_count_in
 key_use_count_out
 kicked_by
@@ -1706,8 +1703,6 @@ missing_balance
 missing_invitees
 missing_peers
 ml_sdk_instance_id
-model_name
-models_searchable
 module_flag_control
 monoforum_peer_id
 monthly_amount
@@ -1828,6 +1823,7 @@ no_joined_notifications
 no_muted
 no_otp
 no_otp_paid
+no_pending_since
 no_webpage
 noforwards_my_enabled
 noforwards_peer_enabled
@@ -3267,6 +3263,7 @@ wallet_get_payment_card_recognition_intent
 wallet_get_setup_wizard_intent
 wallet_paid_message_recipient_message_amount_check
 wallet_payment_dynamic_update
+wallet_staking
 wallet_tonconnect
 wallet_transfer_min_nanos
 wallet_warm_up_ui_process
