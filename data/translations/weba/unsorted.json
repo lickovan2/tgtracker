@@ -73,6 +73,12 @@
  "ActionBotAppPlaceholder": [
   "App"
  ],
+ "ActionBotInvite": [
+  "{user} invited you to this bot"
+ ],
+ "ActionBotInviteUnknown": [
+  "You were invited to this bot"
+ ],
  "ActionChangeCreator": [
   "{from} has transferred ownership of the group to {user}."
  ],
@@ -507,6 +513,9 @@
  "ActionSharingStillDisabled": [
   "Sharing in this chat is still disabled"
  ],
+ "ActionStarGiftAssignedSelf": [
+  "You started displaying {gift} on your Telegram profile page."
+ ],
  "ActionStarGiftAuctionBought": [
   "You bought this gift at auction for {cost}."
  ],
@@ -848,6 +857,48 @@
  ],
  "Adjust": [
   "Adjust"
+ ],
+ "AiAlwaysUseErrorGeneric": [
+  "Couldn't rewrite the message, so it wasn't sent. Press Send again to send it as it is."
+ ],
+ "AiAlwaysUseErrorLimit": [
+  "You've reached the AI limit, so the message wasn't sent. Press Send again to send it as it is."
+ ],
+ "AiAlwaysUseErrorNoStyle": [
+  "This style is no longer available, so the message wasn't sent and the style was turned off."
+ ],
+ "AiAlwaysUseFooter": [
+  "Every message you send in this chat will be rewritten with these settings."
+ ],
+ "AiAlwaysUseLeftChatNotSent": [
+  "You left the chat while the message was being rewritten, so it wasn't sent."
+ ],
+ "AiAlwaysUseSendAsWritten": [
+  "Send as Written"
+ ],
+ "AiAlwaysUseSendLabel": [
+  "{label}, AI Editor: {style}"
+ ],
+ "AiAlwaysUseStopRewriting": [
+  "Stop Rewriting"
+ ],
+ "AiAlwaysUseStyledLanguage": [
+  "{style} {language}"
+ ],
+ "AiAlwaysUseSummary": [
+  "→ {value}"
+ ],
+ "AiAlwaysUseSummaryEmoji": [
+  "Emoji"
+ ],
+ "AiAlwaysUseSummaryWithEmoji": [
+  "{value} + Emoji"
+ ],
+ "AiAlwaysUseTitle": [
+  "Always use in this chat"
+ ],
+ "AiAlwaysUseTurnOff": [
+  "Turn Off {style}"
  ],
  "AiEditorGenerate": [
   "Generate"
@@ -1861,6 +1912,49 @@
  ],
  "BotForumTopicTitlePlaceholder": [
   "New Thread"
+ ],
+ "BotInviteAlreadyStarted": [
+  "**{user}** already has a chat with **{bot}**."
+ ],
+ "BotInviteAlreadyStartedMany": [
+  "These users already have a chat with **{bot}**."
+ ],
+ "BotInviteButton": [
+  "Invite"
+ ],
+ "BotInviteDone": [
+  "**{user}** was invited to **{bot}**."
+ ],
+ "BotInviteFailed": [
+  "Sorry, you can't invite these users to **{bot}**."
+ ],
+ "BotInviteLimit": [
+  "You can select maximum {count} user.",
+  "You can select maximum {count} users."
+ ],
+ "BotInviteNotOwner": [
+  "Only the owner of **{bot}** can invite users to it."
+ ],
+ "BotInvitePaneText": [
+  "**{user}** invited you to this bot."
+ ],
+ "BotInvitePaneTextOwner": [
+  "**{user}** invited you to this bot owned by **{owner}**."
+ ],
+ "BotInviteReportConfirm": [
+  "Are you sure you want to report **{user}**, who invited you to this bot, for spam?"
+ ],
+ "BotInviteReportSpam": [
+  "Report spam"
+ ],
+ "BotInviteSentMany": [
+  "Invitations sent."
+ ],
+ "BotInviteTitle": [
+  "Invite to {bot}"
+ ],
+ "BotInviteToBot": [
+  "Invite to Bot"
  ],
  "BotManageInfo": [
   "Use @BotFather to manage this bot."
@@ -3464,11 +3558,35 @@
  "ErrorSlowmodeWaitX": [
   "Slowmode is enabled in this chat: you must wait for the specified number of seconds before sending another message to the chat."
  ],
+ "ErrorStarGiftOnchainDisabled": [
+  "Fixed price sales are currently unavailable."
+ ],
+ "ErrorStarGiftOnchainInactive": [
+  "This gift is not for sale."
+ ],
+ "ErrorStarGiftOnchainNotForSale": [
+  "This gift is no longer for sale."
+ ],
+ "ErrorStarGiftOnchainNotOwner": [
+  "This gift is not in your wallet."
+ ],
+ "ErrorStarGiftOnchainPrice": [
+  "This price is outside the allowed range."
+ ],
+ "ErrorStarGiftOnchainSaleActive": [
+  "This gift is already for sale."
+ ],
+ "ErrorStarGiftOnchainSelfBuy": [
+  "You cannot buy your own gift."
+ ],
  "ErrorStargiftConvertTooOld": [
   "This gift no longer can be converted to Stars"
  ],
  "ErrorSubscriptionAlreadyActive": [
   "You are already subscribed"
+ ],
+ "ErrorTransactionCreation": [
+  "Couldn’t prepare the transaction. Please try again."
  ],
  "ErrorUnexpected": [
   "Unexpected error"
@@ -3506,6 +3624,9 @@
  "ErrorUsersTooMuch": [
   "The maximum number of users has been exceeded"
  ],
+ "ErrorWalletCreating": [
+  "Your wallet is still being created. Please try again in a moment."
+ ],
  "ErrorWallpaperDimensionsInvalid": [
   "The wallpaper dimensions are invalid, please select another file"
  ],
@@ -3532,6 +3653,9 @@
  ],
  "Exposure": [
   "Exposure"
+ ],
+ "Eyedropper": [
+  "Eyedropper"
  ],
  "FactCheck": [
   "Fact Check"
@@ -3567,8 +3691,23 @@
  "FilterMenuDelete": [
   "Delete Folder"
  ],
+ "FilterNoUnreadChats": [
+  "No unread chats"
+ ],
+ "FilterNoUnreadChatsText": [
+  "Chats with new messages will appear here."
+ ],
  "FilterShare": [
   "Share"
+ ],
+ "FilterShowAllChats": [
+  "Show All Chats"
+ ],
+ "FilterShowUnread": [
+  "Show Unread"
+ ],
+ "FilterUnreadChatsShown": [
+  "Only unread chats shown"
  ],
  "FolderLinkAddFolder": [
   "Add Folder"
@@ -4389,8 +4528,26 @@
  "GiftMakeUniqueLink": [
   "Learn More >"
  ],
+ "GiftMessageAddHint": [
+  "Add message…"
+ ],
+ "GiftMessageHint": [
+  "Your message…"
+ ],
+ "GiftMessageMakeMessagePublic": [
+  "Make message public"
+ ],
  "GiftMessagePlaceholder": [
   "Enter Message (Optional)"
+ ],
+ "GiftMessagePreviewInChat": [
+  "Preview in chat"
+ ],
+ "GiftMessagePublicHint": [
+  "Your name and message will be visible on the recipient's profile. The recipient always sees them in chat."
+ ],
+ "GiftMessageSendNow": [
+  "Send Now"
  ],
  "GiftMoveAppear": [
   "It will appear in"
@@ -4442,6 +4599,232 @@
  ],
  "GiftOfferRejectTitle": [
   "Reject Offer"
+ ],
+ "GiftOnchainBought": [
+  "You bought {gift}."
+ ],
+ "GiftOnchainBuyConfirmButton": [
+  "Buy"
+ ],
+ "GiftOnchainBuyConfirmText": [
+  "Buy **{gift}** on Fragment for **{amount}**?"
+ ],
+ "GiftOnchainBuyConfirmTextFixed": [
+  "Buy **{gift}** for **{amount}**?"
+ ],
+ "GiftOnchainBuyConfirmTitle": [
+  "Confirm Purchase"
+ ],
+ "GiftOnchainBuySent": [
+  "Purchasing {gift}…"
+ ],
+ "GiftOnchainErrorNotGiftable": [
+  "This gift is now on sale on Fragment and can no longer be bought for another user."
+ ],
+ "GiftOnchainErrorPriceChanged": [
+  "The gift price has changed. Check the updated price and confirm again."
+ ],
+ "GiftOnchainOfferAcceptPending": [
+  "You’ve accepted this offer. The sale is being completed."
+ ],
+ "GiftOnchainOfferAcceptedBuyer": [
+  "Your offer of {amount} for {gift} was accepted"
+ ],
+ "GiftOnchainOfferAcceptedOwner": [
+  "You accepted the offer"
+ ],
+ "GiftOnchainOfferAccepting": [
+  "Selling {gift}…"
+ ],
+ "GiftOnchainOfferAmountHint": [
+  "Enter the number of Grams you’d like to offer for **{gift}**."
+ ],
+ "GiftOnchainOfferAmountLabel": [
+  "Grams to offer"
+ ],
+ "GiftOnchainOfferBalance": [
+  "Balance: {amount}"
+ ],
+ "GiftOnchainOfferButton": [
+  "Offer {amount}"
+ ],
+ "GiftOnchainOfferButtonEmpty": [
+  "Offer"
+ ],
+ "GiftOnchainOfferConfirmText": [
+  "Do you want to make this offer for **{gift}**?"
+ ],
+ "GiftOnchainOfferConfirmTitle": [
+  "Confirm Offer"
+ ],
+ "GiftOnchainOfferDecline": [
+  "Decline"
+ ],
+ "GiftOnchainOfferDeclineText": [
+  "Decline the offer of **{amount}** for **{gift}**? The Grams will be returned to the buyer."
+ ],
+ "GiftOnchainOfferDeclineTitle": [
+  "Decline Offer"
+ ],
+ "GiftOnchainOfferDeclined": [
+  "Offer declined."
+ ],
+ "GiftOnchainOfferDeclinedBuyer": [
+  "Your offer of {amount} for {gift} was declined"
+ ],
+ "GiftOnchainOfferDeclinedOwner": [
+  "You declined the offer"
+ ],
+ "GiftOnchainOfferDeposit": [
+  "Deposit funds"
+ ],
+ "GiftOnchainOfferDuration": [
+  "Offer Duration"
+ ],
+ "GiftOnchainOfferDurationHint": [
+  "Choose how long the owner has to accept your offer. When it expires, your Grams will be automatically refunded."
+ ],
+ "GiftOnchainOfferErrorActive": [
+  "You already have an active offer for this gift. To change it, withdraw it first."
+ ],
+ "GiftOnchainOfferErrorInactive": [
+  "This offer is no longer active."
+ ],
+ "GiftOnchainOfferErrorIntent": [
+  "Couldn’t prepare the offer. Please try again."
+ ],
+ "GiftOnchainOfferErrorOnSale": [
+  "This gift is on sale. Remove it from sale first to accept the offer."
+ ],
+ "GiftOnchainOfferExpiredBuyer": [
+  "Your offer of {amount} for {gift} has expired"
+ ],
+ "GiftOnchainOfferExpiredOwner": [
+  "The offer of {amount} for {gift} has expired"
+ ],
+ "GiftOnchainOfferExpiresIn": [
+  "The offer expires in {time}"
+ ],
+ "GiftOnchainOfferFailed": [
+  "The offer for {gift} wasn’t made: the transaction failed."
+ ],
+ "GiftOnchainOfferFined": [
+  "The early withdrawal fee was {amount}"
+ ],
+ "GiftOnchainOfferHours": [
+  "{count} hour",
+  "{count} hours"
+ ],
+ "GiftOnchainOfferIncoming": [
+  "You were offered {amount} for {gift}."
+ ],
+ "GiftOnchainOfferIncomingFiat": [
+  "You were offered {amount} ({fiat}) for {gift}."
+ ],
+ "GiftOnchainOfferMenu": [
+  "Offer to Buy"
+ ],
+ "GiftOnchainOfferNoFunds": [
+  "Insufficient funds."
+ ],
+ "GiftOnchainOfferOutgoing": [
+  "You offered {amount} for {gift}."
+ ],
+ "GiftOnchainOfferRefundHint": [
+  "If the seller declines your offer or it expires, your Grams will be automatically returned to you."
+ ],
+ "GiftOnchainOfferRefunded": [
+  "{amount} was returned to your wallet"
+ ],
+ "GiftOnchainOfferReview": [
+  "Review"
+ ],
+ "GiftOnchainOfferRowExpires": [
+  "Offer expires"
+ ],
+ "GiftOnchainOfferRowFee": [
+  "Platform fee"
+ ],
+ "GiftOnchainOfferRowYouPay": [
+  "You pay"
+ ],
+ "GiftOnchainOfferRowYourOffer": [
+  "Your offer"
+ ],
+ "GiftOnchainOfferSellButton": [
+  "Sell"
+ ],
+ "GiftOnchainOfferSellFailed": [
+  "{gift} wasn’t sold: the transaction failed."
+ ],
+ "GiftOnchainOfferSellText": [
+  "Sell **{gift}** for **{amount}**?"
+ ],
+ "GiftOnchainOfferSellTitle": [
+  "Confirm Sale"
+ ],
+ "GiftOnchainOfferSentText": [
+  "{amount} held until {date}."
+ ],
+ "GiftOnchainOfferSentTitle": [
+  "Offer sent"
+ ],
+ "GiftOnchainOfferSoldOwner": [
+  "You sold {gift} for {amount}"
+ ],
+ "GiftOnchainOfferStatusCancelling": [
+  "The offer is being withdrawn…"
+ ],
+ "GiftOnchainOfferStatusExpired": [
+  "The offer has expired."
+ ],
+ "GiftOnchainOfferStatusExpiring": [
+  "The offer is expiring…"
+ ],
+ "GiftOnchainOfferStatusSettled": [
+  "The sale is being completed…"
+ ],
+ "GiftOnchainOfferStatusWithdrawn": [
+  "The offer was withdrawn."
+ ],
+ "GiftOnchainOfferTitle": [
+  "Offer to Buy"
+ ],
+ "GiftOnchainOfferTooHigh": [
+  "The offer is too high. The maximum offer for **{gift}** is **{amount}**."
+ ],
+ "GiftOnchainOfferTooLow": [
+  "The offer is too low. The minimum offer for **{gift}** is **{amount}**."
+ ],
+ "GiftOnchainOfferWithdraw": [
+  "Withdraw"
+ ],
+ "GiftOnchainOfferWithdrawFailed": [
+  "The offer for {gift} wasn’t withdrawn: the transaction failed."
+ ],
+ "GiftOnchainOfferWithdrawFine": [
+  "Withdrawing early costs about **{fine}**.About **{amount}** will be returned to you."
+ ],
+ "GiftOnchainOfferWithdrawFor": [
+  "Withdraw for {amount}"
+ ],
+ "GiftOnchainOfferWithdrawRefund": [
+  "About **{amount}** will be returned to you."
+ ],
+ "GiftOnchainOfferWithdrawTitle": [
+  "Withdraw Offer?"
+ ],
+ "GiftOnchainOfferWithdrawing": [
+  "Withdrawing your offer…"
+ ],
+ "GiftOnchainOfferWithdrawnBuyer": [
+  "You withdrew your offer of {amount} for {gift}"
+ ],
+ "GiftOnchainOfferWithdrawnOwner": [
+  "The offer of {amount} for {gift} was withdrawn"
+ ],
+ "GiftOnchainRowYouReceive": [
+  "You receive"
  ],
  "GiftPayForUpgradeButton": [
   "Pay {amount} for Upgrade"
@@ -4528,6 +4911,15 @@
  "GiftRarityUncommon": [
   "uncommon"
  ],
+ "GiftResaleFilterForStars": [
+  "For Stars"
+ ],
+ "GiftResaleFilterForTon": [
+  "For Gram"
+ ],
+ "GiftResaleFilterFromFragment": [
+  "From Fragment"
+ ],
  "GiftResaleStarsOnly": [
   "Show listings for stars only"
  ],
@@ -4542,6 +4934,9 @@
  ],
  "GiftRibbonSale": [
   "sale"
+ ],
+ "GiftRibbonSold": [
+  "sold"
  ],
  "GiftSavedNumber": [
   "#{number}"
@@ -4681,6 +5076,111 @@
  "GiftValueTitleMinimumPrice": [
   "Minimum Price"
  ],
+ "GiftWalletBuyHint": [
+  "You need at least {amount} in your wallet to buy this gift."
+ ],
+ "GiftWalletChangePriceText": [
+  "Change the price of **{gift}** to **{amount}**?"
+ ],
+ "GiftWalletChangePriceTitle": [
+  "Change Price"
+ ],
+ "GiftWalletChangePriceUnlist": [
+  "To change the price, unlist the gift first and then list it again with the new price."
+ ],
+ "GiftWalletChangeTo": [
+  "Change to {amount}"
+ ],
+ "GiftWalletContractFee": [
+  "Contract fee"
+ ],
+ "GiftWalletEarningsArrived": [
+  "The Grams from Gram Earnings are in your wallet. You can buy the gift now."
+ ],
+ "GiftWalletEarningsMoving": [
+  "Moving Grams from Gram Earnings to your wallet…"
+ ],
+ "GiftWalletEarningsPending": [
+  "The Grams from Gram Earnings are on their way to your wallet. Buy the gift once they arrive."
+ ],
+ "GiftWalletEarningsProceed": [
+  "Proceed"
+ ],
+ "GiftWalletEarningsText": [
+  "**{amount}** will be moved from Gram Earnings to your balance and used to buy this gift."
+ ],
+ "GiftWalletEarningsTitle": [
+  "Use Gram Earnings?"
+ ],
+ "GiftWalletFeeHint": [
+  "You need at least {amount} in your wallet to pay the network fee for this action."
+ ],
+ "GiftWalletFixedHint": [
+  "The buyer pays this price plus a 2% fee, the full price goes straight to your wallet. The gift goes on sale once the sale contract receives it."
+ ],
+ "GiftWalletFixedPrice": [
+  "Sell at Fixed Price"
+ ],
+ "GiftWalletFragment": [
+  "Sell on Fragment"
+ ],
+ "GiftWalletFragmentHint": [
+  "The buyer pays this price on Fragment, the proceeds go straight to your wallet."
+ ],
+ "GiftWalletListFixedText": [
+  "Put **{gift}** on sale at a fixed price for **{amount}**?"
+ ],
+ "GiftWalletListFor": [
+  "List for {amount}"
+ ],
+ "GiftWalletListFragmentText": [
+  "Put **{gift}** on sale on Fragment for **{amount}**?"
+ ],
+ "GiftWalletListTitle": [
+  "List for Sale"
+ ],
+ "GiftWalletListing": [
+  "Putting {gift} on sale…"
+ ],
+ "GiftWalletListingFragment": [
+  "Listing {gift} on Fragment…"
+ ],
+ "GiftWalletNotEnoughTitle": [
+  "Not enough Gram"
+ ],
+ "GiftWalletRepricing": [
+  "Changing the price of {gift}…"
+ ],
+ "GiftWalletSaleDone": [
+  "{gift} is now for sale for {amount}."
+ ],
+ "GiftWalletSaleFailed": [
+  "The transaction for {gift} failed."
+ ],
+ "GiftWalletTopUp": [
+  "Top up"
+ ],
+ "GiftWalletTransferHint": [
+  "You need at least {amount} to transfer the gift."
+ ],
+ "GiftWalletTransferToUser": [
+  "Transfer to User"
+ ],
+ "GiftWalletTransferring": [
+  "Transferring {gift} to {peer}…"
+ ],
+ "GiftWalletUnlistFragmentText": [
+  "The gift will be removed from sale on Fragment and stay in your wallet."
+ ],
+ "GiftWalletUnlistText": [
+  "The gift will be removed from sale and stay in your wallet."
+ ],
+ "GiftWalletUnlistTitle": [
+  "Unlist {gift}"
+ ],
+ "GiftWalletUnlisting": [
+  "Removing {gift} from sale…"
+ ],
  "GiftWasNotFound": [
   "Gift was not found"
  ],
@@ -4741,8 +5241,40 @@
  "GramEarningsText": [
   "Your Gram from gifts, ads and Fragment"
  ],
+ "GramEarningsWithdraw": [
+  "Withdraw"
+ ],
  "GramGiftReceived": [
   "Gram Top-Up"
+ ],
+ "GramWithdrawError": [
+  "An error occurred. Please try again later."
+ ],
+ "GramWithdrawNoPassword": [
+  "To withdraw Grams, set up a two-step verification password in Privacy and Security first."
+ ],
+ "GramWithdrawNothing": [
+  "You have no Grams to withdraw yet."
+ ],
+ "GramWithdrawOnlyTon": [
+  "Only Grams can be withdrawn to your wallet."
+ ],
+ "GramWithdrawSent": [
+  "{amount} Gram Sent",
+  "{amount} Grams Sent"
+ ],
+ "GramWithdrawSentText": [
+  "Check Money in the main menu."
+ ],
+ "GramWithdrawText": [
+  "The Grams will go to your self-custodial wallet ({settings} → {money})."
+ ],
+ "GramWithdrawTitle": [
+  "Withdraw {amount} Gram",
+  "Withdraw {amount} Grams"
+ ],
+ "GramWithdrawUnavailable": [
+  "Withdrawing to your wallet is not available yet."
  ],
  "GroupBoostBoostGroup": [
   "Boost Group"
@@ -5117,6 +5649,30 @@
  ],
  "LimitReachedSharedFoldersPremium": [
   "You can only have {limit} shareable folders. Try deleting some shareable folder."
+ ],
+ "LimitReachedStoriesExpiring": [
+  "You can post **{count}** story in **24** hours. Subscribe to **Telegram Premium** to increase this limit.",
+  "You can post **{count}** stories in **24** hours. Subscribe to **Telegram Premium** to increase this limit."
+ ],
+ "LimitReachedStoriesExpiringFinal": [
+  "Sorry, you can't post more than **{count}** story in **24** hours.",
+  "Sorry, you can't post more than **{count}** stories in **24** hours."
+ ],
+ "LimitReachedStoriesMonthly": [
+  "You can post **{count}** story in a month. Subscribe to **Telegram Premium** to increase this limit.",
+  "You can post **{count}** stories in a month. Subscribe to **Telegram Premium** to increase this limit."
+ ],
+ "LimitReachedStoriesMonthlyFinal": [
+  "Sorry, you can't post more than **{count}** story in a month.",
+  "Sorry, you can't post more than **{count}** stories in a month."
+ ],
+ "LimitReachedStoriesWeekly": [
+  "You can post **{count}** story in a week. Subscribe to **Telegram Premium** to increase this limit.",
+  "You can post **{count}** stories in a week. Subscribe to **Telegram Premium** to increase this limit."
+ ],
+ "LimitReachedStoriesWeeklyFinal": [
+  "Sorry, you can't post more than **{count}** story in a week.",
+  "Sorry, you can't post more than **{count}** stories in a week."
  ],
  "LinkDescriptionRatingBack": [
   "Back >"
@@ -5721,6 +6277,9 @@
   "{count} notification",
   "{count} notifications"
  ],
+ "PaidMessagePriceChanged": [
+  "The fee for messages has changed. Please try again."
+ ],
  "PaidMessageTransaction": [
   "Fee for {count} Message",
   "Fee for {count} Messages"
@@ -5796,6 +6355,15 @@
  ],
  "PasscodePasskeyUnsupported": [
   "Your device or browser does not support passkey unlock."
+ ],
+ "PasscodeStrengthHigh": [
+  "Strength: High"
+ ],
+ "PasscodeStrengthLow": [
+  "Strength: Low"
+ ],
+ "PasscodeStrengthMedium": [
+  "Strength: Medium"
  ],
  "PasscodeSwitchToKInfo": [
   "To switch to the K version, disable your local passcode first."
@@ -6326,8 +6894,30 @@
   "{count}-month",
   "{count}-month"
  ],
+ "PreviewAlbumFiles": [
+  "{count} File",
+  "{count} Files"
+ ],
+ "PreviewAlbumMusic": [
+  "{count} Audio File",
+  "{count} Audio Files"
+ ],
+ "PreviewAlbumPhotos": [
+  "{count} Photo",
+  "{count} Photos"
+ ],
+ "PreviewAlbumVideos": [
+  "{count} Video",
+  "{count} Videos"
+ ],
  "PreviewDeletePhoto": [
   "Delete Photo"
+ ],
+ "PreviewSelfDestructPhoto": [
+  "Self-Destructing Photo"
+ ],
+ "PreviewSelfDestructVideo": [
+  "Self-Destructing Video"
  ],
  "PriceChanged": [
   "Price Changed"
@@ -6516,6 +7106,12 @@
  "ProfileBirthdayValueAge": [
   "{date} ({age} year old)",
   "{date} ({age} years old)"
+ ],
+ "ProfileBotCurrentOwner": [
+  "Current bot owner: {owner}"
+ ],
+ "ProfileBotInvitedBy": [
+  "Invited by: {user}"
  ],
  "ProfileBotManagedBy": [
   "Created and managed by {bot}"
@@ -7796,6 +8392,9 @@
  "SettingsPerformanceDesc": [
   "Animations, Transitions, Autoplay"
  ],
+ "SettingsPerformanceGlassEffect": [
+  "Glass Effect"
+ ],
  "SettingsPerformanceGranularTitle": [
   "Resource-Intensive Processes"
  ],
@@ -7885,6 +8484,9 @@
  ],
  "ShareWith": [
   "Share with"
+ ],
+ "ShareYouLocationUnable": [
+  "App was unable to determine your current location"
  ],
  "Sharpen": [
   "Sharpen"
@@ -8654,6 +9256,37 @@
  "StickersListEmojiItem": [
   "Custom Emoji"
  ],
+ "StoryAdd": [
+  "Add Story"
+ ],
+ "StoryAlbumsAll": [
+  "All Stories"
+ ],
+ "StoryAlbumsCount": [
+  "{count} Album",
+  "{count} Albums"
+ ],
+ "StoryAllowScreenshots": [
+  "Allow Screenshots"
+ ],
+ "StoryBlocklistCount": [
+  "{link} will never see your stories."
+ ],
+ "StoryBlocklistEmpty": [
+  "{link} who will never see your stories."
+ ],
+ "StoryBlocklistEmptyLink": [
+  "Select people"
+ ],
+ "StoryBlocklistTitle": [
+  "Hide My Stories From"
+ ],
+ "StoryBoostsRequired": [
+  "This channel needs more boosts to post stories."
+ ],
+ "StoryCanceledMaybePosted": [
+  "The canceled story may have been posted. Check your stories."
+ ],
  "StoryCloseFriendsHint": [
   "You are seeing this story because **{user}** added you to their list of Close Friends"
  ],
@@ -8663,8 +9296,47 @@
  "StoryContextRemoveFromProfile": [
   "Remove from Profile"
  ],
+ "StoryDeleteDraft": [
+  "Delete Draft"
+ ],
+ "StoryDraftFailed": [
+  "Could not save the draft."
+ ],
+ "StoryDraftLost": [
+  "The draft media could not be loaded."
+ ],
+ "StoryDraftSaved": [
+  "Draft saved"
+ ],
+ "StoryDrafts": [
+  "Drafts"
+ ],
+ "StoryDraftsEmpty": [
+  "No drafts yet"
+ ],
+ "StoryDraftsMenu": [
+  "Story Drafts"
+ ],
+ "StoryEdit": [
+  "Edit Story"
+ ],
+ "StoryEditLoadFailed": [
+  "Couldn't load the story to edit."
+ ],
+ "StoryEditPrivacy": [
+  "Edit Privacy"
+ ],
+ "StoryEdited": [
+  "Story updated."
+ ],
+ "StoryEntitiesPremium": [
+  "Only Telegram Premium subscribers can use formatting in story captions."
+ ],
  "StoryExpiredSubtitle": [
   "This story has expired"
+ ],
+ "StoryFrameHint": [
+  "Drag the media to move it. Pinch or scroll with Ctrl to zoom."
  ],
  "StoryHeaderEdited": [
   "edited"
@@ -8672,12 +9344,39 @@
  "StoryHideFrom": [
   "Hide My Stories From {user}"
  ],
+ "StoryInvalidFile": [
+  "Sorry, no valid files found."
+ ],
  "StoryKeep": [
   "Post to My Profile"
+ ],
+ "StoryKeepChannel": [
+  "Post to Channel Page"
+ ],
+ "StoryKeepChannelInfo": [
+  "Keep this story on the channel page even after it expires in {count} hour.",
+  "Keep this story on the channel page even after it expires in {count} hours."
+ ],
+ "StoryKeepDraft": [
+  "Keep Draft"
+ ],
+ "StoryKeepGroup": [
+  "Post to Group Page"
+ ],
+ "StoryKeepGroupInfo": [
+  "Keep this story on the group page even after it expires in {count} hour.",
+  "Keep this story on the group page even after it expires in {count} hours."
  ],
  "StoryKeepInfo": [
   "Keep this story on your profile even after it expires in {count} hour. Privacy settings will apply.",
   "Keep this story on your profile even after it expires in {count} hours. Privacy settings will apply."
+ ],
+ "StoryLinkLimit": [
+  "You can add up to {count} link to a story.",
+  "You can add up to {count} links to a story."
+ ],
+ "StoryLinkPremium": [
+  "Links in stories are available with **Telegram Premium**."
  ],
  "StoryListArchivedEmptyStateTitle": [
   "No Archived Stories"
@@ -8693,6 +9392,21 @@
  ],
  "StoryListSavedEmptyStateTitle": [
   "No posted stories"
+ ],
+ "StoryLiveAlready": [
+  "A live story is already being streamed."
+ ],
+ "StoryMaybePosted": [
+  "The story may have been posted. Check your stories."
+ ],
+ "StoryMentionHiddenProceed": [
+  "Proceed Anyway"
+ ],
+ "StoryMentionHiddenText": [
+  "The privacy settings of your story will prevent some users you tagged ({users}) from viewing it."
+ ],
+ "StoryMentionHiddenTitle": [
+  "Privacy Restrictions"
  ],
  "StoryMentionedTitle": [
   "**{peer}** mentioned you in a story."
@@ -8721,8 +9435,51 @@
  "StoryMenuViewProfile": [
   "Open Profile"
  ],
+ "StoryMusicLoadFailed": [
+  "Couldn't load the music. Please try again."
+ ],
+ "StoryMusicUnsupported": [
+  "Your browser can't add music."
+ ],
+ "StoryNewAlbum": [
+  "New Album"
+ ],
+ "StoryNewAlbumCreate": [
+  "Create"
+ ],
+ "StoryNewAlbumPlaceholder": [
+  "Title"
+ ],
+ "StoryNewAlbumText": [
+  "Choose a name for your album and start adding your stories there."
+ ],
+ "StoryNewAlbumTitle": [
+  "Create a New Album"
+ ],
+ "StoryNewTitle": [
+  "New Story"
+ ],
  "StoryNotFound": [
   "This story is no longer available"
+ ],
+ "StoryPeriodHint": [
+  "Choose how long the story will be visible."
+ ],
+ "StoryPeriodPremium": [
+  "Subscribe to **Telegram Premium** to make your stories disappear after {count} hour.",
+  "Subscribe to **Telegram Premium** to make your stories disappear after {count} hours."
+ ],
+ "StoryPost": [
+  "Post Story"
+ ],
+ "StoryPostAs": [
+  "Post story as"
+ ],
+ "StoryPosted": [
+  "Story posted."
+ ],
+ "StoryPreparingVideo": [
+  "Preparing video..."
  ],
  "StoryPrivacyAlertEditTitle": [
   "Edit Privacy Settings"
@@ -8738,6 +9495,9 @@
  ],
  "StoryPrivacyButtonSave": [
   "Save Settings"
+ ],
+ "StoryPrivacyHeader": [
+  "Who can view your story"
  ],
  "StoryPrivacyOptionCloseFriends": [
   "Close Friends"
@@ -8771,8 +9531,21 @@
  "StoryReactionsHint": [
   "Send reaction as a private message"
  ],
+ "StoryReactionsLimit": [
+  "You can add up to {count} reaction to a story.",
+  "You can add up to {count} reactions to a story."
+ ],
+ "StoryReactionsLimitPremium": [
+  "Subscribe to **Telegram Premium** to add more reactions to a story."
+ ],
  "StoryRepliesLockedButton": [
   "Unlock"
+ ],
+ "StoryRepost": [
+  "Repost Story"
+ ],
+ "StoryRepostToStory": [
+  "Repost to Story"
  ],
  "StoryRibbonMyStory": [
   "My Story"
@@ -8780,8 +9553,23 @@
  "StorySave": [
   "Post to profile"
  ],
+ "StorySaveDraft": [
+  "Save Draft"
+ ],
+ "StorySaveFile": [
+  "Save to File"
+ ],
+ "StorySaveFileDone": [
+  "Story saved to file."
+ ],
+ "StorySaveFileFailed": [
+  "Failed to save story."
+ ],
  "StorySelectedContactsHint": [
   "Only some contacts **{user}** selected can view this story."
+ ],
+ "StoryShareFailed": [
+  "Couldn't load media to share."
  ],
  "StorySharedTo": [
   "Story forwarded to **{user}**."
@@ -8819,11 +9607,53 @@
  "StoryUnsupported": [
   "This story is not supported in Telegram Web A. Try viewing it in the Telegram app."
  ],
+ "StoryUploadFailed": [
+  "Failed to upload the story."
+ ],
+ "StoryUploadFailedWithReason": [
+  "Failed to upload the story. ({error})"
+ ],
+ "StoryUploadRetry": [
+  "Try Again"
+ ],
+ "StoryVideoUnsupported": [
+  "Your browser can't process video."
+ ],
  "StoryViewListEmptyTextSearch": [
   "No views found"
  ],
  "StoryViewListNotFullyRecorded": [
   "Information about the other viewers wasn’t recorded."
+ ],
+ "StoryVolumeUnsupported": [
+  "Your browser can't change the video volume."
+ ],
+ "StoryWeatherFailed": [
+  "Could not load weather."
+ ],
+ "StoryWidgetChangeReaction": [
+  "Change Reaction"
+ ],
+ "StoryWidgetFlip": [
+  "Flip"
+ ],
+ "StoryWidgetLink": [
+  "Link"
+ ],
+ "StoryWidgetLinkPlaceholder": [
+  "Enter a link"
+ ],
+ "StoryWidgetOpaque": [
+  "Opaque"
+ ],
+ "StoryWidgetReaction": [
+  "Reaction"
+ ],
+ "StoryWidgetSemiTransparent": [
+  "Semi-Transparent"
+ ],
+ "StoryWidgetWeather": [
+  "Weather"
  ],
  "StoryYouMentionedTitle": [
   "You mentioned {user} in a story."
@@ -9504,6 +10334,9 @@
  "ViewButtonBotApp": [
   "LAUNCH"
  ],
+ "ViewButtonBotInvite": [
+  "INVITE TO BOT"
+ ],
  "ViewButtonChannel": [
   "VIEW CHANNEL"
  ],
@@ -9644,6 +10477,9 @@
  ],
  "WalletCollectibleNumber": [
   "Collectible Number"
+ ],
+ "WalletCollectibleOnCard": [
+  "On Card"
  ],
  "WalletCollectibleOnSale": [
   "This collectible is up for sale. Take it off sale to transfer it."
@@ -9973,6 +10809,51 @@
  ],
  "WalletFeatureVerifiedTitle": [
   "Blockchain Verified"
+ ],
+ "WalletGiftBoughtFor": [
+  "Bought for {amount}"
+ ],
+ "WalletGiftOfferAccepted": [
+  "Offer accepted"
+ ],
+ "WalletGiftOfferAcceptedFor": [
+  "Offer accepted for {amount}"
+ ],
+ "WalletGiftOfferCancelled": [
+  "Offer cancelled"
+ ],
+ "WalletGiftOfferDeclined": [
+  "Offer declined"
+ ],
+ "WalletGiftOfferExpired": [
+  "Offer expired"
+ ],
+ "WalletGiftOfferSent": [
+  "Offer sent"
+ ],
+ "WalletGiftPriceChanged": [
+  "Price changed"
+ ],
+ "WalletGiftPurchased": [
+  "Purchased"
+ ],
+ "WalletGiftPutOnSale": [
+  "Put on sale"
+ ],
+ "WalletGiftPutOnSaleFor": [
+  "Put on sale for {amount}"
+ ],
+ "WalletGiftRemovedFromSale": [
+  "Removed from sale"
+ ],
+ "WalletGiftRepriced": [
+  "Repriced from {from} to {to}"
+ ],
+ "WalletGiftSold": [
+  "Sold"
+ ],
+ "WalletGiftSoldFor": [
+  "Sold for {amount}"
  ],
  "WalletHowItWorksDone": [
   "Got it"
