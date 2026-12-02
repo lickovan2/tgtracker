@@ -105,6 +105,7 @@ android_audio_recorder_v2_disabled
 android_call_audio_device
 android_check_reset_langpack
 android_collect_device_stats
+android_database_migration
 android_disable_blur_in_dark_theme
 android_disable_blur_in_light_theme
 android_download_improvement_killswitch
@@ -1032,6 +1033,7 @@ firebase_database_url
 firebase_messaging_auto_init_enabled
 firebase_messaging_installation_id_enabled
 firebase_messaging_notification_delegation_enabled
+first_after_posts
 first_name
 first_name_card
 first_name_native
@@ -1066,6 +1068,7 @@ for_paid_reactions
 for_personal
 for_profile
 for_select
+for_you
 force_file
 force_gif
 force_large_media
@@ -1693,6 +1696,7 @@ mounted_ro
 msg_hash
 msg_id
 msg_media_raw
+mtproto_rust_engine
 mtproto_seq
 multi_media
 multicolumn_macro
@@ -1803,6 +1807,7 @@ no_joined_notifications
 no_muted
 no_otp
 no_otp_paid
+no_pending_since
 no_webpage
 noforwards_my_enabled
 noforwards_peer_enabled
@@ -3058,6 +3063,7 @@ u_diffuse
 u_tex
 udp_p2p
 udp_reflector
+uid_type_date_mid_idx_media_topics_v2
 unclaimed_count
 underaccent_macro
 underbrace_macro
@@ -3076,6 +3082,8 @@ unmuted_video_count
 unmuted_video_limit
 unofficial_security_risk
 unread_count
+unread_idx_messages_topics
+unread_idx_messages_v2
 unread_important_count
 unread_mark
 unread_mentions_count
@@ -3089,6 +3097,7 @@ unread_reactions
 unread_reactions_count
 unread_unmuted_messages_count
 unread_unmuted_peers_count
+unsent_idx_messages_v2
 unshuffled_index
 unsupported_stories_checked
 until_date
@@ -3240,6 +3249,7 @@ wallet_get_payment_card_recognition_intent
 wallet_get_setup_wizard_intent
 wallet_paid_message_recipient_message_amount_check
 wallet_payment_dynamic_update
+wallet_staking
 wallet_tonconnect
 wallet_transfer_min_nanos
 wallet_warm_up_ui_process

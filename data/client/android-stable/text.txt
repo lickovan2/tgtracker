@@ -187,8 +187,8 @@
 ) > fence(
 ) >= end (
 ) AND
+) AND +flags = 0
 ) AND dialog_id =
-) AND flags = 0
 ) AND is_channel = 0
 ) AND topic_id =
 ) AND uid =
@@ -355,6 +355,7 @@
 , animated
 , appErrorCode=
 , appId='
+, appendOnlyOutput=
 , applicationBuild=
 , applied=
 , archeight=
@@ -362,6 +363,7 @@
 , array_completeness=
 , arrays=
 , attached=
+, attempts before =
 , attestationConveyancePreference=
 , attributes=
 , audio=
@@ -1081,6 +1083,7 @@
 , speed display unit:
 , speed=
 , speedDivisor=
+, splitMdat=
 , standard offset
 , standbyId=
 , start=
@@ -1476,7 +1479,6 @@ A dialog should be displayed for missing feature:
 A frame from the server is masked.
 A frame has an unknown opcode: 0x
 A frame is already pending, dropping frame.
-A non default usage attribute is used:
 A non-control frame was detected although the existing continuation had not been closed.
 A required meta-data tag in your app's AndroidManifest.xml does not exist. You must have the following declaration within the <application> element: <meta-data android:name="com.google.android.gms.version" android:value="@integer/google_play_services_version" />
 A selectable list cannot be empty
@@ -1492,7 +1494,6 @@ AAC header insufficient data
 AAC header wrong Sampling Frequency Index
 AAC main
 AAGUID:
-AAudio support is currently disabled on all devices!
 AC-4 level
 ACCOUNT NOT ACTIVATED
 ACCOUNT NOT FOUND
@@ -1502,6 +1503,15 @@ AND ((end >=
 AND ((seq_out_start >=
 AND (start >=
 AND (top_message >
+AND +m.mid <=
+AND +m.mid > 0 AND +m.mid <
+AND +m.mid > 0 AND +m.mid >=
+AND +m.mid > 0 AND m.type =
+AND +m.mid >=
+AND +mid
+AND +mid <
+AND +mid >
+AND +mid > 0
 AND album_id =
 AND count > 0
 AND date <=
@@ -1519,12 +1529,7 @@ AND id IN (
 AND last_mid <=
 AND m.date = 0 AND m.mid < 0 AND s.seq_out <=
 AND m.mid <
-AND m.mid <=
 AND m.mid >
-AND m.mid > 0 AND m.mid <
-AND m.mid > 0 AND m.mid >=
-AND m.mid > 0 AND m.type =
-AND m.mid >=
 AND m.out = 1 AND s.seq_out >=
 AND m.topic_id =
 AND m.type =
@@ -1532,27 +1537,19 @@ AND max_read_id <
 AND media = 0
 AND media = 1
 AND mention = 1 AND read_state IN(0, 1)
-AND mid
 AND mid !=
-AND mid != 0 AND out = 0 AND read_state IN(0,2)
-AND mid <
 AND mid < 0
 AND mid <=
 AND mid =
 AND mid >
 AND mid > 0
 AND mid > 0 AND mid <=
-AND mid > 0 AND out = 0 AND read_state IN(0,2)
-AND mid > 0 AND read_state IN(0,2) AND out = 0
-AND mid >=
 AND mid IN (
 AND mid IN(
 AND out =
-AND out = 0 AND read_state IN(0,2)
 AND out = 0 AND read_state IN(0,2) AND mid < 0
 AND out = 0 AND read_state IN(0,2) AND mid >
 AND out = 0 AND read_state IN(0,2) AND mid > 0
-AND out = 1
 AND pinned <=
 AND pinned IN (
 AND profile_stories.type =
@@ -1560,8 +1557,6 @@ AND profile_stories_albums_links.album_id =
 AND profile_stories_albums_links.dialog_id =
 AND read_state > 0 AND ttl > 0 AND date <=
 AND read_state IN(0, 1) AND out = 0
-AND read_state IN(0, 2) AND out = 0
-AND read_state IN(0,2) AND out = 0
 AND read_state IN(0,2) AND out = 1
 AND s.seq_out <=
 AND send_state = 0 AND media != 1
@@ -1619,6 +1614,7 @@ Activity started with no configuration.
 Activity started without extras
 Activity started without resolution
 Activity state:
+Ad · what's this?
 AdPlaybackState(adsId=null, adResumePositionUs=0, adGroups=[
 Adaptive browser colors
 Adaptive icons cannot be used in notifications. Ignoring icon id:
@@ -1759,21 +1755,18 @@ Audio input has no remaining value.
 Audio recording permission is not granted
 Audio sample size mismatch. stsd sample size:
 Audio sink error
-Audio source is changed from:
 Audio theatre
 AudioAttributesCompat: audioattributes=
 AudioCapabilities from the AudioSink are null, using default stereo output layout.
 AudioDevice: type=
 AudioManager#getActiveRecordingConfigurations() requires N or higher
 AudioOutput write failed:
-AudioRecord ctor error:
 AudioRecord read failed:
 AudioRecord started: minBufferBytes=
 AudioRecord stop failed
 AudioRecord.getMinBufferSize failed:
 AudioRecord.getMinBufferSize:
 AudioRecord.read failed:
-AudioRecord.startRecording failed - incorrect state :
 AudioRecord.startRecording failed - incorrect state:
 AudioRecord.startRecording failed:
 AudioRecord.stop failed:
@@ -1819,6 +1812,7 @@ BAD REQUEST: Missing URI. Usage: GET /example/file.html
 BAD REQUEST: Syntax error. HTTP verb
 BAD REQUEST: Syntax error. Usage: GET /example/file.html
 BASE-ID field is missing in a PATHWAY-CLONE object
+BEGIN IMMEDIATE
 BIOMETRIC_STRONG | DEVICE_CREDENTIAL
 BIOMETRIC_WEAK | DEVICE_CREDENTIAL
 BOC integer overflow
@@ -1924,8 +1918,6 @@ Buffer must be at least
 Buffer render error:
 Buffer too small (
 Buffered channel capacity must be at least 1, but
-Built-in AEC is not supported on this platform
-Built-in NS is not supported on this platform
 Built-in speaker's getSpeakerLayoutChannelMask not usable, defaulting to stereo.
 Bump nesting in
 Bump nesting of
@@ -2575,8 +2567,6 @@ Default FirebaseApp failed to initialize because no default options were found. 
 Default FirebaseApp has not been initialized. Skip logging event to GA.
 Default FirebaseApp is not initialized in this process
 Default instance must be immutable.
-Default sample rate is overriden to
-Default usage attribute is changed from:
 Default value will be used.
 DefaultDrmSession accessed on the wrong thread. Current thread:
 DefaultDrmSessionManager accessed before setPlayer(), possibly on the wrong thread.
@@ -3029,7 +3019,6 @@ Failed to create EGL context: 0x
 Failed to create Firebase PNV payload
 Failed to create IDynamiteLoader.
 Failed to create IconCompat from bundle
-Failed to create a new AudioRecord instance
 Failed to create capture session.
 Failed to create directory for
 Failed to create fake crypto object.
@@ -3360,6 +3349,7 @@ Given String is empty or null
 Given job ID
 Giving up on delivering
 GlTextureFrameBuffer setSize
+Go back to the chat list: the hint stays for 15 seconds
 Google Play In-app Billing API version is less than 3
 Google Play In-app Billing API version is less than 9
 Google Play Services
@@ -3447,6 +3437,8 @@ IDynamite loader version = 2
 IDynamite loader version = 2, no high precision latency measurement.
 IGNORING: Receive (type=binary, ns=%s) <%d bytes>
 IGmsServiceBroker.getService failed
+INDEXED BY unread_idx_messages_topics
+INDEXED BY unread_idx_messages_v2
 INNER JOIN tag_message_id t ON m.mid = t.mid
 INVOICE DISABLED
 IOException during API request to Stripe (https://api.stripe.com/v1/tokens):
@@ -4003,6 +3995,7 @@ Low latency mode will be used.
 Lowering AudioTrack buffer size from
 LruCache.sizeOf() is reporting inconsistent results!
 MB
+MB in
 MB, over
 MB: the engine stops
 MEMORY_LEAK observer
@@ -4079,6 +4072,7 @@ MediaRouter.RouteProviderInfo{ packageName=
 MediaRouterDiscoveryCallback.updateRouteToAppIds (add=%b) route %s
 MediaSession.QueueItem { Description=
 MediaSession.QueueItem {Description=
+MediaStore returned no cursor for
 Memory Leak Found
 Memory: class=
 MenuPopupHelper cannot be used without an anchor
@@ -4506,8 +4500,6 @@ Override has both \pos(x,y) and \move(x1,y1,x2,y2); using \pos values. override=
 Overriding TrackEncryptionBox parameters is unsupported.
 Overriding default behavior; now using WebRTC AEC!
 Overriding default behavior; now using WebRTC NS!
-Overriding default input behavior: setStereoInput(
-Overriding default output behavior: setStereoOutput(
 Overriding unexpected non-sync sample for format:
 Oversized DEFLATE stream
 PATHWAY-PRIORITY field is missing
@@ -4515,6 +4507,7 @@ PENDING, info=[
 PIN must not be empty
 PIN must not be longer than 12 characters
 POST INIT APP
+PRAGMA busy_timeout = 2000
 PRAGMA journal_mode = WAL
 PRAGMA journal_size_limit = -1
 PRAGMA journal_size_limit = 0
@@ -4611,6 +4604,9 @@ PRAGMA user_version = 18
 PRAGMA user_version = 180
 PRAGMA user_version = 181
 PRAGMA user_version = 182
+PRAGMA user_version = 183
+PRAGMA user_version = 184
+PRAGMA user_version = 185
 PRAGMA user_version = 19
 PRAGMA user_version = 2
 PRAGMA user_version = 20
@@ -5069,6 +5065,7 @@ Run:
 Running emulator, overriding sample rate to 8 kHz.
 Runtime exception while getting specialized handlers
 RuntimeException while executing runnable
+Rust MTProto engine after a restart
 SAVED_STATE_REGISTRY_OWNER_KEY andVIEW_MODEL_STORE_OWNER_KEY must be provided in the creation extras tosuccessfully create a ViewModel.
 SCO already active, setting audio routing
 SCTE-35 PrivateCommand { ptsAdjustment=
@@ -5184,9 +5181,6 @@ SessionPositionInfo {PositionInfo {mediaItemIndex=
 SessionProvider for category
 SessionResult must not be null
 SessionToken {pkg=
-Set error callback
-Set error callback (deprecated
-Set extended error callback
 Set metadataLoadStrategy to LOAD_STRATEGY_MANUAL to execute manual loading
 Set up MediaRouterParams based on module flag and CastOptions for Android T or above
 Set up output switcher flags: %b (from module), %b (from CastOptions)
@@ -5713,6 +5707,7 @@ Transaction contains multiple decryptable comments
 Transaction has no encrypted comment
 Transaction hash is required
 Transaction not found
+Transcription reply for msg_id=
 Transcription request sent, received final=
 Transcription update received, pending=
 Transfer amount must not be negative
@@ -6397,6 +6392,7 @@ ZoneId must match ZoneOffset
 ^([-+]?\d+\.?\d*?)px ([-+]?\d+\.?\d*?)px$
 ^<[a-zA-Z][a-zA-Z0-9.+-]{1,31}:[^<>��- ]*>
 ^NOTE([ ].*)?$
+_data IS NOT NULL AND _data != ''
 _id IN (
 `hasNext()` has not been invoked
 a minute
@@ -6528,6 +6524,7 @@ atom type mismatch, expected
 atom type mismatch, not found:
 attach:
 attempt to read gservices key
+attempts
 attestation object missing authData
 audio and video recording started: timeOriginNs=
 audio capture
@@ -6612,8 +6609,11 @@ bufferSize =
 bufferSize must be >= 0
 bufferSizeInBytes:
 buffering: recorder tap on
+build started, db size
 buildClient must be implemented
 buildVersion =
+built during migration in
+built in
 but actual wrapped format:
 but found
 but future completed as timeout expired
@@ -6747,8 +6747,6 @@ can't restore database from version
 can't serialize that yet
 can't update file reference:
 can't write to this directory =
-canUseAcousticEchoCanceler:
-canUseNoiseSuppressor:
 cancel downloading file to
 cancel lockRunnable onPasscodePause
 cancel lockRunnable onPasscodeResume
@@ -6917,6 +6915,7 @@ conversion failed, retrying without codec speedups
 convert failed
 convertVideoInternal original=
 copyI420Buffer failed
+corners=
 cost=
 could not delete file
 could not encode subscription
@@ -6989,6 +6988,7 @@ data-type="copy" data-copy-text="
 data-type="url" data-url="
 data-type="user-profile" data-user-id="
 data:
+database is locked
 database recovered time
 database restored!!
 datatransport/3.1.9 android/
@@ -6997,6 +6997,7 @@ date =
 date DESC
 date DESC LIMIT 5
 date_added DESC
+db migration:
 dc =
 dc=
 dcId=
@@ -7025,6 +7026,8 @@ decrypting transaction comment, failed to get secret phrase
 default browser name =
 deferred codec release: encoder threads exited
 deferred in all); last:
+deferred index
+deferred index prewarm
 delay notification start, onlineReason =
 delay reached
 delay update - contacts add =
@@ -7127,6 +7130,7 @@ displayDistance must be a positive value
 displayHeight =
 dispose (
 distance =
+distance must be >= 0
 dkaraush has been here
 do not reuse LogEventBuilder
 doAudioRecordStateCallback:
@@ -7169,6 +7173,7 @@ draw=
 drop frame startTime =
 dropped after document change
 dropped for untrusted document
+dropped: on-device now
 droppedBuffers=
 droppedInputBuffers=
 droppedToKeyframeEvents=
@@ -7257,7 +7262,6 @@ ended keep-alive job
 engine-free stream answered with rtc
 entry too large:
 eof
-epsY must be >= 0
 err=
 error =
 error changing cursor and caching columns
@@ -7480,11 +7484,14 @@ fromLayout
 frozen=
 ft
 ft.
+full
 fullObject=
 function
 future is already set
+gallery: mode
 generateNewId() must be called before retrieving ids.
 generation=
+generation_modified > ?
 geo =
 gesture=
 get layout inflater for DialogFragment
@@ -7545,6 +7552,7 @@ getting available effects error
 getting classic integrity with nonce =
 getting layout inflater for DialogFragment
 getting web settings error
+given up for this launch after
 gl initied
 glCreateProgram() failed. GLES20 error:
 glCreateShader() failed. GLES20 error:
@@ -7756,6 +7764,7 @@ ignoring too old call
 ignoring unsupported entity: '&
 ill-formed authenticator data
 image path =
+ime=
 import contacts error
 import wallet: requesting proof challenge
 in
@@ -7775,6 +7784,7 @@ in=
 inSel=
 in_msg=
 incoming=
+incremental
 index
 index:
 index=
@@ -7808,6 +7818,8 @@ internal error during password creation
 internal error during public key credential creation
 internal error during the begin sign in operation
 internal error during the sign-in intent operation
+interrupted: the app's connection is in a transaction (
+interrupted: the app's connection started a transaction
 into queue
 into saved state
 invalid
@@ -7845,9 +7857,6 @@ is an invalid index for size
 is associated with more than one pathway from variants
 is attempting to register while current state is
 is bigger than
-is blacklisted for HW AEC usage!
-is blacklisted for HW NS usage!
-is blacklisted for OpenSL ES usage!
 is cancelling
 is different from fragment sample count
 is different than previous
@@ -8179,8 +8188,11 @@ ms to its start)
 ms)
 ms),
 ms,
+ms, attempts before =
 ms, buffer
 ms, chunks=
+ms, cpu
+ms, db size
 ms, decoded in
 ms, layout queries
 ms, max=
@@ -8227,6 +8239,7 @@ nanoseconds
 native heap
 nativeOutputSampleRate:
 nativeTrack may not be null
+nav=
 need fix parsing csd data
 need get channel diff inner TL_updates, channel_id =
 need get channel diff, pts:
@@ -8273,6 +8286,7 @@ no answer in 45000 ms
 no audio
 no binding
 no calls to next() since the last call to remove()
+no change
 no error message provided
 no event down from
 no event up from
@@ -8290,7 +8304,9 @@ no purpose under
 no seccomp filter in this kernel (errno
 no single file
 no space left on device
+no transaction
 nonce =
+none
 northeast must not be null.
 not
 not a normal value
@@ -8298,6 +8314,7 @@ not associated with a fragment manager.
 not attached to Activity
 not attached to a context.
 not attached to an activity.
+not built after
 not done
 not existed
 not found
@@ -8561,6 +8578,7 @@ peer_access_hash=
 peer_did =
 pending parse unknown magic
 pending translation +
+pending while on-device now: transcribing on the device
 pendingIntent or createCredentialResponse must be specified.
 per 5 minutes
 per each minute
@@ -8713,6 +8731,7 @@ rating=
 ratio
 raw_contact_id=? AND mimetype=?
 rawresource:// URI must have exactly one path element, found
+read
 read byte array error
 read byte error
 read bytes error
@@ -8772,6 +8791,7 @@ recursion limit reached
 reference can't update: fail operation
 reference updated resume download
 refillBuffer() called when
+refused
 register
 register callback = %s
 registerConnectionCallbacks(): listener
@@ -8790,7 +8810,6 @@ release without a matched acquire!
 release() called on a session that's already fully released.
 release() called on an object with refcount < 1
 release: Decoder is not running.
-releaseAudioResources
 releaseOutputBuffer failed
 reload locale because it was malformed before
 reload locale because locale file is not enough
@@ -8898,6 +8917,7 @@ routeId cannot be null
 routeId is changed from %s to %s
 row=
 rows
+rows read,
 rowspan="
 rtmp pip:
 running=[NOT STARTED YET]
@@ -8989,6 +9009,7 @@ sending ping; last pong
 sent callback: success=
 seq =
 serialized size must be non-negative, was
+server transcription of msg_id=
 serverClientId must be provided if Google ID tokens are requested
 serverContactsInPhonebook
 service descriptor mismatch:
@@ -9041,7 +9062,6 @@ setScrollingTouchSlop(): bad argument constant
 setSelectedRouteInternal: Failed to create dynamic group route controller. route=
 setSpeakerMute:
 setVisibility called on un-referenced view
-setWebRtcBasedAutomaticGainControl() is deprecated
 setting up wallet storage of
 sf mono
 sha256 needs to be exactly 32 bytes
@@ -9215,6 +9235,7 @@ stop requested (session
 stopped
 stopped (
 stopped with error:
+stopped,
 stopping VoIP service, Ga == null
 stopping VoIP service, Ga hash doesn't match
 stopping VoIP service, bad Ga and Gb
@@ -9294,6 +9315,7 @@ tenc atom is mandatory
 test_number_token is invalid
 tex =
 text=
+tgnet sessions after a restart
 tgvoip version is not set
 th =
 thanos gles error
@@ -9366,7 +9388,7 @@ tinylid: not on the server
 title=? AND account_type=? AND account_name=?
 tmpDetached
 to
-to 182
+to 185, db size
 to a ByteString threw an IOException (should never happen).
 to a byte array threw an IOException (should never happen).
 to container
@@ -9584,6 +9606,8 @@ wallet directory
 wallet format/address
 wallet read-back mismatch
 wallet staging cleanup
+wallet staking: getStakingInfo
+wallet staking: prepared value
 wallet too large
 wallet-engine transaction
 warm camera disconnected: id=
@@ -9635,6 +9659,7 @@ websocket disconnected; closedByServer=
 websocket error:
 webviewproxy.postEvent: no container
 what do you think about this new feature | I recorded it this morning on my way to the office
+what's this?
 which does not match what was given
 which is not a FragmentContainerView
 while other had
