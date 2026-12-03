@@ -237,7 +237,7 @@
 ) when blockSize is 0
 ) zone offset (s):
 ), (isAcknowledged=
-), audio from 0 ms
+), audio from
 ), closing=
 ), extensionSamplingFrequency=
 ), samplingFrequency=
@@ -1370,7 +1370,7 @@
 : make sure class name exists
 : make sure class name exists, is public, and has an empty constructor that is public
 : mimeType=
-: no model and no auto-download, opening speech settings
+: no model and no auto-download, opening speech settings (lang=
 : no webview or delegate!
 : not found
 : owner=
@@ -2602,6 +2602,61 @@ Diamond GL error:
 Diamond GL error: 0x
 Diamond buffer swap failed:
 Diamond requires OpenGL ES 3
+Dictation:
+Dictation: audio capture
+Dictation: audio read
+Dictation: captions:
+Dictation: captions: can't hear the video
+Dictation: captions: player video
+Dictation: commit morph from circle
+Dictation: finish error=
+Dictation: live captions
+Dictation: live captions:
+Dictation: own audio capture unavailable
+Dictation: send from listening (
+Dictation: session
+Dictation: speech models:
+Dictation: speech models: cached list unreadable
+Dictation: speech models: couldn't store
+Dictation: speech models: list failed:
+Dictation: start
+Dictation: start simulated=
+Dictation: stop requested (session
+Dictation: stopped with error:
+Dictation: style request failed (no error from the server)
+Dictation: tinyasr route:
+Dictation: tinyasr stop: tinylid
+Dictation: tinyasr:
+Dictation: tinyasr: can't decode
+Dictation: tinyasr: can't transcribe
+Dictation: tinyasr: cancelled,
+Dictation: tinyasr: decode failed
+Dictation: tinyasr: decodeAudio returned null (not ogg, exists=
+Dictation: tinyasr: file
+Dictation: tinyasr: file pass in
+Dictation: tinyasr: finished,
+Dictation: tinyasr: isOgg io error:
+Dictation: tinyasr: isOgg=false read=
+Dictation: tinyasr: language →
+Dictation: tinyasr: load failed
+Dictation: tinyasr: models, VAD and tinylid deleted
+Dictation: tinyasr: nativeDecode failed err=
+Dictation: tinyasr: restored
+Dictation: tinyasr: session
+Dictation: tinyasr: starting after short pause with
+Dictation: tinyasr: switching to
+Dictation: tinyasr: tinylid
+Dictation: tinyasr: transcription failed
+Dictation: tinyasr: unreadable events (
+Dictation: tinyasr: unreadable words (
+Dictation: tinyasr: waiting for tinylid before downloading
+Dictation: tinylid: a newer model on the server, updating
+Dictation: tinylid: download failed
+Dictation: tinylid: file,
+Dictation: tinylid: load failed
+Dictation: tinylid: loaded
+Dictation: tinylid: model rejected (
+Dictation: tinylid: not on the server
 Did not fill epochMonths exactly: ndx =
 Did not write as much data as expected,
 Did not write as much data as expected.
@@ -2727,7 +2782,6 @@ EXT-X-MEDIA tag with missing mandatory URI attribute: skipping
 Each API in the isOptionalMap must have a corresponding client in the clients map.
 Each ClientCallbacks must have a corresponding API in the isOptionalMap
 Easy Listening
-Edit:
 EglRenderer stack trace:
 Either
 Either contentID or contentUrl or entity should be set
@@ -5075,7 +5129,6 @@ SCTE-35 splice command: type=
 SDK
 SDK Unknown
 SDR SMPTE 170M
-SELF-CHECK FAILED: no PCM from the recorder tap 1.5 s after lock (neither MediaController nor AudioCapture fed it)
 SERVER INTERNAL ERROR: IOException:
 SHOW_AS_ACTION_ALWAYS, SHOW_AS_ACTION_IF_ROOM, and SHOW_AS_ACTION_NEVER are mutually exclusive.
 SIGN_IN_MODE_REQUIRED cannot be used on a GoogleApiClient that does not contain any authenticated APIs. Use connect() instead.
@@ -5146,7 +5199,6 @@ SelfStoryViewsPage reactions load next
 Senc sample count
 Send email...
 Send log
-Send:
 SendGiftSheet with no star gift and no premium tier
 Sending
 Sending canceled result for garbage collected task!
@@ -6255,6 +6307,37 @@ VoIPPreNotification.answer(): pending intent is not found
 VoIPPreNotification.show(): call or intent is null
 VoIPService: trying to open group call without call
 VoIPService: user == null AND chat == null
+VoiceLive: Edit:
+VoiceLive: SELF-CHECK FAILED: no PCM from the recorder tap 1.5 s after lock (neither MediaController nor AudioCapture fed it)
+VoiceLive: Send:
+VoiceLive: buffering: recorder tap on
+VoiceLive: composer isn't a direct child of the root: overlay on top
+VoiceLive: dispose (
+VoiceLive: field shown
+VoiceLive: field: back to the text before the style
+VoiceLive: field: back with the chat (
+VoiceLive: field: editing in place (
+VoiceLive: field: final words in (
+VoiceLive: field: kept for the chat (
+VoiceLive: field: paused at
+VoiceLive: field: recogniser ended by itself error=
+VoiceLive: field: resumed after a trim
+VoiceLive: field: resumed at
+VoiceLive: field: send
+VoiceLive: field: style
+VoiceLive: field: style failed
+VoiceLive: field: trim
+VoiceLive: field: trim applied,
+VoiceLive: locked → live: buffered
+VoiceLive: overlay bounds top=
+VoiceLive: overlay removed
+VoiceLive: overlay shown at index
+VoiceLive: recogniser ended error=
+VoiceLive: recorder rate
+VoiceLive: resampler self-test (expect 1000Hz≈0dB, 12000Hz<-50dB):
+VoiceLive: review: back to the text before the style
+VoiceLive: review: voice paused, restyling
+VoiceLive: self-check ok: chunks=
 Volume cannot be
 Volume slider background color cannot be translucent: #
 Volume slider progress and thumb color cannot be translucent: #
@@ -6436,6 +6519,7 @@ admin logs chatItemAnimator disable notifications
 admin logs chatItemAnimator enable notifications
 after
 after a pause
+after a short pause
 after add info could have been represented in 0 additional bytes, but used 1
 after add info could have been represented in 0-1 additional bytes, but used 2
 after add info could have been represented in 0-2 additional bytes, but used 4
@@ -6527,13 +6611,11 @@ attempt to read gservices key
 attempts
 attestation object missing authData
 audio and video recording started: timeOriginNs=
-audio capture
 audio capture failed while stopping
 audio capture ready; waiting for common A/V start frame
 audio encoder configure: codec=
 audio mode is:
 audio path =
-audio read
 audio record has changed
 audio timestamp alignment: framePosition=
 audio timestamp unavailable: readCompletionBaseUs=
@@ -6608,7 +6690,6 @@ buffer not allowed to be null
 bufferSize =
 bufferSize must be >= 0
 bufferSizeInBytes:
-buffering: recorder tap on
 build started, db size
 buildClient must be implemented
 buildVersion =
@@ -6747,6 +6828,7 @@ can't restore database from version
 can't serialize that yet
 can't update file reference:
 can't write to this directory =
+canRead=
 cancel downloading file to
 cancel lockRunnable onPasscodePause
 cancel lockRunnable onPasscodeResume
@@ -6781,9 +6863,6 @@ cant import contact token. token=
 cant init encoder
 cant resume audio encoder
 capabilities changed:
-captions:
-captions: can't hear the video
-captions: player video
 capture FPS range selected:
 capture error after session end
 capture failed
@@ -6818,6 +6897,8 @@ chars as text
 chars in
 chars → field
 chars)
+chars) from
+chars):
 chars, recording
 chars=
 chars>
@@ -6872,14 +6953,12 @@ columns
 combined in one TrackGroup: '
 commandCode shouldn't be COMMAND_CODE_CUSTOM
 commit already called
-commit morph from circle
 common A/V start armed; waiting for next camera frame: segmentElapsedMs=
 common A/V start completed: segmentElapsedMs=
 common=
 complete=
 completed
 completed pending transaction: msg_hash=
-composer isn't a direct child of the root: overlay on top
 compression completed time=
 compressionsCount =
 computeExpectedState() of
@@ -7128,7 +7207,6 @@ display signing data
 display size =
 displayDistance must be a positive value
 displayHeight =
-dispose (
 distance =
 distance must be >= 0
 dkaraush has been here
@@ -7263,6 +7341,7 @@ engine-free stream answered with rtc
 entry too large:
 eof
 err=
+errno=
 error =
 error changing cursor and caching columns
 error code: 0x
@@ -7361,22 +7440,7 @@ fetchFonts result is not OK. (
 ffmpegDecode error: (see logcat)
 field send
 field send preview
-field shown
-field: back to the text before the style
-field: back with the chat (
-field: editing in place (
-field: final words in (
-field: kept for the chat (
-field: paused at
-field: recogniser ended by itself error=
 field: record state
-field: resumed after a trim
-field: resumed at
-field: send
-field: style
-field: style failed
-field: trim
-field: trim applied,
 fieldTrialsString:
 file cannot be null
 file db backup created
@@ -7402,7 +7466,6 @@ final range remux started: range=
 final trim completed: source=
 final waveform extraction failed
 fingerprint mismatch %x
-finish error=
 finish keep-alive job
 finish queued keep-alive job
 finish requested: state=
@@ -7979,8 +8042,6 @@ link manager handle
 link properties changed
 linkToDeath failed
 listener resync at server time
-live captions
-live captions:
 live story pip:
 load cacheOffset =
 load contacts don't change
@@ -8028,7 +8089,6 @@ local_id =
 locale does not support dates before 1868 AD) Unparseable date: "
 locale=
 lock app
-locked → live: buffered
 locusId cannot be null
 log session ended with error = %d
 logging failed.
@@ -8081,6 +8141,7 @@ mUnconsumedApiCalls.size()=
 mUserVisibleHint=
 mWho=
 mWorkQueue.size()=
+magic=
 mandatory:
 map providers =
 mapping type other than 0 not supported:
@@ -8543,12 +8604,8 @@ output generation invalidated: id=
 output generation started: id=
 overflow:
 overflow: checkedAdd(
-overlay bounds top=
 overlay consumed (handle)
-overlay removed
-overlay shown at index
 overwrite stories
-own audio capture unavailable
 package info is not set correctly
 package shouldn't be null
 packageName should be nonempty
@@ -8744,6 +8801,7 @@ read proof request
 read raw error
 read string error
 read-only file system
+read=
 readExifSegment: Byte Align II
 readExifSegment: Byte Align MM
 reason =
@@ -8776,11 +8834,9 @@ received: isUpdating = false
 receivedCall response =
 receivedIntegrityCheckClassic failed
 receiverSessionId %s is not valid for hash
-recogniser ended error=
 record missing
 record state
 recordTimeCount
-recorder rate
 recording rejected as too short: durationMs=
 recording segment interrupted in state=
 recording segment rejected; earlier segments are kept
@@ -8855,7 +8911,6 @@ requires Google Play services, but their signature is invalid.
 requires Google Play services, but they are missing.
 requires Google Play services, but they're missing when getting application info.
 requires the Google Play Store, but it is missing.
-resampler self-test (expect 1000Hz≈0dB, 12000Hz<-50dB):
 reset app pause time
 reset lastPauseTime onActivityResult
 reset lastPauseTime onPasscodeResume
@@ -8894,9 +8949,7 @@ retry =
 retrying capture session after standby camera closed
 returned an empty or unsuccessful response
 returned exception.
-review: back to the text before the style
 review: record state
-review: voice paused, restyling
 rich message
 rich message but got
 ring buffer filled size should not be negative but it is
@@ -8988,12 +9041,10 @@ selected encoder
 selected ip strategy
 selector must not be null
 self =
-self-check ok: chunks=
 selfUserId=
 send
 send ->
 send completed by the chain: msg_hash=
-send from listening (
 send message user_id =
 send message with in_seq =
 send reqId
@@ -9146,10 +9197,6 @@ spam =
 spans but GridLayoutManager has only
 spans.
 speech model download failed
-speech models:
-speech models: cached list unreadable:
-speech models: couldn't store
-speech models: list failed:
 speech recognition unavailable
 spoiler gles error
 sqlite busy
@@ -9173,7 +9220,6 @@ standby open request failed
 standby request submission failed
 standby session configuration failed
 starRating is out of range [0, maxStars]
-start
 start (simulated)
 start cannot be negative
 start creating round camera session
@@ -9203,7 +9249,6 @@ start requested
 start ringtone with
 start should be < than charSequence length
 start should be <= than end
-start simulated=
 start textureRenderer w =
 start upload on slow network =
 start upload story
@@ -9231,10 +9276,8 @@ stop recording internal
 stop recording internal filename
 stop recording internal in queue
 stop recording recordingAudioFileToSend == null in queue
-stop requested (session
 stopped
 stopped (
-stopped with error:
 stopped,
 stopping VoIP service, Ga == null
 stopping VoIP service, Ga hash doesn't match
@@ -9260,7 +9303,6 @@ stripByteCounts should not be null or have zero length.
 stripOffsets and stripByteCounts should have same length.
 stripOffsets should not be null or have zero length.
 stripped=
-style request failed (no error from the server)
 sub chain (we requested
 subchain at #
 subchain, next_offset=
@@ -9358,33 +9400,8 @@ timestamp =
 timestamp_ms < ?
 timezoneOffsetSeconds
 tint=
-tinyasr route:
-tinyasr stop: tinylid
-tinyasr:
-tinyasr: can't decode
-tinyasr: can't transcribe
-tinyasr: decode failed
-tinyasr: file
-tinyasr: file pass in
-tinyasr: finished,
-tinyasr: language →
-tinyasr: load failed
-tinyasr: models, VAD and tinylid deleted
-tinyasr: session
-tinyasr: switching to
-tinyasr: tinylid
-tinyasr: transcription failed
-tinyasr: unreadable events (
-tinyasr: words
 tinylid:
-tinylid: a newer model on the server, updating
-tinylid: download failed:
-tinylid: file,
-tinylid: load failed
-tinylid: loaded
-tinylid: model rejected (
 tinylid: no verdict yet
-tinylid: not on the server
 title=? AND account_type=? AND account_name=?
 tmpDetached
 to
@@ -9505,7 +9522,7 @@ unsupported bit stream revision
 unsupported block
 unsupported field type.
 unsupported view type
-unzip failed:
+unzip failed
 up in
 update
 update Cast device to %s
