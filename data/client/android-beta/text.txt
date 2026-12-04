@@ -5111,6 +5111,7 @@ PRAGMA user_version = 182
 PRAGMA user_version = 183
 PRAGMA user_version = 184
 PRAGMA user_version = 185
+PRAGMA user_version = 186
 PRAGMA user_version = 19
 PRAGMA user_version = 2
 PRAGMA user_version = 20
@@ -6933,6 +6934,9 @@ Widget engine service is unavailable
 Widget engine stopped
 Widget engine: argument too large
 Widget engine: every process shows another bot's widget
+Widget engine: libtwidget did not load
+Widget engine: libtwidget did not load:
+Widget engine: libtwidget did not load: no libtwidget.so in
 Widget engine: no seccomp filter on this device
 Widget engine: too many calls at once
 Widget engine: too many signals
@@ -7338,6 +7342,7 @@ camera dual-active capability rejected: incompatible frame rate, first=
 camera dual-active capability unavailable:
 camera dual-active capability: supported=
 camera dual-active capability: supported=false, reason=API<30
+camera dual-active capability: supported=false, reason=Samsung Exynos
 camera dual-active disabled: reason=
 camera dual-active fallback: reason=
 camera dual-active fallback: reason=GL pipeline initialization failed, error=
@@ -10084,6 +10089,7 @@ the callback has already been registered
 the callback has never been registered
 the downloaded file is not the blob
 the flow has been canceled
+the kernel has no seccomp filter for the engine's process
 the maximum supported array length is 9223372036854775807
 the maximum supported byte/text string length is 2147483647 bytes
 the maximum supported map length is 4611686018427387903L
@@ -10118,7 +10124,7 @@ tinylid: no verdict yet
 title=? AND account_type=? AND account_name=?
 tmpDetached
 to
-to 185, db size
+to 186, db size
 to Long
 to a ByteString threw an IOException (should never happen).
 to a byte array threw an IOException (should never happen).
@@ -10419,7 +10425,7 @@ widget payload:
 widget preview
 widget sendTransfer
 widget sign data
-widgets are off: the kernel has no seccomp filter for the engine's process
+widgets are off:
 width and height must not be negative
 width:
 width="
