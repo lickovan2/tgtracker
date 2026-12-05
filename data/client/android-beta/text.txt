@@ -493,6 +493,7 @@
 , cancelCause=
 , cancelHandler=
 , capacity=
+, captureFrames=
 , categoryCount=
 , categoryId=
 , causedBy=
@@ -1017,6 +1018,7 @@
 , pauses=
 , payload=
 , peerTag=
+, pending
 , pendingIntent:
 , pendingSamples=
 , period=
@@ -1123,6 +1125,7 @@
 , resultMode=
 , resumes=
 , retainedDurationMs=
+, retried=
 , retries=
 , returned index for value:
 , right=
@@ -1228,6 +1231,7 @@
 , styled / edited
 , submittedFps=
 , submittedFrames=
+, subs=[
 , subscribed=
 , subscriber=
 , subtitle:
@@ -2358,6 +2362,7 @@ Cannot set socket before awaiting!
 Cannot set vertical offset for MODE_DIALOG, ignoring
 Cannot skip atom
 Cannot smooth scroll without a LayoutManager set. Call setLayoutManager with a non-null argument.
+Cannot specify both RECEIVER_EXPORTED and RECEIVER_NOT_EXPORTED
 Cannot start animation
 Cannot start recording if it has started and not been stopped
 Cannot use SIGN_IN_MODE_REQUIRED with GOOGLE_SIGN_IN_API. Use connect(SIGN_IN_MODE_OPTIONAL) instead.
@@ -2904,7 +2909,8 @@ Dictation: tinyasr: isOgg io error:
 Dictation: tinyasr: isOgg=false read=
 Dictation: tinyasr: language →
 Dictation: tinyasr: load failed
-Dictation: tinyasr: models, VAD and tinylid deleted
+Dictation: tinyasr: load with tinypar failed
+Dictation: tinyasr: models, VAD, tinypar and tinylid deleted
 Dictation: tinyasr: nativeDecode failed err=
 Dictation: tinyasr: restored
 Dictation: tinyasr: session
@@ -3361,7 +3367,7 @@ Failed to call newCastContextImpl
 Failed to call observer method
 Failed to check device credential. Client FragmentActivity not found.
 Failed to check feature availability
-Failed to check for beta update at null received:
+Failed to check for beta update at https://telegram.org/dl/android/apk-public-beta.json received:
 Failed to check if camera2 is supported
 Failed to close file output stream
 Failed to close key/value metadata file.
@@ -4956,6 +4962,7 @@ Old SKU purchase information(token/id) or original external transaction id must 
 OldProductId must not be one of the products to be purchased. Invalid old product id:
 OnBackPressedCallback enabled=
 OnBackPressedCallback for FragmentManager
+One of either RECEIVER_EXPORTED or RECEIVER_NOT_EXPORTED is required
 One of the API components you attempted to connect to is not available.
 Only 8-bit PGM supported (maxval=255), got:
 Only Bitmap.Config.ALPHA_8 is supported
@@ -7018,6 +7025,7 @@ ZoneId must match ZoneOffset
 ] missing valueOf method
 ] not found
 ], "freq":
+], carrier=
 ^ [0-9a-fA-F]{8} ([0-9a-fA-F]{8}) ([0-9a-fA-F]{8})
 ^([-+]?\d+\.?\d*?)px ([-+]?\d+\.?\d*?)px$
 ^<[a-zA-Z][a-zA-Z0-9.+-]{1,31}:[^<>��- ]*>
@@ -7036,6 +7044,8 @@ account=
 account_type=? AND account_name=? AND sync2 IS NOT NULL
 actionsProvider != null
 actionsProvider == null
+active camera delivered no frames
+active camera first frame timeout: dualActive=
 active camera opened; waiting for dual peer before sessions
 active output finalized: size=
 active repeating request failed
@@ -7141,6 +7151,7 @@ appLocked =
 appQualitySessionId:
 applicationId cannot be null
 applicationId:
+apply
 applyLanguage: currentLocaleInfo is set
 applyLanguage: reloadLastFile=
 applyRemoteLanguage
@@ -7193,6 +7204,7 @@ auto deleted info: files
 autoLockIn =
 autoMetadata
 av1 codec failed, we think this codec is not supported
+avail=
 avatar
 avatarStartTime =
 avgExecutionTime:
@@ -7488,6 +7500,8 @@ chat paused
 chat=
 chatItemAnimator disable notifications
 chatItemAnimator enable notifications
+chatTo=
+chatTr=
 chat_id =
 chats =
 check dir
@@ -7745,6 +7759,7 @@ device has
 device model =
 device performance info selected_class =
 device should not be null
+diag:
 dialog bar already hidden for
 dialogId =
 dialog_id=
@@ -7867,6 +7882,7 @@ ecLevel:
 edge
 edit group call flags =
 edit group call part id =
+edit=
 editorInfo must be non-null
 eglBase detach and release.
 eglChooseConfig failed
@@ -8133,6 +8149,7 @@ found intent to be delivered
 found location
 found. Local version is
 found:
+found=
 fps
 fps =
 fps rejected: advertisedRanges=
@@ -8303,9 +8320,11 @@ has not been initialized
 has not been registered.
 has not message
 has sent connection request multiple times
+has=
 hasActiveInputChanged=%b, mFirstDeviceStatusUpdate=%b
 hasChanged=%b, mFirstApplicationStatusUpdate=%b
 hasNext called when the iterator is in the FAILED state.
+hasSetting=
 hasStandbyStateChanged=%b, mFirstDeviceStatusUpdate=%b
 hasTransactions=
 hasVolumeChanged=%b, mFirstDeviceStatusUpdate=%b
@@ -8415,6 +8434,7 @@ https://telegram.org/
 https://telegram.org/blog/telegram-stars
 https://telegram.org/deactivate?phone=
 https://telegram.org/dl
+https://telegram.org/dl/android/apk-public-beta.json
 https://telegram.org/embed
 https://tgb-playground.smart-glocal.com/cds/v1/tokenize/card
 https://tgb.smart-glocal.com/cds/v1/tokenize/card
@@ -9000,6 +9020,8 @@ newFormat =
 newWebView.onRenderProcessGone priority=
 new_block=
 new_messages =
+news translate:
+news translations: can't save
 next attempt
 next task =
 nextIfdOffset: %d
@@ -9095,6 +9117,7 @@ numeric reference with no numerals
 oHeight =
 oWidth =
 oauth_request
+obj=
 objimg: detected #
 objimg: no objects
 of
@@ -9247,6 +9270,7 @@ op #
 op should be remove or update.
 open menu msg_id=
 open operation=
+opened
 opening websocket; attempt=
 options cannot be null
 or
@@ -9462,6 +9486,7 @@ queryProductDetailsAsync got empty product details response.
 queryProductDetailsAsync got null response list
 queue shouldn't have null items
 queueInputBuffer failed
+queued
 queued tasks
 queuedInputBuffers=
 quotation mark '"'
@@ -9495,6 +9520,7 @@ read=
 readExifSegment: Byte Align II
 readExifSegment: Byte Align MM
 reason =
+reason=
 reasonCode
 receive <-
 received
@@ -9624,6 +9650,7 @@ restoreAllState: back stack #
 restoreSaveState: active (
 restoreSaveState: added (
 restoreSaveState: re-attaching retained
+restricted=
 result
 result has retry contacts
 result:
@@ -9837,6 +9864,7 @@ should not dispatch add or move for pre layout
 should not exceed maximal supported number of threads 2097150
 should not happen but we got:
 shouldInterceptRequest
+show
 show dialog notification with id
 show extra notifications chatId
 show lang alert for
@@ -10122,6 +10150,7 @@ tint=
 tinylid:
 tinylid: no verdict yet
 title=? AND account_type=? AND account_name=?
+tlang=
 tmpDetached
 to
 to 186, db size
@@ -10175,6 +10204,8 @@ transfer with type = %d has timed out
 transferTo: Specified route not found. routeId=
 transition=
 transitioning=
+translated=
+translating=
 transportName
 triesLeft=
 tripwire tripped but logging not supported:
@@ -10267,6 +10298,8 @@ updateStoriesInLists
 updateSurfaceSize. Layout size:
 updateTexImage failed
 updating=
+upload
+upload error
 upload story destroy
 uploading from
 upper=
@@ -10451,6 +10484,8 @@ with size=
 with tag
 with thanos
 with thanos effect
+with tinypar loaded in
+with tinypar rejected: no paragraphs
 with token =
 with url:
 with zone
