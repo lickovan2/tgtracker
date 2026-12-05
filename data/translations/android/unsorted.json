@@ -2047,11 +2047,17 @@
  "ChannelAddedToChatsBulletin": [
   "**%1$s** added to **Chats**."
  ],
+ "ChannelAddedToChatsToast": [
+  "Channel added to **Chats**."
+ ],
  "ChannelAddedToNews": [
   "Added to News"
  ],
  "ChannelAddedToNewsBulletin": [
   "**%1$s** added to **News**."
+ ],
+ "ChannelAddedToNewsToast": [
+  "Channel added to **News**."
  ],
  "ChannelAdmin": [
   "Admin"
@@ -2235,8 +2241,14 @@
  "ChannelRemovedFromChatsBulletin": [
   "**%1$s** removed from **Chats**."
  ],
+ "ChannelRemovedFromChatsToast": [
+  "Channel removed from **Chats**."
+ ],
  "ChannelRemovedFromNewsBulletin": [
   "**%1$s** removed from **News**."
+ ],
+ "ChannelRemovedFromNewsToast": [
+  "Channel removed from **News**."
  ],
  "ChannelRestrictedUsers": [
   "Restricted users"
@@ -5659,6 +5671,9 @@
  "NewsForYou": [
   "For you"
  ],
+ "NewsHiddenChannelsLimit": [
+  "You can hide up to 1000 channels. Unhide some in News Settings to hide more."
+ ],
  "NewsInteresting": [
   "Interesting"
  ],
@@ -5686,14 +5701,126 @@
  "NewsNotInterestedDone": [
   "You will see fewer posts like this."
  ],
+ "NewsPinchInHint": [
+  "Pinch in to collapse the list"
+ ],
+ "NewsPinchOutHint": [
+  "Pinch out to expand the list"
+ ],
  "NewsReloadFeed": [
   "Reload Feed"
  ],
  "NewsSaveInterests": [
   "Save Interests"
  ],
+ "NewsSettings": [
+  "News Settings"
+ ],
+ "NewsSettingsFolders": [
+  "Channels from folders"
+ ],
+ "NewsSettingsFoldersInfo": [
+  "Select folders to see their channels in News."
+ ],
+ "NewsSettingsHidden": [
+  "Hidden Channels"
+ ],
+ "NewsSettingsHiddenEmpty": [
+  "No hidden channels"
+ ],
+ "NewsSettingsHiddenInfo": [
+  "Channels you marked as not interesting."
+ ],
+ "NewsSettingsIncludeArchive": [
+  "Include archived channels"
+ ],
+ "NewsSettingsIncludeArchiveInfo": [
+  "Show posts from your archived channels."
+ ],
+ "NewsSettingsInterests": [
+  "Interests"
+ ],
+ "NewsSettingsInterestsInfo": [
+  "Posts on these topics appear in For You."
+ ],
+ "NewsSettingsSaved": [
+  "Settings saved"
+ ],
+ "NewsSettingsSavedText": [
+  "You can change them here anytime."
+ ],
+ "NewsSettingsShowInNews": [
+  "Unhide"
+ ],
+ "NewsSettingsSources": [
+  "Sources"
+ ],
+ "NewsSettingsTranslatePosts": [
+  "Translate Posts"
+ ],
+ "NewsSettingsTranslateTo": [
+  "Translate posts to"
+ ],
+ "NewsSettingsTranslation": [
+  "Translation"
+ ],
+ "NewsSettingsUnhidden": [
+  "**%1$s** will appear in For you again."
+ ],
+ "NewsShowTranslation": [
+  "Show Translation"
+ ],
+ "NewsSourcesArchive": [
+  "Include %1$d archived channel here?",
+  "Include %1$d archived channels here?"
+ ],
+ "NewsSourcesFolders": [
+  "Show channels from these folders:"
+ ],
+ "NewsSourcesFoldersSave": [
+  "Save"
+ ],
+ "NewsSourcesNo": [
+  "No"
+ ],
+ "NewsSourcesYes": [
+  "Yes"
+ ],
  "NewsTitle": [
   "News"
+ ],
+ "NewsTranslateMore": [
+  "More"
+ ],
+ "NewsTranslateNotNow": [
+  "Not now"
+ ],
+ "NewsTranslatePrompt": [
+  "Translate posts in other languages into %1$s?"
+ ],
+ "NewsTranslateSave": [
+  "Save"
+ ],
+ "NewsTranslateSkip": [
+  "Don't translate posts in"
+ ],
+ "NewsTranslateYes": [
+  "Translate"
+ ],
+ "NewsTranslated": [
+  "Translated."
+ ],
+ "NewsTranslatedFrom": [
+  "Translated from %1$s."
+ ],
+ "NewsTranslatedFromOther": [
+  "Translated from %1$s."
+ ],
+ "NewsTranslating": [
+  "Translating…"
+ ],
+ "NewsTranslatingShort": [
+  "Translating"
  ],
  "NoAudioFiles": [
   "No audio files"
@@ -7840,6 +7967,12 @@
  ],
  "SpeechToTextPageTitle": [
   "Transcription"
+ ],
+ "SpeechToTextParagraphs": [
+  "Divide into paragraphs"
+ ],
+ "SpeechToTextParagraphsInfo": [
+  "Divides text transcriptions larger than 300 characters into paragraphs to make it easy to read."
  ],
  "SpeechToTextPlateTitle": [
   "Dictation"
