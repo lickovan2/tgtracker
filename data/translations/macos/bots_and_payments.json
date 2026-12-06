@@ -1,30 +1,6 @@
 {
- "Bot.InlineAuth.Header": [
-  "Open Link"
- ],
- "Bot.InlineAuth.Open": [
-  "Open"
- ],
- "Bot.InlineAuth.Option.AllowSendMessages": [
-  "Allow %@ to send me messages"
- ],
- "Bot.InlineAuth.Option.Login": [
-  "Log in to %@ as %@"
- ],
- "Bot.InlineAuth.Title": [
-  "Do you want to open%@?"
- ],
- "Bot.TransferOwner.Error.Text": [
-  "Ownership transfers are only available if:• 2-Step Verification was enabled for your account more than 7 days ago.• You have logged in on this device more than 24 hours ago.Please come back later."
- ],
  "Bot.TransferOwner.Error.Title": [
   "Security Check"
- ],
- "BotUsername.Header": [
-  "USERNAME"
- ],
- "BotUsername.Info": [
-  "This username cannot be edited. You can aquire additional usernames on [Fragment]()."
  ],
  "BotUsername.Title": [
   "Username"
@@ -37,9 +13,6 @@
  ],
  "Channel.AddBot.Button.Member": [
   "Add Bot as Member"
- ],
- "Channel.AddBot.Confirm.Info": [
-  "Are you sure you want to add this bot as an admin to the group %@? It will have access to the list of anonymous admins."
  ],
  "Channel.AddBot.Confirm.Ok.Admin": [
   "Add as Admin"
@@ -56,23 +29,11 @@
  "Channel.AddBot.CustomTitle": [
   "Admin"
  ],
- "Channel.AddBot.Success.Admin": [
-  "You added \"%@\" to \"%@\" as an admin."
- ],
- "Channel.AddBot.Success.Member": [
-  "You added \"%@\" to \"%@\" as a member."
- ],
  "Channel.AddBot.Title": [
   "Add Bot"
  ],
  "Channel.AddBotAsAdmin": [
   "Make Admin"
- ],
- "Channel.AddBotErrorHaveRights": [
-  "Bots can only be added to channels as admins."
- ],
- "Chat.Input.Restart": [
-  "Restart"
  ],
  "Chat.Input.StartBot": [
   "Start"
@@ -80,32 +41,8 @@
  "Chat.List.Service.PaymentSent": [
   "Payment: %@"
  ],
- "Chat.Service.BotPermissionAllowed": [
-  "You allowed this bot to message you when you logged in on %@"
- ],
- "Chat.Service.PaymentSent": [
-  "You successfully transferred **%@** to **%@** for **%@**"
- ],
- "Chat.Service.PeerRequest.Confirm.Ok": [
-  "Send"
- ],
- "Chat.Service.PeerRequest.Confirm.Plain": [
-  "Are you sure you want to send %1$@ to %2$@?"
- ],
- "Chat.Service.PeerRequested": [
-  "You shared %1$@ with %2$@."
- ],
  "Checkout.Email": [
   "Email"
- ],
- "Checkout.ErrorInvoiceAlreadyPaid": [
-  "You have already paid for this item."
- ],
- "Checkout.ErrorPaymentFailed": [
-  "Payment failed. Your card has not been billed."
- ],
- "Checkout.ErrorProviderAccountTimeout": [
-  "This bot can't process payments at the moment. Please try again later."
  ],
  "Checkout.Name": [
   "Name"
@@ -113,26 +50,11 @@
  "Checkout.NewCard.CardholderNamePlaceholder": [
   "Cardholder Name"
  ],
- "Checkout.NewCard.CardholderNameTitle": [
-  "CARDHOLDER"
- ],
- "Checkout.NewCard.PaymentCard": [
-  "PAYMENT CARD"
- ],
  "Checkout.NewCard.PostcodePlaceholder": [
   "Zip Code"
  ],
- "Checkout.NewCard.PostcodeTitle": [
-  "BILLING ADDRESS"
- ],
- "Checkout.NewCard.SaveInfoHelp": [
-  "You can save your payment info for future use. It will be stored directly with the payment provider. Telegram has no access to your credit card data."
- ],
  "Checkout.NewCard.Title": [
   "New Card"
- ],
- "Checkout.PasswordEntry.Text": [
-  "Your card %@ is on file. To pay with this card, please enter your 2-Step-Verification password."
  ],
  "Checkout.PasswordEntry.Title": [
   "Payment Confirmation"
@@ -164,20 +86,11 @@
  "Checkout.ShippingMethod": [
   "Shipping Method"
  ],
- "Checkout.ShippingOption.Title": [
-  "Shipping Method"
- ],
  "Checkout.Title": [
   "Checkout"
  ],
  "Checkout.TotalAmount": [
   "Total"
- ],
- "CheckoutInfo.ErrorEmailInvalid": [
-  "Please enter a valid email address."
- ],
- "CheckoutInfo.ErrorPhoneInvalid": [
-  "Please enter a valid phone number."
  ],
  "CheckoutInfo.ReceiverInfoEmail": [
   "Email"
@@ -194,14 +107,8 @@
  "CheckoutInfo.ReceiverInfoPhone": [
   "Phone"
  ],
- "CheckoutInfo.ReceiverInfoTitle": [
-  "RECEIVER"
- ],
  "CheckoutInfo.SaveInfo": [
   "Save Info"
- ],
- "CheckoutInfo.SaveInfoHelp": [
-  "You can save your shipping information for future use."
  ],
  "CheckoutInfo.ShippingInfoAddress1": [
   "Address 1"
@@ -239,32 +146,14 @@
  "CheckoutInfo.ShippingInfoStatePlaceholder": [
   "State"
  ],
- "CheckoutInfo.ShippingInfoTitle": [
-  "SHIPPING ADDRESS"
- ],
  "CheckoutInfo.Title": [
   "Shipping Information"
  ],
  "ChoosePeer.Requirements.Channel.Create": [
   "Create a New Channel for This"
  ],
- "ChoosePeer.Requirements.Title": [
-  "Requirements:"
- ],
  "ChoosePeer.Title.Group": [
   "Choose a Group"
- ],
- "Confirm.AddBotToGroup": [
-  "Add the bot to \"%@\"?"
- ],
- "Confirm.Desc.PermissionInlineBotContact": [
-  "The bot will know your phone number. This can be useful for integration with other services.⚠️ Warning! Never enter your Telegram login codes in mini apps."
- ],
- "Confirm.Header.PermissionInlineBotContact": [
-  "Share Your Phone Number?"
- ],
- "DisplayMeAs.New.StartAs": [
-  "Start Video Chat as %@"
  ],
  "DisplayMeAs.New.Title": [
   "New Video Chat"
@@ -275,26 +164,14 @@
  "Message.ReplyActionButtonShowReceipt": [
   "Show Receipt"
  ],
- "Payments.Paid": [
-  "You paid %1$@ for %2$@"
- ],
  "Payments.Receipt.Tip": [
   "Tip"
- ],
- "Payments.Recurrent.Accept": [
-  "I accept [Terms of Service]() of **%@**."
  ],
  "Payments.TipLabel": [
   "Tip (Optional)"
  ],
- "Payments.Unsupported": [
-  "Sorry, Telegram for macOS doesn't support payments yet. Please try again from the iOS or Android app."
- ],
  "Payments.WarninTitle": [
   "Warning"
- ],
- "Payments.WarningText": [
-  "Neither Telegram, nor %1$@ will have access to your credit card information. Credit card details will be handled only by the payments system, %2$@.Payments will go directly to the developer of %3$@. Telegram cannot provide any guarantees, so proceed at your own risk. In case of problems, please contact the developer of %4$@ or your bank."
  ],
  "PeerInfo.Bot.AddToGroup": [
   "Add To Group"
@@ -314,14 +191,8 @@
  "PeerInfo.BotAddTo": [
   "Add To Group or Channel"
  ],
- "PeerInfo.BotAddTo.Info": [
-  "This bot is able to manage a group or channel."
- ],
  "PeerInfo.BotEdit.Commands": [
   "Edit Commands"
- ],
- "PeerInfo.BotEdit.Info": [
-  "Use [@BotFather]() to manage this bot."
  ],
  "PeerInfo.BotEdit.Intro": [
   "Edit Intro"
@@ -353,24 +224,6 @@
  "Text.Context.Copy.Command": [
   "Copy Command"
  ],
- "WebApp.Attach.Confirm": [
-  "\"%@\" asks your permission to be added as an option to your attachment menu so you access it from any chat."
- ],
- "WebApp.Attach.Confirm.OK": [
-  "Add"
- ],
- "WebApp.Attach.Success": [
-  "\"%@\" added to your attachment menu."
- ],
- "WebApp.AttachRemove.Success": [
-  "\"%@\" removed from your attachment menu."
- ],
- "WebApp.FirstOpen.Info": [
-  "%@ would like to open its web app to proceed.It will be able to access your IP address and basic device info."
- ],
- "WebApp.FirstOpen.Title": [
-  "Launch App"
- ],
  "WebApp.InstallBot": [
   "Install Bot"
  ],
@@ -383,19 +236,7 @@
  "WebApp.Settings": [
   "Settings"
  ],
- "Webpage.Confirm.Close": [
-  "Changes that you made may not be saved."
- ],
  "Webpage.Confirm.Ok": [
   "Close Anyway"
- ],
- "Your_cards_expiration_month_is_invalid": [
-  "You've entered an invalid expiration month."
- ],
- "Your_cards_expiration_year_is_invalid": [
-  "You've entered an invalid expiration year."
- ],
- "Your_cards_number_is_invalid": [
-  "You've entered an invalid card number."
  ]
 }
