@@ -32,6 +32,9 @@
  "AIRewriteWithAI": [
   "Rewrite with AI"
  ],
+ "Abort": [
+  "Abort"
+ ],
  "AboutPremiumTitle": [
   "About Telegram Premium"
  ],
@@ -164,6 +167,9 @@
  "AccDescrStoryPinned": [
   "Pinned"
  ],
+ "AccDescrTabs": [
+  "Web tabs %1$s"
+ ],
  "AccDescrTakePhoto": [
   "Take photo"
  ],
@@ -185,12 +191,21 @@
  "ActionBotInviteUnknown": [
   "You were invited to this bot"
  ],
+ "ActionChangeCreator": [
+  "un1 has transferred ownership of the group to un2."
+ ],
  "ActionGiftPremiumTitle2Days": [
   "%d Day Premium",
   "%d Days Premium"
  ],
  "ActionGiftPremiumView": [
   "View"
+ ],
+ "ActionGiftSomeone": [
+  "Someone sent you a gift!"
+ ],
+ "ActionGiftTonInbound": [
+  "sent you a gift for **un2**"
  ],
  "ActionGiftTonTitle": [
   "Someone"
@@ -201,23 +216,18 @@
  "ActionJoinedFromCommunityYouChannel": [
   "You joined the channel via un1 community"
  ],
+ "ActionNewCreatorPending": [
+  "un1 will become the new owner in 7 days if un2 does not return."
+ ],
  "ActionReactionsChangedList": [
   "un1 changed chat reactions:%1$s"
  ],
  "ActionSkip": [
   "Skip"
  ],
- "ActionSuggestPhotoFromYouDescription": [
-  "You suggested this photo for %s's Telegram profile"
- ],
- "ActionSuggestPhotoToYouDescription": [
-  "%s suggests this photo for your Telegram profile"
- ],
- "ActionSuggestVideoFromYouDescription": [
-  "You suggested this photo for %s's Telegram profile"
- ],
- "ActionSuggestVideoToYouDescription": [
-  "%s suggests this photo for your Telegram profile"
+ "ActionUniqueGiftResaleInbound": [
+  "**un1** bought you a gift for %d Star!",
+  "**un1** bought you a gift for %d Stars!"
  ],
  "ActionUniqueGiftResaleInboundTON": [
   "**un1** bought you a gift for %s Grams!"
@@ -225,14 +235,35 @@
  "ActionUniqueGiftResaleOutboundTON": [
   "You bought this gift for %s Grams"
  ],
+ "ActionUniqueGiftResaleService": [
+  "**un1** sent a gift to **un2** for %d Star!",
+  "**un1** sent a gift to **un2** for %d Stars!"
+ ],
  "ActionUniqueGiftResaleServiceTON": [
   "**un1** sent a gift to **un2** for %s Grams!"
  ],
  "ActionUniqueGiftResaleSoldOutboundTON": [
   "You sold this gift for %s Grams"
  ],
+ "ActionUniqueGiftTransferOutboundAssigned": [
+  "You added %s to your profile."
+ ],
+ "ActionUniqueGiftTransferService": [
+  "**un1** transferred a gift to **un2**!"
+ ],
+ "ActionUniqueGiftUpgradeInboundChannel": [
+  "**un1** turned the gift into a unique collectible"
+ ],
  "AdReported": [
   "We will review this ad to ensure it matches our **Ad Policies and Guidelines**."
+ ],
+ "AddAccountInfo1": [
+  "You can add %d additional account.",
+  "You can add %d additional accounts."
+ ],
+ "AddAccountInfo2": [
+  "Subscribe to **Telegram Premium** to use up to %d account.",
+  "Subscribe to **Telegram Premium** to use up to %d accounts."
  ],
  "AddBot": [
   "Add Bot"
@@ -246,18 +277,21 @@
  "AddContactShareNumber": [
   "Share My Phone Number"
  ],
+ "AddContactShareNumberInfo": [
+  "Turn this off to prevent %s from seeing your phone number."
+ ],
  "AddEmojiInstalled": [
   "Emoji added."
  ],
  "AddEmojiInstalledInfo": [
-  "%1$s has been added to your emoji packs."
+  "%1$s has been added to your emoji sets."
  ],
  "AddEmojiMultipleInstalledInfo": [
-  "%1$d pack has been added to your emoji.",
-  "%1$d packs have been added to your emoji."
+  "%1$d set has been added to your emoji.",
+  "%1$d sets have been added to your emoji."
  ],
  "AddEmojiNotFound": [
-  "Emoji pack not found."
+  "Emoji set not found."
  ],
  "AddFactCheck": [
   "Add Fact Check"
@@ -270,8 +304,8 @@
   "Add %1$d Emoji"
  ],
  "AddManyEmojiPacksCount": [
-  "Add emoji pack",
-  "Add %1$d emoji packs"
+  "Add emoji set",
+  "Add %1$d emoji sets"
  ],
  "AddManyMasksCount": [
   "Add mask",
@@ -288,11 +322,30 @@
  "AddMembersForwardMessages": [
   "Show the last 100 messages to new members"
  ],
+ "AddOneMemberForwardMessages": [
+  "Show the last 100 messages to **%1$s**"
+ ],
  "AddStickersInstalledInfo": [
   "%1$s has been added to your stickers."
  ],
+ "AddToExceptions": [
+  "Add to exceptions"
+ ],
+ "AddToTheGroupAlertTitle": [
+  "Add bot"
+ ],
  "AddUsername": [
   "Add Username"
+ ],
+ "Added": [
+  "Added"
+ ],
+ "AddedBy": [
+  "added by %1$s %2$s"
+ ],
+ "AddedSubscribersToChannel": [
+  "",
+  "**%d subscribers** added to the channel"
  ],
  "AddedToDoNotTranslateOther": [
   "**%s** is added to the Do Not Translate list."
@@ -327,8 +380,44 @@
  "AgeVerificationFailedTitle": [
   "Age Check Failed"
  ],
+ "AgeVerificationNeedCameraPermission": [
+  "Telegram needs access to your camera so that you can confirm your age."
+ ],
  "AgeVerificationPassedTitle": [
   "Age Check Passed"
+ ],
+ "AgentAddAnotherProvider": [
+  "Add Another Provider"
+ ],
+ "AgentAddApiKey": [
+  "Add Your AI API key"
+ ],
+ "AgentApiKey": [
+  "API Key"
+ ],
+ "AgentApiKeyHeader": [
+  "API key"
+ ],
+ "AgentApiKeyHint": [
+  "Get your API key or API token in your **AI provider’s settings**."
+ ],
+ "AgentApiKeyInvalid": [
+  "Invalid API key"
+ ],
+ "AgentApiKeyPlaceholder": [
+  "Paste your new API key"
+ ],
+ "AgentChooseProvider": [
+  "Choose AI Provider"
+ ],
+ "AgentConnectApiKey": [
+  "Connect API Key"
+ ],
+ "AgentConnectProvider": [
+  "Connect %1$s"
+ ],
+ "AgentConnecting": [
+  "Connecting…"
  ],
  "AgentEffort": [
   "Effort"
@@ -348,6 +437,9 @@
  "AgentEffortUltra": [
   "Ultra"
  ],
+ "AgentHundredsOfModels": [
+  "Hundreds of models"
+ ],
  "AgentModel": [
   "Model"
  ],
@@ -363,8 +455,38 @@
  "AgentModelsRecent": [
   "Recent"
  ],
+ "AgentNotAvailable": [
+  "AI agents are not available yet."
+ ],
+ "AgentProviderConnected": [
+  "%1$s connected!"
+ ],
+ "AgentProviderConnectedText": [
+  "You can now use %1$s."
+ ],
+ "AgentProviderHeader": [
+  "Provider"
+ ],
+ "AgentProviderInfo": [
+  "Select the AI provider you have an account with."
+ ],
+ "AgentProviderUnavailable": [
+  "The AI provider didn’t respond. Please try again later."
+ ],
+ "AgentStart": [
+  "Start"
+ ],
+ "AgentSubscriptionInfo": [
+  "This chatbot works only if you have an active subscription for an AI service."
+ ],
+ "AgentTapHoldToDelete": [
+  "Tap and hold to delete."
+ ],
  "AllChats": [
   "All Chats"
+ ],
+ "AllChatsShort": [
+  "All"
  ],
  "AllNMedia": [
   "",
@@ -385,8 +507,8 @@
  "AlsoTerminateChatbot": [
   "Also terminate %s"
  ],
- "AnonymousNumberNotice": [
-  "This number is not tied to a SIM card and was acquired on *Fragment*."
+ "AnonymousNumber": [
+  "Collectible Number"
  ],
  "Answer": [
   "%1$d answer",
@@ -398,8 +520,8 @@
  "AppStore": [
   "App Store"
  ],
- "ApplyAvatarHint": [
-  "You can change it in **Settings**."
+ "Apply": [
+  "Apply"
  ],
  "ApplyAvatarHintTitle": [
   "**Photo updated**"
@@ -425,8 +547,17 @@
  "ArchiveHintHeader3": [
   "Pinned chats"
  ],
+ "ArchivedEmojiInfo": [
+  "You can add up to 200 emoji sets.Unused sets are archived when you add more."
+ ],
  "ArchivedEmojiPacks": [
-  "Archived Emoji Packs"
+  "Archived Emoji Sets"
+ ],
+ "ArchivedEmojiPacksEmpty": [
+  "No archived emoji sets"
+ ],
+ "AreYouSureClearDraftsTitle": [
+  "Delete cloud drafts"
  ],
  "AreYouSureLogoutGrams": [
   "Are you sure you want to log out?This will cancel all your Secret Chats and **delete wallet backups holding %s**. Without their Secret Phrases, you'll lose access to these funds.You can use Telegram on all your devices at once and use several accounts in the same app."
@@ -470,6 +601,12 @@
  "AttachGifRestricted": [
   "The admins of this group have restricted your ability to send GIFs until %1$s."
  ],
+ "AttachLiveLocationIsSharing": [
+  "%1$s sharing with %2$s"
+ ],
+ "AttachLivePhoto": [
+  "Motion Photo"
+ ],
  "AttachMediaRestricted": [
   "The admins of this group have restricted your ability to send media until %1$s."
  ],
@@ -503,8 +640,14 @@
  "AttachVoiceRestrictedForever": [
   "The admins of this group have restricted you from sending voice messages here."
  ],
+ "AttachWidget": [
+  "Widget"
+ ],
  "AudioRemoveFromProfile": [
   "Remove from Profile"
+ ],
+ "AudioSavedHint": [
+  "File saved to music."
  ],
  "AudioSearchGlobal": [
   "Global Search"
@@ -514,9 +657,6 @@
  ],
  "AudioSpeedCustom": [
   "Audio will play at %1$sx speed."
- ],
- "AudioSpeedMedium": [
-  "Audio will play at 1.5x speed."
  ],
  "AuthAnotherClientNotFound": [
   "No auth token found"
@@ -545,9 +685,6 @@
  "AutoDeleteDisabled": [
   "auto-delete disabled"
  ],
- "AutoDeleteGlobalAction": [
-  "un1 uses a self-destruct timer for all chats.All new messages in this chat will be automatically deleted %1$s after they are sent."
- ],
  "AutoDeleteGlobalTimerEnabled": [
   "Messages in all new chats you start will be automatically deleted after **%s**."
  ],
@@ -556,9 +693,6 @@
  ],
  "AutoDeleteNever": [
   "Off"
- ],
- "AutoDeletePopupDescription2": [
-  "You can also set a default **self-destruct timer** for all chats in Settings."
  ],
  "AutoDownloadOn": [
   "On"
@@ -595,6 +729,10 @@
  ],
  "BanUser": [
   "Ban user"
+ ],
+ "Bans": [
+  "%1$d restriction",
+  "%1$d restrictions"
  ],
  "BirthdayCopied": [
   "Birthday copied to clipboard."
@@ -678,6 +816,9 @@
  "BoostsMaxLevelReached": [
   "Maximum Level Reached"
  ],
+ "BotAffiliateProgramRowTitle": [
+  "Earn Stars"
+ ],
  "BotAllowBiometryTitle": [
   "Allow biometry"
  ],
@@ -696,6 +837,12 @@
  "BotAuthLoggedInSuccessWithoutPhoneNumber": [
   "You're now logged in to **%s**, but you didn't grant access to your phone number."
  ],
+ "BotAuthNotification": [
+  "Login request for %1$s from %2$s"
+ ],
+ "BotAuthNotificationTitle": [
+  "Login Request"
+ ],
  "BotAuthSelectCode": [
   "Tap the code shownon your login screen"
  ],
@@ -705,8 +852,26 @@
  "BotBalanceTON": [
   "Gram"
  ],
+ "BotCantOpenAttachMenuBot": [
+  "This bot can't be opened in chats with bots."
+ ],
+ "BotCantOpenAttachMenuChannel": [
+  "This bot can't be opened in channels."
+ ],
+ "BotCantOpenAttachMenuGroup": [
+  "This bot can't be opened in groups."
+ ],
  "BotCantOpenAttachMenuSameBot": [
   "This bot can't be opened in the chat with itself."
+ ],
+ "BotCantOpenAttachMenuUser": [
+  "This bot can't be opened in chats with users."
+ ],
+ "BotChooseChatToVerify": [
+  "Choose Chat To Verify"
+ ],
+ "BotForumNewTopic": [
+  "New Chat"
  ],
  "BotInviteDone": [
   "**%1$s** was invited to **%2$s**."
@@ -730,8 +895,29 @@
  "BotInviteToBot": [
   "Invite to Bot"
  ],
+ "BotLocationPermissionAllow": [
+  "Allow"
+ ],
+ "BotMonetizationBalance": [
+  "Available balance"
+ ],
+ "BotMonetizationGraphImpressions": [
+  "Ad impressions"
+ ],
+ "BotMonetizationGraphRevenue": [
+  "Ad revenue"
+ ],
+ "BotMonetizationInfoFeature1Name": [
+  "Telegram Ads"
+ ],
+ "BotMonetizationInfoFeature2Name": [
+  "50:50 revenue split"
+ ],
  "BotMonetizationInfoFeature2Text": [
   "You can receive 50% of the ad revenue as rewards in Grams."
+ ],
+ "BotMonetizationInfoFeature3Name": [
+  "Flexible withdrawals"
  ],
  "BotMonetizationInfoFeature3Text": [
   "You can withdraw your Grams any time."
@@ -739,11 +925,45 @@
  "BotMonetizationInfoTONText": [
   "**Gram** is the cryptocurrency of the TON blockchain platform, which Telegram uses for its high speed and low commissions on transactions."
  ],
+ "BotMonetizationInfoTONTitle": [
+  "What is 💎 Gram?"
+ ],
+ "BotMonetizationInfoTitle": [
+  "Earn From Your Bot"
+ ],
+ "BotMonetizationOverview": [
+  "Proceeds overview"
+ ],
+ "BotMonetizationOverviewAvailable": [
+  "Balance available to withdraw"
+ ],
+ "BotMonetizationOverviewLastWithdrawal": [
+  "Proceeds since last withdrawal"
+ ],
+ "BotMonetizationOverviewTotal": [
+  "Total lifetime proceeds"
+ ],
+ "BotMonetizationProceedsTONInfo": [
+  "Grams from your total balance become available for spending on ads and rewards 3 days after they are earned."
+ ],
+ "BotMultiContactsSelectorLimit": [
+  "You can select maximum %1$d user.",
+  "You can select maximum %1$d users."
+ ],
  "BotOwnershipTransfer": [
   "2-Step Verification"
  ],
  "BotOwnershipTransferChangeOwner": [
   "Confirm"
+ ],
+ "BotProfileOpenChat": [
+  "Open Chat"
+ ],
+ "BotProfileStopBot": [
+  "Stop Bot"
+ ],
+ "BotProfileViewInfo": [
+  "View Info"
  ],
  "BotPublicLinks": [
   "Public Links"
@@ -751,8 +971,42 @@
  "BotPublicLinksCount": [
   "%1$s/%2$s"
  ],
+ "BotRemoveVerificationTitle": [
+  "Remove verification"
+ ],
+ "BotRestoreStorageButton": [
+  "Import"
+ ],
+ "BotRestoreStorageCreatedAt": [
+  "created on %s"
+ ],
+ "BotRestoreStorageHeader": [
+  "Account to import data from"
+ ],
+ "BotRestoreStorageText": [
+  "**%s** is requesting permission to import data from a previous Telegram account used on device."
+ ],
+ "BotRestoreStorageTitle": [
+  "Import Data"
+ ],
  "BotRestrictionsCanDo": [
   "What can this bot do?"
+ ],
+ "BotSentRevokeVerifyRequest": [
+  "**%s**'s verification has been revoked."
+ ],
+ "BotSentVerifyRequest": [
+  "**%s** has been notified and will receive your verification mark and description upon accepting."
+ ],
+ "BotSetAttachLinkNotBot": [
+  "This link does not lead to a bot."
+ ],
+ "BotSharedToMany": [
+  "Sent message to %d chat",
+  "Sent message to %d chats"
+ ],
+ "BotSharedToOne": [
+  "Sent message to **%s**"
  ],
  "BotStarsButtonWithdrawShort": [
   "Withdraw ⭐️%d",
@@ -768,12 +1022,39 @@
   "You cannot withdraw less than **%d star**.",
   "You cannot withdraw less than **%d stars**."
  ],
- "BotStartButton": [
-  "Start bot"
+ "BotStart2": [
+  "Start Bot"
+ ],
+ "BotStatsStars": [
+  "Stars"
+ ],
+ "BotStatsTON": [
+  "Gram"
+ ],
+ "BotUnblockNoCaps": [
+  "Restart"
  ],
  "BotUsersShort": [
   "%d user",
   "%d users"
+ ],
+ "BotVerifyAccounts": [
+  "Verify Accounts"
+ ],
+ "BotVerifyBotTitle": [
+  "Verify Bot"
+ ],
+ "BotVerifyChannelTitle": [
+  "Verify Channel"
+ ],
+ "BotVerifyDescription": [
+  "Description"
+ ],
+ "BotVerifyGroupTitle": [
+  "Verify Group"
+ ],
+ "BotVerifyUserTitle": [
+  "Verify User"
  ],
  "BotWebViewRequestCameraMicPermission": [
   "Allow **%1$s** to access your camera and microphone?The developer of **%1$s** will be able to access your camera and microphone when this web app is open."
@@ -781,17 +1062,29 @@
  "BotWebViewRequestCameraMicPermissionWithHint": [
   "Allow **%1$s** to access your camera and microphone?The developer of **%1$s** will be able to access your camera and microphone when this web app is open.Enable camera access in Settings > Permissions > Camera."
  ],
+ "BotWebViewRequestWriteTitle": [
+  "Allow messaging"
+ ],
+ "BotsMenuTitle": [
+  "Menu"
+ ],
+ "BoughtResoldGiftText": [
+  "%s is now yours."
+ ],
+ "BoughtResoldGiftTitle": [
+  "Gift acquired"
+ ],
  "BoughtResoldGiftToText": [
   "%s has been notified about your gift."
+ ],
+ "BoughtResoldGiftToTitle": [
+  "Gift sent"
  ],
  "BroadcastGroupInfo": [
   "Only admins can send messages in this group."
  ],
  "BrowserAlwaysOpenInApp": [
   "Always open this site in-app"
- ],
- "BrowserSettingsHistoryClearText": [
-  "Are you sure you want to clear all browser history after %s?"
  ],
  "BusinessBotUpdate": [
   "Update"
@@ -815,11 +1108,23 @@
  "CalculatingSize": [
   "Calculating..."
  ],
+ "CallAlertTitle": [
+  "Voice Call"
+ ],
  "CallAvailableIn2": [
   "Telegram can call you in %1$d:%2$02d"
  ],
  "CallInviteViaLink": [
   "Add to Call"
+ ],
+ "CallMessageIncomingConferenceMissed": [
+  "Missed Call"
+ ],
+ "CallMessageVideoIncomingConferenceMissed": [
+  "Missed Video Call"
+ ],
+ "CancelEmailQuestionTitle": [
+  "Abort setup"
  ],
  "CancelLinkSuccessTitle": [
   "Success!"
@@ -830,6 +1135,9 @@
  "CancelRound": [
   "Cancel"
  ],
+ "CancelTodoAlertText": [
+  "Are you sure you want to discard this Checklist?"
+ ],
  "CancelTodoAlertTitle": [
   "Discard Checklist"
  ],
@@ -839,8 +1147,26 @@
  "ChangeEmail": [
   "Change Email"
  ],
+ "ChannelAddToChats": [
+  "Add to Chats"
+ ],
+ "ChannelAddToNews": [
+  "Add to News"
+ ],
+ "ChannelAddedToChats": [
+  "Added to Chats"
+ ],
+ "ChannelAddedToChatsBulletin": [
+  "**%1$s** added to **Chats**."
+ ],
  "ChannelAddedToChatsToast": [
   "Channel added to **Chats**."
+ ],
+ "ChannelAddedToNews": [
+  "Added to News"
+ ],
+ "ChannelAddedToNewsBulletin": [
+  "**%1$s** added to **News**."
  ],
  "ChannelAddedToNewsToast": [
   "Channel added to **News**."
@@ -850,6 +1176,9 @@
  ],
  "ChannelAdmins": [
   "Channel admins"
+ ],
+ "ChannelAffiliateProgramLinkRejoin": [
+  "Rejoin Program"
  ],
  "ChannelAntiSpam": [
   "Aggressive Anti-Spam"
@@ -867,6 +1196,9 @@
  "ChannelAntiSpamUser": [
   "Telegram Anti-Spam"
  ],
+ "ChannelArchivedBulletin": [
+  "**%1$s** archived."
+ ],
  "ChannelBlockedUsers": [
   "Removed users"
  ],
@@ -878,6 +1210,12 @@
  ],
  "ChannelColorTabProfile": [
   "Profile"
+ ],
+ "ChannelDoNotNotify": [
+  "Do Not Notify"
+ ],
+ "ChannelDoNotNotifyBulletin": [
+  "Notifications disabled for **%1$s**."
  ],
  "ChannelHiddenMembersForbidden": [
   "Only groups with more than **%1$d member** can hide members.",
@@ -907,6 +1245,24 @@
  "ChannelLeftUndo": [
   "You left the channel."
  ],
+ "ChannelMessageTodo2": [
+  "%1$s posted the checklist %2$s"
+ ],
+ "ChannelMessageTodoAppend2": [
+  "%1$s added %2$s tasks"
+ ],
+ "ChannelMessageTodoDone2": [
+  "%1$s toggled %2$s tasks"
+ ],
+ "ChannelNeedBoostsForWearCollectiblesDescription": [
+  "Your channel needs to reach **Level %d** to wear collectibles. **Premium** users can boost your channel with this link:"
+ ],
+ "ChannelNotify": [
+  "Notify"
+ ],
+ "ChannelNotifyBulletin": [
+  "Notifications enabled for **%1$s**."
+ ],
  "ChannelOtherSubscriberJoined": [
   "joined %1$s"
  ],
@@ -928,8 +1284,20 @@
  "ChannelPublicEmptyUsernameTitle": [
   "Choose a link"
  ],
+ "ChannelRemoveFromChats": [
+  "Remove from Chats"
+ ],
+ "ChannelRemoveFromNews": [
+  "Remove from News"
+ ],
+ "ChannelRemovedFromChatsBulletin": [
+  "**%1$s** removed from **Chats**."
+ ],
  "ChannelRemovedFromChatsToast": [
   "Channel removed from **Chats**."
+ ],
+ "ChannelRemovedFromNewsBulletin": [
+  "**%1$s** removed from **News**."
  ],
  "ChannelRemovedFromNewsToast": [
   "Channel removed from **News**."
@@ -948,6 +1316,9 @@
  ],
  "ChannelTopicsDiscussionForbidden": [
   "Topics are not yet available in the discussion groups of channels."
+ ],
+ "ChannelUnarchivedBulletin": [
+  "**%1$s** unarchived."
  ],
  "ChartInTON": [
   "%s in Grams"
@@ -991,8 +1362,17 @@
  "ChatWithChannelAdmin": [
   "**%1$s** is an admin of **%2$s**, a channel you requested to join."
  ],
+ "ChatYourSelfName": [
+  "You"
+ ],
  "ChatsDeletedUndo": [
   "Chats deleted."
+ ],
+ "CheckPasswordBackToSettings": [
+  "Back to Settings"
+ ],
+ "CheckPasswordPerfect": [
+  "Perfect!"
  ],
  "CheckPhoneNumberNo": [
   "No"
@@ -1018,6 +1398,9 @@
  "ChromeCrashTitle": [
   "Aw, Snap!"
  ],
+ "ChromecastStarted": [
+  "Started streaming media to Chromecast."
+ ],
  "Clear": [
   "Clear"
  ],
@@ -1033,11 +1416,11 @@
  "ClearRecentReactionsAlertTitle": [
   "Clear recent emoji"
  ],
+ "ClearSearchAlertPartialTitle": [
+  "Remove from search history"
+ ],
  "ClearingCache": [
   "Clearing cache…"
- ],
- "ClearingCacheDescription": [
-  "Please keep this window open while Telegram is clearing your cache."
  ],
  "CloseTopic": [
   "Close topic"
@@ -1065,6 +1448,9 @@
  ],
  "Community": [
   "Community"
+ ],
+ "CommunityAddAChatToCommunityHeader": [
+  "Add a Chat to Community"
  ],
  "CommunityAddBotTitle": [
   "Add Bot"
@@ -1151,14 +1537,34 @@
  "CommunityYouAreAdminTitle": [
   "You are a community admin"
  ],
+ "ConferenceCallOther": [
+  "%d person",
+  "%d people"
+ ],
+ "ConferenceClosed": [
+  "Group chat has been ended."
+ ],
  "Confirm": [
   "Confirm"
+ ],
+ "ContactInfoLocation": [
+  "Location"
+ ],
+ "ContactInfoPhoneFragment": [
+  "Collectible"
  ],
  "CopyEmojiPreview": [
   "Copy Emoji"
  ],
+ "CountOfResults": [
+  "%1$d of %2$d results",
+  "%1$d of %2$d results"
+ ],
  "CreateGeneralTopicTitle": [
   "Choose topic name"
+ ],
+ "CreateGroupWith": [
+  "Create Group with %1$s"
  ],
  "CreateManagedBotLimitText": [
   "You can create up to %d bots, or delete your current ones via @BotFather"
@@ -1205,11 +1611,25 @@
  "CustomSound": [
   "Custom Sound"
  ],
+ "DataUsage": [
+  "Disk and network usage"
+ ],
+ "DaysAgo": [
+  "%d day ago",
+  "%d days ago"
+ ],
  "DebugMenuEnableCamera": [
   "Enable in-app camera"
  ],
+ "DebugMenuLoginToast": [
+  "Tap %d more time to open the debug menu.",
+  "Tap %d more times to open the debug menu."
+ ],
  "December": [
   "December"
+ ],
+ "DeleteAccountIfAwayFor2": [
+  "Delete my account if away for"
  ],
  "DeleteAlertReactionAll": [
   "Delete all user reactions"
@@ -1223,14 +1643,21 @@
  "DeleteAllReactionsFrom": [
   "Delete all reactions from %1$s"
  ],
+ "DeleteBackground": [
+  "Delete wallpaper",
+  "Delete %1$d wallpapers"
+ ],
  "DeleteBot": [
   "Delete Bot"
+ ],
+ "DeleteChannelForAll2": [
+  "Delete Channel For All"
  ],
  "DeleteLocalizationTitle": [
   "Delete language pack"
  ],
- "DeleteTheme": [
-  "Delete theme"
+ "DeleteSelectedTopic": [
+  "Are you sure you want to delete %s?"
  ],
  "DeleteThemeTitle": [
   "Delete theme"
@@ -1263,8 +1690,8 @@
  "DisableAutoDeleteTimer": [
   "Disable Auto-Delete"
  ],
- "DisablePhotoSpoiler": [
-  "Remove spoiler"
+ "DisableSharingActionStillEnabled": [
+  "Sharing in this chat is still enabled"
  ],
  "DisableSharingOfferAccept": [
   "Accept"
@@ -1287,8 +1714,14 @@
  "DiscardPollOptionWithMediaAlertTitle": [
   "Delete Poll Option?"
  ],
+ "DiscardPollOptionWithMediaMessage": [
+  "This poll option has a media attachment. Do you want to delete it?"
+ ],
  "DiscardQuizOptionWithMediaAlertTitle": [
   "Delete Quiz Answer?"
+ ],
+ "DiscardQuizOptionWithMediaMessage": [
+  "This quiz answer has a media attachment. Do you want to delete it?"
  ],
  "DiscardTopic": [
   "Discard topic"
@@ -1317,6 +1750,9 @@
  "EditAdminManageWelcomeMessages": [
   "Manage Welcome Messages"
  ],
+ "EditAdminTransferReadyAlertText2": [
+  "This will transfer full **owner rights** for **%1$s** to **%2$s**."
+ ],
  "EditCantEditPermissions": [
   "You cannot change this permission."
  ],
@@ -1329,17 +1765,20 @@
  "EditMemberRankInfo": [
   "Add short tag next to %1$s’s name."
  ],
+ "EditOfferAdd": [
+  "Add Offer"
+ ],
  "EditProfileBioInfoNobody": [
   "Nobody can see your bio. **Change >**"
  ],
  "EditProfileBioInfoNobodyExcept": [
   "Nobody (except %d) can see your bio. **Change >**"
  ],
+ "EditProfileBirthdayInfoRemove": [
+  "**Remove birthday**."
+ ],
  "EditStickers": [
   "Edit Stickers"
- ],
- "EditThemeColors": [
-  "Edit colors"
  ],
  "EditTopic": [
   "Edit topic"
@@ -1369,6 +1808,10 @@
  "EmojiLongtapHint": [
   "Hold an emoji to set a timer"
  ],
+ "EmojiPackCount": [
+  "%1$d Emoji Set",
+  "%1$d Emoji Sets"
+ ],
  "EmojiRemoved": [
   "Emoji removed."
  ],
@@ -1376,14 +1819,11 @@
   "%1$s is no longer in your emoji."
  ],
  "EmojiRemovedMultipleInfo": [
-  "%1$d pack is no longer in your emoji.",
-  "%1$d packs are no longer in your emoji."
+  "%1$d set is no longer in your emoji.",
+  "%1$d sets are no longer in your emoji."
  ],
  "EmojiStatusExpireHint": [
   "Your status expires %s"
- ],
- "EnablePhotoSpoiler": [
-  "Hide with spoiler"
  ],
  "EnableSharing": [
   "Enable Sharing"
@@ -1403,20 +1843,20 @@
  "ErrorRingtoneSizeTooBig": [
   "Size must be under %s KB."
  ],
- "ErrorSendRestrictedMusicAll": [
-  "Sorry, sending music is not allowed in this group."
+ "ErrorSendRestrictedTodo": [
+  "Sorry, the admins of this group have restricted you from sending checklists."
  ],
- "ErrorSendRestrictedVoiceAll": [
-  "Sorry, sending voice messages is not allowed in this group."
- ],
- "EventLogEnabledAntiSpam": [
-  "un1 enabled anti-spam"
+ "ErrorSendRestrictedTodoAll": [
+  "Sorry, sending checklists is not allowed in this group."
  ],
  "EventLogPreviousGroupTheme": [
   "Previous theme"
  ],
  "EventLogPromotedEditRanks": [
   "Edit tags"
+ ],
+ "EventLogPromotedManageDirect": [
+  "Manage direct"
  ],
  "EventLogPromotedManageTopics": [
   "Manage topics"
@@ -1430,8 +1870,8 @@
  "EventLogRankSelfEdit": [
   "un1 changed their tag from «%1$s» to «%2$s»"
  ],
- "EventLogRemovedWallpaperGroup": [
-  "un1 removed group wallpaper"
+ "EventLogRestrictedEditRank": [
+  "Edit Tags"
  ],
  "ExactTextCopied": [
   "\"%s\" copied to clipboard"
@@ -1451,14 +1891,26 @@
  "FactCheckEdited": [
   "Fact check updated."
  ],
+ "FactCheckFooter": [
+  "This clarification was provided by Telegram."
+ ],
  "FactCheckPlaceholder": [
   "Add Fact or Context"
+ ],
+ "FactCheckToast": [
+  "This clarification was provided by Telegram."
  ],
  "FactCheckWhat": [
   "what’s this?"
  ],
  "FeaturedStickersPremium": [
   "Trending Premium Stickers"
+ ],
+ "FeaturedStickersShort": [
+  "Trending"
+ ],
+ "FileSavedHintLinked": [
+  "File saved to **downloads**."
  ],
  "FilterAddToAlertFullTitle": [
   "Limit reached"
@@ -1508,6 +1960,12 @@
  "FilterNoChats": [
   "No Chats"
  ],
+ "FilterNoUnreadChats": [
+  "No unread chats"
+ ],
+ "FilterNoUnreadChatsInfo": [
+  "You have read all chats here."
+ ],
  "FilterNonContact": [
   "Non-Contact"
  ],
@@ -1519,6 +1977,15 @@
  ],
  "FilterRemoveFrom": [
   "Remove from folder"
+ ],
+ "FilterShowAllChats": [
+  "Show All Chats"
+ ],
+ "FilterShowUnread": [
+  "Show Unread"
+ ],
+ "FilterUnreadOnlyShown": [
+  "only unread chats shown"
  ],
  "Flip": [
   "Flip"
@@ -1543,8 +2010,26 @@
   "You have added %d new chat.",
   "You have added %d new chats."
  ],
+ "FootsShort": [
+  "%1$s ft"
+ ],
  "ForumReplyToMessagesInTopic": [
   "Swipe left on a message to reply"
+ ],
+ "ForwardHideSenderNamePremium": [
+  "Subscribe to **Telegram Premium** to forward formatted messages without the sender’s name."
+ ],
+ "ForwardsRestrictedInfoBot": [
+  "Copying and forwarding is not allowed from this chat."
+ ],
+ "ForwardsRestrictedInfoUser": [
+  "Сopying and forwarding is not allowed for this user."
+ ],
+ "ForwardsRestrictedInfoUserBecauseUser": [
+  "**%s** disabled copying and forwarding in this chat."
+ ],
+ "ForwardsRestrictedInfoUserBecauseYou": [
+  "You disabled copying and forwarding in this chat."
  ],
  "FpnvConsentCarrier": [
   "Carrier"
@@ -1570,6 +2055,9 @@
  "Fragment": [
   "Fragment"
  ],
+ "FreshChangePhoneForbiddenTitle": [
+  "Unable to terminate"
+ ],
  "FwdMessageToManyChats": [
   "Message forwarded to **a chat**.",
   "Message forwarded to **%1$d chats**."
@@ -1593,8 +2081,32 @@
  "FwdMessagesToUserShort": [
   "Forwarded to **%1$s**."
  ],
+ "GetDirections": [
+  "Get Directions"
+ ],
  "GifSavedHint": [
   "Added to Favorite GIFs."
+ ],
+ "GifSavedToDownloadsHintLinked": [
+  "GIF saved to **downloads**."
+ ],
+ "Gift2ActionBotSavedInfo": [
+  "This gift is now visible on your profile."
+ ],
+ "Gift2ActionPurchasedTitle": [
+  "Purchased Gift"
+ ],
+ "Gift2ActionTitleTo": [
+  "Gift for "
+ ],
+ "Gift2ActionUpgradeOut": [
+  "%s can turn this gift into a unique collectible."
+ ],
+ "Gift2ActionUpgradeUnknownTitle": [
+  "Upgrade from unknown"
+ ],
+ "Gift2ActionUpgradedTitle": [
+  "Upgraded Gift"
  ],
  "Gift2ActiveAuctionsActiveAuctionTitle": [
   "Active Auction"
@@ -1605,17 +2117,94 @@
  "Gift2ActiveAuctionsActiveStatusEarly": [
   "You've placed an early bid."
  ],
+ "Gift2ActiveAuctionsActiveStatusWinning1Place": [
+  "1st place"
+ ],
+ "Gift2ActiveAuctionsActiveStatusWinning2Place": [
+  "2nd place"
+ ],
+ "Gift2ActiveAuctionsActiveStatusWinning3Place": [
+  "3rd place"
+ ],
  "Gift2ActiveAuctionsActiveStatusWinningAll": [
   "You are winning all of them."
+ ],
+ "Gift2ActiveAuctionsActiveStatusWinningOtherNd": [
+  "%dnd place"
+ ],
+ "Gift2ActiveAuctionsActiveStatusWinningOtherPlace": [
+  "%d place"
+ ],
+ "Gift2ActiveAuctionsActiveStatusWinningOtherRd": [
+  "%drd place"
+ ],
+ "Gift2ActiveAuctionsActiveStatusWinningOtherSt": [
+  "%dst place"
+ ],
+ "Gift2ActiveAuctionsActiveStatusWinningOtherTh": [
+  "%dth place"
  ],
  "Gift2ActiveAuctionsUpcomingAuctionsTitle": [
   "%d Upcoming Auctions"
  ],
+ "Gift2AddMyNameName": [
+  "Add my name to the gift"
+ ],
+ "Gift2AddMyNameNameChannel": [
+  "Add channel name to the gift"
+ ],
+ "Gift2AddSenderNameComment": [
+  "Add sender's name and comment"
+ ],
  "Gift2AddToProfile": [
   "Add to Profile"
  ],
+ "Gift2AttributeOriginalDetailsNoSenderComment": [
+  "Gifted to %1$s on %2$s with the comment: \"%3$s\""
+ ],
+ "Gift2AttributeOriginalDetailsSelfComment": [
+  "Gifted by %1$s on %2$s with the comment: \"%3$s\""
+ ],
+ "Gift2AuctionAlreadyParticipate": [
+  "You are already participating in an auction for **%s**. You can only participate in one auction. Win the current round or wait until you are removed from the list of participants."
+ ],
+ "Gift2AuctionAlreadyParticipateSelf": [
+  "You are already participating in an auction. You can only participate in one auction. Win the current round or wait until you are removed from the list of participants."
+ ],
+ "Gift2AuctionAlreadyParticipateTitle": [
+  "Auction"
+ ],
+ "Gift2AuctionBidInfoUntilEndRound": [
+  "last round"
+ ],
  "Gift2AuctionBidStatusFuture2": [
   "Your bid will be %s"
+ ],
+ "Gift2AuctionBidStatusWinning": [
+  "You're winning"
+ ],
+ "Gift2AuctionBidStatusWinning2": [
+  "You're winning %s"
+ ],
+ "Gift2AuctionCountdownStartsIn": [
+  "starts in %s"
+ ],
+ "Gift2AuctionEndedNoDot": [
+  "Auction ended"
+ ],
+ "Gift2AuctionInfo": [
+  "%d gift is dropped at varying intervals to the top %d bidder by bid amount.",
+  "%d gifts are dropped at varying intervals to the top %d bidders by bid amount."
+ ],
+ "Gift2AuctionMinimumBidIncreased": [
+  "You must bid at least **%d star**.",
+  "You must bid at least **%d stars**."
+ ],
+ "Gift2AuctionPriceView": [
+  "View"
+ ],
+ "Gift2AuctionUpgradedShort": [
+  "upgraded"
  ],
  "Gift2AuctionsAcquiredRound2": [
   "%1$s #%2$d in round %3$d"
@@ -1633,8 +2222,67 @@
  "Gift2BrowseCollectiblesInfo": [
   "Display gifts on your profile. Upgrade limited editions into tradable collectibles."
  ],
+ "Gift2ChannelDoesntSupportGiftsText": [
+  "This channel can't receive Telegram gifts."
+ ],
+ "Gift2ChannelDoesntSupportGiftsTitle": [
+  "Not Available"
+ ],
+ "Gift2ChannelSend": [
+  "Send Gift"
+ ],
+ "Gift2ConvertedChannel": [
+  "%d Star was sent to channel's balance",
+  "%d Stars were sent to channel's balance"
+ ],
+ "Gift2Gift": [
+  "Gift"
+ ],
  "Gift2GiftAnUpgrade": [
   "Gift an Upgrade"
+ ],
+ "Gift2Host": [
+  "Telegram"
+ ],
+ "Gift2HostAddress": [
+  "Owner"
+ ],
+ "Gift2InSenderHidden2": [
+  "Only you can see the senderʼs name."
+ ],
+ "Gift2InSenderMessageHidden2": [
+  "Only you can see the senderʼs name and message."
+ ],
+ "Gift2Info2": [
+  "You can add this gift to your profile or convert it to **%1$d** Star within **%2$s**.",
+  "You can add this gift to your profile or convert it to **%1$d** Stars within **%2$s**."
+ ],
+ "Gift2Info2BotKeep": [
+  "You can add this gift to your profile or hide it."
+ ],
+ "Gift2Info2ChannelExpired": [
+  "Your channel can add this gift of %d Star to its profile.",
+  "Your channel can add this gift of %d Stars to its profile."
+ ],
+ "Gift2Info2KeepUpgrade": [
+  "You can add this gift to your Profile or upgrade it to a unique collectible."
+ ],
+ "Gift2Info2OutUpgrade": [
+  "%1$s can add this gift to their Profile or upgrade it to a unique collectible."
+ ],
+ "Gift2Info3": [
+  "You can add this gift to your profile or convert it to **%1$d** Star.",
+  "You can add this gift to your profile or convert it to **%1$d** Stars."
+ ],
+ "Gift2InfoChannelConverted": [
+  "Your channel converted this gift to **%d** Star.",
+  "Your channel converted this gift to **%d** Stars."
+ ],
+ "Gift2InfoFreeUpgrade": [
+  "%s can turn this gift into a unique collectible."
+ ],
+ "Gift2InfoOutPinned": [
+  "%1$s added this gift to their profile."
  ],
  "Gift2LinkGiftAuction": [
   "Gift Auction"
@@ -1648,11 +2296,58 @@
  "Gift2NewRibbon": [
   "new"
  ],
+ "Gift2NoUpgradeChannelForcedInfo": [
+  "%s only accepts limited gifts."
+ ],
+ "Gift2NoUpgradeForcedInfo": [
+  "%s only accepts limited gifts."
+ ],
+ "Gift2OutSenderHidden2": [
+  "Only %s can see the senderʼs name."
+ ],
+ "Gift2OutSenderMessageHidden2": [
+  "Only %s can see the senderʼs name and message."
+ ],
+ "Gift2PeerColorReplyEmptyTitle": [
+  "You don't have any gifts you can use as a reply color."
+ ],
+ "Gift2PremiumSubtitle": [
+  "Subscribe to **Telegram Premium** to send these gifts and unlock access to powerful features."
+ ],
+ "Gift2PrepayUpgradeButton": [
+  "Pay ⭐️%d for Upgrade"
+ ],
+ "Gift2PrepayUpgradeFeature1Text": [
+  "%s will get a unique number, model, backdrop and symbol for the gift."
+ ],
+ "Gift2PrepayUpgradeFeature2Text": [
+  "%s will be able to send the gift to anyone on Telegram."
+ ],
+ "Gift2PrepayUpgradeFeature3Text": [
+  "%s will be able to auction the gift on third-party NFT marketplaces."
+ ],
+ "Gift2PrepayUpgradeText": [
+  "Let %s turn this gift into a unique collectible."
+ ],
+ "Gift2PrepayUpgradeTitle": [
+  "Make Unique"
+ ],
+ "Gift2PriceUnique": [
+  "Unique"
+ ],
+ "Gift2QuantityIssuedNone": [
+  "None of %d left",
+  "None of %d left"
+ ],
  "Gift2ReleasedBy2": [
   "by **%s**"
  ],
  "Gift2RemoveFromProfile": [
   "Remove from Profile"
+ ],
+ "Gift2RemovedFromCollectionMany": [
+  "**%1$d gift** removed from **%2$s**.",
+  "**%1$d gifts** removed from **%2$s**."
  ],
  "Gift2ResaleCollectionsLimit": [
   "You can search up to %d collection at once.",
@@ -1681,11 +2376,48 @@
  "Gift2ResaleSearchHint": [
   "Collections and attributes"
  ],
+ "Gift2ResellTimeout": [
+  "You will be able to resell this gift in %s."
+ ],
+ "Gift2ResellTimeoutTitle": [
+  "Try Later"
+ ],
+ "Gift2SelfInfo": [
+  "You can add this gift to your profile."
+ ],
+ "Gift2SelfInfoConverted": [
+  "You converted this gift to **%d Star**.",
+  "You converted this gift to **%d Stars**."
+ ],
+ "Gift2SendPremium": [
+  "Send a Gift for %s"
+ ],
+ "Gift2SendViaFragment": [
+  "Send via Fragment"
+ ],
+ "Gift2StarsCollectibleInfo": [
+  "Collectible gifts are unique digital items you can exchange or sell."
+ ],
+ "Gift2TitleChannel": [
+  "Gift"
+ ],
  "Gift2TransactionPrepaidUpgrade": [
   "Gift Upgrade"
  ],
+ "Gift2TransactionRefundedConverted": [
+  "Refunded Converted Gift"
+ ],
+ "Gift2TransactionRefundedUpgrade": [
+  "Refunded Gift Upgrade"
+ ],
  "Gift2TransactionRemovedDescription": [
   "Removed Gift Description"
+ ],
+ "Gift2TransactionUpgraded": [
+  "Collectible Upgrade"
+ ],
+ "Gift2TransferDo": [
+  "Transfer"
  ],
  "Gift2TransferToMyProfile": [
   "Transfer to My Profile"
@@ -1708,8 +2440,38 @@
  "Gift2TransferToTONSetPassword": [
   "Set Password"
  ],
+ "Gift2UniquePrepaidUpgradeNotification": [
+  "sent an Upgrade for your Gift"
+ ],
+ "Gift2UniqueRibbon": [
+  "gift"
+ ],
+ "Gift2UniqueRibbonBurned": [
+  "burned"
+ ],
+ "Gift2UniqueTitle2": [
+  "Gift"
+ ],
+ "Gift2UniqueUnpackUpgradeNotification": [
+  "unpacked the Gift"
+ ],
+ "Gift2Unpinned": [
+  "Gift unpinned"
+ ],
+ "Gift2UpgradeChannelForcedInfo": [
+  "%s only accepts unique gifts."
+ ],
+ "Gift2UpgradeForcedInfo": [
+  "%s only accepts unique gifts."
+ ],
  "Gift2UpgradeNext": [
   "Upgrade Next Gift"
+ ],
+ "Gift2UpgradeSelf": [
+  "Make Unique for ⭐️%d"
+ ],
+ "Gift2WearWalletHidden": [
+  "Show this gift on your profile to wear it."
  ],
  "GiftAuctionNotFound": [
   "Gift auction was not found"
@@ -1720,11 +2482,21 @@
  "GiftCraftButtonNext": [
   "Craft New Gift"
  ],
+ "GiftCraftCantChooseFirst": [
+  "This gift can't be used as the first one in crafting because it has been recorded on the blockchain."
+ ],
  "GiftCraftCantChooseFirstTitle": [
   "Can't Choose as First"
  ],
+ "GiftCraftFailedText": [
+  "The crafting attempt was unsuccessful.**%d** gift was lost.",
+  "The crafting attempt was unsuccessful.**%d** gifts were lost."
+ ],
  "GiftCraftFailedTitle": [
   "Crafting Failed"
+ ],
+ "GiftCraftLaterText": [
+  "You will be able to craft this gift on %s."
  ],
  "GiftCraftLaterTitle": [
   "Try Later"
@@ -1738,6 +2510,21 @@
  "GiftCraftSelectTitle": [
   "Select Gift"
  ],
+ "GiftCraftSelectYourEmpty": [
+  "You don't have other giftsfrom this collection."
+ ],
+ "GiftCraftText2": [
+  "**%1$s #%2$s**.If crafting fails, these giftswill be **lost**."
+ ],
+ "GiftCraftTextEmpty2": [
+  "**%s** gift.If crafting fails, these giftswill be **lost**."
+ ],
+ "GiftCraftUnavailableText": [
+  "These gifts currently can't be crafted."
+ ],
+ "GiftCraftUnavailableTextTime": [
+  "This gift will become available for crafting on **%s**."
+ ],
  "GiftCraftUnavailableTitle": [
   "Crafting Unavailable"
  ],
@@ -1746,6 +2533,27 @@
  ],
  "GiftOfferAmount": [
   "⭐️ %s"
+ ],
+ "GiftOfferAmountHigher": [
+  "%s higher"
+ ],
+ "GiftOfferAmountHigherHint": [
+  "The value of this gift is **%s higher** than the offer"
+ ],
+ "GiftOfferAmountLower": [
+  "%s lower"
+ ],
+ "GiftOfferAmountLowerHint": [
+  "The value of this gift is **%s lower** than the offer"
+ ],
+ "GiftOfferOfferedTextStars2": [
+  "This user offered you **%2$s Stars** for **%3$s**."
+ ],
+ "GiftOfferOfferedTextStarsExpired": [
+  "Your offer to **%1$s** has expired. **%2$s Stars** for **%3$s**."
+ ],
+ "GiftOfferOfferedTextStarsExpiredOut": [
+  "**%1$s**'s offer has expired. **%2$s Stars** for **%3$s**."
  ],
  "GiftOfferOfferedTextTON": [
   "**%1$s** offered you **%2$s Grams** for **%3$s**."
@@ -1771,8 +2579,14 @@
  "GiftOfferPayMulti": [
   "Pay %s and %s"
  ],
+ "GiftOfferPayMultiPart": [
+  "⭐️%s"
+ ],
  "GiftOfferRowFee": [
   "Fee"
+ ],
+ "GiftOfferRowValue": [
+  "Value"
  ],
  "GiftOfferStatusExpired": [
   "This offer has expired."
@@ -1789,6 +2603,9 @@
  "GiftOfferTransferInfoTextTON": [
   "Do you want to offer **%1$s Grams** to **%2$s** for **%3$s**?"
  ],
+ "GiftOnchainBought": [
+  "%s is now in your wallet!"
+ ],
  "GiftOnchainBoughtTo": [
   "%1$s was bought for %2$s!"
  ],
@@ -1803,6 +2620,18 @@
  ],
  "GiftOnchainBuyConfirmTitle": [
   "Confirm Purchase"
+ ],
+ "GiftOnchainBuySent": [
+  "Purchase sent. %s will appear in your wallet shortly."
+ ],
+ "GiftOnchainBuySentTo": [
+  "Purchase sent. %1$s will go to %2$s shortly."
+ ],
+ "GiftOnchainBuyText": [
+  "Buy **%1$s** on Fragment for **%2$s**? It will be paid from your wallet, and the gift will stay in your wallet and appear on your profile."
+ ],
+ "GiftOnchainBuyTitle": [
+  "Buy %s"
  ],
  "GiftOnchainChangePriceButton": [
   "Change to %s Gram"
@@ -1906,6 +2735,9 @@
  "GiftOnchainErrorWalletUnavailableFixed": [
   "On-chain gifts are bought and sold with your wallet. Set up your wallet to continue."
  ],
+ "GiftOnchainFailed": [
+  "The transaction for %s failed."
+ ],
  "GiftOnchainGramAmount": [
   "%s Gram"
  ],
@@ -1917,6 +2749,12 @@
  ],
  "GiftOnchainNetworkFee": [
   "Network fee: %s."
+ ],
+ "GiftOnchainNotEnoughForFee": [
+  "You need at least %s in your wallet to pay the network fee for this action."
+ ],
+ "GiftOnchainNotEnoughToBuy": [
+  "You need at least %s in your wallet to buy this gift."
  ],
  "GiftOnchainOfferAccept": [
   "Accept"
@@ -2167,8 +3005,17 @@
  "GiftOnchainRowYouReceive": [
   "You receive"
  ],
+ "GiftOnchainSellButton": [
+  "List for Sale"
+ ],
  "GiftOnchainSellConfirmText": [
   "Put **%1$s** on sale on Fragment for **%2$s**?"
+ ],
+ "GiftOnchainSellFixed": [
+  "Sell at Fixed Price"
+ ],
+ "GiftOnchainSellFixedConfirmText": [
+  "Put **%1$s** on sale at a fixed price for **%2$s**?"
  ],
  "GiftOnchainSellHint": [
   "The buyer pays this price on Fragment, the proceeds go straight to your wallet."
@@ -2176,8 +3023,23 @@
  "GiftOnchainSellHintBuyerPays": [
   "The buyer pays this price, the proceeds go straight to your wallet."
  ],
+ "GiftOnchainSellMenu": [
+  "Sell"
+ ],
  "GiftOnchainSellNoteFixed": [
   "The buyer pays this price, the proceeds go straight to your wallet. The gift goes on sale once the sale contract receives it."
+ ],
+ "GiftOnchainSellPriceButton": [
+  "List for %s Gram"
+ ],
+ "GiftOnchainSellPriceHeader": [
+  "Price in Grams"
+ ],
+ "GiftOnchainSellPriceHigh": [
+  "The price is too high. The maximum price is **%s Gram**."
+ ],
+ "GiftOnchainSellPriceLow": [
+  "The price is too low. The minimum price is **%s Gram**."
  ],
  "GiftOnchainSellReceive": [
   "You will receive **%1$s Gram** after the %2$s fee."
@@ -2190,6 +3052,15 @@
  ],
  "GiftOnchainSellSentFixed": [
   "Putting %s on sale…"
+ ],
+ "GiftOnchainSellText": [
+  "List **%1$s** on Fragment for **%2$s**? Starting the sale costs **%3$s** from your wallet for the contract fees. The proceeds will go straight to your wallet."
+ ],
+ "GiftOnchainSellTitle": [
+  "Sell on Fragment"
+ ],
+ "GiftOnchainTransferUnlistFirst": [
+  "This gift is on sale. Remove it from sale first to transfer it."
  ],
  "GiftOnchainUnlistConfirmText": [
   "The gift will be removed from sale on Fragment and stay in your wallet."
@@ -2218,14 +3089,23 @@
  "GiftPremiumEventAdsTitle": [
   "👑 Snoop Dogg Gift Drop 🎁"
  ],
- "GiftPremiumListFeaturesAndTerms": [
-  "You can review the list of features and more details about Telegram Premium *here*."
- ],
  "GiftPremiumOptionDiscount": [
   "-%1$d%%"
  ],
  "GiftRemovedDescription": [
   "Removed **%s**'s Description!"
+ ],
+ "GiftResaleFilterForStars": [
+  "For Stars"
+ ],
+ "GiftResaleFilterForTon": [
+  "For Grams"
+ ],
+ "GiftResaleFilterFromFragment": [
+  "From Fragment"
+ ],
+ "GiftSelfTopAction": [
+  "You bought this gift on **%1$s**"
  ],
  "GiftStarsLotConfirmText": [
   "Buy **%1$s** for **%2$s**, paying **%3$s** from your wallet?"
@@ -2275,14 +3155,21 @@
  "GiftSubscriptionFor": [
   "Gift Subscription for %1$s"
  ],
- "GiftTelegramPremiumDescription": [
-  "Give **%1$s** access to exclusive features with **Telegram Premium**."
+ "GiftThemesSetByOther": [
+  "**%1$s** set **%2$s** as a new theme for this chat."
  ],
  "GiftThemesSetIn": [
   "Set as Theme in..."
  ],
  "GiftTopActionFromTo": [
   "**%1$s** sent this gift to **%2$s** on **%3$s**"
+ ],
+ "GiftValueLastFragment": [
+  "This is the price at which **%s** was last sold on Fragment."
+ ],
+ "GiftsPinLimit": [
+  "You can't pin more than %d gift.",
+  "You can't pin more than %d gifts."
  ],
  "GigagroupConvertCancelHint": [
   "If you change your mind, go to your group's Settings > Permissions."
@@ -2292,9 +3179,6 @@
  ],
  "GlobalAttachDocumentsRestricted": [
   "Sending documents isn't allowed in this group."
- ],
- "GlobalAttachEmojiRestricted": [
-  "Text messages aren't allowed in this group."
  ],
  "GlobalAttachPhotoRestricted": [
   "Sending photos isn't allowed in this group."
@@ -2368,6 +3252,16 @@
  "GramEarningsWithdrawUnavailable": [
   "Withdrawing to your wallet is not available yet. You can withdraw your Grams using Fragment."
  ],
+ "GroupCalMessageDecryptionError": [
+  "Unsupported message"
+ ],
+ "GroupCallLinkMicrophone": [
+  "Turn on the microphone"
+ ],
+ "GroupCallLinkText2Many": [
+  "**%2$s**, **%3$s** and **%1$d** more person already joined this call.",
+  "**%2$s**, **%3$s** and **%1$d** more people already joined this call."
+ ],
  "GroupJoinNoCaps": [
   "Join"
  ],
@@ -2377,6 +3271,9 @@
  "GroupMembers2": [
   "Group members"
  ],
+ "GroupNeedBoostsForWearCollectiblesDescription": [
+  "Your group needs to reach **Level %d** to wear collectibles. **Premium** users can boost your group with this link:"
+ ],
  "GroupPublicSettingsJoinRequestInfo2": [
   "An admin must approve users who want to send messages in the group."
  ],
@@ -2385,6 +3282,9 @@
  ],
  "GuardBotTimeout": [
   "The admin bot cannot process the join request now. Try again later."
+ ],
+ "GuardBotTimeoutTitle": [
+  "Join Request"
  ],
  "HashtagMessagesFound": [
   "%d message found",
@@ -2398,6 +3298,16 @@
  ],
  "Highlight": [
   "Highlight"
+ ],
+ "HourAgo": [
+  "an hour ago"
+ ],
+ "HoursAgo": [
+  "%d hour ago",
+  "%d hours ago"
+ ],
+ "IVInteractionsChartTitle": [
+  "IV Interactions"
  ],
  "ImportCount": [
   "%1$s of %2$s"
@@ -2417,15 +3327,27 @@
  "ImportUploading": [
   "Importing messages and media... **%d%%**"
  ],
+ "Infinity": [
+  "∞"
+ ],
+ "InternalNotificationsSystemSetting": [
+  "Internal notifications"
+ ],
  "InvalidFormatError": [
   "Invalid format"
  ],
- "InviteChannelRestrictedUsers": [
-  "**%d user** restricts adding them to channels. You can send them an invite link instead.",
-  "**%d users** restrict adding them to channels. You can send them an invite link instead."
+ "InviteCallMessagePremiumBlockedMany": [
+  "",
+  "**%2$s**, **%3$s** and **%1$d** more people only accept messages and invitations to calls from Contacts and **Premium** users."
  ],
- "InviteChannelRestrictedUsersOne": [
-  "**%s** restricts adding them to channels. You can send them an invite link instead."
+ "InviteCallMessagePremiumBlockedOne": [
+  "**%1$s** only accepts messages and invitations to calls from Contacts and **Premium** users."
+ ],
+ "InviteCallMessagePremiumBlockedThree": [
+  "**%1$s**, **%2$s** and **%3$s** only accept invitations to calls from Contacts and **Premium** users."
+ ],
+ "InviteCallMessagePremiumBlockedTwo": [
+  "**%1$s** and **%2$s** only accept messages and invitations to calls from Contacts and **Premium** users."
  ],
  "InviteLinkSent": [
   "Invite link sent to %d user.",
@@ -2437,22 +3359,11 @@
  "InvitePremiumBlockedUser": [
   "available only to Premium users"
  ],
- "InviteRestrictedUsers": [
-  "**%d user** restricts adding them to groups. You can send them an invite link instead.",
-  "**%d users** restrict adding them to groups. You can send them an invite link instead."
- ],
- "InviteRestrictedUsers2": [
-  "**%d user** can only be invited via link, but you don't have permission to share invite links to this group.",
-  "**%d users** can only be invited via link, but you don't have permission to share invite links to this group."
- ],
- "InviteRestrictedUsers2One": [
-  "**%s** can only be invited via link, but you don't have permission to share invite links to this group."
- ],
- "InviteRestrictedUsersOne": [
-  "**%s** restricts adding them to groups. You can send them an invite link instead."
- ],
  "InviteToCommunityError": [
   "Sorry, you can't add this user to the community because of their privacy settings."
+ ],
+ "IsEnjoyngAnimations": [
+  "%1$s is **oo** watching %2$s"
  ],
  "IsSelectingContact": [
   "%1$s is selecting contact to share..."
@@ -2466,6 +3377,9 @@
  "JoinUsersRequests": [
   "%1$d join request",
   "%1$d join requests"
+ ],
+ "JoinedViaFolder": [
+  "joined via a folder invite link"
  ],
  "Language": [
   "Language"
@@ -2488,6 +3402,9 @@
  "LeaveChannelAndAppoint": [
   "Appoint %s and Leave Channel"
  ],
+ "LeaveChannelNewOwnerText": [
+  "If you leave, **%1$s** will become the new owner of **%2$s** in **1 week**."
+ ],
  "LeaveChannelTitle": [
   "Leave Channel?"
  ],
@@ -2498,17 +3415,18 @@
  "LeaveConversationMenu": [
   "Leave Conversation"
  ],
- "LimitReachedChatInFolders": [
-  "Sorry, you can't add more than **%1$d** chats to a folder. You can increase this limit to **%2$d** by subscribing to **Telegram Premium**."
- ],
- "LimitReachedCommunities": [
-  "You are a member of **%1$d** groups and channels. Please leave some before joining a new one — or subscribe to **Telegram Premium** to double the limit to **%2$d** groups and channels."
+ "LessMinuteAgo": [
+  "just now"
  ],
  "LimitReachedFavoriteGifsSubtitlePremium": [
   "An older GIF was replaced with this one."
  ],
  "LimitReachedReorderFolder": [
   "Subscribe to **Telegram Premium** to move the \"%1$s\" folder."
+ ],
+ "LimitReachedStoriesCount2Premium": [
+  "Sorry, you can’t post more than **%d** story in **24** hours.",
+  "Sorry, you can’t post more than **%d** stories in **24** hours."
  ],
  "LinkRevenuePriceInfo": [
   "you get approximately %1$s monthly"
@@ -2519,14 +3437,52 @@
  "LinkVideoSmaller": [
   "Shrink Video"
  ],
+ "Links": [
+  "%1$d link",
+  "%1$d links"
+ ],
  "LiteOptionsBlur2": [
   "Blur"
+ ],
+ "LiveLocationContext": [
+  "Live Location"
+ ],
+ "LiveLocationPausedText": [
+  "Open Telegram to continue sharing your location."
+ ],
+ "LiveLocationPausedTitle": [
+  "Live Location paused"
+ ],
+ "LiveLocations": [
+  "Live locations"
+ ],
+ "LivePhotosOff": [
+  "Motion Photos turned **Off**"
+ ],
+ "LivePhotosOn": [
+  "Motion Photos turned **On**"
+ ],
+ "LivePhotosSavedHint": [
+  "Motion Photo saved to gallery",
+  "%1$d Motion Photos saved to gallery"
+ ],
+ "LiveStoryAlreadyStreaming": [
+  "You already have an active live stream."
  ],
  "LiveStoryMessageRemoveStars": [
   "Remove Stars"
  ],
+ "LiveStoryReactAdminText": [
+  "Viewers can send you Star Reactions."
+ ],
  "LocalDatabase": [
   "Clear Local Database"
+ ],
+ "LocationOnMap": [
+  "Location on a map"
+ ],
+ "LocationPoweredBy": [
+  "Powered by"
  ],
  "LocationsShowAll": [
   "Show All"
@@ -2552,6 +3508,9 @@
  "LowPowerEnabledTitle": [
   "Power Saving Mode enabled"
  ],
+ "MainTabsCalls": [
+  "Calls"
+ ],
  "MainTabsChats": [
   "Chats"
  ],
@@ -2564,6 +3523,24 @@
  "MainTabsSettings": [
   "Settings"
  ],
+ "MakeChannelPrivateText": [
+  "Your channel’s public link **%1$s** will be removed, and this username will become available to anyone. Continue?"
+ ],
+ "MakeChannelPrivateTitle": [
+  "Make Channel Private?"
+ ],
+ "MakeGroupPrivateText": [
+  "Your group’s public link **%1$s** will be removed, and this username will become available to anyone. Continue?"
+ ],
+ "MakeGroupPrivateTitle": [
+  "Make Group Private?"
+ ],
+ "MakeYourFirstCall": [
+  "Make your first call"
+ ],
+ "MakeYourFirstCallHint": [
+  "You can make end-to-end encrypted callswith up to %d friends at once"
+ ],
  "ManageTopicsPermission": [
   "Manage topics"
  ],
@@ -2572,6 +3549,10 @@
  ],
  "MasksRemovedInfo": [
   "%1$s is no longer in your masks."
+ ],
+ "MediaSavedHint": [
+  "One item saved to gallery.",
+  "%1$d items saved to gallery."
  ],
  "MegaLocation": [
   "Location-based Group"
@@ -2585,28 +3566,42 @@
  "MembersLanguageChartTitle": [
   "Members' primary language"
  ],
+ "MembersSearch": [
+  "Search people"
+ ],
  "MenuProxyConnected": [
   "Connected"
  ],
  "MenuProxyDisabled": [
   "Disabled"
  ],
+ "MessageContainsEmojiPack": [
+  "This message contains emoji from %s set."
+ ],
  "MessageContainsEmojiPackSingle": [
   "This message contains **%s** emoji."
  ],
- "MessageScheduledRepeatDeletePostponeDays": [
-  "Postpone By %d Day",
-  "Postpone By %d Days"
+ "MessageContainsEmojiPacks": [
+  "",
+  "This message contains emoji from **%d Sets**."
  ],
- "MessageScheduledRepeatDeletePostponeMonths": [
-  "Postpone By %d Month",
-  "Postpone By %d Months"
+ "MessageContainsReactionsPack": [
+  "Emoji from %s set were used as reactions."
+ ],
+ "MessageContainsReactionsPacks": [
+  "",
+  "Emoji from **%d sets** were used as reactions."
+ ],
+ "MessageLockedStarsConfirmMessageMulti2": [
+  "Would you like to pay **%1$d** Star to send %2$s?",
+  "Would you like to pay **%1$d** Stars to send %2$s?"
+ ],
+ "MessageLockedStarsConfirmMessageMulti2Messages": [
+  "**%d** message",
+  "**%d** messages"
  ],
  "MessageScheduledRepeatDeletePostponeSeconds": [
   "Postpone By %ds"
- ],
- "MessageScheduledRepeatDeletePostponeYear": [
-  "Postpone By 1 Year"
  ],
  "MessageScheduledRepeatSeconds": [
   "every %1$ds"
@@ -2617,14 +3612,42 @@
  "MessageSensitiveContentShort": [
   "18+"
  ],
+ "MessageShowSensitiveContentChannelTextClosed": [
+  "This chat may contain sensitive content suitable only for adults."
+ ],
  "MessageShowSensitiveContentChannelTextClosedButton": [
   "Cancel"
  ],
  "MessageShowSensitiveContentChannelTitle": [
   "18+"
  ],
+ "MessageShowSensitiveContentMediaTextClosed": [
+  "This media may contain sensitive content suitable only for adults."
+ ],
  "MessageShowSensitiveContentMediaTextClosedButton": [
   "Cancel"
+ ],
+ "MessageTodo": [
+  "Checklist"
+ ],
+ "MessageTodoName": [
+  "%s"
+ ],
+ "MessagesOverview": [
+  "Messages"
+ ],
+ "MigrateOldFolder": [
+  "Migrate old folder to Scoped Storage"
+ ],
+ "MilesShort": [
+  "%1$s mi"
+ ],
+ "MinuteAgo": [
+  "a minute ago"
+ ],
+ "MinutesAgo": [
+  "%1$d minute ago",
+  "%1$d minutes ago"
  ],
  "MonetizationSelfWithdraw": [
   "Withdraw via Fragment"
@@ -2650,6 +3673,13 @@
  "MonoforumMessages": [
   "direct messages"
  ],
+ "MonthAgo": [
+  "a month ago"
+ ],
+ "MonthsAgo": [
+  "%d month ago",
+  "%d months ago"
+ ],
  "MuteFor1h": [
   "Mute for 1 hour"
  ],
@@ -2665,17 +3695,8 @@
  "NewQuiz": [
   "New Quiz"
  ],
- "NewThemePreviewLine1": [
-  "Do you know what time it is?"
- ],
- "NewThemePreviewLine3": [
-  "It's morning in *Tokyo* 😎"
- ],
  "NewThemePreviewName": [
   "Bob Harris"
- ],
- "NewThemePreviewReply2": [
-  "Good morning"
  ],
  "NewThemeTitle": [
   "New Theme"
@@ -2683,17 +3704,44 @@
  "NewTopic": [
   "New Topic"
  ],
+ "NewsAddedEmpty": [
+  "Posts from channels you add will appear here."
+ ],
+ "NewsCaughtUpSubtitle": [
+  "The world can wait. Go live a little."
+ ],
+ "NewsCaughtUpSubtitleHeadlines": [
+  "Your brain deserves a little vacation."
+ ],
+ "NewsCaughtUpSubtitleScroll": [
+  "Go make some news of your own."
+ ],
+ "NewsCaughtUpTitle": [
+  "You're all caught up!"
+ ],
+ "NewsCaughtUpTitleHeadlines": [
+  "No more headlines!"
+ ],
+ "NewsCaughtUpTitleScroll": [
+  "Nothing left to scroll."
+ ],
  "NewsCollapsePost": [
   "Collapse"
  ],
  "NewsCompact": [
   "Compact"
  ],
+ "NewsEmpty": [
+  "No news yet"
+ ],
  "NewsExpandPost": [
   "Expand"
  ],
  "NewsExpanded": [
   "Expanded"
+ ],
+ "NewsForYou": [
+  "For you"
  ],
  "NewsHiddenChannelsLimit": [
   "You can hide up to 1000 channels. Unhide some in News Settings to hide more."
@@ -2703,6 +3751,15 @@
  ],
  "NewsInterestingDone": [
   "You will see more posts like this."
+ ],
+ "NewsInterests": [
+  "What are you interested in?"
+ ],
+ "NewsInterestsError": [
+  "Could not save your interests. Please try again."
+ ],
+ "NewsInterestsSaved": [
+  "Interests saved"
  ],
  "NewsNewPosts": [
   "New posts"
@@ -2724,6 +3781,9 @@
  ],
  "NewsReloadFeed": [
   "Reload Feed"
+ ],
+ "NewsSaveInterests": [
+  "Save Interests"
  ],
  "NewsSettings": [
   "News Settings"
@@ -2798,6 +3858,9 @@
  "NewsSourcesYes": [
   "Yes"
  ],
+ "NewsTitle": [
+  "News"
+ ],
  "NewsTranslateMore": [
   "More"
  ],
@@ -2834,8 +3897,8 @@
  "NoAudioFiles": [
   "No audio files"
  ],
- "NoAudioFilesInfo": [
-  "Your music library is empty."
+ "NoAudioFoundInfo2": [
+  "There are no matches with **%1$s**."
  ],
  "NoCarMusic": [
   "No music in your chats"
@@ -2852,8 +3915,14 @@
  "NoIconsFound": [
   "No icons found"
  ],
+ "NoMemberRequests": [
+  "No join requests"
+ ],
  "NoNewCarMessages": [
   "No new messages"
+ ],
+ "NoOneJoined": [
+  "No one joined"
  ],
  "NoPaidMessagesTokenUsed": [
   "un1 used your QR code and can message you for free"
@@ -2861,8 +3930,14 @@
  "NoPaidMessagesTokenUsedOut": [
   "You used un1's QR code and can message them for free"
  ],
+ "NoPlacesFound": [
+  "No places found"
+ ],
  "NoPublicStoriesTitle2": [
   "No posts yet…"
+ ],
+ "NoRecentSearches": [
+  "No recent searches"
  ],
  "NoResultFoundFor": [
   "No results found for \"%s\"."
@@ -2873,6 +3948,9 @@
  "NoStoriesSubtitle2": [
   "Publish photos and videos to display on your profile page"
  ],
+ "NoSubscribeRequests": [
+  "No join requests"
+ ],
  "NoSuchChannels": [
   "No such channels"
  ],
@@ -2881,6 +3959,9 @@
  ],
  "NoTopics": [
   "No topics here yet"
+ ],
+ "NoTopicsCreated": [
+  "no created topics"
  ],
  "NoViews": [
   "No views"
@@ -2903,6 +3984,19 @@
  "NotSpamNoCaps": [
   "Not Spam"
  ],
+ "NotificationActionMissedCallConferenceOther": [
+  "You missed a call from %2$s and %1$d other",
+  "You missed a call from %2$s and %1$d others"
+ ],
+ "NotificationActionPinnedTodo2": [
+  "%1$s pinned the checklist %3$s in the group %2$s"
+ ],
+ "NotificationActionPinnedTodoChannel2": [
+  "%1$s pinned the checklist %2$s"
+ ],
+ "NotificationActionPinnedTodoUser": [
+  "%1$s pinned the checklist %2$s"
+ ],
  "NotificationDisabled": [
   "Disabled"
  ],
@@ -2923,6 +4017,31 @@
  ],
  "NotificationGramTransferUnknownComment": [
   "You received %2$s: %3$s"
+ ],
+ "NotificationMessageGroupTodo2": [
+  "%1$s sent the checklist %3$s to the group %2$s"
+ ],
+ "NotificationMessageGroupTodoAppend2": [
+  "%1$s added %3$s tasks in the group %2$s"
+ ],
+ "NotificationMessageGroupTodoDone2": [
+  "%1$s toggled %3$s tasks in the group %2$s"
+ ],
+ "NotificationMessageRecurringPay": [
+  "%1$s were charged %2$s"
+ ],
+ "NotificationMessageSuggestBirthday": [
+  "%s suggested you add your birthday"
+ ],
+ "NotificationMessageTodo2": [
+  "%1$s sent you the checklist %2$s"
+ ],
+ "NotificationMessageUniqueStarGiftPrepaidUpgrade": [
+  "%2$s sent an Upgrade worth %1$d Star for your gift",
+  "%2$s sent an Upgrade worth %1$d Stars for your gift"
+ ],
+ "NotificationMessageUniqueStarGiftUnpackUpgrade": [
+  "%1$s unpacked the Gift that you helped upgrade"
  ],
  "NotificationTopicExceptionsDesctription": [
   "%s, %d exception",
@@ -2970,14 +4089,19 @@
  "OpenGroup2": [
   "Open Group"
  ],
- "OpenInEditor": [
-  "Open in editor"
- ],
  "OpenLink": [
   "Open Link"
  ],
  "OtherStickers": [
   "More Stickers"
+ ],
+ "PaidMessageAction": [
+  "un1 paid %1$d Star to send a message",
+  "un1 paid %1$d Stars to send a message"
+ ],
+ "PaidMessageActionMany": [
+  "un1 paid %1$d Star to send %2$s",
+  "un1 paid %1$d Stars to send %2$s"
  ],
  "PaintBubble": [
   "Bubble"
@@ -3012,6 +4136,9 @@
  "PaintStar": [
   "Star"
  ],
+ "PasskeyNoOptionsText": [
+  "Install app that supports saving passkeys on your phone or physical ledgers."
+ ],
  "PasskeyNoOptionsTitle": [
   "No Passkey App"
  ],
@@ -3042,8 +4169,15 @@
  "PaymentInvoiceSubscriptionLinkAlreadyPaid": [
   "Already subscribed!"
  ],
+ "PeopleSubscriptionExpired": [
+  "%d expired subscription",
+  "%d expired subscriptions"
+ ],
  "PeriodDHM": [
   "%1$sd:%2$sh:%3$sm"
+ ],
+ "PersonalChannel": [
+  "personal channel"
  ],
  "PhoneNumberSearch": [
   "Phone number"
@@ -3063,35 +4197,37 @@
  "PhotoEditorText": [
   "Text"
  ],
- "PhotoEditorTypefaceCourierNew": [
-  "Courier New"
- ],
- "PhotoEditorTypefaceItalic": [
-  "Italic"
- ],
- "PhotoEditorTypefaceMerriweather": [
-  "Merriweather"
- ],
- "PhotoEditorTypefaceMono": [
-  "Mono-serif"
- ],
- "PhotoEditorTypefaceRoboto": [
-  "Roboto"
- ],
- "PhotoEditorTypefaceSerif": [
-  "Serif"
- ],
  "PhotoEditorZoomOut": [
   "Zoom Out"
  ],
+ "PhotoSavedToDownloadsHintLinked": [
+  "Photo saved to **downloads**."
+ ],
+ "PhotosSavedHint": [
+  "Photo saved to gallery.",
+  "%1$d photos saved to gallery."
+ ],
  "Ping2": [
   "%1$d ms ping"
+ ],
+ "PinnedDialogsCount": [
+  "Chat pinned",
+  "%1$d chats pinned"
  ],
  "PlainTextRestrictedHint": [
   "Text not allowed"
  ],
  "PlayMarket": [
   "Google Play"
+ ],
+ "PleaseEnterCurrentPassword": [
+  "Enter your password"
+ ],
+ "PleaseEnterNewFirstPasswordHint": [
+  "Enter new password"
+ ],
+ "PleaseEnterNewSecondPasswordHint": [
+  "Re-enter new password"
  ],
  "PmFwdOriginalDateTimeAt": [
   "original %1$s at %2$s"
@@ -3138,8 +4274,14 @@
  "PopularReactions": [
   "Popular"
  ],
+ "PostSuggestionsOffer": [
+  "Offer"
+ ],
  "PostSuggestionsOfferTON": [
   "Offer %s Grams"
+ ],
+ "PostSuggestionsPriceInfo2": [
+  "You will receive %1$s of the selected fee (~%2$s$) for each incoming message."
  ],
  "PremiumLastSeenSet": [
   "Your last seen time is now visible."
@@ -3160,7 +4302,10 @@
   "Animated Emoji"
  ],
  "PremiumPreviewEmojiDescription": [
-  "Include animated emoji from different packs in any message you send."
+  "Include animated emoji from different sets in any message you send."
+ ],
+ "PremiumPreviewEmojiPack": [
+  "This emoji set is available only to subscribers of **Telegram Premium**."
  ],
  "PremiumPreviewNoAdsDescription2": [
   "Remove ads such as this one by subscribing to Telegram Premium."
@@ -3198,6 +4343,9 @@
  "PricePerYear": [
   "%1$s/year"
  ],
+ "PrivacyAddAnException": [
+  "Add Users or Groups"
+ ],
  "PrivacyBirthdaySetDone": [
   "Birthday added."
  ],
@@ -3206,6 +4354,18 @@
  ],
  "PrivacyDeleteCloudDrafts": [
   "Delete All Cloud Drafts"
+ ],
+ "PrivacyExceptions": [
+  "Exceptions"
+ ],
+ "PrivacyValueChannels": [
+  "Channels"
+ ],
+ "PrivacyValueChannelsAnd": [
+  "Channels & %s"
+ ],
+ "ProfileActionsEditPhoto": [
+  "Set Profile"
  ],
  "ProfileActionsEditUsername": [
   "Username"
@@ -3219,6 +4379,15 @@
  ],
  "ProfileBotInvitedBy": [
   "Invited by: **%s**"
+ ],
+ "ProfileGiftsSendChannel": [
+  "Send Gifts to Channel"
+ ],
+ "ProfileLevelInfo": [
+  "Profile level reflects theuser's payment reliability."
+ ],
+ "ProfileNotesRemoveText": [
+  "Are you sure you want to remove the note?"
  ],
  "ProfileNotesRemoveTitle": [
   "Delete Note"
@@ -3241,6 +4410,15 @@
  "PsaMessageInfoDefault": [
   "This is an important notification."
  ],
+ "PublicPostsMore": [
+  "Show more \\>"
+ ],
+ "PublicShares": [
+  "Public Shares"
+ ],
+ "PublishDayYearAt": [
+  "'Publish on' MMM d yyyy 'at' HH:mm"
+ ],
  "PushChatReactGameScore": [
   "%3$s to your game score in %2$s"
  ],
@@ -3252,6 +4430,9 @@
  ],
  "PushChatReactThemeChange": [
   "%3$s to your theme change in %2$s"
+ ],
+ "PushChatReactTodo": [
+  "%3$s to your checklist %4$s in %2$s"
  ],
  "PushChatReactTodoUpdate": [
   "%3$s to your task update in %2$s"
@@ -3310,6 +4491,9 @@
  "PushReactThemeChange": [
   "%2$s to your theme change"
  ],
+ "PushReactTodo": [
+  "%2$s to your checklist %3$s"
+ ],
  "PushReactTodoUpdate": [
   "%2$s to your task update"
  ],
@@ -3355,8 +4539,29 @@
  "QrThemePremiumOnly": [
   "Emoji and gifts require Premium"
  ],
- "QualityCached": [
-  "・cached"
+ "Quality1080Short": [
+  "HD"
+ ],
+ "Quality144": [
+  "Low"
+ ],
+ "Quality1440": [
+  "Ultra High"
+ ],
+ "Quality2160": [
+  "Ultra High"
+ ],
+ "Quality2160Short": [
+  "4K"
+ ],
+ "Quality240": [
+  "Low"
+ ],
+ "Quality360": [
+  "Low"
+ ],
+ "Quality720Short": [
+  "HD"
  ],
  "QualitySaveIn": [
   "Save in %dp"
@@ -3385,6 +4590,9 @@
  "ReactionsLongtapHint": [
   "Hold emoji to send a super reaction"
  ],
+ "ReactionsPerPost": [
+  "Reactions Per Post"
+ ],
  "ReadMore": [
   "Read More"
  ],
@@ -3397,22 +4605,28 @@
  "Redo": [
   "Redo"
  ],
+ "Reduce": [
+  "Reduce"
+ ],
  "RelativeDateCopied": [
   "Date copied to clipboard"
+ ],
+ "RelativeDateFormatterWeek2": [
+  "%1$s, %2$s"
  ],
  "RemoveFromRecent": [
   "Remove from Recent"
  ],
  "RemoveGroupEmojiPackSet": [
-  "Remove Group Emoji Pack"
+  "Remove Group Emoji Set"
  ],
  "RemoveManyEmojiCount": [
   "Remove emoji",
   "Remove %1$d emoji"
  ],
  "RemoveManyEmojiPacksCount": [
-  "Remove emoji pack",
-  "Remove %1$d emoji packs"
+  "Remove emoji set",
+  "Remove %1$d emoji sets"
  ],
  "RemoveManyMasksCount": [
   "Remove mask",
@@ -3497,6 +4711,15 @@
  "RestartTopics": [
   "Reopen topics"
  ],
+ "RestoreEmailNoAccess": [
+  "Unable to access %1$s?"
+ ],
+ "RestoreEmailSentTitle": [
+  "Recovery code"
+ ],
+ "RestoreEmailTroubleNoEmail": [
+  "Having trouble accessing your email?"
+ ],
  "RestrictedParticipantSending": [
   "Restricted **%s** from sending any messages"
  ],
@@ -3514,6 +4737,34 @@
  ],
  "RevenueSharingAdsAlertButton": [
   "Understood"
+ ],
+ "RevenueSharingAdsInfo1SubtitleBot": [
+  "We don't use the contents of your private chats or contacts lists for ad targeting or other commercial purposes. "
+ ],
+ "RevenueSharingAdsInfo1TitleBot": [
+  "Respect Your Privacy"
+ ],
+ "RevenueSharingAdsInfo2SubtitleBot": [
+  "50% of the revenue from Telegram Ads goes to the owner of the bot where they are displayed."
+ ],
+ "RevenueSharingAdsInfo2TitleBot": [
+  "Help the Bot Creator"
+ ],
+ "RevenueSharingAdsInfo3SubtitleBot": [
+  "You can turn off ads by subscribing to **Telegram Premium**."
+ ],
+ "RevenueSharingAdsInfo4Subtitle2Bot": [
+  "Anyone can create an ad to display in this bot — with minimal budgets. Check out the **Telegram Ad Platform** for details. %1$s"
+ ],
+ "RevenueSharingAdsInfo4TitleBot": [
+  "Can I Launch an Ad?"
+ ],
+ "RevokeLinks": [
+  "Revoke link",
+  "Revoke %d links"
+ ],
+ "Revoked": [
+  "Revoked"
  ],
  "RichEditorDraftSaved": [
   "Saved Draft."
@@ -3533,6 +4784,13 @@
  "SMSFee3TextDays": [
   "Sign up for %d day of Telegram Premium to help cover the SMS costs.",
   "Sign up for %d days of Telegram Premium to help cover the SMS costs."
+ ],
+ "SMSFeeContact": [
+  "Having issues? **Contact us**"
+ ],
+ "SMSFeePurchaseTextDays": [
+  "Get Telegram Premium for %d day",
+  "Get Telegram Premium for %d days"
  ],
  "SMSPhraseBeginningError": [
   "Incorrect word"
@@ -3571,11 +4829,11 @@
  "SavedTagShowOtherMessages": [
   "Show Other Messages"
  ],
- "ScheduledHint": [
-  "Long tap to send your message later."
- ],
  "SdCardError": [
   "SD Card Error"
+ ],
+ "SearchAdsAbout2SubtitlePremium": [
+  "You can turn off ads by subscribing to Telegram Premium and toggling off Ads. **Remove Ads >**"
  ],
  "SearchChats": [
   "Search Chats"
@@ -3646,6 +4904,18 @@
  "SentFragmentCode": [
   "Get the code for %1$s in the Numbers section on Fragment."
  ],
+ "SessionBotConnectedFrom": [
+  "Connected from"
+ ],
+ "SessionBotDate": [
+  "Date"
+ ],
+ "SessionBotDevice": [
+  "Device"
+ ],
+ "SessionBotLocation": [
+  "Location"
+ ],
  "SetAsEmojiStatus": [
   "Set as Status"
  ],
@@ -3688,11 +4958,14 @@
  "SetPhotoFor": [
   "Set photo for %s"
  ],
- "SetUserPhotoAlertMessage": [
-  "Do you want to set this photo for **%1$s**? It will replace any photo %2$s sets – only you will see it."
- ],
  "SetUsernameHeader": [
   "Set username"
+ ],
+ "ShadyJoining": [
+  "joining..."
+ ],
+ "ShadyLeaving": [
+  "leaving..."
  ],
  "ShareContact": [
   "Share contact"
@@ -3715,11 +4988,53 @@
  "SharingOfferCancelYes": [
   "Yes"
  ],
+ "SharingOfferDisable1": [
+  "\\> no forwarding messages"
+ ],
+ "SharingOfferDisable2": [
+  "\\> no saving photos and videos"
+ ],
+ "SharingOfferDisable3": [
+  "\\> no copying messages"
+ ],
+ "SharingOfferDisable4": [
+  "\\> no screenshots"
+ ],
+ "SharingOfferDisableCancelText": [
+  "Are you sure you want to keep sharing disabled?"
+ ],
  "SharingOfferDisableCancelTitle": [
   "Disable Sharing"
  ],
+ "SharingOfferDisableConfirmText": [
+  "Are you sure you want to disable sharing?"
+ ],
+ "SharingOfferDisableHeaderOther": [
+  "**%s** would like to disable sharing in this chat, which includes:"
+ ],
+ "SharingOfferDisableHeaderShortOther": [
+  "**%s** would like to disable sharing in this chat"
+ ],
+ "SharingOfferDisableHeaderShortYou": [
+  "You suggested to disable sharing in this chat"
+ ],
+ "SharingOfferDisableHeaderYou": [
+  "You suggested to disable sharing in this chat, which includes:"
+ ],
+ "SharingOfferEnableCancelText": [
+  "Are you sure you want to keep sharing enabled?"
+ ],
  "SharingOfferEnableCancelTitle": [
   "Enable Sharing"
+ ],
+ "SharingOfferEnableConfirmText": [
+  "Are you sure you want to enable sharing?"
+ ],
+ "SharingOfferEnableHeaderShortOther": [
+  "**%s** would like to enable sharing in this chat"
+ ],
+ "SharingOfferEnableHeaderShortYou": [
+  "You suggested to enable sharing in this chat"
  ],
  "Short": [
   "Short"
@@ -3727,11 +5042,23 @@
  "Show": [
   "Show"
  ],
+ "ShowAllGIFs": [
+  "Show all GIFs"
+ ],
+ "ShowAsGrid": [
+  "Show as grid"
+ ],
+ "ShowAsList": [
+  "Show as list"
+ ],
  "ShowOriginalButton": [
   "Show Original"
  ],
  "ShowOriginalButtonLanguage": [
   "Show Original (%s)"
+ ],
+ "ShowStickers": [
+  "Show stickers"
  ],
  "ShowVotes": [
   "Show More (%1$d)",
@@ -3748,6 +5075,9 @@
  ],
  "SmsAvailableIn2": [
   "You can request anotherSMS in %1$d:%2$02d"
+ ],
+ "SoftenSkin": [
+  "Soften Skin"
  ],
  "SomeReactions": [
   "Some reactions"
@@ -3987,9 +5317,6 @@
  "SponsoredMessage2": [
   "Ad"
  ],
- "SponsoredMessageRecommended": [
-  "recommended"
- ],
  "SponsoredMessageSponsor": [
   "Advertiser Info"
  ],
@@ -4002,6 +5329,57 @@
  "StakeDiceActionYouWon": [
   "You won 💎 %s"
  ],
+ "StarAffiliate": [
+  "Affiliate"
+ ],
+ "StarAffiliateCommission": [
+  "Commission"
+ ],
+ "StarAffiliateReferredUser": [
+  "Referred User"
+ ],
+ "StarGiftReasonRemovedDescription": [
+  "Removed Description"
+ ],
+ "StarGiftReasonUpgrade": [
+  "Gift Upgraded"
+ ],
+ "StarGiftReasonUpgradeView": [
+  "view"
+ ],
+ "StarGiftTransactionGiftPurchaseRefund": [
+  "Refunded Gift Purchase"
+ ],
+ "StarGiftTransactionGiftSaleRefund": [
+  "Refunded Gift Sale"
+ ],
+ "StarGiftUpgradeGiftFrom": [
+  "Gift From"
+ ],
+ "StarMySubscriptionsExpand": [
+  "Show More"
+ ],
+ "StarRatingFuturePendingPointsAndLevel1": [
+  "%d point and",
+  "%d points and"
+ ],
+ "StarRatingFuturePendingPointsAndLevel2": [
+  "Level %d are pending.",
+  "Level %d are pending."
+ ],
+ "StarRatingLevelNegativeOther": [
+  "A negative rating indicates that **%1$s’s** payments are unreliable."
+ ],
+ "StarRatingLevelNegativeYou": [
+  "A negative rating indicates that your payments are unreliable. Spend **%1$d Star** to fix this issue.",
+  "A negative rating indicates that your payments are unreliable. Spend **%1$d Stars** to fix this issue."
+ ],
+ "StarSubscriptionPurchase": [
+  "Monthly subscription fee"
+ ],
+ "StarSubscriptionTo": [
+  "To"
+ ],
  "StarsBotSubscriptionCompleted": [
   "Subscription purchased!"
  ],
@@ -4009,20 +5387,135 @@
   "You subscribed to \"**%2$s**\" in **%3$s** for **%1$d Star**/month.",
   "You subscribed to \"**%2$s**\" in **%3$s** for **%1$d Stars**/month."
  ],
+ "StarsBuy": [
+  "Buy Stars"
+ ],
  "StarsConfirmSubscriptionTitle": [
   "Confirm Your Subscription"
+ ],
+ "StarsCountX": [
+  "%s Stars"
+ ],
+ "StarsGiftUpgradeCompleted": [
+  "Gift Upgrade sent!"
+ ],
+ "StarsGiftUpgradeCompletedMoreButton": [
+  "Gift More"
+ ],
+ "StarsGiftUpgradeCompletedText": [
+  "%s can now upgrade this gift for free."
+ ],
+ "StarsNeededRemoveGiftDescription": [
+  "Buy **Stars** to remove gift descriptions."
+ ],
+ "StarsNeededTextGiftBuyResale": [
+  "Buy **Stars** to spend on gifts."
+ ],
+ "StarsNeededTextGiftChannel": [
+  "Buy **Stars** to send gifts to **%s** and other channels."
+ ],
+ "StarsNeededTextKeepBizSubscription": [
+  "Buy **Stars** to keep your subscription to **%s**."
+ ],
+ "StarsNeededTextKeepBotSubscription": [
+  "Buy **Stars** to keep your subscription to **%s**."
  ],
  "StarsNotAvailableTitle": [
   "Not Available"
  ],
+ "StarsParticipantSubscription": [
+  "Subscriber"
+ ],
+ "StarsParticipantSubscriptionApproxMonth": [
+  "appx. %1$s per month"
+ ],
+ "StarsParticipantSubscriptionExpired": [
+  "Expired"
+ ],
+ "StarsParticipantSubscriptionRenews": [
+  "Renews"
+ ],
+ "StarsParticipantSubscriptionStart": [
+  "Subscribed"
+ ],
  "StarsPurchaseUnavailable": [
   "Purchasing Stars is not available at this time."
+ ],
+ "StarsSentAnonymouslyTitle": [
+  "Stars sent anonymously!"
+ ],
+ "StarsSubscriptionBot": [
+  "Bot"
  ],
  "StarsSubscriptionBotCancelledText": [
   "Bot has canceled your subscription."
  ],
+ "StarsSubscriptionBotProduct": [
+  "Subscription"
+ ],
+ "StarsSubscriptionBotRefulfill": [
+  "Renew Subscription"
+ ],
+ "StarsSubscriptionBusiness": [
+  "Business"
+ ],
  "StarsSubscriptionBusinessCancelledText": [
   "Business has canceled your subscription."
+ ],
+ "StarsSubscriptionBusinessProduct": [
+  "Subscription"
+ ],
+ "StarsSubscriptionCancelledBizToastText": [
+  "You will still have access to **%2$s** until **%1$s**."
+ ],
+ "StarsSubscriptionCancelledBotToastText": [
+  "You will still have access to **%2$s** until **%1$s**."
+ ],
+ "StarsSubscriptionCancelledToast": [
+  "Subscription canceled"
+ ],
+ "StarsSubscriptionCancelledToastText": [
+  "You will still have access to the channel until **%s**."
+ ],
+ "StarsSubscriptionExpiredHintText": [
+  "Insufficient funds to cover your subscription."
+ ],
+ "StarsSubscriptionExpiredHintTitle2": [
+  "⭐️%1$d Star needed for %2$s",
+  "⭐️%1$d Stars needed for %2$s"
+ ],
+ "StarsSubscriptionExpires": [
+  "expires on %s"
+ ],
+ "StarsSubscriptionRenewedToast": [
+  "Subscription renewed"
+ ],
+ "StarsSubscriptionRenewedToastText": [
+  "You renewed your subscription to **%s**."
+ ],
+ "StarsSubscriptionStatusBizCancelled": [
+  "canceled"
+ ],
+ "StarsSubscriptionStatusBotCancelled": [
+  "canceled"
+ ],
+ "StarsSubscriptionStatusExpired": [
+  "expired"
+ ],
+ "StarsSubscriptionUntilExpired": [
+  "Expired"
+ ],
+ "StarsSuggestionOfferAcceptTerms": [
+  "By publishing suggested post for Stars you agree to the **Terms of Service**."
+ ],
+ "StarsSuggestionOfferAcceptTermsLink": [
+  "https://telegram.org/tos/stars"
+ ],
+ "StarsTopupLinkEnough": [
+  "You have enough stars at the moment."
+ ],
+ "StarsTopupLinkTopupAnyway": [
+  "Topup Anyway"
  ],
  "StarsTransactionAds": [
   "Ads"
@@ -4044,6 +5537,12 @@
  "StarsTransactionInApp": [
   "In-App Purchase"
  ],
+ "StarsTransactionPremiumGift": [
+  "Telegram Premium"
+ ],
+ "StarsTransactionPremiumGiftDuration": [
+  "Duration"
+ ],
  "StarsTransactionRemovedDescription": [
   "Removed Gift Description"
  ],
@@ -4056,6 +5555,9 @@
  "StarsTransactionTONFromFragment": [
   "Fragment"
  ],
+ "StarsTransactionTONFromFragmentLink": [
+  "https://fragment.com/ads/topup"
+ ],
  "StarsTransactionUnknown": [
   "Unknown User"
  ],
@@ -4065,14 +5567,29 @@
  "StarsTransactionViewInBlockchainExplorer": [
   "View in Explorer"
  ],
+ "StarsWithdraw": [
+  "Withdraw"
+ ],
+ "StartDayYearAt": [
+  "'Start on' MMM d yyyy 'at' HH:mm"
+ ],
+ "StartShortDayYearAt": [
+  "MMM d yyyy',' HH:mm"
+ ],
+ "StartsDayAt": [
+  "'Starts on' MMM d 'at' HH:mm"
+ ],
+ "StartsDayYearAt": [
+  "'Starts on' MMM d yyyy 'at' HH:mm"
+ ],
  "StickersDeleteForEveryone": [
   "Delete for everyone"
  ],
  "StickersRemoveForMe": [
   "Remove for me"
  ],
- "StopLoading": [
-  "Do you want to cancel loading?"
+ "StopLiveLocationAlertToTitle": [
+  "Stop location sharing"
  ],
  "StopLoadingTitle": [
   "Stop loading?"
@@ -4090,8 +5607,14 @@
   "%d Story",
   "%d Stories"
  ],
+ "StoriesAlbumBottomButtonRemoveStoriesFromAlbum": [
+  "Remove from Album"
+ ],
  "StoriesAlbumMenuArchive": [
   "Archive"
+ ],
+ "StoriesAlbumMenuEdit": [
+  "Edit"
  ],
  "StoriesAlbumMenuPin": [
   "Pin"
@@ -4111,6 +5634,12 @@
  "StoryChannelDisableKeep": [
   "The story will disappear after it expires."
  ],
+ "StoryCrop": [
+  "Crop"
+ ],
+ "StoryEditWaitUpload": [
+  "Wait until current upload is complete"
+ ],
  "StoryEditing": [
   "Uploading edit…"
  ],
@@ -4120,12 +5649,36 @@
  "StoryHidAccount": [
   "This account was hidden by the user"
  ],
+ "StoryLiveBlockList": [
+  "**%d person** will never see your Live Stories.",
+  "**%d people** will never see your Live Stories."
+ ],
+ "StoryLiveKeepChannelInfo": [
+  "Keep this Live Story on the channel's profile."
+ ],
+ "StoryLiveKeepGroupInfo": [
+  "Keep this Live Story on the group's profile."
+ ],
+ "StoryLiveKeepInfo": [
+  "Keep this Live Story on your profile."
+ ],
  "StoryMusicGlobalMusic": [
   "Global search"
  ],
  "StoryPremiumWidgets2": [
   "",
   "Subscribe to **Telegram Premium** to add up to %d reaction stickers to a story."
+ ],
+ "StoryPrivacyGroupAddContacts": [
+  "Add %1$d contact",
+  "Add %1$d contacts"
+ ],
+ "StoryPrivacyGroupNoContacts": [
+  "All group members that are not in your contact list."
+ ],
+ "StoryPrivacyGroupNonContacts": [
+  "%1$d member is not in your contact list",
+  "%1$d members are not in your contact list"
  ],
  "StoryPrivacyWhoCanView": [
   "Who can view your story"
@@ -4168,11 +5721,11 @@
  "SuggestClearDatabaseTitle": [
   "Clear Database"
  ],
+ "SuggestContactsTitle": [
+  "Disable suggestions"
+ ],
  "SuggestPhoto": [
   "Suggest Photo"
- ],
- "SuggestPhotoAlertMessage": [
-  "Do you want to suggest this photo for **%s's** Telegram profile?"
  ],
  "SuggestPhotoFor": [
   "Suggest photo for %s"
@@ -4183,26 +5736,98 @@
  "SuggestVideo": [
   "Suggest Video"
  ],
- "SuggestVideoAlertMessage": [
-  "Do you want to suggest this photo for **%s's** Telegram profile?"
+ "SuggestedMessageAcceptInfoAdmin2": [
+  "You will receive **%1$s** (%3$s) for publishing this post **%2$s**."
+ ],
+ "SuggestedMessageAcceptInfoAnytimeUser2": [
+  "You will pay **%1$s** for publishing this post."
+ ],
+ "SuggestedOfferCompleteAmount": [
+  "%1$s received ⭐️ %2$s for publishing post",
+  "%1$s received ⭐️ %2$s for publishing post"
+ ],
+ "SuggestedOfferCompleteAmountF": [
+  "%1$s has received ⭐️ %2$s for publishing post"
+ ],
+ "SuggestedOfferCompleteAmountUnknown": [
+  "%1$s received payment for publishing post"
+ ],
+ "SuggestedOfferRefundByAdminAmount": [
+  "⭐️ %3$s refunded to %1$s because %2$s deleted the post",
+  "⭐️ %3$s refunded to %1$s because %2$s deleted the post"
+ ],
+ "SuggestedOfferRefundByAdminAmountF": [
+  "⭐️ %3$s was returned to %1$s because %2$s deleted the message"
+ ],
+ "SuggestedOfferRefundByUserAmount": [
+  "%2$s will not receive ⭐️ %3$s because %1$s requested a refund",
+  "%2$s will not receive ⭐️ %3$s because %1$s requested a refund"
+ ],
+ "SuggestedOfferRefundByUserAmountF": [
+  "%2$s will not receive ⭐️ %3$s because %1$s requested a refund"
+ ],
+ "SuggestedOfferRefundByUserAmountUnknown": [
+  "%2$s will not receive payment because %1$s requested a refund"
+ ],
+ "SuggestionAgreementDeclinedYou": [
+  "❌ **%s** rejected your message."
+ ],
+ "SuggestionAgreementDeclinedYouComment": [
+  "❌ **%s** rejected your message with the comment:"
+ ],
+ "SuggestionAgreementNotEnoughStars": [
+  "⚠️ **Transaction failed** because **%s** didn’t have enough Stars."
+ ],
+ "SuggestionAgreementReachedAdmin1": [
+  "📆 This post will be automatically published **%s** **%s**"
+ ],
+ "SuggestionAgreementReachedAdmin1PresentPerfect": [
+  "📆 This post has been published on **%s**"
+ ],
+ "SuggestionAgreementReachedAdmin3Stars": [
+  "⏳ **%s** will receive the **Stars** once the post has been live for **%d** hours."
  ],
  "SuggestionAgreementReachedAdmin3TON": [
   "⏳ **%s** will receive the **Grams** once the post has been live for **%d** hours."
  ],
+ "SuggestionAgreementReachedAdmin4Stars": [
+  "🔁 If **%s** removes the post before it has been live for **%d** hours, **Stars** will be refunded to user."
+ ],
  "SuggestionAgreementReachedAdmin4TON": [
   "🔁 If **%s** removes the post before it has been live for **%d** hours, **Grams** will be refunded to user."
+ ],
+ "SuggestionAgreementReachedUser1": [
+  "📆 Your post will be automatically published on **%s** **%s**"
+ ],
+ "SuggestionAgreementReachedUser1PresentPerfect": [
+  "📆 Your post has been published on **%s**"
+ ],
+ "SuggestionAgreementReachedUser3Stars": [
+  "⏳ **%s** will receive your **Stars** once the post has been live for **%d** hours."
  ],
  "SuggestionAgreementReachedUser3TON": [
   "⏳ **%s** will receive your **Grams** once the post has been live for **%d** hours."
  ],
+ "SuggestionAgreementReachedUser4Stars": [
+  "🔁 If **%s** removes the post before it has been live for **%d** hours, your **Stars** will be refunded."
+ ],
  "SuggestionAgreementReachedUser4TON": [
   "🔁 If **%s** removes the post before it has been live for **%d** hours, your **Grams** will be refunded."
+ ],
+ "SuggestionOfferInfoTitleEditedMedia": [
+  "media"
+ ],
+ "SuggestionOfferInfoTitleEditedX": [
+  "**%1$s** suggested a new %3$s for **%2$s** post."
  ],
  "SuggestionStarsWillBeLost": [
   "Stars will be lost"
  ],
  "SuggestionStarsWillBeLostDelete": [
   "Delete Anyway"
+ ],
+ "SuggestionStarsWillBeLostInfo": [
+  "You won’t receive Stars for this post if you delete it now. The post must remain visible for at least **%d hours** after it was published."
  ],
  "SuggestionTONWillBeLost": [
   "Grams Will Be Lost"
@@ -4222,6 +5847,9 @@
  "SwipeDeleteChat": [
   "Delete"
  ],
+ "SwipeToGoNextChannelEnd": [
+  "You have no unread channels"
+ ],
  "SwipeToReplyHint": [
   "Swipe to Reply"
  ],
@@ -4230,6 +5858,9 @@
  ],
  "SwitchThemeToNight": [
   "Night Mode"
+ ],
+ "SyncContactsDeleteTitle": [
+  "Delete contacts"
  ],
  "TagInfoButtonAddMyTag": [
   "Add My Tag"
@@ -4243,8 +5874,18 @@
  "TagInfoButtonEditTag": [
   "Edit Tag"
  ],
+ "TapForForwardingOptions": [
+  "Tap here for forwarding options"
+ ],
+ "TapToAddPhoto": [
+  "tap to add photo"
+ ],
  "TapToCreateTopicHint": [
   "Tap to create a topic"
+ ],
+ "TelegramContacts": [
+  "%1$d contact on Telegram",
+  "%1$d contacts on Telegram"
  ],
  "TelegramPassportDeleteTitle": [
   "Delete Telegram passport"
@@ -4270,14 +5911,14 @@
  "TerminateWebSessionTitle": [
   "Disconnect website"
  ],
+ "ThisIsYou": [
+  "this is you"
+ ],
  "ThisMedia": [
   "This media"
  ],
  "TimerPeriodDoNotDelete": [
   "Do Not Delete"
- ],
- "TimerPeriodHint": [
-  "Choose how long the media will be kept after opening."
  ],
  "TimerPeriodOnce": [
   "View Once"
@@ -4288,19 +5929,20 @@
  "TimerPeriodPhotoSetOnce": [
   "Photo set to view once"
  ],
- "TimerPeriodPhotoSetSeconds": [
-  "Photo will be deleted **%d** second after opening.",
-  "Photo will be deleted **%d** seconds after opening."
- ],
  "TimerPeriodVideoKeep": [
   "Video will be kept."
  ],
  "TimerPeriodVideoSetOnce": [
   "Video set to view once."
  ],
- "TimerPeriodVideoSetSeconds": [
-  "Video will be deleted in **%d** second after opening.",
-  "Video will be deleted in **%d** seconds after opening."
+ "TodoCantForwardSecretChat": [
+  "Sorry, checklists can't be forwarded to secret chats."
+ ],
+ "TodoTaskCompletedUnknown": [
+  "un1 marked task as done"
+ ],
+ "TodoTaskNotCompletedUnknown": [
+  "un1 marked task as not done"
  ],
  "TonCountX": [
   "%s Grams"
@@ -4308,17 +5950,23 @@
  "TonNeededTextGiftBuyResale": [
   "Buy **Grams** to spend on gifts."
  ],
+ "TonStats": [
+  "Stats"
+ ],
+ "TonTopUp": [
+  "Top Up"
+ ],
  "TooLargeError": [
   "Too large"
+ ],
+ "TopUpViaFragmentLink": [
+  "https://fragment.com/ads/topup"
  ],
  "TopicClosedByAdmin": [
   "The topic is closed"
  ],
  "TopicContainsEmojiPackSingle": [
   "This topic contains **%s**"
- ],
- "TopicEmptyViewDescription": [
-  "Send a message to start the topic."
  ],
  "TopicProfileStatus": [
   "In %s"
@@ -4336,6 +5984,15 @@
   "Topic deleted.",
   "Topics deleted."
  ],
+ "TopicsFilterClosed": [
+  "Closed"
+ ],
+ "TopicsFilterOpen": [
+  "Open"
+ ],
+ "TopicsTitleMedia": [
+  "Media"
+ ],
  "TranscriptionTrialEndBuy": [
   "Subscribe to **Telegram Premium** to unlock unlimited transcription."
  ],
@@ -4349,8 +6006,212 @@
  "TranslateEntireChat": [
   "Translate Entire Chat"
  ],
+ "TranslateLanguageAR": [
+  "Arabic"
+ ],
+ "TranslateLanguageBE": [
+  "Belarusian"
+ ],
+ "TranslateLanguageCA": [
+  "Catalan"
+ ],
+ "TranslateLanguageCS": [
+  "Czech"
+ ],
+ "TranslateLanguageDE": [
+  "German"
+ ],
+ "TranslateLanguageEN": [
+  "English"
+ ],
+ "TranslateLanguageEO": [
+  "Esperanto"
+ ],
+ "TranslateLanguageES": [
+  "Spanish"
+ ],
+ "TranslateLanguageFA": [
+  "Persian"
+ ],
+ "TranslateLanguageFI": [
+  "Finnish"
+ ],
+ "TranslateLanguageFR": [
+  "French"
+ ],
+ "TranslateLanguageGenitiveAR": [
+  "Arabic"
+ ],
+ "TranslateLanguageGenitiveBE": [
+  "Belarusian"
+ ],
+ "TranslateLanguageGenitiveCA": [
+  "Catalan"
+ ],
+ "TranslateLanguageGenitiveDE": [
+  "German"
+ ],
+ "TranslateLanguageGenitiveEN": [
+  "English"
+ ],
+ "TranslateLanguageGenitiveEO": [
+  "Esperanto"
+ ],
+ "TranslateLanguageGenitiveES": [
+  "Spanish"
+ ],
+ "TranslateLanguageGenitiveFA": [
+  "Persian"
+ ],
+ "TranslateLanguageGenitiveFI": [
+  "Finnish"
+ ],
+ "TranslateLanguageGenitiveFR": [
+  "French"
+ ],
+ "TranslateLanguageGenitiveHE": [
+  "Hebrew"
+ ],
+ "TranslateLanguageGenitiveHR": [
+  "Croatian"
+ ],
+ "TranslateLanguageGenitiveHU": [
+  "Hungarian"
+ ],
+ "TranslateLanguageGenitiveID": [
+  "Indonesian"
+ ],
+ "TranslateLanguageGenitiveIT": [
+  "Italian"
+ ],
+ "TranslateLanguageGenitiveJA": [
+  "Japanese"
+ ],
+ "TranslateLanguageGenitiveKO": [
+  "Korean"
+ ],
+ "TranslateLanguageGenitiveKZ": [
+  "Kazakh"
+ ],
+ "TranslateLanguageGenitiveML": [
+  "Malayalam"
+ ],
+ "TranslateLanguageGenitiveMS": [
+  "Malay"
+ ],
+ "TranslateLanguageGenitiveNL": [
+  "Dutch"
+ ],
+ "TranslateLanguageGenitiveNO": [
+  "Norwegian"
+ ],
+ "TranslateLanguageGenitivePO": [
+  "Polish"
+ ],
+ "TranslateLanguageGenitivePT": [
+  "Portuguese"
+ ],
+ "TranslateLanguageGenitiveRO": [
+  "Romanian"
+ ],
+ "TranslateLanguageGenitiveRU": [
+  "Russian"
+ ],
+ "TranslateLanguageGenitiveSK": [
+  "Slovak"
+ ],
+ "TranslateLanguageGenitiveSR": [
+  "Serbian"
+ ],
+ "TranslateLanguageGenitiveSV": [
+  "Swedish"
+ ],
+ "TranslateLanguageGenitiveTA": [
+  "Tamil"
+ ],
+ "TranslateLanguageGenitiveTR": [
+  "Turkish"
+ ],
+ "TranslateLanguageGenitiveUK": [
+  "Ukrainian"
+ ],
  "TranslateLanguageGenitiveUZ": [
   "Uzbek"
+ ],
+ "TranslateLanguageGenitiveZH": [
+  "Chinese"
+ ],
+ "TranslateLanguageHE": [
+  "Hebrew"
+ ],
+ "TranslateLanguageHR": [
+  "Croatian"
+ ],
+ "TranslateLanguageHU": [
+  "Hungarian"
+ ],
+ "TranslateLanguageID": [
+  "Indonesian"
+ ],
+ "TranslateLanguageIT": [
+  "Italian"
+ ],
+ "TranslateLanguageJA": [
+  "Japanese"
+ ],
+ "TranslateLanguageKO": [
+  "Korean"
+ ],
+ "TranslateLanguageKZ": [
+  "Kazakh"
+ ],
+ "TranslateLanguageML": [
+  "Malayalam"
+ ],
+ "TranslateLanguageMS": [
+  "Malay"
+ ],
+ "TranslateLanguageNL": [
+  "Dutch"
+ ],
+ "TranslateLanguageNO": [
+  "Norwegian"
+ ],
+ "TranslateLanguagePO": [
+  "Polish"
+ ],
+ "TranslateLanguagePT": [
+  "Portuguese"
+ ],
+ "TranslateLanguageRO": [
+  "Romanian"
+ ],
+ "TranslateLanguageRU": [
+  "Russian"
+ ],
+ "TranslateLanguageSK": [
+  "Slovak"
+ ],
+ "TranslateLanguageSR": [
+  "Serbian"
+ ],
+ "TranslateLanguageSV": [
+  "Swedish"
+ ],
+ "TranslateLanguageTA": [
+  "Tamil"
+ ],
+ "TranslateLanguageTR": [
+  "Turkish"
+ ],
+ "TranslateLanguageUK": [
+  "Ukrainian"
+ ],
+ "TranslateLanguageUZ": [
+  "Uzbek"
+ ],
+ "TranslateLanguageZH": [
+  "Chinese"
  ],
  "TranslateTo": [
   "Translate To"
@@ -4378,6 +6239,15 @@
  ],
  "TrashHintRelease": [
   "Release to delete"
+ ],
+ "TwoStepVerificationPasswordReturnPassport": [
+  "Return to Passport"
+ ],
+ "TwoStepVerificationSetPassword": [
+  "Set Password"
+ ],
+ "TypeMessageAskBot": [
+  "Ask %1$s"
  ],
  "TypeMessageIn": [
   "Message in %1$s"
@@ -4428,6 +6298,13 @@
  "UnlockPremiumTranscriptionHint": [
   "Subscribe to **Telegram Premium** to convert voice to text."
  ],
+ "UnpinnedDialogsCount": [
+  "Chat unpinned",
+  "%1$d chats unpinned"
+ ],
+ "UnsupportedContent": [
+  "Unsupported content"
+ ],
  "UnverifiedApp": [
   "Unverified App"
  ],
@@ -4455,8 +6332,11 @@
  "UserBlockedNonPremium": [
   "**%s** only accepts messages from contacts and Premium users."
  ],
- "UserRestrictionsCantModifyDisabled": [
-  "This action is disabled for all members. Please change it in Group Permissions."
+ "UserDisallowedGifts": [
+  "**%s** disabled receiving gifts."
+ ],
+ "UserProfileHint2": [
+  "You can change the color of your name and customize replies to you. **Change >**"
  ],
  "UserRestrictionsSendPollsShort": [
   "Send Polls"
@@ -4467,17 +6347,11 @@
  "UsernameActivateLink": [
   "Activate link"
  ],
- "UsernameActivateLinkProfileMessage": [
-  "Do you want to show this link on your info page?"
- ],
  "UsernameAlso": [
   "also %1$s"
  ],
  "UsernameDeactivateLink": [
   "Deactivate link"
- ],
- "UsernameDeactivateLinkProfileMessage": [
-  "Do you want to hide this link from your info page?"
  ],
  "UsernameLinkActive": [
   "active"
@@ -4506,14 +6380,21 @@
  "UsernamesProfileHeader": [
   "Username order"
  ],
- "UsernamesProfileHelp": [
-  "Drag and drop links to change the order in which they will be displayed on your info page."
+ "UsersCountTitle": [
+  "%1$d user",
+  "%1$d users"
  ],
  "VerifyCodesNotifications": [
   "Verification Codes"
  ],
  "VibrationDisabled": [
   "Disabled"
+ ],
+ "VideoCallAlertTitle": [
+  "Video Call"
+ ],
+ "VideoConversionDoneView": [
+  "View"
  ],
  "VideoConvertFail": [
   "Failed to process video file."
@@ -4523,9 +6404,6 @@
  ],
  "VideoOnceCloseTitle": [
   "Close Video Message"
- ],
- "VideoOnceOutHint": [
-  "This message will disappear after **%s** plays it once."
  ],
  "VideoPlayerLiveCaptions": [
   "Live Captions"
@@ -4554,6 +6432,17 @@
  "VideoSpeedVerySlow": [
   "Very slow"
  ],
+ "VideoStartsAt": [
+  "Starts at %s"
+ ],
+ "Videos": [
+  "%1$d video",
+  "%1$d videos"
+ ],
+ "VideosSavedHint": [
+  "Video saved to gallery.",
+  "%1$d videos saved to gallery."
+ ],
  "ViewInTopic": [
   "View in Topic"
  ],
@@ -4566,11 +6455,65 @@
  "VoiceOnceCloseTitle": [
   "Close Voice Message"
  ],
+ "VoipAddPhoto": [
+  "Change Photo"
+ ],
+ "VoipAudioSwitchedToBluetooth": [
+  "Audio switched to Bluetooth."
+ ],
+ "VoipAudioSwitchedToBluetoothDevice": [
+  "Audio switched to %s."
+ ],
+ "VoipAudioSwitchedToHeadset": [
+  "Audio switched to Headset."
+ ],
+ "VoipChannelInvitedUser": [
+  "You invited **%1$s** to the live stream."
+ ],
+ "VoipChannelJoinAs": [
+  "Join Live Stream as..."
+ ],
+ "VoipChannelJoinVoiceChatUrl": [
+  "Join Live Stream"
+ ],
+ "VoipChannelSoundMuted": [
+  "Live stream sound muted."
+ ],
+ "VoipChannelSoundUnmuted": [
+  "Live stream sound unmuted."
+ ],
  "VoipChatChatJoined": [
   "**%1$s** joined the video chat."
  ],
+ "VoipConference": [
+  "Ongoing Video Chat"
+ ],
+ "VoipConferenceKicked": [
+  "**%1$s** removed from the group chat."
+ ],
+ "VoipConferenceLeave": [
+  "Leave video chat"
+ ],
+ "VoipConferenceRemoveMemberAlertText2": [
+  "Do you want to remove %1$s from this group chat?"
+ ],
+ "VoipConferenceRemoveMemberAlertTitle2": [
+  "Remove participant"
+ ],
+ "VoipEditBio": [
+  "Edit Bio"
+ ],
  "VoipGroupCancelChat": [
   "Cancel video chat"
+ ],
+ "VoipGroupCopyListenLinkNoCaps": [
+  "Copy listener link"
+ ],
+ "VoipGroupCopySpeakerLinkNoCaps": [
+  "Copy speaker link"
+ ],
+ "VoipGroupInCallBranding": [
+  "Incoming Group Call"
  ],
  "VoipGroupJoinAs": [
   "Join Video Chat as..."
@@ -4578,8 +6521,38 @@
  "VoipGroupMutedForMe": [
   "muted for you"
  ],
+ "VoipGroupSoundMuted": [
+  "Video chat sound muted."
+ ],
+ "VoipGroupSoundUnmuted": [
+  "Video chat sound unmuted."
+ ],
  "VoipGroupUserCantNowSpeakForYou": [
   "**%1$s** is now muted for you in this chat."
+ ],
+ "VoipGroupVideoChat": [
+  "Video Chat"
+ ],
+ "VoipInConferenceCallBranding": [
+  "Telegram Group Call"
+ ],
+ "VoipMutedTapedForSpeakShort": [
+  "Wait..."
+ ],
+ "VoipMyMicrophoneState": [
+  "Your microphone is turned off"
+ ],
+ "VoipOngoingConferenceChatAlert2": [
+  "Leave group call with **%1$s** and call **%2$s**?"
+ ],
+ "VoipReconnecting": [
+  "Reconnecting"
+ ],
+ "VoipTapToMuteConferenceShort": [
+  "You're Live"
+ ],
+ "VoipVideoScreenSharingTwoLines": [
+  "You are sharingyour screen"
  ],
  "WaitMore": [
   "Wait more"
@@ -5170,11 +7143,41 @@
  "WalletUseDevicePasscode": [
   "Use device PIN or password"
  ],
+ "WalletWidgetNoWallet": [
+  "Your wallet is not available on this device."
+ ],
+ "WalletWidgetRequestExpired": [
+  "This request has expired."
+ ],
  "WalletWrongSecretPhrase": [
   "Wrong Secret Phrase"
  ],
  "WalletWrongSecretPhraseInfo": [
   "The words you entered don't match the wallet."
+ ],
+ "WearAuthEmojis": [
+  "Compare emojis on your watch"
+ ],
+ "WearAuthEmojisConfirm": [
+  "Confirm"
+ ],
+ "WearAuthEmojisLogIn": [
+  "Log In"
+ ],
+ "WearAuthEmojisTitle": [
+  "Match on Phone"
+ ],
+ "WearAuthEmojisTitleWaiting": [
+  "Waiting for phone…"
+ ],
+ "WearAuthIntroTitle": [
+  "Check on your phone"
+ ],
+ "WearAuthText": [
+  "Connect your account to Wear OS deviceto use it separately from your watch."
+ ],
+ "WearAuthTitle": [
+  "Use Telegram with Wear OS"
  ],
  "WearCouldntLoad": [
   "Couldn't load"
@@ -5212,14 +7215,39 @@
  "WebViewRequestMicrophonePermissionWithHint": [
   "Allow **%1$s** to access your microphone?**%1$s** will be able to access your microphone when this website is open.Enable microphone access in Settings > Permissions > Microphone."
  ],
+ "WidgetLoadFailed": [
+  "Widget failed to load"
+ ],
+ "WidgetLoading": [
+  "Loading widget…"
+ ],
+ "WidgetOpenLinkText": [
+  "This widget wants to open:%1$s"
+ ],
+ "WidgetOpenLinkTitle": [
+  "Open link"
+ ],
+ "WidgetStopped": [
+  "Widget stopped"
+ ],
+ "WidgetTextCopied": [
+  "Copied: %1$s"
+ ],
+ "WrongCodeTitle": [
+  "Wrong code"
+ ],
  "WrongNumberFormat": [
   "Wrong format"
  ],
+ "YearAgo": [
+  "a year ago"
+ ],
+ "YearsAgo": [
+  "%d year ago",
+  "%d years ago"
+ ],
  "YouJoinedChannel": [
   "You joined channel %s"
- ],
- "YouTubeVideoErrorNotAvailableInApp": [
-  "This video can't be played inside this app."
  ],
  "YouTubeVideoErrorOpenExternal": [
   "Watch on YouTube"
@@ -5236,7 +7264,34 @@
  "YourNewEmail": [
   "Your new email"
  ],
+ "YourProfilePhotoDone": [
+  "Your profile photo is now set."
+ ],
+ "YourProfilePhotoUploading": [
+  "Your profile photo is uploading..."
+ ],
+ "YourProfileVideoDone": [
+  "Your profile video is now set."
+ ],
+ "YourProfileVideoUploading": [
+  "Your profile video is uploading..."
+ ],
+ "chatDateShort": [
+  "MMM d"
+ ],
+ "formatterDayWithSeconds12H": [
+  "h:mm:ss a"
+ ],
+ "formatterDayWithSeconds24H": [
+  "HH:mm:ss"
+ ],
+ "formatterGiveawayCard": [
+  "dd MMM yyyy"
+ ],
  "formatterMonthOnly": [
   "MMMM"
+ ],
+ "formatterYearMax": [
+  "dd.MM.yyyy"
  ]
 }

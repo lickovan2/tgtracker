@@ -1,4 +1,7 @@
 {
+ "Activity.PlayingGame": [
+  "playing a game"
+ ],
  "Activity.TappingInteractiveEmoji": [
   "tapping on %@"
  ],
@@ -104,17 +107,32 @@
  "ArchiveSettings.UnmutedChatsHeader": [
   "UNMUTED CHATS"
  ],
- "ArchivedChats.IntroText3": [
-  "You can pin an unlimited number of archived chats to the top."
+ "ArchivedChats.IntroText1": [
+  "Chats with enabled notifications getunarchived when new messages arrive."
  ],
- "ArchivedChats.IntroTitle3": [
-  "Pinned Chats"
+ "ArchivedChats.IntroText2": [
+  "Chats with disabled notifications stayarchived when new messages arrive."
+ ],
+ "ArchivedChats.IntroTitle1": [
+  "This is your archive"
+ ],
+ "ArchivedChats.IntroTitle2": [
+  "Muted Chats"
+ ],
+ "Birthday.Added": [
+  "Birthday added."
+ ],
+ "Birthday.Help": [
+  "Choose who can see your birthday in [Settings]()."
+ ],
+ "Birthday.HelpContacts": [
+  "Only your contacts will see your birthday. [Change >]()"
+ ],
+ "Birthday.Save": [
+  "Save"
  ],
  "Birthday.Title": [
   "Birthday"
- ],
- "BlockedUsers.LeavePrefix": [
-  "Leave "
  ],
  "BlockedUsers.SelectUserTitle": [
   "Block User"
@@ -131,9 +149,6 @@
  "BusinessMessageSetup.Recipients.IncludeSearchTitle": [
   "Include Chats"
  ],
- "Cache.ByPeerHeader": [
-  "CHATS"
- ],
  "Call.Minutes": [
   "%@ minute",
   "%@ minutes"
@@ -142,23 +157,11 @@
   "%@ second",
   "%@ seconds"
  ],
- "Calls.TabTitle": [
-  "Calls"
- ],
- "Channel.Info.Members": [
-  "Members"
- ],
  "Channel.LeaveChannel": [
   "Leave Channel"
  ],
- "Channel.Setup.Title": [
-  "Channel"
- ],
  "ChannelInfo.DeleteChannelConfirmation": [
   "Deleting this channel will remove all subscribers and all posts will be lost. Delete the channel anyway?"
- ],
- "ChannelInfo.DeleteGroupConfirmation": [
-  "Deleting this group will remove all members and all messages will be lost. Do you want to delete the group?"
  ],
  "Chat.PinnedListPreview.HidePinnedMessages": [
   "Hide Pinned Messages"
@@ -175,9 +178,6 @@
  "ChatList.AddBirthdayTitle": [
   "Add your birthday! 🎂"
  ],
- "ChatList.AddChatsToFolder": [
-  "Add Chats"
- ],
  "ChatList.AddFolder": [
   "Add Folder"
  ],
@@ -190,18 +190,33 @@
  "ChatList.AddedToFolderTooltipV2": [
   "{chat} has been added to folder {folder}"
  ],
+ "ChatList.AlertDeleteFolderText": [
+  "Are you sure you want to delete this folder? This will also deactivate all the invite links created to share this folder."
+ ],
+ "ChatList.AlertDeleteFolderTitle": [
+  "Delete Folder"
+ ],
  "ChatList.ArchiveAction": [
   "Archive"
- ],
- "ChatList.ArchiveStoryCount": [
-  "1 story",
-  "%d stories"
  ],
  "ChatList.ArchivedChatsTitle": [
   "Archived Chats"
  ],
- "ChatList.AuthorHidden": [
-  "Author Hidden"
+ "ChatList.BirthdayInSettingsInfo": [
+  "You can always set your birthday in **Settings**."
+ ],
+ "ChatList.BirthdayMultipleText": [
+  "Send them a Gift."
+ ],
+ "ChatList.BirthdayMultipleTitle": [
+  "%@ contact has a **birthday** today! 🎂",
+  "%@ contacts have **birthdays** today! 🎂"
+ ],
+ "ChatList.BirthdaySingleText": [
+  "Send them a Gift."
+ ],
+ "ChatList.BirthdaySingleTitle": [
+  "It's %@'s **birthday** today! 🎂"
  ],
  "ChatList.BotConnectionReview.PanelText": [
   "%1$@ connected to your account from %2$@ (%3$@). Was this you?"
@@ -218,9 +233,6 @@
  "ChatList.ClearSearchHistory.Confirm": [
   "Clear"
  ],
- "ChatList.CloseAction": [
-  "Close"
- ],
  "ChatList.Context.AddToContacts": [
   "Add to Contacts"
  ],
@@ -236,11 +248,14 @@
  "ChatList.Context.Delete": [
   "Delete"
  ],
+ "ChatList.Context.HideArchive": [
+  "Hide from Chat List"
+ ],
  "ChatList.Context.JoinChannel": [
   "Join Channel"
  ],
- "ChatList.Context.JoinChat": [
-  "Join Chat"
+ "ChatList.Context.MarkAllAsRead": [
+  "Mark All as Read"
  ],
  "ChatList.Context.MarkAsRead": [
   "Mark as Read"
@@ -257,11 +272,17 @@
  "ChatList.Context.RemoveFromFolder": [
   "Remove from Folder"
  ],
+ "ChatList.Context.RemoveFromRecents": [
+  "Remove from Recent"
+ ],
  "ChatList.Context.Select": [
   "Select"
  ],
  "ChatList.Context.Ungroup": [
   "Ungroup"
+ ],
+ "ChatList.Context.UnhideArchive": [
+  "Pin in Chat List"
  ],
  "ChatList.Context.Unmute": [
   "Unmute"
@@ -269,15 +290,33 @@
  "ChatList.Context.Unpin": [
   "Unpin"
  ],
- "ChatList.DeleteAndLeaveGroupConfirmation": [
-  "Are you sure you want to leave and delete %@?"
+ "ChatList.ContextMenuBadgeNew": [
+  "NEW"
+ ],
+ "ChatList.ContextMenuShare": [
+  "Share"
+ ],
+ "ChatList.ContextMuteAll": [
+  "Mute All"
+ ],
+ "ChatList.ContextOpenGroup": [
+  "Open Group"
+ ],
+ "ChatList.ContextUnmuteAll": [
+  "Unmute All"
  ],
  "ChatList.DeleteChat": [
   "Delete Chat"
  ],
+ "ChatList.DeleteChatConfirmation": [
+  "Permanently delete the chat with %@?"
+ ],
  "ChatList.DeleteConfirmation": [
   "Delete",
   "Delete %@ Chats"
+ ],
+ "ChatList.DeleteForAll": [
+  "Delete from both sides"
  ],
  "ChatList.DeleteForAllMembers": [
   "Delete for all members"
@@ -285,38 +324,29 @@
  "ChatList.DeleteForAllMembersConfirmationText": [
   "This will **delete all messages** in this chat for **all participants**."
  ],
- "ChatList.DeleteForAllSubscribers": [
-  "Delete for all subscribers"
- ],
  "ChatList.DeleteForAllSubscribersConfirmationText": [
   "This will **delete all messages** in this channel for **all subscribers**."
+ ],
+ "ChatList.DeleteForAllWhenPossible": [
+  "Delete from both sides where possible"
+ ],
+ "ChatList.DeleteForCurrentUser": [
+  "Delete just for me"
+ ],
+ "ChatList.DeleteForEveryone": [
+  "Delete for me and %@"
  ],
  "ChatList.DeleteForEveryoneConfirmationAction": [
   "Delete All"
  ],
- "ChatList.DeleteForEveryoneConfirmationText": [
-  "This will **delete all messages** in this chat for **both participants**."
- ],
- "ChatList.DeleteForEveryoneConfirmationTitle": [
-  "Warning!"
- ],
- "ChatList.DeleteSavedMessagesConfirmation": [
-  "Are you sure you want to deleteSaved Messages?"
+ "ChatList.DeleteForMe": [
+  "Delete for me"
  ],
  "ChatList.DeleteSavedMessagesConfirmationAction": [
   "Delete All"
  ],
- "ChatList.DeleteSavedMessagesConfirmationText": [
-  "This will **delete all messages** in this chat."
- ],
- "ChatList.DeleteSavedMessagesConfirmationTitle": [
-  "Warning!"
- ],
  "ChatList.DeleteSavedPeerConfirmation": [
   "Are you sure you want to delete saved messages from %@?"
- ],
- "ChatList.DeleteSecretChatConfirmation": [
-  "Are you sure you want to delete the secret chatwith %@?"
  ],
  "ChatList.DeletedChats": [
   "Deleted 1 chat",
@@ -332,32 +362,23 @@
  "ChatList.EditFolders": [
   "Edit Folders"
  ],
- "ChatList.EmptyChatList": [
-  "You have noconversations yet."
+ "ChatList.EmptyChatListEditFilter": [
+  "Edit Folder"
+ ],
+ "ChatList.EmptyChatListFilterText": [
+  "No chats currently belong to this folder."
+ ],
+ "ChatList.EmptyChatListFilterTitle": [
+  "Folder is empty"
  ],
  "ChatList.EmptyChatListNewMessage": [
   "New Message"
  ],
- "ChatList.EmptyListContactsHeader": [
-  "YOUR CONTACTS ON TELEGRAM"
- ],
- "ChatList.EmptyListContactsHeaderHide": [
-  "Hide"
+ "ChatList.EmptyChatListWithArchive": [
+  "All of your chats are archived."
  ],
  "ChatList.EmptyListTooltip": [
   "Send a message orstart a group here."
- ],
- "ChatList.EmptyTopicsCreate": [
-  "Create New Topic"
- ],
- "ChatList.EmptyTopicsDescription": [
-  "Older messages from this group have been moved to the \"General\" topic."
- ],
- "ChatList.EmptyTopicsTitle": [
-  "No topics here yet"
- ],
- "ChatList.FolderAllChats": [
-  "All Chats"
  ],
  "ChatList.FoldersTip": [
   "Tap and hold  #**Chats**to view all folders."
@@ -380,74 +401,14 @@
  "ChatList.GeneralUnhiddenInfo": [
   "Swipe left on the general topic to hide it."
  ],
- "ChatList.GenericPsaAlert": [
-  "This provides public service announcements in your chat list."
- ],
- "ChatList.GenericPsaLabel": [
-  "PSA"
- ],
- "ChatList.GlobalSearch.LimitPlaceholder.Text": [
-  "You can make up to%@ search query per day.",
-  "You can make up to%@ search queries per day."
- ],
- "ChatList.GlobalSearch.LimitPlaceholder.Title": [
-  "Limit Reached"
- ],
- "ChatList.GlobalSearch.SearchButton": [
-  "Search"
- ],
- "ChatList.GlobalSearch.SearchButtonPaidSubtitle": [
-  "free search unlocks in %@"
- ],
- "ChatList.GlobalSearch.SearchButtonPaidTitle": [
-  "Search for  *  %@"
- ],
- "ChatList.GlobalSearch.SearchButtonPremium": [
-  "Subscribe to Premium"
- ],
- "ChatList.GlobalSearch.SearchButtonQuery": [
-  "Search {}"
- ],
- "ChatList.GlobalSearch.StartPlaceholder.RemainingSubtitle": [
-  "%@ free search remaining today.",
-  "%@ free searches remaining today."
- ],
- "ChatList.GlobalSearch.StartPlaceholder.Subtitle": [
-  "Global search is a Premium feature."
- ],
- "ChatList.GlobalSearch.StartPlaceholder.Text": [
-  "Type a keyword to search for postsfrom public channels."
- ],
- "ChatList.GlobalSearch.StartPlaceholder.Title": [
-  "Global Search"
- ],
  "ChatList.HeaderImportIntoAnExistingGroup": [
   "SELECT A CHAT TO IMPORT MESSAGES TO"
- ],
- "ChatList.HeaderPublicPosts": [
-  "PUBLIC POSTS"
- ],
- "ChatList.HideAction": [
-  "Hide"
  ],
  "ChatList.InlineButtonOpenApp": [
   "OPEN"
  ],
- "ChatList.ItemMenuDelete": [
-  "Delete"
- ],
- "ChatList.ItemMenuEdit": [
-  "Edit"
- ],
- "ChatList.ItemMoreMessagesFormat": [
-  "+1 MORE",
-  "+%d MORE"
- ],
  "ChatList.LabelAutodeleteDisabled": [
   "auto-delete disabled"
- ],
- "ChatList.LeaveGroupConfirmation": [
-  "Are you sure you want to leave %@?"
  ],
  "ChatList.MessageFiles": [
   "%@ File",
@@ -468,23 +429,18 @@
  "ChatList.MonoforumLabel": [
   "DIRECT"
  ],
- "ChatList.Mute": [
-  "Mute"
+ "ChatList.PanelNewChatsAvailable": [
+  "1 New Chat Available",
+  "%d New Chats Available"
  ],
  "ChatList.PeerTypeBot": [
   "bot"
- ],
- "ChatList.PeerTypeChannel": [
-  "channel"
  ],
  "ChatList.PeerTypeContact": [
   "contact"
  ],
  "ChatList.PeerTypeGroup": [
   "group"
- ],
- "ChatList.PeerTypeNonContactUser": [
-  "non-contact"
  ],
  "ChatList.PremiumAnnualDiscountText": [
   "Sign up for the annual payment plan for Telegram Premium now to get the discount."
@@ -501,11 +457,23 @@
  "ChatList.PremiumGiftInSettingsInfo": [
   "You can send gifts to friends later from **Settings**."
  ],
+ "ChatList.PremiumGraceText": [
+  "Your exclusive benefits are about to expire."
+ ],
+ "ChatList.PremiumGraceTitle": [
+  "⚠️ Don't lose access to Telegram Premium!"
+ ],
  "ChatList.PremiumRestoreDiscountText": [
   "Your Telegram Premium has recently expired. Tap here to extend it."
  ],
  "ChatList.PremiumRestoreDiscountTitle": [
   "Get Premium back with up to %@ off"
+ ],
+ "ChatList.PremiumXmasGiftText": [
+  "Send limited-edition collectibles to friends!"
+ ],
+ "ChatList.PremiumXmasGiftTitle": [
+  "👑 Snoop Dogg Gift Drop 🎁"
  ],
  "ChatList.Read": [
   "Read"
@@ -513,23 +481,11 @@
  "ChatList.ReadAll": [
   "Read All"
  ],
- "ChatList.Remove": [
-  "Remove"
- ],
- "ChatList.RemoveFolder": [
-  "Remove"
- ],
  "ChatList.RemoveFolderAction": [
   "Remove"
  ],
- "ChatList.RemoveFolderConfirmation": [
-  "This will remove the folder, your chats will not be deleted."
- ],
  "ChatList.RemoveFolderConfirmationTitle": [
   "Remove %@?"
- ],
- "ChatList.RemovedFromFolderTooltip": [
-  "%1$@ has been removed from %2$@"
  ],
  "ChatList.RemovedFromFolderTooltipV2": [
   "{chat} has been removed from folder {folder}"
@@ -537,56 +493,38 @@
  "ChatList.ReorderTabs": [
   "Reorder Tabs"
  ],
- "ChatList.Search.FilterApps": [
-  "Apps"
+ "ChatList.Search.FilterChats": [
+  "Chats"
  ],
- "ChatList.Search.FilterChannels": [
-  "Channels"
+ "ChatList.Search.FilterFiles": [
+  "Files"
  ],
- "ChatList.Search.FilterGlobalPosts": [
-  "Posts"
+ "ChatList.Search.FilterLinks": [
+  "Links"
  ],
- "ChatList.Search.Messages.AllChats": [
-  "From All Chats"
+ "ChatList.Search.FilterMedia": [
+  "Media"
  ],
- "ChatList.Search.Messages.Channels": [
-  "From Channels"
+ "ChatList.Search.FilterMusic": [
+  "Music"
  ],
- "ChatList.Search.Messages.GroupChats": [
-  "From Group Chats"
- ],
- "ChatList.Search.Messages.PrivateChats": [
-  "From Private Chats"
+ "ChatList.Search.FilterVoice": [
+  "Voice"
  ],
  "ChatList.Search.NoResults": [
   "No Results"
  ],
- "ChatList.Search.NoResultsQueryDescription": [
-  "There were no results for \"%@\".Try a new search."
+ "ChatList.Search.NoResultsDescription": [
+  "There were no results.Try a new search."
  ],
- "ChatList.Search.Open": [
-  "OPEN"
+ "ChatList.Search.SectionApps": [
+  "APPS"
  ],
- "ChatList.Search.RecommendedChannelsEmpty.Text": [
-  "You are not currently subscribed to any channel."
- ],
- "ChatList.Search.RecommendedChannelsEmpty.Title": [
-  "No Channels Yet..."
- ],
- "ChatList.Search.SectionActionShowLess": [
+ "ChatList.Search.ShowLess": [
   "Show Less"
  ],
- "ChatList.Search.SectionPopularApps": [
-  "GROSSING APPS"
- ],
- "ChatList.Search.SectionRecentApps": [
-  "APPS YOU USE"
- ],
- "ChatList.Search.SectionRecommendedChannels": [
-  "SIMILAR CHANNELS"
- ],
- "ChatList.Search.TopAppsInfo": [
-  "Which apps are included here? [Learn >]()"
+ "ChatList.Search.ShowMore": [
+  "Show More"
  ],
  "ChatList.SelectedChats": [
   "%@ Chat Selected",
@@ -602,54 +540,23 @@
  "ChatList.SessionReview.PanelReject": [
   "No, it's not me!"
  ],
- "ChatList.SessionReview.PanelText": [
-  "We detected a new login to your account from %1$@, %2$@. Is it you?"
- ],
- "ChatList.SessionReview.PanelTitle": [
-  "Someone just got access to your messages!"
- ],
- "ChatList.StartAction": [
-  "Start"
- ],
- "ChatList.StorageHintText": [
-  "Clear storage space on your iPhone"
- ],
- "ChatList.StorageHintTitle": [
-  "Free up to %@"
- ],
  "ChatList.StoryFeedTooltipUsers": [
   "Tap above to view stories from %@"
- ],
- "ChatList.SubscriptionsLowBalance.Multiple.Text": [
-  "Insufficient funds to cover your subscriptions."
- ],
- "ChatList.SubscriptionsLowBalance.Multiple.Title": [
-  "%@ for your subscriptions"
- ],
- "ChatList.SubscriptionsLowBalance.Single.Text": [
-  "Insufficient funds to cover your subscription."
- ],
- "ChatList.SubscriptionsLowBalance.Single.Title": [
-  "%1$@ for %2$@"
- ],
- "ChatList.SubscriptionsLowBalance.Stars": [
-  "%@ Star needed",
-  "%@ Stars needed"
  ],
  "ChatList.TabIconFoldersTooltipEmptyFolders": [
   "Hold to organize your chats with folders."
  ],
- "ChatList.TabIconFoldersTooltipNonEmptyFolders": [
-  "Hold on 'Chats' to edit folders and switch between views."
+ "ChatList.Tabs.AllChats": [
+  "All Chats"
  ],
- "ChatList.ThreadHideAction": [
-  "Hide"
- ],
- "ChatList.ThreadUnhideAction": [
-  "Unhide"
+ "ChatList.ToastFolderMuted": [
+  "All chats in **%@** are now muted"
  ],
  "ChatList.ToastFolderMutedV2": [
   "All chats in {folder} are now muted"
+ ],
+ "ChatList.ToastFolderUnmuted": [
+  "All chats in **%@** are now unmuted"
  ],
  "ChatList.ToastFolderUnmutedV2": [
   "All chats in {folder} are now unmuted"
@@ -657,23 +564,8 @@
  "ChatList.UnarchiveAction": [
   "Unarchive"
  ],
- "ChatList.UndoArchiveHiddenText": [
-  "Pull down to see the archive."
- ],
- "ChatList.UndoArchiveHiddenTitle": [
-  "Archive hidden"
- ],
- "ChatList.UndoArchiveRevealedText": [
-  "Swipe left on the archive to hide it."
- ],
- "ChatList.UndoArchiveRevealedTitle": [
-  "Archive pinned"
- ],
- "ChatList.UndoArchiveText1": [
-  "Swipe left on the archive to hide it."
- ],
- "ChatList.UndoArchiveTitle": [
-  "Chat archived."
+ "ChatList.UndoArchiveMultipleTitle": [
+  "Chats archived."
  ],
  "ChatList.UngroupCommunity.Action": [
   "Ungroup"
@@ -683,24 +575,6 @@
  ],
  "ChatList.UngroupCommunity.Title": [
   "Ungroup Chats?"
- ],
- "ChatList.UnhideAction": [
-  "Pin"
- ],
- "ChatList.Unmute": [
-  "Unmute"
- ],
- "ChatList.UserReacted": [
-  "Reacted %@ to your message"
- ],
- "ChatListFilter.AddChatsSearchPlaceholder": [
-  "Search Chats"
- ],
- "ChatListFilter.AddChatsTitle": [
-  "Add Chats..."
- ],
- "ChatListFilter.ExcludeChatsAction": [
-  "Add Chats to Exclude"
  ],
  "ChatListFilter.LinkLabelChatCount": [
   "includes 1 chat",
@@ -715,15 +589,6 @@
  ],
  "ChatListFilter.TagSectionTitle": [
   "FOLDER COLOR"
- ],
- "ChatListFilterList.CreateFolder": [
-  "Create a Folder"
- ],
- "ChatListFilterList.ShowTags": [
-  "Show Folder Tags"
- ],
- "ChatListFilterList.ShowTagsFooter": [
-  "Display folder names for each chat in the chat list."
  ],
  "ChatListFolder.AddChats": [
   "Add Chats"
@@ -752,6 +617,15 @@
  "ChatListFolder.CategoryRead": [
   "Read"
  ],
+ "ChatListFolder.DiscardCancel": [
+  "No"
+ ],
+ "ChatListFolder.DiscardConfirmation": [
+  "You have edited this folder. Discard changes?"
+ ],
+ "ChatListFolder.DiscardDiscard": [
+  "Discard"
+ ],
  "ChatListFolder.ExcludeChatsTitle": [
   "Exclude Chats"
  ],
@@ -770,17 +644,11 @@
  "ChatListFolder.IncludedSectionHeader": [
   "INCLUDED CHATS"
  ],
- "ChatListFolder.NameNonMuted": [
-  "Not Muted"
- ],
  "ChatListFolder.NamePlaceholder": [
   "Folder Name"
  ],
  "ChatListFolder.NameSectionHeader": [
   "FOLDER NAME"
- ],
- "ChatListFolder.NameUnread": [
-  "Unread"
  ],
  "ChatListFolder.TitleCreate": [
   "New Folder"
@@ -790,15 +658,6 @@
  ],
  "ChatListFolderSettings.AddRecommended": [
   "ADD"
- ],
- "ChatListFolderSettings.EditFoldersInfo": [
-  "Tap 'Edit' to change the order or delete folders."
- ],
- "ChatListFolderSettings.FoldersSection": [
-  "FOLDERS"
- ],
- "ChatListFolderSettings.Info": [
-  "Create folders for different groups of chats and quickly switch between them."
  ],
  "ChatListFolderSettings.NewFolder": [
   "Create New Folder"
@@ -833,9 +692,6 @@
  "Common.Edit": [
   "Edit"
  ],
- "Common.OK": [
-  "OK"
- ],
  "Common.Search": [
   "Search"
  ],
@@ -851,33 +707,20 @@
  "Compose.NewChannel": [
   "New Channel"
  ],
- "Compose.NewEncryptedChat": [
-  "New Secret Chat"
- ],
- "Compose.NewEncryptedChatTitle": [
-  "New Secret Chat"
- ],
  "Compose.NewGroup": [
+  "New Group"
+ ],
+ "Compose.NewGroupTitle": [
   "New Group"
  ],
  "Compose.NewMessage": [
   "New Message"
  ],
- "ContactList.DeletedContacts": [
-  "Deleted %@ Contact",
-  "Deleted %@ Contacts"
+ "Compose.TokenListPlaceholder": [
+  "Who would you like to add?"
  ],
  "Contacts.AddPhoneNumber": [
   "Add %@"
- ],
- "Contacts.NotRegisteredSection": [
-  "Phonebook"
- ],
- "Contacts.PermissionsText": [
-  "Please allow Telegram access to your phonebook to seamlessly find all your friends."
- ],
- "Contacts.PermissionsTitle": [
-  "Access to Contacts"
  ],
  "Contacts.PhoneNumber": [
   "Phone Number"
@@ -885,13 +728,7 @@
  "Contacts.SearchLabel": [
   "Search for contacts or usernames"
  ],
- "Contacts.SortedByPresence": [
-  "Sorted by Last Seen Time"
- ],
  "Contacts.TabTitle": [
-  "Contacts"
- ],
- "Contacts.Title": [
   "Contacts"
  ],
  "Conversation.ContextMenuCopy": [
@@ -900,17 +737,8 @@
  "Conversation.ContextMenuCopyLink": [
   "Copy Link"
  ],
- "Conversation.ContextMenuDelete": [
-  "Delete"
- ],
- "Conversation.ContextMenuForward": [
-  "Forward"
- ],
  "Conversation.ContextMenuReply": [
   "Reply"
- ],
- "Conversation.ContextMenuReport": [
-  "Report"
  ],
  "Conversation.ContextMenuSelect": [
   "Select"
@@ -919,14 +747,11 @@
   "Select All %@ Items",
   "Select All %@ Items"
  ],
+ "Conversation.EncryptionCanceled": [
+  "Secret chat canceled"
+ ],
  "Conversation.EncryptionProcessing": [
   "Exchanging encryption keys..."
- ],
- "Conversation.ForwardChats": [
-  "Chats"
- ],
- "Conversation.ForwardContacts": [
-  "Contacts"
  ],
  "Conversation.ForwardTitle": [
   "Forward"
@@ -934,15 +759,8 @@
  "Conversation.InputTextPlaceholder": [
   "Message"
  ],
- "Conversation.Location": [
-  "Location"
- ],
  "Conversation.MessageDialogEdit": [
   "Edit"
- ],
- "Conversation.Messages": [
-  "%@ message",
-  "%@ messages"
  ],
  "Conversation.MoveReplyToAnotherChatTitle": [
   "Reply in..."
@@ -956,18 +774,11 @@
  "Conversation.ReportSpamAndLeave": [
   "Report Spam and Leave"
  ],
- "Conversation.SaveGif": [
-  "Add to GIFs"
- ],
  "Conversation.SaveToFiles": [
   "Save to Files"
  ],
  "Conversation.SearchNoResults": [
   "No Results"
- ],
- "Conversation.StatusBotSubscribers": [
-  "1 monthly user",
-  "%d monthly users"
  ],
  "Conversation.StatusMembers": [
   "1 member",
@@ -1011,17 +822,23 @@
   "%@ Gram",
   "%@ Grams"
  ],
- "Date.ChatDateHeader": [
-  "%1$@ %2$@"
- ],
  "DialogList.AdLabel": [
   "Proxy Sponsor"
  ],
- "DialogList.AwaitingEncryption": [
-  "Waiting for %@ to come online..."
- ],
  "DialogList.ClearHistoryConfirmation": [
   "Clear History"
+ ],
+ "DialogList.DeleteBotClearHistory": [
+  "Clear Chat History"
+ ],
+ "DialogList.DeleteBotConfirmation": [
+  "Delete"
+ ],
+ "DialogList.DeleteBotConversationConfirmation": [
+  "Delete and Block"
+ ],
+ "DialogList.DeleteConversationConfirmation": [
+  "Delete and Leave"
  ],
  "DialogList.Draft": [
   "Draft"
@@ -1035,68 +852,17 @@
  "DialogList.EncryptionProcessing": [
   "Exchanging encryption keys..."
  ],
- "DialogList.MultipleTyping": [
-  "%@ and %@"
- ],
- "DialogList.MultipleTypingPair": [
-  "%@ and %@ are typing"
- ],
- "DialogList.MultipleTypingSuffix": [
-  "%d are typing"
- ],
- "DialogList.NoMessagesText": [
-  "Start messaging by tapping the pencil button in the top right corner or go to the Contacts section."
- ],
- "DialogList.NoMessagesTitle": [
-  "You have no conversations yet"
- ],
- "DialogList.PasscodeLockHelp": [
-  "Tap to lock Telegram"
- ],
- "DialogList.Pin": [
-  "Pin"
- ],
- "DialogList.PinLimitError": [
-  "Sorry, you can pin no more than %@ chats to the top."
- ],
- "DialogList.Read": [
-  "Read"
- ],
- "DialogList.RecentTitlePeople": [
-  "People"
- ],
- "DialogList.Replies": [
-  "Replies"
+ "DialogList.EncryptionRejected": [
+  "Secret Chat canceled"
  ],
  "DialogList.SavedMessages": [
   "Saved Messages"
  ],
- "DialogList.SavedMessagesHelp": [
-  "Forward messages here for quick access"
- ],
- "DialogList.SavedMessagesTooltip": [
-  "You can find your Saved Messages in Settings"
- ],
- "DialogList.SearchSectionGlobal": [
-  "Global Search"
- ],
- "DialogList.SearchSectionMessages": [
-  "Messages"
- ],
- "DialogList.SearchSectionPublicPosts": [
-  "Public Posts"
+ "DialogList.SearchLabel": [
+  "Search chats"
  ],
  "DialogList.SearchSectionRecent": [
   "Recent"
- ],
- "DialogList.SearchSectionTopics": [
-  "Topics"
- ],
- "DialogList.SearchSubtitleFormat": [
-  "%1$@, %2$@"
- ],
- "DialogList.SingleChoosingStickerSuffix": [
-  "%@ is choosing a sticker"
  ],
  "DialogList.SinglePlayingGameSuffix": [
   "%@ is playing a game"
@@ -1106,6 +872,9 @@
  ],
  "DialogList.SingleRecordingVideoMessageSuffix": [
   "%@ is recording video"
+ ],
+ "DialogList.SingleTypingSuffix": [
+  "%@ is typing"
  ],
  "DialogList.SingleUploadingFileSuffix": [
   "%@ is sending a file"
@@ -1122,23 +891,28 @@
  "DialogList.Title": [
   "Chats"
  ],
- "DialogList.Unpin": [
-  "Unpin"
- ],
- "DialogList.Unread": [
-  "Unread"
+ "DialogList.Typing": [
+  "typing"
  ],
  "DialogList.You": [
   "You"
  ],
- "DownloadList.DownloadingHeader": [
-  "Downloading"
+ "DownloadList.Clear": [
+  "Clear"
  ],
- "DownloadList.PauseAll": [
-  "Pause All"
+ "DownloadList.DownloadedHeader": [
+  "Recently Downloaded"
  ],
- "DownloadList.ResumeAll": [
-  "Resume All"
+ "DownloadList.RemoveFileAlertRemove": [
+  "Remove"
+ ],
+ "DownloadList.RemoveFileAlertText": [
+  "Do you want to remove thisitem from Downloads?It will be deleted from your disk, butwill remain accessible in the cloud.",
+  "Do you want to remove these%@ items from Downloads?They will be deleted from your disk, butwill remain accessible in the cloud."
+ ],
+ "DownloadList.RemoveFileAlertTitle": [
+  "Remove Download?",
+  "Remove %@ Downloads?"
  ],
  "EmojiPackActionInfo.ArchivedTitle": [
   "Emoji Archived"
@@ -1149,14 +923,24 @@
  "EmojiPackActionInfo.RemovedTitle": [
   "Emoji Removed"
  ],
- "Exceptions.AddToExceptions": [
-  "ADD TO EXCEPTIONS"
- ],
- "FileSize.GB": [
-  "%@ GB"
- ],
  "FileSize.KB": [
   "%@ KB"
+ ],
+ "FolderLinkPreview.ButtonDoNotJoinChats": [
+  "Do Not Join Any Chats"
+ ],
+ "FolderLinkPreview.ButtonJoinChats": [
+  "Join Chats"
+ ],
+ "FolderLinkPreview.ButtonRemoveFolder": [
+  "Remove Folder"
+ ],
+ "FolderLinkPreview.ButtonRemoveFolderAndChats": [
+  "Remove Folder and Chats"
+ ],
+ "FolderLinkPreview.ChatSectionJoinHeader": [
+  "1 CHAT TO JOIN",
+  "%d CHATS TO JOIN"
  ],
  "FolderLinkPreview.LabelPeerMember": [
   "You are already a member"
@@ -1175,14 +959,77 @@
  "FolderLinkPreview.LinkSectionHeader": [
   "INVITE LINKS"
  ],
+ "FolderLinkPreview.ListSelectionSelectAllDynamicPartDeselect": [
+  "DESELECT"
+ ],
+ "FolderLinkPreview.ListSelectionSelectAllDynamicPartSelect": [
+  "SELECT"
+ ],
+ "FolderLinkPreview.ListSelectionSelectAllFormat": [
+  "{dynamic}{static}"
+ ],
+ "FolderLinkPreview.ListSelectionSelectAllStaticPartDeselect": [
+  "ALL"
+ ],
+ "FolderLinkPreview.ListSelectionSelectAllStaticPartSelect": [
+  "ALL"
+ ],
+ "FolderLinkPreview.RemoveSectionSelectedHeader": [
+  "%d CHAT TO ‌LEAVE",
+  "%d CHATS TO LEAVE"
+ ],
+ "FolderLinkPreview.TextAddChats": [
+  "Do you want to add **%1$@** to thefolder **%2$@**?"
+ ],
+ "FolderLinkPreview.TextAddChatsCount": [
+  "%d chat",
+  "%d chats"
+ ],
  "FolderLinkPreview.TextAddChatsV2": [
   "Do you want to add {chats} to thefolder {folder}?"
+ ],
+ "FolderLinkPreview.TextLinkList": [
+  "Create more links to set up different accesslevels for different people."
+ ],
+ "FolderLinkPreview.TextRemoveFolder": [
+  "Do you also want to leave the chats included in this folder?"
+ ],
+ "FolderLinkPreview.TitleAddChats": [
+  "Add %d Chat",
+  "Add %d Chats"
+ ],
+ "FolderLinkPreview.TitleRemove": [
+  "Remove Folder"
+ ],
+ "FolderLinkPreview.TitleShare": [
+  "Share Folder"
+ ],
+ "FolderLinkPreview.ToastChatsAddedText": [
+  "You have joined %d new chat",
+  "You have joined %d new chats"
+ ],
+ "FolderLinkPreview.ToastChatsAddedTitle": [
+  "Folder %@ Updated"
  ],
  "FolderLinkPreview.ToastChatsAddedTitleV2": [
   "Folder {folder} Updated"
  ],
+ "FolderLinkPreview.ToastFolderAddedText": [
+  "You also joined %d chat",
+  "You also joined %d chats"
+ ],
+ "FolderLinkPreview.ToastFolderAddedTitle": [
+  "Folder %@ Added"
+ ],
  "FolderLinkPreview.ToastFolderAddedTitleV2": [
   "Folder {folder} Added"
+ ],
+ "FolderLinkPreview.ToastLeftChatsText": [
+  "You also left **%d** chat",
+  "You also left **%d** chats"
+ ],
+ "FolderLinkPreview.ToastLeftTitle": [
+  "Folder %@ deleted"
  ],
  "FolderLinkPreview.ToastLeftTitleV2": [
   "Folder {folder} deleted"
@@ -1193,8 +1040,17 @@
  "FolderLinkScreen.SaveUnknownError": [
   "An error occurred while updating the link"
  ],
+ "FolderLinkScreen.ToastLinkUpdated": [
+  "Link updated"
+ ],
+ "FrozenAccount.Appeal.Text": [
+  "Appeal via [@SpamBot]() before %@, or your account will be deleted."
+ ],
  "FrozenAccount.Appeal.Title": [
   "Appeal Before Deactivation"
+ ],
+ "FrozenAccount.ReadOnly.Text": [
+  "You can access your account but can't send messages or take actions."
  ],
  "FrozenAccount.ReadOnly.Title": [
   "Read-Only Mode"
@@ -1202,8 +1058,14 @@
  "FrozenAccount.SubmitAppeal": [
   "Submit an Appeal"
  ],
+ "FrozenAccount.Title": [
+  "Your Account is Frozen"
+ ],
  "FrozenAccount.Understood": [
   "Understood"
+ ],
+ "FrozenAccount.Violation.Text": [
+  "Your account was frozen for violating Telegram’s Terms of Service."
  ],
  "FrozenAccount.Violation.TextNew": [
   "Your account was frozen for breaking Telegram's [Terms of Service]()."
@@ -1211,20 +1073,11 @@
  "FrozenAccount.Violation.Title": [
   "Violation of Terms"
  ],
- "Gallery.SaveVideo": [
-  "Save Video"
- ],
- "Gift.Delete.Success": [
-  "Gift Deleted"
- ],
  "GlobalAutodeleteSettings.ApplyChatsPlaceholder": [
   "Select chats to apply a %@ self-destruct timer"
  ],
  "GlobalAutodeleteSettings.ApplyChatsTitle": [
   "Select Chats"
- ],
- "Group.DeleteGroup": [
-  "Delete Group"
  ],
  "Group.LeaveGroup": [
   "Leave Group"
@@ -1235,11 +1088,21 @@
  "HashtagSearch.NoResults": [
   "No Results"
  ],
+ "HashtagSearch.NoResultsQueryCashtagDescription": [
+  "There were no results for %@.Try another cashtag."
+ ],
  "HashtagSearch.NoResultsQueryDescription": [
   "There were no results for %@.Try another hashtag."
  ],
  "HashtagSearch.PublicPosts": [
   "Public Posts"
+ ],
+ "HashtagSearch.StoriesFound": [
+  "%@ Story Found",
+  "%@ Stories Found"
+ ],
+ "HashtagSearch.StoriesFoundInfo": [
+  "View stories with %@"
  ],
  "InviteLink.Create": [
   "Create a New Link"
@@ -1250,13 +1113,6 @@
  ],
  "LastSeen.Lately": [
   "last seen recently"
- ],
- "LastSeen.MinutesAgo": [
-  "last seen 1 minute ago",
-  "last seen %@ minutes ago"
- ],
- "Map.AddressOnMap": [
-  "Address On Map"
  ],
  "Map.OpenIn": [
   "Open In"
@@ -1270,9 +1126,6 @@
  "MaskPackActionInfo.RemovedTitle": [
   "Masks Removed"
  ],
- "MemberSearch.BotSection": [
-  "BOTS"
- ],
  "Message.Animation": [
   "GIF"
  ],
@@ -1285,15 +1138,21 @@
  "Message.Contact": [
   "Contact"
  ],
- "Message.File": [
-  "File"
- ],
  "Message.GiveawayEndedNoWinners": [
   "Due to the giveaway terms, no winners could be selected by Telegram"
  ],
  "Message.GiveawayEndedWinners": [
   "%@ winner of the giveaway was randomly selected by Telegram",
   "%@ winners of the giveaway were randomly selected by Telegram"
+ ],
+ "Message.GiveawayStarted": [
+  "Channel started a giveaway"
+ ],
+ "Message.GiveawayStartedGroup": [
+  "Group started a giveaway"
+ ],
+ "Message.GiveawayStartedOther": [
+  "%@ started a giveaway"
  ],
  "Message.LiveLocation": [
   "Live Location"
@@ -1304,44 +1163,8 @@
  "Message.Location": [
   "Location"
  ],
- "Message.PaymentSent": [
-  "Payment: %@"
- ],
  "Message.Photo": [
   "Photo"
- ],
- "Message.PinnedAnimationMessage": [
-  "pinned GIF"
- ],
- "Message.PinnedAudioMessage": [
-  "pinned voice message"
- ],
- "Message.PinnedContactMessage": [
-  "pinned contact"
- ],
- "Message.PinnedDocumentMessage": [
-  "pinned file"
- ],
- "Message.PinnedGame": [
-  "pinned a game"
- ],
- "Message.PinnedInvoice": [
-  "pinned an invoice"
- ],
- "Message.PinnedLocationMessage": [
-  "pinned location"
- ],
- "Message.PinnedPhotoMessage": [
-  "pinned photo"
- ],
- "Message.PinnedStickerMessage": [
-  "pinned sticker"
- ],
- "Message.PinnedTextMessage": [
-  "pinned \"%@\""
- ],
- "Message.PinnedVideoMessage": [
-  "pinned video"
  ],
  "Message.Sticker": [
   "Sticker"
@@ -1355,23 +1178,8 @@
  "Message.VideoMessage": [
   "Video Message"
  ],
- "Monetization.TransactionInfo.Failed": [
-  "Not Completed"
- ],
- "Monetization.TransactionInfo.Pending": [
-  "Pending"
- ],
- "Monetization.TransactionInfo.Proceeds": [
-  "Rewards from Ads displayed in"
- ],
- "Monetization.TransactionInfo.Refund": [
-  "Refund"
- ],
  "Month.GenApril": [
   "April"
- ],
- "Month.GenAugust": [
-  "August"
  ],
  "Month.GenFebruary": [
   "February"
@@ -1385,17 +1193,8 @@
  "Month.GenSeptember": [
   "September"
  ],
- "Month.ShortOctober": [
-  "Oct"
- ],
- "Month.ShortSeptember": [
-  "Sep"
- ],
  "Navigation.AllChats": [
   "All Chats"
- ],
- "NewContact.Title": [
-  "New Contact"
  ],
  "Notification.CallCanceled": [
   "Canceled Call"
@@ -1412,17 +1211,8 @@
  "Notification.CallOutgoing": [
   "Outgoing Call"
  ],
- "Notification.ChangedGroupPhoto": [
-  "%@ changed group photo"
- ],
  "Notification.ChangedThemeGift": [
   "%1$@ changed chat theme to %2$@"
- ],
- "Notification.ChannelInviter": [
-  "%@ invited you to this channel"
- ],
- "Notification.ChannelInviterSelf": [
-  "You joined this channel"
  ],
  "Notification.ForumTopicClosedAuthor": [
   "%1$@ closed topic"
@@ -1433,21 +1223,6 @@
  "Notification.ForumTopicIconChangedAuthor": [
   "%1$@ changed the topic icon to %2$@"
  ],
- "Notification.ForumTopicRenamedAuthor": [
-  "%1$@ changed the topic name to \"%2$@\""
- ],
- "Notification.GameScoreExtended": [
-  "scored %@ in {game}",
-  "scored %@ in {game}"
- ],
- "Notification.GameScoreSelfSimple": [
-  "scored %@",
-  "scored %@"
- ],
- "Notification.GameScoreSimple": [
-  "scored %@",
-  "scored %@"
- ],
  "Notification.GramTransfer.Compact": [
   "sent you %@"
  ],
@@ -1457,14 +1232,11 @@
  "Notification.GramTransferYou": [
   "You sent %1$@ %2$@"
  ],
- "Notification.GroupInviter": [
-  "%@ invited you to this group"
- ],
- "Notification.GroupInviterSelf": [
-  "You joined this group"
- ],
  "Notification.Invited": [
   "%@ invited %@"
+ ],
+ "Notification.Joined": [
+  "%@ joined Telegram"
  ],
  "Notification.JoinedGroupByLink": [
   "%@ joined the group via invite link"
@@ -1476,20 +1248,14 @@
   "%@ Star",
   "%@ Stars"
  ],
- "Notification.RenamedChannel": [
-  "Channel renamed"
- ],
- "Notification.RenamedChat": [
-  "%@ renamed group"
- ],
- "Notification.RenamedGroup": [
-  "Group renamed"
- ],
- "Notification.SecretChatScreenshot": [
-  "Screenshot taken!"
- ],
  "Notification.Story": [
   "Story"
+ ],
+ "Notification.SuggestedProfilePhoto": [
+  "Suggested Profile Photo"
+ ],
+ "Notification.SuggestedProfileVideo": [
+  "Suggested profile photo"
  ],
  "Notification.TodoCompletedYou": [
   "You marked \"%1$@\" as done"
@@ -1506,29 +1272,26 @@
  "PeerSelection.ImportIntoNewGroup": [
   "Import to a New Group"
  ],
- "Permissions.ContactsAllowInSettings.v0": [
-  "Allow in Settings"
+ "Premium.LimitReached": [
+  "Limit Reached"
  ],
- "Premium.Gift.ContactSelection.DeselectAll": [
-  "DESELECT ALL"
+ "Premium.MaxChannelsFinalText": [
+  "Sorry, you can only join **%1$@** groups and channels"
  ],
- "Premium.Gift.ContactSelection.FrequentContacts": [
-  "FREQUENT CONTACTS"
+ "Premium.MaxFoldersCountText": [
+  "You have reached the limit of **%1$@** folders. You can double the limit to **%2$@** folders by subscribing to **Telegram Premium**."
  ],
- "Presence.online": [
-  "online"
+ "Premium.MaxPinsFinalText": [
+  "Sorry, you can't pin more than **%@** chats to the top. Unpin some that are currently pinned."
+ ],
+ "Premium.MaxPinsNoPremiumText": [
+  "Sorry, you can't pin more than **%@** chats to the top. Unpin some that are currently pinned."
+ ],
+ "Premium.MaxSharedFolderLinksText": [
+  "You can only create **%1$@** invite links. Upgrade to **Telegram Premium** to create up to **%2$@**."
  ],
  "Preview.SaveToCameraRoll": [
   "Add to Photos"
- ],
- "PrivacySettings.LastSeenContacts": [
-  "My Contacts"
- ],
- "PrivacySettings.SearchUsersPlaceholder": [
-  "Search users and groups"
- ],
- "PrivacySettings.SearchUsersTitle": [
-  "Add Users"
  ],
  "Report.Comment.Info": [
   "Please help us by telling what is wrong with the message you are reporting."
@@ -1581,26 +1344,8 @@
  "RichText.TitleArticle": [
   "Text"
  ],
- "SendInviteLink.ActionInvite": [
-  "Send Invite Link"
- ],
- "SendInviteLink.InviteTitle": [
-  "Invite via Link"
- ],
- "SendInviteLink.TextAvailableSingleUser": [
-  "**%@** restricts adding them to groups.You can send them an invite link instead."
- ],
- "SendInviteLink.TextCallsRestrictedSendInviteLink": [
-  "You can try to send an invite link instead."
- ],
- "SendInviteLink.TextCallsRestrictedSendOneInviteLink": [
-  "**%@** restricts calling them. You can send them an invite link to this call instead."
- ],
  "Settings.Context.Logout": [
   "Log Out"
- ],
- "Settings.Title": [
-  "Settings"
  ],
  "Share.VideoStartAt": [
   "Start at %@"
@@ -1638,11 +1383,8 @@
  "StoryFeed.AddStory": [
   "Add Story"
  ],
- "Target.ShareGameConfirmationGroup": [
-  "Share the game with \"%@\"?"
- ],
- "Target.ShareGameConfirmationPrivate": [
-  "Share the game with %@?"
+ "StoryFeed.TooltipPremiumPostingLimited": [
+  "Posting stories is currently only available to subscribers of [Telegram Premium]()."
  ],
  "TextProcessing.ActionApply": [
   "Apply"
@@ -1677,9 +1419,6 @@
  "Time.PreciseDate_m1": [
   "Jan %1$@, %2$@ at %3$@"
  ],
- "Time.PreciseDate_m10": [
-  "Oct %1$@, %2$@ at %3$@"
- ],
  "Time.TimerDays": [
   "%@-day",
   "%@-day"
@@ -1711,14 +1450,29 @@
  "Undo.ChatCleared": [
   "Chat cleared."
  ],
- "Undo.ChatDeleted": [
-  "Chat deleted."
+ "Undo.ChatDeletedForBothSides": [
+  "Chat deleted for both sides."
  ],
- "Undo.DeletedChannel": [
-  "Channel deleted."
+ "Undo.DeletedGroup": [
+  "Group deleted."
+ ],
+ "Undo.DeletedMonoforum": [
+  "Removed from your chat list."
  ],
  "Undo.DeletedTopic": [
   "Topic Deleted"
+ ],
+ "Undo.LeftChannel": [
+  "You left the channel."
+ ],
+ "Undo.LeftGroup": [
+  "You left the group."
+ ],
+ "Undo.MessagesDeleted": [
+  "Messages deleted."
+ ],
+ "Undo.SecretChatDeleted": [
+  "Secret Chat deleted."
  ],
  "Undo.Undo": [
   "Undo"
@@ -1729,8 +1483,19 @@
  "Wallpaper.ApplyForAll": [
   "Apply For All Chats"
  ],
- "Watch.ChatList.Compose": [
-  "New Message"
+ "WebApp.Minimized.CloseAll": [
+  "Close All %@ Tab",
+  "Close All %@ Tabs"
+ ],
+ "WebApp.Minimized.CloseAllTitle": [
+  "Are you sure you want to close all open tabs?"
+ ],
+ "WebApp.MinimizedTitle.Others": [
+  "%@ Other",
+  "%@ Others"
+ ],
+ "WebApp.MinimizedTitleFormat": [
+  "%1$@ & %2$@"
  ],
  "WebSearch.RecentSectionClear": [
   "Clear"

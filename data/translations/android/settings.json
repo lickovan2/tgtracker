@@ -2,12 +2,6 @@
  "AbortPassword": [
   "Abort two-step verification setup"
  ],
- "AbortPasswordMenu": [
-  "Abort Setup"
- ],
- "AboutTelegramPremium": [
-  "About Telegram Premium"
- ],
  "AcceptCalls": [
   "Accept Calls"
  ],
@@ -23,17 +17,11 @@
  "Account": [
   "Account"
  ],
- "Add": [
-  "Add"
- ],
- "AddAnException": [
-  "Add exception"
- ],
  "AddAnotherAccount": [
   "Add another account"
  ],
- "AddException": [
-  "Add Exception"
+ "AddAnotherAccountInfo": [
+  "Connect other Telegram accounts and easily switch between them."
  ],
  "AddExceptions": [
   "Add exceptions"
@@ -43,9 +31,6 @@
  ],
  "AddMasksInstalledInfo": [
   "%1$s has been added to your masks."
- ],
- "AddPhoto": [
-  "Set Profile Photo"
  ],
  "AddProxy": [
   "Add Proxy"
@@ -62,6 +47,9 @@
  "AllowBackgroundActivity": [
   "Allow background activity"
  ],
+ "AllowBackgroundActivityInfo": [
+  "This will improve reliability for incoming notifications and Telegram calls."
+ ],
  "AlternativeOptions": [
   "Alternative options"
  ],
@@ -71,47 +59,17 @@
  "AlwaysShareWith": [
   "Always Share With"
  ],
- "AlwaysShareWithTitle": [
-  "Always Share"
- ],
- "AlwaysShowPopup": [
-  "Always show"
- ],
- "AppIcon": [
-  "App Icon"
- ],
- "AppIconAqua": [
-  "Aqua"
- ],
- "AppIconChangedTo": [
-  "App icon changed to %1$s."
- ],
- "AppIconDefault": [
-  "Default"
- ],
- "AppIconNox": [
-  "Nox"
- ],
- "AppIconPremium": [
-  "Premium"
- ],
- "AppIconTurbo": [
-  "Turbo"
- ],
- "AppIconVintage": [
-  "Vintage"
- ],
  "AppName": [
   "Telegram"
  ],
  "Application": [
   "Application"
  ],
- "ApplyTheme": [
-  "Apply"
- ],
  "ArchiveAndMute": [
   "Archive and Mute"
+ ],
+ "ArchiveAndMuteInfo": [
+  "Automatically archive and mute new chats, groups and channels from non-contacts."
  ],
  "ArchiveHintHeader1": [
   "This is your Archive"
@@ -119,11 +77,23 @@
  "ArchiveHintSection1": [
   "Archived Chats"
  ],
+ "ArchiveHintSection1Info": [
+  "Move any chat into your Archive and back by swiping on it."
+ ],
  "ArchiveHintSection2": [
   "Hiding Archive"
  ],
+ "ArchiveHintSection2Info": [
+  "Hide the Archive from your main screen by swiping on it."
+ ],
  "ArchiveHintSection3": [
   "Stories"
+ ],
+ "ArchiveHintSection3Info": [
+  "Archive Stories from your contacts separately from chats with them."
+ ],
+ "ArchiveHintSubtitleUnmutedMove": [
+  "When you receive a new message, muted chats will remain in the Archive, while unmuted chats will be moved to Chats. **Tap to change >**"
  ],
  "ArchiveSettings": [
   "Archive Settings"
@@ -131,11 +101,11 @@
  "ArchiveStickerSetsAlertTitle": [
   "Archive %1$s"
  ],
+ "ArchiveStickersAlertMessage": [
+  "Are you sure you want to archive the selected sticker sets?"
+ ],
  "ArchivedMasks": [
   "Archived Masks"
- ],
- "ArchivedMasksAlertTitle": [
-  "Archived masks"
  ],
  "ArchivedStickers": [
   "Archived Stickers"
@@ -170,14 +140,11 @@
  "AuthAnotherClientInfo4": [
   "Log into *Telegram Desktop* or *Telegram Web* by scanning a QR code."
  ],
- "AutoDeleteCachedMedia": [
-  "Auto-remove cached media"
+ "AuthAnotherClientInfo5": [
+  "Go to *getdesktop.telegram.org* or *web.telegram.org* to get a QR code"
  ],
  "AutoDeleteConfirm": [
   "Confirm"
- ],
- "AutoDeleteMediaNever": [
-  "Never"
  ],
  "AutoDownloadCustom": [
   "Custom"
@@ -199,9 +166,6 @@
  ],
  "AutoDownloadMaxFileSize": [
   "Maximum file size"
- ],
- "AutoDownloadMaxVideoSize": [
-  "Maximum video size"
  ],
  "AutoDownloadMedia": [
   "Auto-Download Media"
@@ -227,9 +191,6 @@
  "AutoDownloadPreloadMusic": [
   "Preload next track"
  ],
- "AutoDownloadPreloadVideo": [
-  "Preload Larger Videos"
- ],
  "AutoDownloadStories": [
   "Stories"
  ],
@@ -239,27 +200,18 @@
  "AutoDownloadVideos": [
   "Videos"
  ],
- "AutoDownloadVideosTitle": [
-  "Auto-download videos and GIFs"
- ],
  "AutoException": [
   "%1$d automatic exception",
   "%1$d automatic exceptions"
- ],
- "AutoLock": [
-  "Auto-lock"
- ],
- "AutoLockDisabled": [
-  "Disabled"
- ],
- "AutoLockInTime": [
-  "in %1$s"
  ],
  "AutoNightAdaptive": [
   "Adaptive"
  ],
  "AutoNightBrightness": [
   "Brightness threshold"
+ ],
+ "AutoNightBrightnessInfo": [
+  "Switch to your preferred night theme when ambient lighting falls below %1$d%%."
  ],
  "AutoNightDisabled": [
   "Disabled"
@@ -294,6 +246,9 @@
  "AutoNightUpdateLocation": [
   "Update Location"
  ],
+ "AutoNightUpdateLocationInfo": [
+  "Calculating sunset & sunrise times requires a one-time check of your approximate location. Note that this location is only stored locally on your device.Sunset: %1$sSunrise: %2$s"
+ ],
  "AutodownloadChannels": [
   "Channels"
  ],
@@ -308,9 +263,6 @@
  ],
  "AutodownloadSizeLimitUpTo": [
   "up to %1$s"
- ],
- "AutomaticDownloadSettings": [
-  "Auto-Download Settings"
  ],
  "AutomaticMediaDownload": [
   "Automatic media download"
@@ -333,6 +285,15 @@
  "BackgroundBlurred": [
   "Blurred"
  ],
+ "BackgroundColor": [
+  "Color"
+ ],
+ "BackgroundColorSinglePreviewLine1": [
+  "Press 'Apply' to set the wallpaper."
+ ],
+ "BackgroundColorSinglePreviewLine2": [
+  "Looks good"
+ ],
  "BackgroundIntensity": [
   "Intensity"
  ],
@@ -344,6 +305,12 @@
  ],
  "BackgroundPreview": [
   "Wallpaper Preview"
+ ],
+ "BackgroundPreviewLine1": [
+  "Hint: some wallpaper images look better with the blur effect."
+ ],
+ "BackgroundPreviewLine2": [
+  "Woo-hoo! Thanks"
  ],
  "BackgroundSearchColor": [
   "Color:"
@@ -359,9 +326,6 @@
  ],
  "BadgeNumberUnread": [
   "Count Unread Messages"
- ],
- "BioLimitTitle": [
-  "Bio"
  ],
  "Black": [
   "Black"
@@ -387,6 +351,9 @@
  "BlockedUsersCount": [
   "%1$d blocked user",
   "%1$d blocked users"
+ ],
+ "BlockedUsersInfo": [
+  "Blocked users can't send you messages or add you to groups. They will not see your profile photos, stories, online and last seen status."
  ],
  "Blue": [
   "Blue"
@@ -455,6 +422,9 @@
  "BuildMyOwnTheme": [
   "Build my own theme"
  ],
+ "BuiltInThemes": [
+  "Built-in themes"
+ ],
  "BusinessBotPermissions": [
   "Bot permissions"
  ],
@@ -518,14 +488,8 @@
  "BytesSent": [
   "Data sent"
  ],
- "CacheChannels": [
-  "Channels"
- ],
  "CacheClear": [
   "Clear"
- ],
- "CacheOpenFile": [
-  "Open File"
  ],
  "CacheWasCleared": [
   "%s freed on your device!"
@@ -542,6 +506,9 @@
  "Cancel": [
   "Cancel"
  ],
+ "CancelPasswordReset": [
+  "Cancel the password reset process? If you request a new reset later, it will take another 7 days."
+ ],
  "CancelPasswordResetNo": [
   "NO"
  ],
@@ -551,20 +518,26 @@
  "CancelReset": [
   "Cancel reset"
  ],
- "CaptionsLimitTitle": [
-  "Captions"
- ],
  "Change": [
   "Change"
+ ],
+ "ChangeChannelNameColor": [
+  "Channel Color"
  ],
  "ChangeChatBackground": [
   "Change Chat Wallpaper"
  ],
+ "ChangeColorToColor": [
+  "Do you want to use your currently selected wallpaper or reset it to the default for this theme?"
+ ],
  "ChangePasscode": [
   "Change Passcode"
  ],
- "ChangePassword": [
-  "Change Password"
+ "ChangePasscodeInfo": [
+  "When a passcode is set, a lock icon appears above your chat list. Tap it to lock your Telegram app.Note: if you forget your passcode, you'll need to log out or reinstall the app. All secret chats will be lost."
+ ],
+ "ChangePhoneHelp": [
+  "Your new number will receive a confirmation code via call or SMS."
  ],
  "ChangePhoneNewNumber": [
   "New Number"
@@ -572,8 +545,8 @@
  "ChangePhoneNumber": [
   "Change Phone Number"
  ],
- "ChangeRecoveryEmail": [
-  "Change Recovery Email"
+ "ChangePhoneNumberInfo": [
+  "Move your account, chats and media to a new number."
  ],
  "ChangeUserNameColor": [
   "Change Name Color"
@@ -584,23 +557,32 @@
  "ChannelColorApply": [
   "Apply Color and Icon"
  ],
+ "ChannelColorHint": [
+  "This color will be used for your channel's name, the links it sends, and replies to its posts."
+ ],
+ "ChannelColorPreview": [
+  "The name of the channel and replies to its message will be shown in the selected color"
+ ],
+ "ChannelColorPreviewLinkDescription": [
+  "Previews of links you send will also use this color."
+ ],
+ "ChannelColorPreviewLinkTitle": [
+  "Link Preview"
+ ],
  "ChannelColorPreviewReply": [
   "Reply to your channel message"
+ ],
+ "ChannelColorTitle": [
+  "Your Channel Color"
  ],
  "ChannelReplyIcon": [
   "Add Icons to Replies"
  ],
+ "ChannelReplyIconHint": [
+  "Select an icon to create a custom pattern for replies to your messages."
+ ],
  "ChannelReplyIconOff": [
   "Off"
- ],
- "ChannelSettingsJoinRequest": [
-  "Approve new members"
- ],
- "ChannelSettingsJoinTitle": [
-  "Who can send messages?"
- ],
- "ChannelSettingsJoinToSend": [
-  "Only members"
  ],
  "Channels": [
   "%1$d channel",
@@ -615,9 +597,6 @@
  "ChatListSwipeGesture": [
   "Chat list swipe gesture"
  ],
- "ChatPerFolderLimitTitle": [
-  "Chats per Folder"
- ],
  "ChatSettings": [
   "Chat Settings"
  ],
@@ -627,6 +606,9 @@
  ],
  "CheckPhoneNumber": [
   "Is %1$s still your number?"
+ ],
+ "CheckPhoneNumberInfo": [
+  "Keep your number up to date to ensure you can always log into Telegram. **Learn more**"
  ],
  "CheckPrivacyCallsTitle": [
   "Call Settings"
@@ -647,10 +629,7 @@
   "Choose languages"
  ],
  "ChooseStickerMyEmojiPacks": [
-  "My emoji packs"
- ],
- "ChooseStickerMyStickerSets": [
-  "My sticker sets"
+  "My emoji sets"
  ],
  "ChooseTheme": [
   "Choose theme"
@@ -661,50 +640,32 @@
  "ClearCache": [
   "Clear Cache"
  ],
+ "ClearCacheInfo": [
+  "Free up disk space on your device; your media will stay in the cloud."
+ ],
  "ClearLocalDatabase": [
   "Clear Local Database"
  ],
  "ClearMediaCache": [
   "Clear Cache"
  ],
- "ClearSelectedCache": [
-  "Clear Selected"
+ "ClearOtherWebSessionsHelp": [
+  "You can log in on websites that support signing in with Telegram."
+ ],
+ "ClearTelegramCache": [
+  "Clear Telegram Cache"
  ],
  "Close": [
   "Close"
  ],
- "CloseEditor": [
-  "MINIMIZE EDITOR"
- ],
- "ColorBlue": [
-  "Blue"
- ],
- "ColorCyan": [
-  "Cyan"
- ],
- "ColorGreen": [
-  "Green"
- ],
- "ColorOrange": [
-  "Orange"
- ],
- "ColorPink": [
-  "Pink"
- ],
- "ColorRed": [
-  "Red"
+ "ColorPickerReset": [
+  "RESET"
  ],
  "ColorTheme": [
   "Color theme"
  ],
- "ColorViolet": [
-  "Violet"
- ],
- "ColorWhite": [
-  "White"
- ],
- "ColorYellow": [
-  "Yellow"
+ "ColorThemes": [
+  "Color Themes"
  ],
  "CompactMode": [
   "Compact Mode"
@@ -718,17 +679,11 @@
  "Connected": [
   "Connected"
  ],
- "ConnectedAccountsLimitTitle": [
-  "Connected Accounts"
- ],
  "Connecting": [
   "Connecting..."
  ],
  "ConnectingConnectProxy": [
   "Connect Proxy"
- ],
- "ConnectingToProxyEnable": [
-  "Enable"
  ],
  "ContactJoined": [
   "Contact joined Telegram"
@@ -736,17 +691,14 @@
  "ContactSupport": [
   "Contact Support"
  ],
- "Contacts": [
-  "Contacts"
+ "ContactSupportInfo": [
+  "Tell us about any issues; logging out doesn't usually help."
  ],
  "ContactsAndFee": [
   "Paid"
  ],
  "ContactsAndPremium": [
   "Contacts & Premium"
- ],
- "ContactsPermissionAlertNotNow": [
-  "Not now"
  ],
  "Continue": [
   "Continue"
@@ -757,26 +709,14 @@
  "CountSent": [
   "Sent"
  ],
- "CreateNewTheme": [
-  "Create a New Theme"
- ],
- "CreateNewThemeHelp": [
-  "Tap on the palette icon to view or edit the list of elements on each screen."
- ],
- "CreateNewThemeMenu": [
-  "Create New Theme"
- ],
- "CreatePasscode": [
-  "Create a passcode"
- ],
- "CreateTheme": [
-  "Create Theme"
- ],
  "CurrentSession": [
   "This device"
  ],
- "CustomNotifications": [
-  "Custom Notifications"
+ "CustomHelp": [
+  "Unless you are a Premium user, you won't see Last Seen or Online statuses for people with whom you don't share yours. Approximate times will be shown instead (recently, within a week, within a month)."
+ ],
+ "CustomThemes": [
+  "Custom themes"
  ],
  "DataSettings": [
   "Data and Storage"
@@ -791,32 +731,17 @@
  "DebugMenu": [
   "Debug Menu"
  ],
- "DebugMenuCallSettings": [
-  "Call settings"
- ],
  "DebugMenuCheckAppUpdate": [
   "Check app update"
- ],
- "DebugMenuClearMediaCache": [
-  "Clear sent media cache"
  ],
  "DebugMenuClearWebViewCache": [
   "Clear WebView cache"
  ],
- "DebugMenuDisableCamera": [
-  "Disable In-App Camera"
- ],
- "DebugMenuDisableLogs": [
-  "Disable Logs"
- ],
- "DebugMenuDisableWebViewDebug": [
-  "Disable WebView debug"
- ],
  "DebugMenuDontUseSystemBoldFont": [
   "Don't use Bold Font from System"
  ],
- "DebugMenuEnableLogs": [
-  "Enable Logs"
+ "DebugMenuEnablePauseMusic": [
+  "Enable pause music when recording"
  ],
  "DebugMenuEnableWebViewDebug": [
   "Enable WebView debug"
@@ -824,20 +749,17 @@
  "DebugMenuImportContacts": [
   "Import Contacts"
  ],
- "DebugMenuReadAllDialogs": [
-  "Mark all chats as read"
- ],
  "DebugMenuReloadContacts": [
   "Reload Contacts"
  ],
  "DebugMenuResetContacts": [
   "Reset Imported Contacts"
  ],
- "DebugMenuResetDialogs": [
-  "Reset Chats"
- ],
  "DebugMenuUseSystemBoldFont": [
   "Use Bold Font from System"
+ ],
+ "DebugMenuWebViewDebugEnabled": [
+  "Debug enabled!"
  ],
  "DebugSendLastLogs": [
   "Send Last Logs"
@@ -857,57 +779,40 @@
  "Delete": [
   "Delete"
  ],
+ "DeleteAccountHelp": [
+  "If you do not come online at least once within this period, your account will be deleted along with all messages and contacts."
+ ],
  "DeleteAccountIfAwayFor3": [
   "If away for"
  ],
- "DeleteAccountTitle": [
-  "Self-Destruct if inactive for..."
- ],
- "DeleteException": [
-  "Delete Exception"
+ "DeleteChatBackgroundsAlert": [
+  "Are you sure you want to delete the selected wallpapers?"
  ],
  "DeleteMyAccount": [
   "Delete my account"
  ],
- "DeletePhoto": [
-  "Remove Photo"
- ],
- "DeleteProxyTitle": [
-  "Delete Proxy"
- ],
  "DeleteStickerSetsAlertTitle": [
   "Delete %1$s"
+ ],
+ "DeleteStickersAlertMessage": [
+  "Are you sure you want to delete the selected sticker sets?"
  ],
  "DeleteTones": [
   "Delete %d tone",
   "Delete %d tones"
  ],
- "Deselect": [
-  "Deselect"
+ "DeleteTonesMessage": [
+  "Do you want to delete this notification tone?",
+  "Do you want to delete **%d notification tones**?"
  ],
  "DeselectAll": [
   "Deselect All"
  ],
+ "DeviceStorage": [
+  "Device storage"
+ ],
  "Devices": [
   "Devices"
- ],
- "DirectShare": [
-  "Direct Share"
- ],
- "DirectShareInfo": [
-  "Show recent chats in Android share menu"
- ],
- "Disable": [
-  "Disable"
- ],
- "DisablePasscode": [
-  "Turn Passcode Off"
- ],
- "DisablePasscodeTurnOff": [
-  "Turn Off"
- ],
- "Disconnect": [
-  "Disconnect"
  ],
  "DistanceUnits": [
   "Distance Units"
@@ -930,14 +835,17 @@
  "Done": [
   "Done"
  ],
+ "DoubleTapPreviewMessage": [
+  "I hope you're enjoying your day as much as I am."
+ ],
+ "DoubleTapPreviewRational": [
+  "Double tap this message for a quick reaction."
+ ],
  "DoubleTapPreviewSenderName": [
   "Dino"
  ],
  "DoubleTapSetting": [
   "Quick Reaction"
- ],
- "DoubledLimits": [
-  "Doubled Limits"
  ],
  "DynamicPackOrder": [
   "Dynamic Pack Order"
@@ -954,38 +862,20 @@
  "EditCurrentTheme": [
   "Edit Current Theme"
  ],
- "EditException": [
-  "Edit Exception"
- ],
- "EditName": [
-  "Edit Name"
- ],
  "EditThemeTitle": [
   "Edit Theme"
  ],
- "Emoji": [
-  "Emoji"
+ "EmojiBotInfo": [
+  "Artists are welcome to add their own emoji sets using our @stickers bot."
  ],
  "EmpryUsersPlaceholder": [
   "Add Users"
  ],
- "EnableAnimations": [
-  "Enable Animations"
- ],
- "EnablePasscode": [
-  "Enable Passcode"
+ "EnableAllStreamingInfo": [
+  "When possible, Telegram will start playing videos and music right away, without waiting for the files to fully download."
  ],
  "EnableStreaming": [
   "Stream Videos and Audio Files"
- ],
- "English": [
-  "English"
- ],
- "EnterNewPasscode": [
-  "Enter new passcode"
- ],
- "EnterPassword": [
-  "Enter password"
  ],
  "Events": [
   "Events"
@@ -994,18 +884,11 @@
   "%1$d exception",
   "%1$d exceptions"
  ],
- "ExceptionShort": [
-  "%d exception",
-  "%d exceptions"
- ],
  "ExportTheme": [
   "Export"
  ],
- "FavoriteStickersLimitTitle": [
-  "Favorite Stickers"
- ],
  "FeaturedEmojiPacks": [
-  "Trending Emoji Packs"
+  "Trending Emoji Sets"
  ],
  "FeaturedStickers": [
   "Trending Stickers"
@@ -1013,19 +896,11 @@
  "FilesDataUsage": [
   "Files"
  ],
- "FilesReceivedCount": [
-  "**%s** file received",
-  "**%s** files received"
- ],
- "FilesSentCount": [
-  "**%s** file sent",
-  "**%s** files sent"
- ],
- "FilterAddingChats": [
-  "Adding chats"
- ],
  "FilterAllChats": [
   "All Chats"
+ ],
+ "FilterFinishCreating": [
+  "Please finish creating this folder to share it."
  ],
  "FilterInviteBot": [
   "chats with bots can’t be shared"
@@ -1078,6 +953,12 @@
  "FilterInviteHeaderNo": [
   "There are no chats in this folder that you can share with others."
  ],
+ "FilterInviteHint": [
+  "Everyone who adds the folder via this link will be able to join the chats you select."
+ ],
+ "FilterInviteHintNo": [
+  "You can only share groups and channels in which you are allowed to create invite links."
+ ],
  "FilterInviteLinks": [
   "Invite Links"
  ],
@@ -1108,6 +989,9 @@
  "FilterNoChatsToDisplay": [
   "Folder is empty"
  ],
+ "FilterNoChatsToDisplayInfo": [
+  "No chats currently belong to this folder."
+ ],
  "FilterShare": [
   "Share Folder"
  ],
@@ -1137,8 +1021,17 @@
  "FolderShowTags": [
   "Show Folder Tags"
  ],
+ "FolderShowTagsInfo": [
+  "Display folder names for each chat in the chat list."
+ ],
+ "FolderShowTagsInfoPremium": [
+  "Subscribe to **Telegram Premium** to display folder names for each chat in the chat list."
+ ],
  "FolderTagColor": [
   "Folder color in chat list"
+ ],
+ "FolderTagColorInfo": [
+  "Choose a color for the tag of this folder."
  ],
  "FolderTagNoColor": [
   "No Tag"
@@ -1146,14 +1039,20 @@
  "FolderTagNoColorPremium": [
   "Premium expired"
  ],
- "FoldersLimitTitle": [
-  "Folders"
- ],
  "ForgotPasscode": [
   "Forgot passcode?"
  ],
+ "ForgotPasscodeInfo": [
+  "If you forgot your passcode, please delete and reinstall the app.All secret chats will be lost."
+ ],
  "ForgotPassword": [
   "Forgot password?"
+ ],
+ "FromCamera": [
+  "From Camera"
+ ],
+ "FromGalley": [
+  "From Gallery"
  ],
  "General": [
   "General"
@@ -1167,15 +1066,15 @@
  "Green": [
   "Green"
  ],
- "GroupChats": [
-  "Group Chats"
- ],
  "Groups": [
   "%1$d group",
   "%1$d groups"
  ],
- "GroupsAndChannelsLimitTitle": [
-  "Groups and Channels"
+ "GroupsAndChannels": [
+  "Groups & Channels"
+ ],
+ "GroupsAndChannelsHelp": [
+  "Choose who can add you to groups and channels."
  ],
  "HeaderDoneButtonColor": [
   "Done button color"
@@ -1212,6 +1111,9 @@
  ],
  "HideReadTime": [
   "Hide Read Time"
+ ],
+ "HideReadTimeInfo": [
+  "Hide the time when you read messages from people who can’t see your last seen. If you turn this on, their read time will also be hidden from you (unless you are a Premium user).This setting does not affect group chats."
  ],
  "Hours": [
   "%1$d hour",
@@ -1253,26 +1155,14 @@
  "IncomingCalls": [
   "Incoming calls"
  ],
- "IncomingCallsCount": [
-  "%s incoming calls"
- ],
- "IncreaseLimit": [
-  "Increase Limit"
- ],
  "Info": [
   "Info"
- ],
- "InstallOfficialApp": [
-  "Install official app"
  ],
  "InternalStorage": [
   "Internal Storage"
  ],
  "InviteByQRCode": [
   "Invite by QR Code"
- ],
- "InviteFriends": [
-  "Invite Friends"
  ],
  "InviteLink": [
   "Invite Link"
@@ -1289,8 +1179,8 @@
  "KeepMediaForever": [
   "Forever"
  ],
- "LanguageCustom": [
-  "Custom"
+ "KeepMediaInfo": [
+  "Photos, videos and other files from cloud chats that you have **not accessed** during this period will be removed from this device to save disk space.All media will stay in the Telegram cloud and can be re-downloaded if you need it again."
  ],
  "LanguageName": [
   "English"
@@ -1305,20 +1195,8 @@
   "%1$d Language",
   "%1$d Languages"
  ],
- "LargeEmoji": [
-  "Large Emoji"
- ],
  "LastSeenContacts": [
   "My Contacts"
- ],
- "LastSeenContactsMinus": [
-  "My Contacts (-%1$d)"
- ],
- "LastSeenContactsMinusPlus": [
-  "My Contacts (-%1$d, +%2$d)"
- ],
- "LastSeenContactsPlus": [
-  "My Contacts (+%1$d)"
  ],
  "LastSeenContactsPremium": [
   "Contacts & Premium"
@@ -1335,14 +1213,8 @@
  "LastSeenEverybody": [
   "Everybody"
  ],
- "LastSeenEverybodyMinus": [
-  "Everybody (-%1$d)"
- ],
  "LastSeenNobody": [
   "Nobody"
- ],
- "LastSeenNobodyPlus": [
-  "Nobody (+%1$d)"
  ],
  "LastSeenNobodyPremium": [
   "Premium users"
@@ -1356,17 +1228,8 @@
  "LedColor": [
   "Light Color"
  ],
- "LedDisabled": [
-  "Disabled"
- ],
- "LimitFree": [
-  "Free"
- ],
- "LimitPremium": [
-  "Premium"
- ],
- "LimitReached": [
-  "Limit Reached"
+ "LimitReachedPublicLinksPremium": [
+  "You have reserved too many public links. Try revoking the link from an older group or channel."
  ],
  "LinkActionCopy": [
   "Copy"
@@ -1376,9 +1239,6 @@
  ],
  "LinkDesktopDevice": [
   "Add Device"
- ],
- "LiteBatteryAlwaysDisabled": [
-  "Always Disabled"
  ],
  "LiteBatteryAlwaysEnabled": [
   "Always Enabled"
@@ -1464,11 +1324,20 @@
  "LocalAudioCache": [
   "Voice messages"
  ],
- "LocalDatabaseClearTextTitle": [
-  "Clear local database"
+ "LocalCache": [
+  "Other files"
+ ],
+ "LocalDatabaseInfo": [
+  "Clearing the local database will delete the texts of cached messages and compress the database to save internal disk space. Telegram needs some data to work, so database size will not reach zero.This operation can take a few minutes to complete."
+ ],
+ "LocalDatabaseSize": [
+  "%s Telegram Local Database"
  ],
  "LocalDocumentCache": [
   "Documents"
+ ],
+ "LocalGifCache": [
+  "GIFs"
  ],
  "LocalLogsCache": [
   "Logs"
@@ -1497,8 +1366,8 @@
  "Location": [
   "Location based on the IP address"
  ],
- "LogOut": [
-  "Log Out"
+ "LogOutInfo": [
+  "Logging out deactivates all Secret Chats."
  ],
  "LogOutTitle": [
   "Log Out"
@@ -1509,29 +1378,17 @@
  "LoginPassword": [
   "Password"
  ],
+ "LoginPasswordText": [
+  "You have Two-Step Verification enabled, so your account is protected with an additional password."
+ ],
+ "LoginPasswordTextShort": [
+  "Two-Step Verification enabled. Your account is protected with an additional password."
+ ],
  "LoopAnimatedStickers": [
   "Loop Animated Stickers"
  ],
  "MainProfilePhotoSetHint": [
   "This is your main profile photo now."
- ],
- "MainProfileVideoSetHint": [
-  "This is your main profile photo now."
- ],
- "MapPreviewProvider": [
-  "Map Preview Provider"
- ],
- "MapPreviewProviderGoogle": [
-  "Google"
- ],
- "MapPreviewProviderNobody": [
-  "No Previews"
- ],
- "MapPreviewProviderTelegram": [
-  "Telegram"
- ],
- "MapPreviewProviderTitle": [
-  "Map preview provider"
  ],
  "Masks": [
   "Masks"
@@ -1542,27 +1399,11 @@
  "MasksArchivedInfo": [
   "%1$s has been moved to your archive."
  ],
- "MasksRemoved": [
-  "Masks removed."
- ],
- "MaxCacheSize": [
-  "Maximum cache size"
- ],
- "MaxVideoSize": [
-  "Maximum video size"
- ],
  "MediaAndSoundSettings": [
   "Media and Sound"
  ],
- "MediaTab": [
-  "Media"
- ],
  "MegaPublic": [
   "Public Group"
- ],
- "MembersCountSelected": [
-  "%1$d of %2$d selected",
-  "%1$d of %2$d selected"
  ],
  "MenuTelegramStars": [
   "My Stars"
@@ -1573,23 +1414,11 @@
  "MessagesDataUsage": [
   "Messages and other data"
  ],
- "MessagesSettings": [
-  "Messages"
- ],
- "MicrophoneForVoiceMessages": [
-  "Microphone for voice messages"
- ],
- "MicrophoneForVoiceMessagesBuiltIn": [
-  "Built-In"
- ],
- "MicrophoneForVoiceMessagesSco": [
-  "Headset"
- ],
- "MicrophoneForVoiceMessagesScoIfConnected": [
-  "Headset (if connected)"
- ],
  "MigrateOldFolderButton": [
   "Move Files Now"
+ ],
+ "MigrateOldFolderDescription": [
+  "Due to a change made by **Google**, we need to move the files you downloaded using **Telegram** to a new folder.This may take a few moments. You can continue using the app while the files are moved."
  ],
  "MigrateOldFolderTitle": [
   "Migrate Files to Scoped Storage"
@@ -1598,12 +1427,12 @@
   "%1$d minute",
   "%1$d minutes"
  ],
+ "MobileUsage": [
+  "Mobile Data Usage"
+ ],
  "Months": [
   "%1$d month",
   "%1$d months"
- ],
- "Music": [
-  "Music"
  ],
  "MuteDisable": [
   "Disable"
@@ -1623,6 +1452,9 @@
  "NetworkUsageRoamingTab": [
   "Roaming"
  ],
+ "NetworkUsageSince": [
+  "Network usage since %1$s"
+ ],
  "NetworkUsageWiFiTab": [
   "Wi-Fi"
  ],
@@ -1631,9 +1463,6 @@
  ],
  "NeverShareWith": [
   "Never Share With"
- ],
- "NeverShareWithTitle": [
-  "Never Share"
  ],
  "NewChatsFromNonContacts": [
   "New chats from unknown users"
@@ -1644,8 +1473,20 @@
  "NextMediaTap": [
   "Tap to show next media"
  ],
- "NoLimit": [
-  "No limit"
+ "NextMediaTapInfo": [
+  "Tap near the edge of the screen while viewing media to navigate"
+ ],
+ "NoOtherSessions": [
+  "No other active sessions"
+ ],
+ "NoOtherSessionsInfo": [
+  "You can log in to Telegram from other mobile, tablet and desktop devices, using the same phone number. All your data will be instantly synchronized."
+ ],
+ "NoOtherWebSessions": [
+  "No active logins."
+ ],
+ "NoOtherWebSessionsInfo": [
+  "You can log in on websites that support signing in with Telegram."
  ],
  "NoPopup": [
   "No popup"
@@ -1683,11 +1524,8 @@
  "NotificationsChannels": [
   "Channels"
  ],
- "NotificationsCustom": [
-  "Custom"
- ],
- "NotificationsDeleteAllException": [
-  "Delete All Exceptions"
+ "NotificationsDeleteAllExceptionAlert": [
+  "Are you sure you want to delete all exceptions?"
  ],
  "NotificationsDeleteAllExceptionTitle": [
   "Delete all exceptions"
@@ -1695,8 +1533,14 @@
  "NotificationsExceptions": [
   "Exceptions"
  ],
+ "NotificationsForChannels": [
+  "Notifications for channels"
+ ],
  "NotificationsForChats": [
   "Notifications for chats"
+ ],
+ "NotificationsForStories": [
+  "Story Notifications"
  ],
  "NotificationsFrequencyDivider": [
   "in"
@@ -1707,20 +1551,8 @@
  "NotificationsImportance": [
   "Priority"
  ],
- "NotificationsLed": [
-  "Light"
- ],
- "NotificationsLedColor": [
-  "Color"
- ],
  "NotificationsMuted": [
   "Muted"
- ],
- "NotificationsMutedForHint": [
-  "Notifications muted for %1$s."
- ],
- "NotificationsMutedHint": [
-  "Notifications muted."
  ],
  "NotificationsNewException": [
   "New Exception"
@@ -1734,9 +1566,6 @@
  "NotificationsOn": [
   "On"
  ],
- "NotificationsOther": [
-  "Other"
- ],
  "NotificationsPermissionAlert1": [
   "Get notified about new messages"
  ],
@@ -1745,6 +1574,9 @@
  ],
  "NotificationsPermissionAlert3": [
   "Mute specific chats and types of chats"
+ ],
+ "NotificationsPermissionAlertSubtitle": [
+  "Please allow Telegram to send you notifications to stay in touch with your friends and family."
  ],
  "NotificationsPermissionAlertTitle": [
   "Turn on notifications"
@@ -1755,12 +1587,6 @@
  "NotificationsPriorityHigh": [
   "High"
  ],
- "NotificationsPriorityLow": [
-  "Low"
- ],
- "NotificationsPriorityMedium": [
-  "Medium"
- ],
  "NotificationsPrioritySettings": [
   "Same as in Settings"
  ],
@@ -1769,12 +1595,6 @@
  ],
  "NotificationsPrivateChats": [
   "Private Chats"
- ],
- "NotificationsService": [
-  "Keep-Alive Service"
- ],
- "NotificationsServiceConnection": [
-  "Background Connection"
  ],
  "NotificationsSound": [
   "Notification Sound"
@@ -1790,9 +1610,6 @@
  ],
  "NotificationsUnmuted": [
   "Unmuted"
- ],
- "NotificationsUnmutedHint": [
-  "Notifications unmuted."
  ],
  "NotifyAboutReactionsFrom": [
   "Notify about reactions from"
@@ -1833,20 +1650,11 @@
  "NotifyMoreOptions": [
   "More Options"
  ],
- "NumberUnknown": [
-  "Unknown"
- ],
  "OK": [
   "OK"
  ],
  "Online": [
   "online"
- ],
- "OnlyWhenScreenOff": [
-  "Only when screen \"off\""
- ],
- "OnlyWhenScreenOn": [
-  "Only when screen \"on\""
  ],
  "OpenInExternalApp": [
   "Open in..."
@@ -1874,9 +1682,6 @@
  ],
  "OutgoingCalls": [
   "Outgoing calls"
- ],
- "OutgoingCallsCount": [
-  "%s outgoing calls"
  ],
  "P2PContacts": [
   "My Contacts"
@@ -1908,11 +1713,8 @@
  "Passcode": [
   "Passcode Lock"
  ],
- "PasscodeSwitchToPIN": [
-  "Switch to PIN"
- ],
- "PasscodeSwitchToPassword": [
-  "Switch to Password"
+ "PasscodeReinstallNotice": [
+  "If you forget your passcode, you'll need to **log out** or **reinstall** the app. All secret chats will be lost."
  ],
  "PasscodesDoNotMatchTryAgain": [
   "Passcodes don't match. Please try again."
@@ -1953,14 +1755,20 @@
  "PasskeyLastUsedOn": [
   "Last used %s"
  ],
- "PassportDiscard": [
-  "Discard"
- ],
  "PassportEmail": [
   "Email"
  ],
+ "PasswordAsHintError": [
+  "Hint must be different from your password"
+ ],
+ "PasswordDoNotMatch": [
+  "Passwords do not match"
+ ],
  "PasswordHint": [
   "Password Hint"
+ ],
+ "PasswordHintDescription": [
+  "You can create an optional hint for your password."
  ],
  "PasswordHintPlaceholder": [
   "Hint"
@@ -1968,23 +1776,44 @@
  "PasswordOff": [
   "Off"
  ],
- "PasswordRecovery": [
-  "Password Recovery"
- ],
  "PauseMusicOnMedia": [
   "Pause music while playing media"
  ],
  "PauseMusicOnRecord": [
   "Pause music while recording"
  ],
- "PaymentShippingEmailPlaceholder": [
-  "Email"
+ "PauseMusicOnRecordInfo": [
+  "Pause music when you start recording a video message"
+ ],
+ "PermissionDrawAboveOtherApps": [
+  "Telegram needs access to draw above other apps to play videos in Picture-in-Picture mode."
  ],
  "PermissionDrawAboveOtherAppsTitle": [
   "Picture-in-Picture"
  ],
- "PermissionOpenSettings": [
-  "Settings"
+ "PermissionNoAudioWithHint": [
+  "**Telegram** needs microphone access so that you can send voice messages. Tap Settings > Permissions, and turn **Microphone** on."
+ ],
+ "PermissionNoCameraMicVideo": [
+  "**Telegram** needs camera and microphone access so that you can send video messages. Tap Settings > Permissions, and turn **Microphone** and **Camera** on."
+ ],
+ "PermissionNoCameraWithHint": [
+  "**Telegram** needs camera access so that you can take photos and videos. Tap Settings > Permissions, and turn **Camera** on."
+ ],
+ "PermissionNoContactsSharing": [
+  "**Telegram** needs access to contacts so that you can share them with your friends. Tap Settings > Permissions, and turn **Contacts** on."
+ ],
+ "PermissionNoLocationFriends": [
+  "**Telegram** needs access to location so that you can share it with your friends. Tap Settings > Permissions, and turn **Location** on."
+ ],
+ "PermissionNoLocationNavigation": [
+  "**Telegram** needs access to location so that you can get directions. Tap Settings > Permissions, and turn **Location** on."
+ ],
+ "PermissionNoLocationPeopleNearby": [
+  "**Telegram** needs access to location so that you can find people nearby. Tap Settings > Permissions, and turn **Location** on."
+ ],
+ "PermissionStorageWithHint": [
+  "**Telegram** needs storage access so you can send and save photos, videos, music and other documents. Tap Settings > Permissions, and turn **Files and media** on."
  ],
  "PhoneHidden": [
   "Unknown"
@@ -1992,35 +1821,26 @@
  "PhoneNumber": [
   "Phone number"
  ],
+ "PhoneNumberAlert": [
+  "Users will see your new number if they have it in their address book or your privacy settings allow them to see it. You can modify this in Settings > Privacy and Security > Phone number."
+ ],
  "PhoneNumberChange2": [
   "Change Number"
  ],
  "PhoneNumberChangeTitle": [
   "Change number"
  ],
+ "PhoneNumberHelp": [
+  "You can change your Telegram number here. Your account and all your cloud data — messages, media, contacts, etc. will be moved to the new number."
+ ],
  "PhoneNumberKeepButton": [
   "Keep %1$s"
- ],
- "PhotoForRestTooltip": [
-  "This photo will be shown to users who are restricted from seeing your real photos."
- ],
- "PinChatsLimitTitle": [
-  "Pinned Chats"
  ],
  "Ping": [
   "Ping: %1$d ms"
  ],
  "Pink": [
   "Pink"
- ],
- "PinnedMessages": [
-  "Pinned Messages"
- ],
- "PlayFile": [
-  "Play File"
- ],
- "PleaseEnterNewFirstPassword": [
-  "Enter a new password"
  ],
  "PopupDisabled": [
   "Disabled"
@@ -2037,26 +1857,23 @@
  "PremiumPreviewAdvancedChatManagement": [
   "Advanced Chat Management"
  ],
+ "PremiumPreviewAdvancedChatManagementDescription": [
+  "Tools to set the default folder, auto-archive and hide new chats from non-contacts."
+ ],
  "PremiumPreviewAnimatedProfiles": [
   "Animated Profile Pictures"
  ],
  "PremiumPreviewAnimatedProfilesDescription": [
   "Video avatars animated in chat lists and chats to allow for additional self-expression."
  ],
- "PremiumPreviewAppIcon": [
-  "Premium App Icons"
- ],
- "PremiumPreviewAppIconDescription2": [
-  "Unlock a wider range of app icons by subscribing to Telegram Premium."
+ "PremiumPreviewAppIconDescription": [
+  "Choose from a selection of Telegram app icons for your homescreen."
  ],
  "PremiumPreviewDownloadSpeed": [
   "Faster Download Speed"
  ],
  "PremiumPreviewDownloadSpeedDescription": [
   "No more limits on the speed with which media and documents are downloaded."
- ],
- "PremiumPreviewEmojiStatus": [
-  "Emoji Statuses"
  ],
  "PremiumPreviewLimits": [
   "Doubled Limits"
@@ -2091,20 +1908,14 @@
  "PremiumPreviewReactions": [
   "Unique Reactions"
  ],
- "PremiumPreviewReactions2": [
-  "Infinite Reactions"
+ "PremiumPreviewReactionsDescription": [
+  "Additional animated reactions on messages, available only to Premium subscribers."
  ],
  "PremiumPreviewStickers": [
   "Premium Stickers"
  ],
  "PremiumPreviewStickersDescription": [
   "Exclusive enlarged stickers featuring additional effects, updated regularly."
- ],
- "PremiumPreviewTranslations": [
-  "Real-Time Translation"
- ],
- "PremiumPreviewTranslationsDescription": [
-  "Real-time translation of chats and channels into other languages."
  ],
  "PremiumPreviewUploads": [
   "Unlimited Cloud Storage"
@@ -2115,6 +1926,9 @@
  "PremiumPreviewVoiceToText": [
   "Voice-to-Text Conversion"
  ],
+ "PremiumPreviewVoiceToTextDescription": [
+  "Ability to read the transcript of any incoming voice message."
+ ],
  "PremiumPreviewWallpaper": [
   "Wallpaper for Both Sides"
  ],
@@ -2124,8 +1938,17 @@
  "PremiumStickers": [
   "Premium Stickers"
  ],
+ "PriorityInfo": [
+  "Higher priority notifications will work even in Do Not Disturb mode."
+ ],
+ "PrivacyAdvanced": [
+  "Advanced"
+ ],
  "PrivacyBio": [
   "Bio"
+ ],
+ "PrivacyBioInfo": [
+  "You can restrict who can see the bio on your profile with granular precision."
  ],
  "PrivacyBioTitle": [
   "Who can see my bio?"
@@ -2136,6 +1959,9 @@
  "PrivacyBiometryBotsButton": [
   "Bots with biometry access"
  ],
+ "PrivacyBiometryBotsInfo": [
+  "Web apps can request permission for fingerprint check."
+ ],
  "PrivacyBirthday": [
   "Birthday"
  ],
@@ -2144,6 +1970,9 @@
  ],
  "PrivacyBots": [
   "Bots and websites"
+ ],
+ "PrivacyBotsInfo": [
+  "Websites where you've used Telegram to log in."
  ],
  "PrivacyClearPayment": [
   "Payment Info"
@@ -2166,8 +1995,11 @@
  "PrivacyForwards": [
   "Forwarded Messages"
  ],
- "PrivacyForwardsTitle": [
-  "Who can add a link to my account when forwarding my messages?"
+ "PrivacyForwardsContacts": [
+  "Link if allowed by the settings below"
+ ],
+ "PrivacyForwardsEverybody": [
+  "Link to your account"
  ],
  "PrivacyGifts": [
   "Gifts"
@@ -2208,11 +2040,20 @@
  "PrivacyLastSeenPremiumForPremium": [
   "Subscribed to Telegram Premium"
  ],
+ "PrivacyLastSeenPremiumInfo": [
+  "If you subscribe to Premium, you will see other users’ last seen and read time even if you hid yours from them (unless they specifically restricted it)."
+ ],
+ "PrivacyLastSeenPremiumInfoForPremium": [
+  "Because you are a Telegram Premium subscriber, you will see the last seen and read time of all users who are sharing it with you – even if you are hiding yours."
+ ],
  "PrivacyMessages": [
   "Messages"
  ],
  "PrivacyMessagesContactsAndPremium": [
   "My Contacts and Premium users"
+ ],
+ "PrivacyMessagesInfo": [
+  "You can restrict messages from users who are not in your contacts and whom you haven't messaged first.**What is Telegram Premium?**"
  ],
  "PrivacyMessagesTitle": [
   "Who can send me messages?"
@@ -2241,11 +2082,26 @@
  "PrivacyPaymentsClear": [
   "Clear Payment and Shipping Info"
  ],
+ "PrivacyPaymentsClearAlertText": [
+  "Are you sure you want to clear your payment and shipping info?"
+ ],
  "PrivacyPaymentsClearAlertTitle": [
   "Clear payment info"
  ],
  "PrivacyPhone": [
   "Phone Number"
+ ],
+ "PrivacyPhoneInfo": [
+  "Users who have your number saved in their contacts will also see it on Telegram."
+ ],
+ "PrivacyPhoneInfo2": [
+  "You can add users or entire groups as exceptions that will override the settings above."
+ ],
+ "PrivacyPhoneInfo3": [
+  "Users who add your number to their contacts will see it on Telegram only if they are your contacts."
+ ],
+ "PrivacyPhoneInfo4": [
+  "This public link opens a chat with you:"
  ],
  "PrivacyPhoneTitle": [
   "Who can see my phone number?"
@@ -2267,9 +2123,6 @@
  ],
  "PrivacyProfilePhoto": [
   "Profile Photos"
- ],
- "PrivacyProfilePhotoTitle": [
-  "Who can see my profile photos?"
  ],
  "PrivacySettings": [
   "Privacy and Security"
@@ -2301,18 +2154,6 @@
  "PrivacyValueOnlyBots": [
   "Mini Apps"
  ],
- "PrivacyVoiceMessages": [
-  "Voice Messages"
- ],
- "PrivacyVoiceMessagesPremiumOnly": [
-  "Only subscribers of *Telegram Premium* can restrict receiving voice messages."
- ],
- "PrivacyVoiceMessagesTitle": [
-  "Who can send me voice or video messages?"
- ],
- "PrivateChats": [
-  "Private Chats"
- ],
  "PrivateMessagesChargePremiumLocked": [
   "Unlock with Telegram Premium"
  ],
@@ -2334,11 +2175,11 @@
  "ProfilePopupNotification": [
   "Popup notifications"
  ],
+ "ProfilePopupNotificationInfo": [
+  "New messages from this contact will appear on your screen when you are not using Telegram."
+ ],
  "Proxy": [
   "Proxy"
- ],
- "ProxyAddedSuccess": [
-  "Proxy added."
  ],
  "ProxyConnections": [
   "Connections"
@@ -2346,23 +2187,29 @@
  "ProxyDetails": [
   "Proxy Details"
  ],
- "ProxyRotationTimeoutSeconds": [
-  "%1$d s"
- ],
  "ProxySettings": [
   "Proxy Settings"
- ],
- "PublicLinksLimitTitle": [
-  "Public Links"
  ],
  "Purple": [
   "Purple"
  ],
+ "QRCodeLinkHelpFolder": [
+  "Anyone on Telegram can scan this code to add the folder and join all the chats included in its invite link."
+ ],
+ "QRCodePermissionNoCamera": [
+  "Telegram needs access to your camera so that you can scan QR codes."
+ ],
  "RaiseToListen": [
   "Raise to Listen"
  ],
+ "RaiseToListenInfo": [
+  "Switch sound to the earpiece by raising the phone to your ear"
+ ],
  "RaiseToSpeak": [
   "Raise to Speak"
+ ],
+ "RaiseToSpeakInfo": [
+  "Record voice messages by raising the phone to your ear"
  ],
  "ReEnterPassword": [
   "Re-enter password"
@@ -2379,20 +2226,11 @@
  "Refresh": [
   "Refresh"
  ],
- "Remove": [
-  "Remove"
- ],
- "RemovePublicPhoto": [
-  "Remove Public Photo"
- ],
  "RepeatDisabled": [
   "Off"
  ],
  "RepeatNotifications": [
   "Repeat Notifications"
- ],
- "RepeatNotificationsNever": [
-  "Never"
  ],
  "RequireMonthlyFeePriceHintTest5Minutes": [
   "Stars Amount per 5 minutes"
@@ -2400,14 +2238,8 @@
  "RequireMonthlyFeePriceTest5Minutes": [
   "~%s/5min"
  ],
- "ResendCode": [
-  "Resend Code"
- ],
  "Reset": [
   "Reset"
- ],
- "ResetAllNotifications": [
-  "Reset All Notifications"
  ],
  "ResetAutomaticMediaDownload": [
   "Reset Auto-Download Settings"
@@ -2418,23 +2250,32 @@
  "ResetChatBackgrounds": [
   "Reset Chat Wallpapers"
  ],
+ "ResetChatBackgroundsAlert": [
+  "Are you sure you want to reset all chat wallpapers?"
+ ],
  "ResetChatBackgroundsAlertTitle": [
   "Reset chat wallpapers"
  ],
- "ResetCustomNotifications": [
-  "Reset to default settings"
+ "ResetChatBackgroundsInfo": [
+  "Remove all uploaded wallpapers and restore the pre-installed ones."
  ],
- "ResetCustomNotificationsAlertTitle": [
-  "Reset notifications"
+ "ResetMyAccount": [
+  "RESET MY ACCOUNT"
  ],
- "ResetNotificationsText": [
-  "All notification settings reset to default"
+ "ResetMyAccountText": [
+  "You will lose all your Telegram chats, messages, media and files if you proceed with resetting your account."
  ],
  "ResetPassword": [
   "Reset password"
  ],
+ "ResetPasswordWait": [
+  "You recently requested a password reset that was canceled. Please wait %1$s before making a new request."
+ ],
  "ResetStatistics": [
   "Reset Statistics"
+ ],
+ "ResetStatisticsAlert": [
+  "Do you want to reset your usage statistics?"
  ],
  "ResetStatisticsAlertTitle": [
   "Reset statistics"
@@ -2442,8 +2283,17 @@
  "Restore": [
   "Restore"
  ],
+ "RestorePasswordNoEmailText2": [
+  "Since you didn’t provide a recovery email when setting up your password, your remaining options are either to remember your password or wait 7 days until your password is reset."
+ ],
  "RestorePasswordResetIn": [
   "You can reset your password in %1$s."
+ ],
+ "RestorePasswordResetPasswordOk": [
+  "Your 2-Step Verification password was reset."
+ ],
+ "RestorePasswordResetPasswordText": [
+  "Are you sure you want to reset your 2-Step Verification password?"
  ],
  "RoundVideoGeneral": [
   "Recorder"
@@ -2454,50 +2304,11 @@
  "SETTINGS": [
   "Settings"
  ],
- "Save": [
-  "Save"
+ "SaveChangesAlertText": [
+  "Do you want to apply the new colors you chose?"
  ],
  "SaveChangesAlertTitle": [
   "Save changes?"
- ],
- "SaveException": [
-  "Save exception"
- ],
- "SaveTheme": [
-  "SAVE THEME"
- ],
- "SaveToGallery": [
-  "Save to Gallery"
- ],
- "SaveToGalleryChannels": [
-  "Channels"
- ],
- "SaveToGalleryException": [
-  "Exception"
- ],
- "SaveToGalleryGroups": [
-  "Groups"
- ],
- "SaveToGalleryPhotos": [
-  "Photos"
- ],
- "SaveToGalleryPrivate": [
-  "Private Chats"
- ],
- "SaveToGallerySettings": [
-  "Save to Gallery"
- ],
- "SaveToGalleryVideos": [
-  "Videos"
- ],
- "SavedGifsLimitTitle": [
-  "Saved GIFs"
- ],
- "ScreenCaptureHeader": [
-  "App Content in Task Switcher"
- ],
- "ScreenCaptureShowContent": [
-  "Show Content"
  ],
  "SdCard": [
   "SD Card"
@@ -2523,29 +2334,14 @@
  "SearchInSettings": [
   "Search Settings and FAQ"
  ],
- "SecretChat": [
-  "Secret Chats"
- ],
- "SecretWebPage": [
-  "Link Previews"
- ],
  "SecurityTitle": [
   "Security"
- ],
- "Select": [
-  "Select"
  ],
  "SelectAll": [
   "Select All"
  ],
- "SelectChats": [
-  "Select Chats"
- ],
  "SelectColor": [
   "Select color"
- ],
- "SelectColorTitle": [
-  "Select a Color"
  ],
  "SelectFromGallery": [
   "Select from Gallery"
@@ -2553,8 +2349,11 @@
  "SendAGift": [
   "Send a Gift"
  ],
- "SendByEnter": [
-  "Send with Enter"
+ "SessionsInfo": [
+  "Manage your sessions on all your devices."
+ ],
+ "SessionsListInfo": [
+  "The official Telegram app is available for Android, iPhone, iPad, Windows, macOS and Linux."
  ],
  "SessionsSelfDestruct": [
   "Sessions self-destruct"
@@ -2562,14 +2361,17 @@
  "SessionsTitle": [
   "Devices"
  ],
- "Set": [
-  "Set"
- ],
  "SetAdditionalPassword": [
   "Set Additional Password"
  ],
+ "SetAdditionalPasswordInfo": [
+  "You can set a password that will be required when you log in on a new device in addition to the code you get via SMS."
+ ],
  "SetAsMain": [
   "Set as Main"
+ ],
+ "SetBackground": [
+  "SET WALLPAPER"
  ],
  "SetColor": [
   "Set a color"
@@ -2577,14 +2379,32 @@
  "SetPasscode": [
   "Set a Passcode"
  ],
- "SetPhotoForRest": [
-  "Set Public Photo"
+ "SetPasscodeInfo": [
+  "Lock the app with a passcode so that others can't open it."
  ],
  "SetProfilePhoto": [
   "Set Profile Photo"
  ],
- "SetRecoveryEmail": [
-  "Set Recovery Email"
+ "SetUrlAvailable": [
+  "%1$s is available."
+ ],
+ "SetUrlChecking": [
+  "Checking link..."
+ ],
+ "SetUrlInUse": [
+  "Sorry, this link is already taken."
+ ],
+ "SetUrlInvalid": [
+  "Sorry, this link is invalid."
+ ],
+ "SetUrlInvalidLong": [
+  "The link must not exceed 64 characters."
+ ],
+ "SetUrlInvalidShort": [
+  "A link must have at least 5 characters."
+ ],
+ "SetUrlInvalidStartNumber": [
+  "Sorry, the link can't start with a number."
  ],
  "SetUrlPlaceholder": [
   "Link"
@@ -2670,6 +2490,9 @@
  "SettingsRecent": [
   "Recent searches"
  ],
+ "SettingsSearchFaq": [
+  "FAQ"
+ ],
  "SettingsSwitchToDayMode": [
   "Switch to Day Mode"
  ],
@@ -2682,11 +2505,17 @@
  "ShareQrCode": [
   "Share QR Code"
  ],
+ "ShowAllThemes": [
+  "Show all Themes"
+ ],
  "ShowMoreEmojiPacks": [
   "Show More Emoji"
  ],
  "ShowNotificationsFor": [
   "Show notifications from"
+ ],
+ "ShowNotificationsForInfo": [
+  "Turn this off if you want to receive notifications only from the account you are currently using."
  ],
  "ShowSensitiveContent": [
   "Show 18+ Content"
@@ -2694,20 +2523,11 @@
  "ShowTranslateButton": [
   "Show Translate Button"
  ],
- "ShowTranslateChatButton": [
-  "Translate Entire Chats"
+ "SimilarChannelsLimitSubtitle": [
+  "View up to %d similar channels"
  ],
  "SimilarChannelsLimitTitle": [
   "Similar Channels"
- ],
- "SmartNotifications": [
-  "Smart Notifications"
- ],
- "SmartNotificationsDisabled": [
-  "Disable"
- ],
- "SmartNotificationsInfo": [
-  "%1$d / %2$s"
  ],
  "Sound": [
   "Sound"
@@ -2725,6 +2545,10 @@
  "StatisticsAndBoosts": [
   "Statistics"
  ],
+ "StickerSets": [
+  "%1$s sticker set",
+  "%1$s sticker sets"
+ ],
  "Stickers": [
   "%1$d sticker",
   "%1$d stickers"
@@ -2735,8 +2559,8 @@
  "StickersArchivedInfo": [
   "%1$s has been moved to your archive."
  ],
- "StickersCopy": [
-  "Copy link"
+ "StickersBotInfo": [
+  "Artists are welcome to add their own sticker sets using our @stickers bot."
  ],
  "StickersHide": [
   "Archive"
@@ -2759,17 +2583,8 @@
  "StickersReorder": [
   "Reorder"
  ],
- "StickersReorderHint": [
-  "Drag stickers to reorder your sets."
- ],
  "StickersSettings": [
   "Settings"
- ],
- "StickersShare": [
-  "Share"
- ],
- "StorageCleared": [
-  "Storage Cleared"
  ],
  "StoragePath": [
   "Storage Path"
@@ -2783,23 +2598,20 @@
  "StorageUsage": [
   "Storage Usage"
  ],
+ "StoryAutoExceptions": [
+  "Automatic Exceptions"
+ ],
+ "StoryAutoExceptionsInfo": [
+  "Automatically enable story notifications from the 5 users you contact most frequently."
+ ],
  "Streaming": [
   "Streaming"
  ],
  "SubscribeToPremium": [
   "Subscribe for %s per month"
  ],
- "SubscribeToPremiumNoPrice": [
-  "Subscribe"
- ],
- "SubscribeToPremiumNotAvailable": [
-  "Subscription not available"
- ],
- "SubscribeToPremiumOfficialAppNeeded": [
-  "**Official app needed**"
- ],
- "SuggestContacts": [
-  "Suggest Frequent Contacts"
+ "SuggestContactsAlert": [
+  "This will delete all data about the people you message frequently as well as the inline bots you are likely to use."
  ],
  "SuggestStickers": [
   "Suggest stickers by emoji"
@@ -2834,9 +2646,6 @@
  "SyncContacts": [
   "Sync Contacts"
  ],
- "SyncContactsDelete": [
-  "Delete Synced Contacts"
- ],
  "SystemTones": [
   "System tones"
  ],
@@ -2849,23 +2658,23 @@
  "Teal": [
   "Teal"
  ],
+ "TelegramCacheSize": [
+  "%s Telegram Cache"
+ ],
  "TelegramFAQ": [
   "Telegram FAQ"
- ],
- "TelegramPassport": [
-  "Telegram Passport"
  ],
  "TelegramPremium": [
   "Telegram Premium"
  ],
- "TelegramPremiumUserDialogTitle": [
-  "**%s** is a subscriber of Telegram Premium."
- ],
- "TelegramPremiumUserStatusDefaultDialogTitle": [
-  "This is %1$s's current status."
+ "TelegramPremiumSubtitle": [
+  "Go **beyond the limits** and **unlock dozens of exclusive** features by subscribing to **Telegram Premium**."
  ],
  "TelegramTones": [
   "Telegram tones"
+ ],
+ "TelegramVersion": [
+  "Telegram for Android %1$s"
  ],
  "TerminateAllSessions": [
   "Terminate All Other Sessions"
@@ -2879,29 +2688,29 @@
  "TerminateSession": [
   "Terminate Session"
  ],
+ "TerminateWebSessionInfo": [
+  "Tap to disconnect from your Telegram account."
+ ],
  "TerminateWebSessionStop": [
   "Block %1$s"
- ],
- "TerminateWebSessionsTitle": [
-  "Disconnect websites"
  ],
  "TextSizeHeader": [
   "Message text size"
  ],
- "Theme": [
-  "Theme"
- ],
  "ThemeArcticBlue": [
   "Arctic"
  ],
- "ThemeClassic": [
-  "Classic"
+ "ThemeCreateHelp2": [
+  "You can change the link of your theme.Theme links must be longer than 5 characters and can use a-z, 0-9 and underscores."
  ],
  "ThemeDark": [
   "Dark"
  ],
- "ThemeDay": [
-  "Day"
+ "ThemeGraphite": [
+  "Graphite"
+ ],
+ "ThemeHelpLink": [
+  "Your theme will be updated for all users each time you change it. Anyone can install it using this link:%1$s"
  ],
  "ThemeInstallCount": [
   "%1$d person is using this theme",
@@ -2913,44 +2722,23 @@
  "ThemeNight": [
   "Night"
  ],
- "ThemePreview": [
-  "Theme Preview"
- ],
- "ThemePreviewDialog1": [
-  "Eva Summer"
- ],
- "ThemePreviewDialog2": [
-  "Your inner Competition"
- ],
- "ThemePreviewDialog3": [
-  "Mike Apple"
- ],
- "ThemePreviewDialog4": [
-  "Paul Newman"
- ],
- "ThemePreviewDialog5": [
-  "Old Pirates"
- ],
- "ThemePreviewDialog6": [
-  "Kate Bright"
- ],
- "ThemePreviewDialog7": [
-  "Nick K"
- ],
- "ThemePreviewDialog8": [
-  "Adler Toberg"
- ],
- "ThemePreviewLine3Reply": [
-  "Lucio"
- ],
  "ThemeResetToDefaults": [
   "Reset to default"
+ ],
+ "ThemeResetToDefaultsText": [
+  "Are you sure you want to reset text size and color settings?"
  ],
  "ThemeResetToDefaultsTitle": [
   "Reset settings"
  ],
  "ThemeSetUrl": [
   "Set link"
+ ],
+ "ThemeSetUrlHelp": [
+  "You can use a-z, 0-9 and underscores.Minimum length is 5 characters."
+ ],
+ "ThemeUrl": [
+  "Theme Link"
  ],
  "Times": [
   "%1$d time",
@@ -2959,17 +2747,14 @@
  "TotalDataUsage": [
   "Total"
  ],
- "TotalNetworkUsage": [
-  "Total network usage"
+ "TotalDeviceFreeSize": [
+  "%s Free"
+ ],
+ "TotalDeviceSize": [
+  "%s Other Apps"
  ],
  "TranslateMessages": [
   "Translate Messages"
- ],
- "TurnPasswordOff": [
-  "Disable Password"
- ],
- "TurnPasswordOffQuestionTitle": [
-  "Disable password"
  ],
  "TwoStepVerification": [
   "Two-Step Verification"
@@ -2980,8 +2765,8 @@
  "TwoStepVerificationPasswordSet": [
   "Password Set!"
  ],
- "TwoStepVerificationTitle": [
-  "Two-Step Verification"
+ "TwoStepVerificationPasswordSetInfo": [
+  "This password will be required when you log in on a new device in addition to the code you get in the SMS."
  ],
  "TypePrivateGroupRestrictedForwards": [
   "Private restricted"
@@ -2989,23 +2774,11 @@
  "Unavailable": [
   "Unavailable"
  ],
- "Unblock": [
-  "Unblock user"
- ],
- "UnlockFingerprint": [
-  "Unlock with Fingerprint"
- ],
- "UnlockPremiumIcons": [
-  "Unlock Premium Icons"
- ],
  "UnsavedChanges": [
   "Unsaved Changes"
  ],
- "UpToFileSize": [
-  "Up to %s"
- ],
- "UpdatePhotoForRest": [
-  "Update Public Photo"
+ "UnsavedChangesMessage": [
+  "You have changed the settings of this invite link. Apply changes?"
  ],
  "UploadSound": [
   "Upload sound"
@@ -3025,26 +2798,26 @@
  "UseProxyAddress": [
   "Server"
  ],
+ "UseProxyInfo": [
+  "SOCKS5 proxy settings."
+ ],
  "UseProxyPassword": [
   "Password"
  ],
  "UseProxyPort": [
   "Port"
  ],
- "UseProxyRotation": [
-  "Auto-switch proxies"
- ],
  "UseProxySecret": [
   "Secret"
- ],
- "UseProxySettings": [
-  "Use Proxy"
  ],
  "UseProxySocks5": [
   "SOCKS5 Proxy"
  ],
  "UseProxyTelegram": [
   "MTProto Proxy"
+ ],
+ "UseProxyTelegramInfo": [
+  "MTProto proxy settings."
  ],
  "UseProxyTelegramInfo2": [
   "This proxy may display a sponsored channel in your chat list. This doesn't reveal any of your Telegram traffic."
@@ -3067,29 +2840,53 @@
  "UserColorApplied": [
   "Your name color has been updated!"
  ],
+ "UserColorApplyIcon": [
+  "Apply Color and Icon"
+ ],
+ "UserColorApplyPremium": [
+  "Subscribe to **Telegram Premium** to choose a custom color for your name."
+ ],
+ "UserColorHint": [
+  "This color will be used for your name, the links you send, and replies to your messages."
+ ],
+ "UserColorPreview": [
+  "Your name and replies to your messages will be shown in the selected color."
+ ],
+ "UserColorPreviewLinkDescription": [
+  "Previews of links you send will also use this color."
+ ],
+ "UserColorPreviewLinkTitle": [
+  "Link Preview"
+ ],
  "UserColorPreviewReply": [
   "Reply to your message"
+ ],
+ "UserColorPreviewTitle": [
+  "Color Preview"
+ ],
+ "UserColorTitle": [
+  "Your Name Color"
  ],
  "UserColorUnsaved": [
   "Unsaved Changes"
  ],
+ "UserColorUnsavedMessage": [
+  "You have changed your color or icon settings. Apply changes?"
+ ],
  "UserReplyIcon": [
   "Add Icons to Replies"
  ],
+ "UserReplyIconHint": [
+  "Make replies to your messages stand out by adding custom icons to them."
+ ],
  "UserReplyIconOff": [
   "Off"
- ],
- "UserRestrictionsApplyChanges": [
-  "Unsaved Changes"
  ],
  "Username": [
   "Username"
  ],
  "UsernameEmpty": [
   "None"
- ],
- "VerificationCode": [
-  "Verification Code"
  ],
  "Vibrate": [
   "Vibrate"
@@ -3099,6 +2896,12 @@
  ],
  "ViewExceptions": [
   "View Exceptions"
+ ],
+ "VoipNeedMicCameraPermissionWithHint": [
+  "**Telegram** needs camera and microphone access so that you can make video calls. Tap Settings > Permissions, and turn **Microphone** and **Camera** on."
+ ],
+ "VoipNeedMicPermissionWithHint": [
+  "**Telegram** needs microphone access so that you can make calls. Tap Settings > Permissions, and turn **Microphone** on."
  ],
  "VoipNoiseCancellation": [
   "Noise suppression"
@@ -3167,17 +2970,11 @@
  "White": [
   "White"
  ],
- "WhoCanAddMe": [
-  "Who can add me?"
- ],
  "WhoCanCallMe": [
   "Who can call me?"
  ],
- "WidgetShortcuts": [
-  "Shortcuts"
- ],
- "WillUnmuteIn": [
-  "In %1$s"
+ "WidgetPasscodeEnable": [
+  "​Your passcode **will not affect** widgets added to homescreen."
  ],
  "Years": [
   "%1$d year",
@@ -3189,20 +2986,20 @@
  "YourEmail": [
   "Your email"
  ],
- "YourEmailAlmostThere": [
-  "Almost there!"
- ],
  "YourEmailSkip": [
   "Skip"
  ],
  "YourEmailSkipWarning": [
   "Warning"
  ],
- "YourPassword": [
-  "Your Password"
+ "YourEmailSuccessChangedText": [
+  "Your recovery email for Two-Step Verification has been changed."
  ],
  "YourPasswordHeader": [
   "Your password"
+ ],
+ "YourPasswordRemember": [
+  "Your account is protected by 2-Step Verification.Do you still remember your password?"
  ],
  "YourPasswordRememberNo": [
   "Not sure"
@@ -3215,5 +3012,8 @@
  ],
  "YourPublicCommunities": [
   "Your public communities"
+ ],
+ "telegram_passport": [
+  "Telegram Passport"
  ]
 }

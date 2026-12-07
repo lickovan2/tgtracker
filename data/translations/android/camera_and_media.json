@@ -5,11 +5,17 @@
  "AddAnExplanation": [
   "Add an explanation"
  ],
+ "AddAnExplanationInfo": [
+  "Users will see this text after choosing the wrong answer, good for educational purposes."
+ ],
  "AddAnOption": [
   "Add an Option..."
  ],
  "AddAnOptionInfo": [
   "You can add %1$s."
+ ],
+ "AddAnOptionInfoMax": [
+  "You have added the maximum number of options."
  ],
  "AddCaption": [
   "Add a caption..."
@@ -26,14 +32,29 @@
  "AnonymousPoll": [
   "Anonymous Poll"
  ],
+ "AnswerOptions": [
+  "Answer options"
+ ],
  "AppFolderInfo": [
   "Browse the app's folder"
+ ],
+ "AreYouSureDeleteGIF": [
+  "Are you sure you want to delete this GIF?"
+ ],
+ "AreYouSureDeleteGIFEveryone": [
+  "Are you sure you want to delete this GIF for everyone?"
  ],
  "AreYouSureDeleteGIFTitle": [
   "Delete GIF"
  ],
+ "AreYouSureDeletePhotoEveryone": [
+  "Are you sure you want to delete this photo for everyone?"
+ ],
  "AreYouSureDeletePhotoTitle": [
   "Delete photo"
+ ],
+ "ArticleDateByAuthor": [
+  "%1$s by %2$s"
  ],
  "AttachContact": [
   "Contact"
@@ -46,6 +67,9 @@
  ],
  "AttachMusic": [
   "Music"
+ ],
+ "AudioTitle": [
+  "Shared Music"
  ],
  "AudioUnknownArtist": [
   "Unknown artist"
@@ -62,8 +86,17 @@
  "Cancel": [
   "Cancel"
  ],
+ "CancelPollAlertText": [
+  "Are you sure you want to discard this poll?"
+ ],
  "CancelPollAlertTitle": [
   "Discard poll?"
+ ],
+ "CantPlayVideo": [
+  "App was unable to play this video. Try to play it with external player?"
+ ],
+ "ChatCamera": [
+  "Camera"
  ],
  "ChatDocument": [
   "File"
@@ -74,6 +107,9 @@
  "ChatLocation": [
   "Location"
  ],
+ "ChatVideo": [
+  "Video"
+ ],
  "ChromecastStartedTo": [
   "Started streaming media to %s."
  ],
@@ -82,6 +118,9 @@
  ],
  "Contrast": [
   "Contrast"
+ ],
+ "CreateLinkHeader": [
+  "CREATE"
  ],
  "Crop": [
   "CROP"
@@ -119,6 +158,9 @@
  "DiscardChanges": [
   "Discard changes"
  ],
+ "DocumentsTitle": [
+  "Shared Files"
+ ],
  "Done": [
   "Done"
  ],
@@ -142,6 +184,9 @@
  ],
  "EditMessageReplaceVideo": [
   "Replace video"
+ ],
+ "EditorMuteHint": [
+  "Sound is now muted, so the video will play and loop like a GIF."
  ],
  "EditorSetCover": [
   "Edit Cover"
@@ -176,6 +221,12 @@
  "EmojiSuggestions": [
   "Emoji suggestions"
  ],
+ "EmojiSuggestionsInfo": [
+  "**Telegram** lets you find emoji by thousands of keywords, but there is always something missing. If you want to suggest a new emoji replacement, you can help us by visiting:"
+ ],
+ "EmojiSuggestionsUrl": [
+  "https://translations.telegram.org/%1$s/emoji"
+ ],
  "Enhance": [
   "Enhance"
  ],
@@ -192,6 +243,10 @@
   "%1$d file",
   "%1$d files"
  ],
+ "FilesSavedHint": [
+  "File saved to Downloads.",
+  "%1$d files saved to Downloads."
+ ],
  "FinalResults": [
   "Final Results"
  ],
@@ -205,11 +260,17 @@
  "GalleryInfo": [
   "To send images without compression"
  ],
+ "GifCaption": [
+  "GIF Caption"
+ ],
  "GifsTab2": [
   "GIFs"
  ],
  "Grain": [
   "Grain"
+ ],
+ "GroupPhotosHelp": [
+  "Group media into one message"
  ],
  "Highlights": [
   "Highlights"
@@ -225,6 +286,9 @@
  ],
  "January": [
   "January"
+ ],
+ "LinksTitle": [
+  "Shared Links"
  ],
  "MainChannelProfilePhotoSetHint": [
   "This is the main channel photo now."
@@ -250,8 +314,17 @@
  "NewPoll": [
   "New Poll"
  ],
+ "NoAudio": [
+  "Add files to the music library on your device to see them here."
+ ],
  "NoAudioFound": [
   "No results found"
+ ],
+ "NoAudioFoundInfo": [
+  "There are no matches with **%1$s** in your music library."
+ ],
+ "NoAudioFoundPlayerInfo": [
+  "There are no matches for **%1$s**."
  ],
  "NoEmojiFound": [
   "No emoji found"
@@ -259,8 +332,29 @@
  "NoGIFsFound": [
   "No GIFs found"
  ],
+ "NoMedia": [
+  "Share photos and videos in this chat and access them on any of your devices."
+ ],
+ "NoMediaSecret": [
+  "Photos and videos from this chat will be shown here."
+ ],
  "NoPhotos": [
   "No photos yet"
+ ],
+ "NoSharedAudio": [
+  "Share music in this chat and access it on any of your devices."
+ ],
+ "NoSharedAudioSecret": [
+  "Music from this chat will be shown here."
+ ],
+ "NoSharedFiles": [
+  "Share files and documents in this chat and access them on any of your devices."
+ ],
+ "NoSharedLinks": [
+  "Share links in this chat and access them on any of your devices."
+ ],
+ "NoSharedVoiceSecret": [
+  "Voice messages from this chat will be shown here."
  ],
  "NoVotes": [
   "No votes"
@@ -296,6 +390,27 @@
  "PaintEdit": [
   "Edit"
  ],
+ "PaintFramed": [
+  "Framed"
+ ],
+ "PaintMarker": [
+  "Marker"
+ ],
+ "PaintNeon": [
+  "Neon"
+ ],
+ "PaintOutlined": [
+  "Outlined"
+ ],
+ "PaintPen": [
+  "Pen"
+ ],
+ "PaintRegular": [
+  "Regular"
+ ],
+ "PhotoCaption": [
+  "Photo Caption"
+ ],
  "PhotoSavedHint": [
   "Photo saved to gallery."
  ],
@@ -307,6 +422,12 @@
   "%1$d photo selected",
   "%1$d photos selected"
  ],
+ "PleaseDownload": [
+  "Please download media first"
+ ],
+ "PleaseStreamDownload": [
+  "Please wait for the video to be fully downloaded."
+ ],
  "Poll": [
   "Poll"
  ],
@@ -315,6 +436,9 @@
  ],
  "PollMultiple": [
   "Multiple Answers"
+ ],
+ "PollQuestion": [
+  "Poll question"
  ],
  "PollQuiz": [
   "Quiz Mode"
@@ -327,6 +451,9 @@
  ],
  "QuestionHint": [
   "Ask a question"
+ ],
+ "QuizInfo": [
+  "Polls in Quiz Mode have one correct answer. Users can't revoke their answers."
  ],
  "RecentFiles": [
   "Recent files"
@@ -354,6 +481,15 @@
  ],
  "SearchEmojiHint": [
   "Search emoji"
+ ],
+ "SearchGifs": [
+  "FIND GIFS"
+ ],
+ "SearchImages": [
+  "FIND IMAGES"
+ ],
+ "SearchImagesInfo": [
+  "WEB SEARCH"
  ],
  "SearchImagesTitle": [
   "Search web"
@@ -418,6 +554,9 @@
  "SharedMediaTab2": [
   "Media"
  ],
+ "SharedMediaTitle": [
+  "Shared Media"
+ ],
  "SharedMusicTab2": [
   "Music"
  ],
@@ -464,8 +603,20 @@
  "StopPoll": [
   "Stop Poll"
  ],
+ "StopPollAlertText": [
+  "If you stop this poll now, nobody will be able to vote in it anymore. This action cannot be undone."
+ ],
  "StopPollAlertTitle": [
   "Stop poll?"
+ ],
+ "SystemRoot": [
+  "System Root"
+ ],
+ "TapForVideo": [
+  "Tap for photo, hold for video"
+ ],
+ "TapHereGifs": [
+  "Tap here to access saved GIFs"
  ],
  "TapToDownload": [
   "Tap to download"
@@ -479,8 +630,14 @@
  "Unvote": [
   "Retract Vote"
  ],
+ "VideoCaption": [
+  "Video Caption"
+ ],
  "VideoChooseCover": [
   "Choose cover"
+ ],
+ "VideoDoesNotSupportStreaming": [
+  "Video not optimized for streaming. You may need to download it in full to play it."
  ],
  "VideoPlayerChromecast": [
   "Chromecast"
@@ -515,5 +672,12 @@
  ],
  "formatDateAtTime": [
   "%1$s at %2$s"
+ ],
+ "formatterMonthYear": [
+  "MMMM yyyy"
+ ],
+ "items": [
+  "%1$d item",
+  "%1$d items"
  ]
 }

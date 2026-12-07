@@ -1790,6 +1790,9 @@
   "View {count} Reply",
   "View {count} Replies"
  ],
+ "ConversationSearchPlaceholder": [
+  "Search this chat"
+ ],
  "ConversationShareLinkTooltipChatOne": [
   "Link shared with **{user}**"
  ],
@@ -2171,7 +2174,7 @@
   "Emoji"
  ],
  "EmojiBotInfo": [
-  "Artists are welcome to add their own emoji packs using our @stickers bot."
+  "Artists are welcome to add their own emoji sets using our @stickers bot."
  ],
  "EmojiCount": [
   "{count} emoji",
@@ -2455,6 +2458,9 @@
  ],
  "ErrorUserBannedInChannel": [
   "You're banned from sending messages in supergroups / channels"
+ ],
+ "ErrorUserChannelsTooMuch": [
+  "One of the users you tried to add is already in too many channels/supergroups"
  ],
  "ErrorUserIsBlocked": [
   "You were blocked by this user"
@@ -3367,6 +3373,9 @@
  "GramEarningsWithdraw": [
   "Withdraw"
  ],
+ "GramGiftReceived": [
+  "Gram Top-Up"
+ ],
  "GramWithdrawError": [
   "An error occurred. Please try again later."
  ],
@@ -3830,11 +3839,11 @@
   "You removed \"{option}\" from the poll."
  ],
  "MessageContainsEmojiPack": [
-  "This message contains emoji from {pack} pack."
+  "This message contains emoji from {pack} set."
  ],
  "MessageContainsEmojiPacks": [
-  "This message contains emoji from **{count} Packs**.",
-  "This message contains emoji from **{count} Packs**."
+  "This message contains emoji from **{count} Set**.",
+  "This message contains emoji from **{count} Sets**."
  ],
  "MessageLockedPremium": [
   "Subscribe to **Premium** to message **{peer}**."
@@ -6802,9 +6811,6 @@
  "TabsPositionTop": [
   "Tabs at the top"
  ],
- "TelegramPremium": [
-  "Telegram Premium"
- ],
  "TelegramPremiumUserGiftedPremiumDialogSubtitle": [
   "You now have access to additional features."
  ],
@@ -7308,6 +7314,9 @@
  ],
  "WalletConnectActionToken": [
   "Token Transfer"
+ ],
+ "WalletConnectActionTransfer": [
+  "Transfer"
  ],
  "WalletConnectActionUnknown": [
   "Unknown Operation"

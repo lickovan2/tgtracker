@@ -226,6 +226,9 @@
  "Chat.MessageForwardInfo.UnavailableStoryHeader": [
   "Expired story from"
  ],
+ "Chat.MessageSeenTimestamp.TodayAt": [
+  "today at %@"
+ ],
  "Chat.ReplyExpiredStory": [
   "Expired story"
  ],
@@ -267,6 +270,9 @@
  ],
  "Common.Done": [
   "Done"
+ ],
+ "Common.Edit": [
+  "Edit"
  ],
  "Common.NotNow": [
   "Not Now"
@@ -421,8 +427,32 @@
  "LiveStreamSettings.WhoCanViewInfo": [
   "[Select people]() who will never see your Live Stories."
  ],
+ "Location.AddThisLocation": [
+  "Add This Location"
+ ],
+ "Location.PollSubtitle.Description": [
+  "Add location to the poll description"
+ ],
+ "Location.PollSubtitle.Explanation": [
+  "Add location to the quiz explanation"
+ ],
+ "Location.PollSubtitle.PollOption": [
+  "Add location to this option"
+ ],
+ "Location.TypeCity": [
+  "City"
+ ],
+ "Location.TypeLocation": [
+  "Location"
+ ],
  "Location.TypeStreet": [
   "Street"
+ ],
+ "Map.ChooseLocationTitle": [
+  "Location"
+ ],
+ "Map.Locating": [
+  "Locating..."
  ],
  "MediaEditor.AddAudio": [
   "Audio"
@@ -445,8 +475,14 @@
  "MediaEditor.Link.LinkName.Placeholder": [
   "Enter a Name"
  ],
+ "MediaEditor.Link.LinkName.Title": [
+  "LINK NAME (OPTIONAL)"
+ ],
  "MediaEditor.Link.LinkTo.Placeholder": [
   "https://somesite.com"
+ ],
+ "MediaEditor.Link.LinkTo.Title": [
+  "LINK TO"
  ],
  "MediaEditor.RemoveAudio": [
   "Remove Audio"
@@ -471,6 +507,9 @@
  ],
  "MediaEditor.Timeline": [
   "Timeline"
+ ],
+ "MediaEditor.VideoRemovalConfirmation": [
+  "Are you sure you want to delete your video message?"
  ],
  "MediaPicker.CombineIntoCollage": [
   "Combine into Collage"
@@ -564,6 +603,12 @@
  "Permissions.ContactsAllowInSettings.v0": [
   "Allow in Settings"
  ],
+ "PlaybackSpeed.Normal": [
+  "Normal"
+ ],
+ "PlaybackSpeed.Title": [
+  "Playback Speed"
+ ],
  "Premium.CreateMultipleStories": [
   "Create Multiple Stories"
  ],
@@ -597,6 +642,9 @@
  ],
  "Report.Title.Story": [
   "Report Story"
+ ],
+ "RichText.AddMediaTitle": [
+  "Add Media"
  ],
  "SendStarReactions.LiveStreamActionButton": [
   "Add  # %@"
@@ -750,12 +798,6 @@
  "Story.AlertStealthModeActiveAction": [
   "Proceed"
  ],
- "Story.AlertStealthModeActiveText": [
-  "If you send a reply or reaction, the creator of the story will see you in the list of viewers."
- ],
- "Story.AlertStealthModeActiveTitle": [
-  "You are in Stealth Mode now"
- ],
  "Story.Camera.AccessOpenSettings": [
   "Open Settings"
  ],
@@ -783,6 +825,19 @@
  "Story.Context.EditCover": [
   "Edit Cover"
  ],
+ "Story.Context.EmbeddedEmojiPack": [
+  "This story contains#[%@]() emoji."
+ ],
+ "Story.Context.EmbeddedStickerPack": [
+  "This story contains#[%@]() stickers."
+ ],
+ "Story.Context.EmbeddedStickers": [
+  "This story contains stickers from [%@]()."
+ ],
+ "Story.Context.EmbeddedStickersValue": [
+  "1 set",
+  "%d sets"
+ ],
  "Story.Context.Privacy": [
   "Who Can See"
  ],
@@ -792,8 +847,14 @@
  "Story.Context.RemoveFromProfile": [
   "Remove from Profile"
  ],
+ "Story.Context.Report": [
+  "Report"
+ ],
  "Story.Context.SaveToChannel": [
   "Post to Profile"
+ ],
+ "Story.Context.SaveToGallery": [
+  "Save to Gallery"
  ],
  "Story.Context.SaveToProfile": [
   "Post to Profile"
@@ -822,6 +883,9 @@
  "Story.ContextMenuPip": [
   "Minimize"
  ],
+ "Story.ContextMenuSD": [
+  "Decrease Quality"
+ ],
  "Story.ContextPrivacy.LabelCloseFriends": [
   "Close Friends"
  ],
@@ -844,14 +908,59 @@
  "Story.ContextShowStoriesTo": [
   "Do Not Hide My Stories From %@"
  ],
+ "Story.ContextStealthMode": [
+  "Hide My View"
+ ],
  "Story.Cover": [
   "Story Cover"
+ ],
+ "Story.Editor.Add": [
+  "Add"
+ ],
+ "Story.Editor.Blur.Linear": [
+  "Linear"
+ ],
+ "Story.Editor.Blur.Off": [
+  "Off"
  ],
  "Story.Editor.Blur.Portrait": [
   "Portrait"
  ],
+ "Story.Editor.Blur.Radial": [
+  "Radial"
+ ],
+ "Story.Editor.Blur.Title": [
+  "Blur"
+ ],
+ "Story.Editor.CollageDraftAllMediaMissing": [
+  "None of the media in this collage are available anymore. This draft will be deleted."
+ ],
+ "Story.Editor.Curves.All": [
+  "All"
+ ],
+ "Story.Editor.Curves.Blue": [
+  "Blue"
+ ],
+ "Story.Editor.Curves.Green": [
+  "Green"
+ ],
+ "Story.Editor.Curves.Red": [
+  "Red"
+ ],
+ "Story.Editor.Done": [
+  "Done"
+ ],
+ "Story.Editor.DownloadingMedia": [
+  "Downloading from iCloud..."
+ ],
+ "Story.Editor.DraftDiscaedText": [
+  "If you go back without saving, you will lose any changes you made."
+ ],
  "Story.Editor.DraftDiscard": [
   "Discard"
+ ],
+ "Story.Editor.DraftDiscardMedia": [
+  "Discard Changes?"
  ],
  "Story.Editor.DraftKeepDraft": [
   "Keep Draft"
@@ -859,9 +968,42 @@
  "Story.Editor.DraftKeepMedia": [
   "Save Draft"
  ],
+ "Story.Editor.ExpirationText": [
+  "Choose how long the story will be visible."
+ ],
  "Story.Editor.ExpirationValue": [
   "1 Hour",
   "%d Hours"
+ ],
+ "Story.Editor.InputPlaceholderAddCaption": [
+  "Add a caption..."
+ ],
+ "Story.Editor.MediaUnavailable": [
+  "This media isn't stored on your device and couldn't be downloaded from iCloud. Check your connection and try again."
+ ],
+ "Story.Editor.MediaUnavailableSomeSkipped": [
+  "Some media isn't stored on your device and couldn't be downloaded from iCloud. Only the available items will be posted."
+ ],
+ "Story.Editor.Next": [
+  "Next"
+ ],
+ "Story.Editor.PreparingVideo": [
+  "Preparing Video..."
+ ],
+ "Story.Editor.Tint.Highlights": [
+  "Highlights"
+ ],
+ "Story.Editor.Tint.Shadows": [
+  "Shadows"
+ ],
+ "Story.Editor.Tool.Brightness": [
+  "Brightness"
+ ],
+ "Story.Editor.Tool.Contrast": [
+  "Contrast"
+ ],
+ "Story.Editor.Tool.Enhance": [
+  "Enhance"
  ],
  "Story.Editor.Tool.Fade": [
   "Fade"
@@ -871,6 +1013,9 @@
  ],
  "Story.Editor.Tool.Highlights": [
   "Highlights"
+ ],
+ "Story.Editor.Tool.Saturation": [
+  "Saturation"
  ],
  "Story.Editor.Tool.Shadows": [
   "Shadows"
@@ -891,26 +1036,23 @@
  "Story.Editor.TooltipLinkPremium": [
   "Subscribe to [Telegram Premium]() to add links."
  ],
- "Story.Editor.TooltipMuted": [
-  "This story will have no sound."
- ],
- "Story.Editor.TooltipMutedWithAudio": [
-  "Original audio will be removed"
- ],
  "Story.Editor.TooltipPremiumCaptionEntities": [
   "Subscribe to [Telegram Premium]() to add links and formatting to your story captions."
  ],
  "Story.Editor.TooltipPremiumCaptionLimitText": [
   "Increase this limit 10x to 2048 characters by subscribing to [Telegram Premium]()."
  ],
- "Story.Editor.TooltipPremiumCaptionLimitTitle": [
-  "Maximum Length Reached"
+ "Story.Editor.TooltipPremiumExpiration": [
+  "Subscribe to [Telegram Premium]() to make your stories disappear after 6, 12 or 48 hours."
  ],
  "Story.Editor.TooltipPremiumReaction": [
   "Subscribe to [Telegram Premium]() to use this reaction."
  ],
  "Story.Editor.TooltipPremiumReactionLimitText": [
   "Upgrade to [Telegram Premium]() to add up to %@ to a story."
+ ],
+ "Story.Editor.TooltipPremiumReactionLimitTitle": [
+  "Increase Limit"
  ],
  "Story.Editor.TooltipPremiumReactionLimitValue": [
   "**%@** reaction sticker",
@@ -922,18 +1064,20 @@
  "Story.Editor.TooltipReachedReactionLimitText": [
   "You can't add more than %@ to a story."
  ],
- "Story.Editor.TooltipSelection": [
-  "Tap here to view your %@ story",
-  "Tap here to view your %@ stories"
+ "Story.Editor.TooltipReachedReactionLimitTitle": [
+  "Limit Reached"
  ],
- "Story.Editor.TooltipUnmuted": [
-  "This story will have sound."
- ],
- "Story.Editor.TooltipUnmutedWithAudio": [
-  "Original audio will be preserved"
+ "Story.Editor.TooltipVideoSavedToPhotos": [
+  "Video saved to Photos."
  ],
  "Story.Editor.TooltipWeatherLimitText": [
   "You can't add more than one weather sticker to a story."
+ ],
+ "Story.Editor.Uploading": [
+  "Uploading..."
+ ],
+ "Story.Footer.NoViews": [
+  "No views yet"
  ],
  "Story.Footer.Uploading": [
   "Uploading..."
@@ -944,6 +1088,15 @@
  ],
  "Story.FooterReplyUnavailable": [
   "You can't reply to this story"
+ ],
+ "Story.ForwardAuthorHiddenTooltip": [
+  "This account was hidden by the user"
+ ],
+ "Story.GroupCommentingRestrictedPlaceholder": [
+  "Comments restricted. Boost the group to unlock."
+ ],
+ "Story.GroupCommentingRestrictedPlaceholderAction": [
+  "Learn More..."
  ],
  "Story.Guide.BackDescription": [
   "Tap the left edge"
@@ -996,6 +1149,12 @@
  "Story.MessageReposted.Personal": [
   "Message reposted to your stories."
  ],
+ "Story.MessagingRestrictedPlaceholder": [
+  "%@ only accepts messages from contacts or Premium users."
+ ],
+ "Story.MessagingRestrictedPlaceholderAction": [
+  "Learn more..."
+ ],
  "Story.PremiumUpgradeStoriesButton": [
   "Upgrade Stories"
  ],
@@ -1020,6 +1179,15 @@
  "Story.Privacy.ChooseCover": [
   "Choose Story Cover"
  ],
+ "Story.Privacy.ChooseCoverChannelInfo": [
+  "Choose a frame from this story to show on the channel's profile page."
+ ],
+ "Story.Privacy.ChooseCoverGroupInfo": [
+  "Choose a frame from the story to show on the group's profile page."
+ ],
+ "Story.Privacy.ChooseCoverInfo": [
+  "Choose a frame from this story to show on your Profile."
+ ],
  "Story.Privacy.ContactsHeader": [
   "CONTACTS"
  ],
@@ -1042,18 +1210,11 @@
  "Story.Privacy.ExcludedPeople": [
   "Excluded Contacts"
  ],
- "Story.Privacy.GrayListPeople": [
-  "1 person",
-  "%@ people"
+ "Story.Privacy.GrayListSelect": [
+  "[Select people]() who will never see your stories."
  ],
  "Story.Privacy.GrayListSelected": [
   "[%@]() will never see your stories."
- ],
- "Story.Privacy.GroupParticipantsLimit": [
-  "You can select groups with up to 200 members."
- ],
- "Story.Privacy.GroupTooLarge": [
-  "Group Too Large"
  ],
  "Story.Privacy.HideMyStoriesFrom": [
   "Hide My Stories From"
@@ -1061,27 +1222,29 @@
  "Story.Privacy.KeepOnChannelPage": [
   "Post to Channel Page"
  ],
+ "Story.Privacy.KeepOnChannelPageInfo": [
+  "Keep this story on the channel page even after it expires in %@."
+ ],
+ "Story.Privacy.KeepOnChannelPageManyInfo": [
+  "Keep these stories on the channel profile even after they expire in %@."
+ ],
  "Story.Privacy.KeepOnGroupPage": [
   "Post to Group Page"
+ ],
+ "Story.Privacy.KeepOnGroupPageInfo": [
+  "Keep this story on group page even after it expires in %@."
+ ],
+ "Story.Privacy.KeepOnGroupPageManyInfo": [
+  "Keep these stories on the group profile even after they expire in %@."
  ],
  "Story.Privacy.KeepOnMyPage": [
   "Post to My Profile"
  ],
- "Story.Privacy.KeepOnMyPageHours": [
-  "1 hour",
-  "%@ hours"
- ],
- "Story.Privacy.KeepOnMyPageInfo": [
-  "Keep this story on your profile even after it expires in %@. Privacy settings will apply."
+ "Story.Privacy.KeepOnMyPageManyInfo": [
+  "Keep these stories on your profile even after they expire in %@. Privacy settings will apply."
  ],
  "Story.Privacy.MentionRestrictedProceed": [
   "Proceed Anyway"
- ],
- "Story.Privacy.MentionRestrictedText": [
-  "The privacy settings of your story will prevent some users you tagged (%@) from viewing it."
- ],
- "Story.Privacy.MentionRestrictedTitle": [
-  "Privacy Restrictions"
  ],
  "Story.Privacy.People": [
   "1 person",
@@ -1121,66 +1284,17 @@
  "Story.Privacy.StartLiveAs": [
   "Start Live Story As"
  ],
- "Story.Privacy.TooltipSharingDisabled": [
-  "Downloading and taking screenshots will be disabled for this story."
- ],
- "Story.Privacy.TooltipSharingDisabledPublic": [
-  "Downloading, sharing and taking screenshots will be disabled for this story."
- ],
- "Story.Privacy.TooltipSharingEnabled": [
-  "Downloading and taking screenshots will be enabled for this story."
- ],
- "Story.Privacy.TooltipSharingEnabledPublic": [
-  "Downloading, sharing and taking screenshots will be enabled for this story."
- ],
- "Story.Privacy.TooltipStoryArchived": [
-  "Users allowed to view your story will see it on your profile even after it expires."
- ],
- "Story.Privacy.TooltipStoryArchivedChannel": [
-  "Users will see this story on the channel page even after it expires."
- ],
- "Story.Privacy.TooltipStoryArchivedGroup": [
-  "Users will see this story on the group page even after it expires."
- ],
- "Story.Privacy.TooltipStoryExpires": [
-  "The story will disappear after it expires."
- ],
  "Story.Privacy.WhoCanViewHeader": [
   "WHO CAN VIEW THIS STORY"
  ],
  "Story.Privacy.WhoCanViewStoriesHeader": [
   "WHO CAN VIEW THESE STORIES"
  ],
- "Story.PrivacyTooltipCloseFriends": [
-  "This story is now shown to your close friends."
- ],
- "Story.PrivacyTooltipContacts": [
-  "This story is now shown to all your contacts."
- ],
- "Story.PrivacyTooltipEveryone": [
-  "This story is now shown to everyone."
- ],
- "Story.PrivacyTooltipNobody": [
-  "This story is now shown only to you."
- ],
  "Story.PrivacyTooltipSelectedContacts": [
   "This story is shown to selected users."
  ],
- "Story.PrivacyTooltipSelectedContacts.Contacts": [
-  "1 contact",
-  "%@ contacts"
- ],
- "Story.PrivacyTooltipSelectedContactsFull": [
-  "%@ can now see this story."
- ],
  "Story.SaveCover": [
   "Save Cover"
- ],
- "Story.ScreenshotBlockedText": [
-  "The story you tried to takea screenshot of is protectedfrom copying by its creator."
- ],
- "Story.ScreenshotBlockedTitle": [
-  "Screenshot Blocked"
  ],
  "Story.SendReactionAsGroupMessage": [
   "Send reaction as a message"
@@ -1191,11 +1305,32 @@
  "Story.SlideToSeek": [
   "Slide left or right to seek"
  ],
+ "Story.StealthMode.ControlText": [
+  "Turn Stealth Mode on to watch stories without appearing in the list of viewers."
+ ],
+ "Story.StealthMode.CooldownAction": [
+  "Available in %@"
+ ],
  "Story.StealthMode.EnableAction": [
   "Enable Stealth Mode"
  ],
  "Story.StealthMode.EnableAndOpenAction": [
   "Enable and Open the Story"
+ ],
+ "Story.StealthMode.NextText": [
+  "Hide my views for the next **%@**."
+ ],
+ "Story.StealthMode.NextTitle": [
+  "Hide Upcoming Views"
+ ],
+ "Story.StealthMode.RecentText": [
+  "Hide my views from the past **%@**."
+ ],
+ "Story.StealthMode.RecentTitle": [
+  "Hide Recent Views"
+ ],
+ "Story.StealthMode.Title": [
+  "Stealth Mode"
  ],
  "Story.StealthMode.ToastCooldownText": [
   "Please wait until **Stealth Mode** is ready to use again."
@@ -1203,8 +1338,14 @@
  "Story.StealthMode.UpgradeAction": [
   "Unlock Stealth Mode"
  ],
- "Story.ToastHideStoriesFrom": [
-  "**%@** will not be able to see your stories."
+ "Story.StealthMode.UpgradeText": [
+  "Subscribe to Telegram Premium to watch stories without appearing in the list of viewers."
+ ],
+ "Story.StealthModePlaceholder": [
+  "Stealth Mode active — {m}:{s}"
+ ],
+ "Story.ToastDeletedContact": [
+  "**%@** has been removed from your contacts."
  ],
  "Story.ToastLinkCopied": [
   "Link copied."
@@ -1212,71 +1353,56 @@
  "Story.ToastPremiumSaveToGallery": [
   "Subscribe to [Telegram Premium]() to save other people's stories that are not protected."
  ],
- "Story.ToastQualityHD.Text": [
-  "You can lower the quality later for faster downloads."
- ],
- "Story.ToastQualityHD.Title": [
-  "Quality Increased"
- ],
- "Story.ToastQualitySD.Text": [
-  "Stories will now download faster."
- ],
- "Story.ToastQualitySD.Title": [
-  "Quality Lowered"
- ],
- "Story.ToastRemovedFromChannelText": [
-  "Story removed from the channel page"
+ "Story.ToastReactionSent": [
+  "Message Sent."
  ],
  "Story.ToastRemovedFromGroupText": [
   "Story removed from the group page"
  ],
- "Story.ToastRemovedFromProfileText": [
-  "Story removed from your profile"
- ],
- "Story.ToastSavedToChannelText": [
-  "Posted stories can be viewed by others on the channel page until an admin removes them."
- ],
  "Story.ToastSavedToChannelTitle": [
   "Story posted to the channel page"
  ],
- "Story.ToastSavedToGroupText": [
-  "Posted stories can be viewed by others on the group page until an admin removes them."
+ "Story.ToastUserBlocked": [
+  "**%@** has been blocked."
  ],
- "Story.ToastSavedToGroupTitle": [
-  "Story saved to the group page"
- ],
- "Story.ToastSavedToProfileText": [
-  "Posted stories can be viewed by others on your profile until you remove them."
- ],
- "Story.ToastSavedToProfileTitle": [
-  "Story posted to your profile"
- ],
- "Story.ToastShowStoriesTo": [
-  "**%@** will be able to see your stories again."
- ],
- "Story.ToastStealthModeActivatedText": [
-  "The creators of stories you viewed in the past **%1$@** or will view in the next **%2$@** won't see you in the list of viewers."
- ],
- "Story.ToastStealthModeActivatedTitle": [
-  "Stealth Mode On"
- ],
- "Story.ToastStealthModeActiveText": [
-  "The creators of stories you view in the next **%@** won't see you in their list of viewers."
- ],
- "Story.ToastStealthModeActiveTitle": [
-  "You are in Stealth Mode now"
+ "Story.ToastViewInChat": [
+  "View in Chat"
  ],
  "Story.TooltipExpired": [
   "This story is no longer available"
  ],
+ "Story.TooltipMessageScheduled": [
+  "Message Scheduled"
+ ],
+ "Story.TooltipMessageSent": [
+  "Message Sent."
+ ],
+ "Story.TooltipPrivacyCloseFriends2": [
+  "You are seeing this story because **%@** added you to their list of Close Friends."
+ ],
+ "Story.TooltipPrivacyContacts": [
+  "Only %@'s contacts can view this story."
+ ],
+ "Story.TooltipPrivacySelectedContacts": [
+  "Only some users %@ selected can view this story."
+ ],
  "Story.TooltipSaved": [
   "Saved"
+ ],
+ "Story.TooltipSaving": [
+  "Saving"
  ],
  "Story.TooltipUnmuteVideoSound": [
   "Tap here to enable sound"
  ],
+ "Story.TooltipVideoHasNoSound": [
+  "This video has no sound"
+ ],
  "Story.UnsupportedAction": [
   "Update Telegram"
+ ],
+ "Story.UnsupportedText": [
+  "This story is not supported byyour version of Telegram."
  ],
  "Story.UpgradeQuality.Action": [
   "Increase Quality"
@@ -1284,11 +1410,23 @@
  "Story.UpgradeQuality.ActionSubtitle": [
   "Premium Required"
  ],
+ "Story.UpgradeQuality.Text": [
+  "Subscribe to Premium to view stories in higher resolution."
+ ],
+ "Story.UpgradeQuality.Title": [
+  "High-Quality Stories"
+ ],
  "Story.ViewGift": [
   "View Gift"
  ],
  "Story.ViewLink": [
   "Open Link"
+ ],
+ "Story.ViewList.ContextSortChannelInfo": [
+  "Choose the order for the list of reactions."
+ ],
+ "Story.ViewList.ContextSortInfo": [
+  "Choose the order for the list of viewers."
  ],
  "Story.ViewList.ContextSortReactions": [
   "Reactions First"
@@ -1299,14 +1437,33 @@
  "Story.ViewList.ContextSortReposts": [
   "Reposts First"
  ],
+ "Story.ViewList.EmptyTextContacts": [
+  "None of your contacts viewed this story."
+ ],
+ "Story.ViewList.PremiumUpgradeAction": [
+  "Learn More"
+ ],
+ "Story.ViewList.PremiumUpgradeText": [
+  "The list of viewers disappears 24 hours after a story expires.To unlock future viewer lists for expired and posted stories, subscribe to [Telegram Premium]()."
+ ],
  "Story.ViewList.TabTitleAll": [
   "All Viewers"
  ],
  "Story.ViewList.TabTitleContacts": [
   "Contacts"
  ],
+ "Story.ViewList.TitleEmpty": [
+  "No Views"
+ ],
  "Story.ViewList.TitleReactions": [
   "Reactions"
+ ],
+ "Story.ViewList.TitleViewers": [
+  "Viewers"
+ ],
+ "Story.ViewList.ViewerCount": [
+  "1 Viewer",
+  "%d Viewers"
  ],
  "Story.ViewLocation": [
   "View Location"
@@ -1314,8 +1471,17 @@
  "Story.ViewMessage": [
   "View Message"
  ],
+ "Story.Views.NoReactions": [
+  "Nobody has reacted toyour story yet."
+ ],
+ "Story.Views.NoViews": [
+  "Nobody has viewedyour story yet."
+ ],
  "Story.Views.ViewsExpired": [
   "List of viewers becomes unavailable **24 hours** after the story expires."
+ ],
+ "Story.Views.ViewsNotRecorded": [
+  "Information about viewers wasn't recorded."
  ],
  "StoryFeed.ContextAddStory": [
   "Add Story"
@@ -1350,33 +1516,17 @@
  "StoryFeed.MyUploading": [
   "Uploading..."
  ],
- "StoryFeed.TooltipArchive": [
-  "Stories from **%@** were moved to the Archive."
- ],
  "StoryFeed.TooltipNotifyOff": [
   "You will no longer receive a notification when **%@** posts a story."
  ],
  "StoryFeed.TooltipNotifyOn": [
   "You will receive a notification whenever **%@** posts a story."
  ],
- "StoryFeed.TooltipPostingDuringCall": [
-  "You can't post stories during a call."
- ],
- "StoryFeed.TooltipPostingDuringGroupCall": [
-  "You can't post stories during a video chat."
- ],
  "StoryFeed.TooltipPremiumPosting": [
   "Posting stories is currently available onlyto subscribers of [Telegram Premium]()."
  ],
  "StoryFeed.TooltipStoryLimit": [
   "You can't post more than **%@** in **24 hours**."
- ],
- "StoryFeed.TooltipStoryLimitValue": [
-  "1 story",
-  "%d stories"
- ],
- "StoryFeed.TooltipUnarchive": [
-  "Stories from **%@** were returned from the Archive."
  ],
  "StoryFeed.ViewAnonymously": [
   "View Anonymously"
@@ -1402,6 +1552,12 @@
  "StoryList.ArchiveDescription": [
   "Only you can see archived stories unless you choose to post them to your profile."
  ],
+ "StoryList.ArchivedEmptyState.Text": [
+  "Upload a new story to view it here"
+ ],
+ "StoryList.ArchivedEmptyState.Title": [
+  "No Archived Stories"
+ ],
  "StoryList.ContextSaveToGallery": [
   "Save to Photos"
  ],
@@ -1410,10 +1566,6 @@
  ],
  "StoryList.DeleteConfirmation.Action": [
   "Delete"
- ],
- "StoryList.DeleteConfirmation.Title": [
-  "Delete 1 story?",
-  "Delete %d stories?"
  ],
  "StoryList.GridHeaderLocationSearch": [
   "1 STORY FROM THIS LOCATION",
@@ -1449,6 +1601,9 @@
  "StoryList.SavedEmptyAction": [
   "Open Archive"
  ],
+ "StoryList.SavedEmptyPosts.Text": [
+  "Publish photos and videos to display on your profile page."
+ ],
  "StoryList.SavedEmptyPosts.Title": [
   "No posts yet..."
  ],
@@ -1470,10 +1625,6 @@
  "StoryList.TitleSaved": [
   "My Stories"
  ],
- "StoryList.ToastArchived.Text": [
-  "Story archived.",
-  "%d stories archived."
- ],
  "StoryList.ToastPinLimit.Text": [
   "You can't pin more than 1 post.",
   "You can't pin more than %d posts."
@@ -1482,36 +1633,13 @@
   "Now it will always be shown on the top.",
   "Now they will always be shown on the top."
  ],
- "StoryList.ToastPinned.Title": [
-  "Story pinned",
-  "%d stories pinned"
- ],
- "StoryList.ToastUnarchived.Text": [
-  "Story unarchived.",
-  "%d stories unarchived."
- ],
  "StoryList.ToastUnpinned.Text": [
   "Story unpinned.",
   "%d stories unpinned."
  ],
- "StoryList.TooltipStoriesDeleted": [
-  "1 story deleted.",
-  "%d stories deleted."
- ],
- "StoryList.TooltipStoriesSavedToChannel": [
-  "Story saved to channel's profile.",
-  "%d stories saved to channel's profile."
- ],
  "StoryList.TooltipStoriesSavedToGroup": [
   "Story saved to group's profile.",
   "%d stories saved to group's profile."
- ],
- "StoryList.TooltipStoriesSavedToProfile": [
-  "Story posted on your profile.",
-  "%d stories posted on your profile."
- ],
- "StoryList.TooltipStoriesSavedToProfileText": [
-  "Posted stories can be viewed by others on your profile until you remove them."
  ],
  "Time.HoursAgo": [
   "%@ hour ago",

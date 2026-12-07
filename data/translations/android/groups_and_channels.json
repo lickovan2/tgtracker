@@ -1,7 +1,4 @@
 {
- "AboutRevenueSharingAds": [
-  "About These Ads"
- ],
  "ActionAddUserSelf": [
   "un1 returned to the group"
  ],
@@ -83,9 +80,6 @@
  "ActionKickUser": [
   "un1 removed un2"
  ],
- "ActionKickUserYou": [
-  "un1 removed you"
- ],
  "ActionLeftUser": [
   "un1 left the group"
  ],
@@ -149,11 +143,8 @@
  "ActionYouRemovedPhoto": [
   "You removed the group photo"
  ],
- "AdHidden": [
-  "You will no longer see ads from Telegram."
- ],
- "AddAdminErrorBlacklisted": [
-  "You can't add this user as an admin because they are in the Removed Users list and you are not allowed to unban them."
+ "ActionsChartTitle": [
+  "Actions"
  ],
  "AddAdminErrorNotAMember": [
   "You can't add this user as an admin because they are not a member of this group and you are not allowed to add them."
@@ -163,15 +154,6 @@
  ],
  "AddBotAsAdmin": [
   "Bots can only be added to channels as admins."
- ],
- "AddEmojiPackHeader": [
-  "Add emoji pack by link"
- ],
- "AddEmojiPackLinkHint": [
-  "emojiset"
- ],
- "AddGroupEmojiPackHint": [
-  "All members will be able to use these emoji in the group, even if they don't have Telegram Premium."
  ],
  "AddMember": [
   "Add Members"
@@ -184,9 +166,6 @@
  ],
  "AddMutual": [
   "Add people to your channel"
- ],
- "AddShortcut": [
-  "Add to Home Screen"
  ],
  "AddSubscriber": [
   "Add subscribers"
@@ -206,9 +185,6 @@
  "AdditionalReactionsDescription": [
   "Unlock a wider range of reactions on messages by subscribing to Telegram Premium."
  ],
- "AdminWillBeRemoved": [
-  "%1$s will be removed from admins if you restrict them."
- ],
  "AllNPhotos": [
   "",
   "All %1$d photos"
@@ -220,9 +196,6 @@
  "AndMoreTypingGroup": [
   "%1$s and %2$d more are typing",
   "%1$s and %2$d more are typing"
- ],
- "AnonymousQuizPoll": [
-  "Anonymous Quiz"
  ],
  "AppName": [
   "Telegram"
@@ -251,9 +224,6 @@
  "AreYouSureDeleteAndExit": [
   "Are you sure you want to delete and leave the group?"
  ],
- "AreYouSureDeleteSingleMessageMega": [
-  "Are you sure you want to delete this message for everyone?"
- ],
  "AttachGifRestrictedForever": [
   "The admins of this group have restricted your ability to send GIFs."
  ],
@@ -281,11 +251,20 @@
  "AutoDelete1Month": [
   "1 month"
  ],
+ "AutoDelete24Hours": [
+  "24 hours"
+ ],
+ "AutoDelete7Days": [
+  "1 week"
+ ],
  "AutoDeleteAfteTitle": [
   "Auto-delete after..."
  ],
  "AutoDeleteAlertGroupInfo": [
   "Automatically delete new messages sent in this group after a certain period of time."
+ ],
+ "AutoDeleteAlertTitle": [
+  "Auto-delete messages"
  ],
  "AutoDeleteCustom": [
   "Custom"
@@ -299,43 +278,21 @@
  "AutoDeletePopupTitle": [
   "Auto-Delete"
  ],
+ "AutoDeleteSet": [
+  "Set for this chat"
+ ],
  "AvailableReactions": [
   "Available reactions"
  ],
  "Back": [
   "Back"
  ],
- "BlockAndDeleteReplies": [
-  "BLOCK AND DELETE REPLIES"
- ],
- "BlockUserMultiTitle": [
-  "Block User"
- ],
- "BlockUserReplyAlert": [
-  "Do you want to block messages from **%1$s**?"
- ],
- "BoostBtn": [
-  "Boost"
- ],
- "BoostExpireOn": [
-  "boost expires on %s"
- ],
  "BoostFeatureBackground": [
   "%d Channel Background",
   "%d Channel Backgrounds"
  ],
- "BoostFeatureBackgroundGroup": [
-  "%d Group Background",
-  "%d Group Backgrounds"
- ],
  "BoostFeatureCustomBackground": [
   "Custom Channel Background"
- ],
- "BoostFeatureCustomBackgroundGroup": [
-  "Custom Group Background"
- ],
- "BoostFeatureCustomEmojiPack": [
-  "Custom Emoji Pack"
  ],
  "BoostFeatureCustomReaction": [
   "%d Custom Reaction",
@@ -352,15 +309,8 @@
   "",
   "%d Colors for Channel Cover"
  ],
- "BoostFeatureProfileColorGroup": [
-  "",
-  "%d Colors for Group Cover"
- ],
  "BoostFeatureProfileIcon": [
   "Custom Logo for Channel Cover"
- ],
- "BoostFeatureProfileIconGroup": [
-  "Custom Logo for Group Cover"
  ],
  "BoostFeatureReplyColor": [
   "%d Styles for Links and Quotes",
@@ -372,12 +322,6 @@
  "BoostFeatureStoriesPerDay": [
   "%d Story Per Day",
   "%d Stories Per Day"
- ],
- "BoostFeatureVoiceToTextConversion": [
-  "Voice-to-Text Conversion"
- ],
- "BoostGroup": [
-  "Boost Group"
  ],
  "BoostLevel": [
   "",
@@ -391,130 +335,11 @@
   "",
   "Level %1$d Required"
  ],
- "BoostLevelUnlocks": [
-  "",
-  "Level %d Unlocks:"
- ],
- "BoostersInfoGroupDescription": [
-  "Your group is currently boosted by these users."
- ],
- "BoostingAddChannelOrGroup": [
-  "Add Group or Channel"
- ],
- "BoostingAdditionalFeaturesSubtitle": [
-  "By gaining **boosts**, your group reaches higher levels and unlocks more features."
- ],
- "BoostingAdditionalFeaturesSubtitleChannel": [
-  "By gaining **boosts**, your channel reaches higher levels and unlocks more features."
- ],
- "BoostingAdditionalFeaturesTitle": [
-  "Additional Features"
- ],
- "BoostingAllMembers": [
-  "All members"
- ],
- "BoostingAvailableIn": [
-  "available in %1$s"
- ],
- "BoostingBoostAgain": [
-  "Boost Again"
- ],
- "BoostingBoostChannelMenu": [
-  "Boost Channel"
- ],
- "BoostingBoostForGroups": [
-  "Boosts for Groups"
- ],
- "BoostingBoostForGroupsInfo": [
-  "Members of your group can **boost** it so that it **levels up** and gets **exclusive features**."
- ],
- "BoostingBoostGroupMenu": [
-  "Boost Group"
- ],
- "BoostingBoostToSendMessages": [
-  "Boost this group to send messages"
- ],
- "BoostingBoostsGroupByUserServiceMsg": [
-  "%s boosted the group"
- ],
- "BoostingBoostsGroupByUserServiceMsgCount": [
-  "",
-  "%2$s boosted the group %1$d times"
- ],
- "BoostingBoostsViaGifts": [
-  "Boosts via Gifts"
- ],
- "BoostingChannelsGroupsIncludedGiveaway": [
-  "Groups and channels included"
- ],
  "BoostingCheckStatistic": [
   "Check your channels’ **Statistics** to see how this giveaway boosted your channel."
  ],
- "BoostingCheckStatisticGroup": [
-  "Check your groups’ **Statistics** to see how this giveaway boosted your group."
- ],
- "BoostingChooseChannelsGroupsNeedToJoin": [
-  "Choose additional groups and channels the users need to join to take part in the giveaway."
- ],
- "BoostingChooseLimitGiveawayGroups": [
-  "Choose if you want to limit the giveaway only to those who joined the group after the giveaway started or to users from specific countries."
- ],
- "BoostingChooseRandomGroup": [
-  "Choose when %d member of your group will be randomly selected to receive Telegram Premium.",
-  "Choose when %d members of your group will be randomly selected to receive Telegram Premium."
- ],
- "BoostingEligibleUsers": [
-  "Users eligible for the giveaway"
- ],
- "BoostingEnableColor": [
-  "Enable Colors"
- ],
- "BoostingEnableEmojiStatus": [
-  "Unlock Emoji Status"
- ],
- "BoostingEnableGroupEmojiPack": [
-  "Unlock Group Emoji Pack"
- ],
- "BoostingEnableLinkIcon": [
-  "Unlock Link Icons"
- ],
- "BoostingEnableProfileColor": [
-  "Unlock Profile Colors"
- ],
- "BoostingEnableProfileIcon": [
-  "Unlock Profile Icons"
- ],
- "BoostingEnableStories": [
-  "Enable Stories"
- ],
- "BoostingEnableWallpaper": [
-  "Unlock Wallpaper"
- ],
- "BoostingFromOtherChannel": [
-  "%d other chat",
-  "%d other chats"
- ],
- "BoostingGetMoreBoostGroup": [
-  "Get more boosts for your group by gifting Premium to your members."
- ],
- "BoostingGetMoreBoostsGroup": [
-  "Get more boosts for your group by gifting Premium to your members."
- ],
- "BoostingGiveAwayAbout": [
-  "About this giveaway"
- ],
  "BoostingGiveAwayFromCountries": [
   "from %1$s"
- ],
- "BoostingGiveawayAdditionPrizeCountNameHint": [
-  "All prizes: **%1$d** %2$s with Telegram Premium subscriptions for %3$s.",
-  "All prizes: **%1$d** %2$s with Telegram Premium subscriptions for %3$s."
- ],
- "BoostingGiveawayAdditionPrizeHint": [
-  "Turn this on if you want to give the winners your own prizes in addition to Premium subscriptions."
- ],
- "BoostingGiveawayCanceledByPayment": [
-  "The channel canceled the prizes by refunding the payment for them."
  ],
  "BoostingGiveawayChannelStarted": [
   "Channel started a giveaway"
@@ -528,10 +353,6 @@
  "BoostingGiveawayDeleteMsgTitle": [
   "Delete announcement"
  ],
- "BoostingGiveawayHowItWorksIncludeText": [
-  "**%2$s** also included **%1$d** **%3$s** with the prizes. The channel admins are responsible for delivering these prizes.",
-  "**%2$s** also included **%1$d** **%3$s** with the prizes. The channel admins are responsible for delivering these prizes."
- ],
  "BoostingGiveawayHowItWorksSubTextDate": [
   "On **%2$s**, Telegram will automatically select **%3$s** random user that joined **%4$s** after **%5$s** on **%6$s**.",
   "On **%2$s**, Telegram will automatically select **%3$s** random users that joined **%4$s** after **%5$s** on **%6$s**."
@@ -540,77 +361,15 @@
   "On **%2$s**, Telegram will automatically select **%3$s** random user that joined **%4$s** and **%5$s** other listed channels after **%6$s** on **%7$s**.",
   "On **%2$s**, Telegram will automatically select **%3$s** random users that joined **%4$s** and **%5$s** other listed channels after **%6$s** on **%7$s**."
  ],
- "BoostingGiveawayHowItWorksTextEndGroup": [
-  "This giveaway was sponsored by the admins of **%2$s**, who acquired **%3$s Telegram Premium** subscription for %4$s for its members.",
-  "This giveaway was sponsored by the admins of **%2$s**, who acquired **%3$s Telegram Premium** subscriptions for %4$s for its members."
- ],
- "BoostingGiveawayHowItWorksTextGroup": [
-  "This giveaway is sponsored by the admins of **%2$s**, who acquired **%3$s Telegram Premium** subscription for %4$s for its members.",
-  "This giveaway is sponsored by the admins of **%2$s**, who acquired **%3$s Telegram Premium** subscriptions for %4$s for its members."
- ],
- "BoostingGiveawayMsgPrizes": [
-  "**%1$d** %2$s",
-  "**%1$d** %2$s"
- ],
- "BoostingGiveawayMsgWithDivider": [
-  "with"
- ],
- "BoostingGiveawayNotEligibleAdminGroup": [
-  "You are not eligible to participate in this giveaway, because you are an admin of participating group (**%1$s**)."
- ],
  "BoostingGiveawayNotEligibleCountry": [
   "You are not eligible to participate in this giveaway because your country is not included in the terms of the giveaway."
- ],
- "BoostingGiveawayPrivateGroup": [
-  "Group is Private"
- ],
- "BoostingGiveawayPrivateGroupWarning": [
-  "Are you sure you want to add a private group? Users won't be able to join it without an invite link."
  ],
  "BoostingGiveawayPrizes": [
   "**Giveaway Prizes**"
  ],
- "BoostingGiveawayResultsMsgAllWinnersReceivedLinks": [
-  "All winners received gift links in private messages."
- ],
- "BoostingGiveawayResultsMsgWinners": [
-  "**Winner**",
-  "**Winners**"
- ],
- "BoostingGiveawayResultsMsgWinnersSelected": [
-  "**Winners Selected!**"
- ],
- "BoostingGiveawayResultsMsgWinnersTitle": [
-  "%1$d winner of the **Giveaway** was randomly selected by Telegram.",
-  "%1$d winners of the **Giveaway** were randomly selected by Telegram."
- ],
  "BoostingGiveawayServiceWinnersSelected": [
   "%d winner of the giveaway was randomly selected by Telegram and received their gift link in a private message.",
   "%d winners of the giveaway were randomly selected by Telegram and received their gift links in private messages."
- ],
- "BoostingGroupBoostCount": [
-  "The group has **%d** boost.",
-  "The group has **%d** boosts."
- ],
- "BoostingGroupBoostWhatAreBoosts": [
-  "What are boosts?"
- ],
- "BoostingGroupBoostWhatAreBoostsDescription": [
-  "Every **Telegram Premium** subscriber can boost your group **%d** time and help you unlock more features by using this link:",
-  "Every **Telegram Premium** subscriber can boost your group **%d** times and help you unlock more features by using this link:"
- ],
- "BoostingGroupWillReceiveBoost": [
-  "this group will receive %d boost",
-  "this group will receive %d boosts"
- ],
- "BoostingIncreaseLevel": [
-  "Increase Story Limit"
- ],
- "BoostingNewMembers": [
-  "Only new members"
- ],
- "BoostingPremiumUserCanBoostGroupWithLink": [
-  "**Premium** users can boost your group with this link:"
  ],
  "BoostingPreparedGiveawayOne": [
   "Prepaid giveaway"
@@ -622,40 +381,8 @@
  "BoostingPreparedGiveaways": [
   "Prepaid giveaways"
  ],
- "BoostingReassignBoost": [
-  "Reassign Boosts"
- ],
- "BoostingReassignBoostTextPlural": [
-  "To boost **%2$s**, reassign a previous boost or gift **Telegram Premium** to a friend to get **%1$d** additional boost.",
-  "To boost **%2$s**, reassign a previous boost or gift **Telegram Premium** to a friend to get **%1$d** additional boosts."
- ],
- "BoostingReassignBoosts": [
-  "Reassign Boosts"
- ],
- "BoostingReassignedFromPlural": [
-  "%1$d boost reassigned from %2$s",
-  "%1$d boosts reassigned from %2$s"
- ],
- "BoostingRemoveBoostFrom": [
-  "Remove your boost from"
- ],
- "BoostingRemoveRestrictionsSubtitle": [
-  "Boost the group **%1$d** time to remove messaging restrictions. Your boosts will help **%2$s** to unlock new features.",
-  "Boost the group **%1$d** times to remove messaging restrictions. Your boosts will help **%2$s** to unlock new features."
- ],
  "BoostingSelectPaidGiveaway": [
   "Select a giveaway you already paid for to set it up."
- ],
- "BoostingSelectUpToGroupChannelPlural": [
-  "Select up to %1$d group or channel",
-  "Select up to %1$d groups or channels"
- ],
- "BoostingSelectUpToWarningChannelsGroupsPlural": [
-  "You can select up to %1$d group or channel.",
-  "You can select up to %1$d groups or channels."
- ],
- "BoostingShareThisLinkGroup": [
-  "Share this link with your members to get more boosts."
  ],
  "BoostingStartGiveawayConfirmText": [
   "Are you sure you want to start the giveaway now?"
@@ -666,12 +393,6 @@
  "BoostingStoriesByGifting": [
   "Boost your channel by gifting your subscribersTelegram Premium."
  ],
- "BoostingStoriesByGiftingGroup": [
-  "Boost your group by gifting your members**Telegram Premium**."
- ],
- "BoostingStoriesByGiftingLink": [
-  "Get boosts >"
- ],
  "BoostingSubscriptionsCountPlural": [
   "%2$s subscription",
   "%2$s subscriptions"
@@ -680,15 +401,30 @@
   "%1$d Telegram Premium",
   "%1$d Telegram Premium"
  ],
- "BoostingWaitWarningPlural": [
-  "Wait until the boost is available or get **%1$d** more boost by gifting a **Telegram Premium** subscription.",
-  "Wait until the boost is available or get **%1$d** more boosts by gifting a **Telegram Premium** subscription."
- ],
  "Bot": [
   "bot"
  ],
  "BotShare": [
   "Share"
+ ],
+ "BroadcastGroup": [
+  "Broadcast Group"
+ ],
+ "BroadcastGroupConvert": [
+  "Convert to Broadcast Group"
+ ],
+ "BroadcastGroupConvertSuccess": [
+  "Your group can now have more than 200,000 members."
+ ],
+ "CallVideoPin": [
+  "Pin"
+ ],
+ "CallVideoUnpin": [
+  "Unpin"
+ ],
+ "CanJoin": [
+  "%1$d can join",
+  "%1$d can join"
  ],
  "Cancel": [
   "Cancel"
@@ -696,32 +432,11 @@
  "ChangeChannelNameColor2": [
   "Appearance"
  ],
- "ChangeGroupAppearance": [
-  "Appearance"
- ],
- "ChangePermissions": [
-  "Change permissions"
- ],
  "ChangePublicLimitReached": [
   "You have reserved too many public links. Try revoking the link from an older group or channel, or create a private one instead."
  ],
- "ChannelAddAdmin": [
-  "Add Admin"
- ],
- "ChannelAddException": [
-  "Add Exception"
- ],
- "ChannelAddSubscribers": [
-  "Add Subscribers"
- ],
  "ChannelAddTo": [
   "Add %1$s to the channel?"
- ],
- "ChannelAddToChannel": [
-  "Add to channel"
- ],
- "ChannelAddToGroup": [
-  "Add to group"
  ],
  "ChannelAddedByNotification": [
   "%1$s added you to the channel %2$s"
@@ -765,9 +480,6 @@
  "ChannelBlockUser": [
   "Remove User"
  ],
- "ChannelBots": [
-  "Bots"
- ],
  "ChannelBroadcast": [
   "Broadcast"
  ],
@@ -805,26 +517,17 @@
  "ChannelContacts": [
   "Contacts in this channel"
  ],
- "ChannelCreator": [
-  "Owner"
- ],
  "ChannelDelete": [
   "Delete Channel"
- ],
- "ChannelDeleteFromList": [
-  "Delete from this list"
  ],
  "ChannelDeleteMenu": [
   "Delete channel"
  ],
- "ChannelDiscuss": [
-  "DISCUSS"
+ "ChannelDescriptionChanged": [
+  "Channel description updated."
  ],
  "ChannelEdit": [
   "Edit"
- ],
- "ChannelEditPermissions": [
-  "Edit permissions"
  ],
  "ChannelEmojiStatus": [
   "Channel Emoji Status"
@@ -834,9 +537,6 @@
  ],
  "ChannelInviteLinkTitle": [
   "Invite Link"
- ],
- "ChannelInviteViaLink": [
-  "Invite via Link"
  ],
  "ChannelJoin": [
   "JOIN"
@@ -856,6 +556,9 @@
  "ChannelLinkInfo": [
   "Anyone who has Telegram installed will be able to join your channel by following this link."
  ],
+ "ChannelLinkTitle": [
+  "Public link"
+ ],
  "ChannelManageMessages": [
   "Manage Messages"
  ],
@@ -864,12 +567,6 @@
  ],
  "ChannelMegaJoined": [
   "You joined this group"
- ],
- "ChannelMembers": [
-  "Members"
- ],
- "ChannelMembersInfo": [
-  "Only channel admins can see this list."
  ],
  "ChannelMessageAudio": [
   "%1$s posted a voice message"
@@ -907,30 +604,6 @@
  "ChannelMute": [
   "MUTE"
  ],
- "ChannelNeedBoostsDescriptionForNewFeatures": [
-  "**%1$s** needs %2$s to unlock new features."
- ],
- "ChannelNeedBoostsForColorDescription": [
-  "Your channel needs to reach **Level %d** to change channel color. **Premium** users can boost your channel with this link:"
- ],
- "ChannelNeedBoostsForCustomWallpaperDescription": [
-  "Your channel needs to reach **Level %d** to change channel wallpaper to custom photo. **Premium** users can boost your channel with this link:"
- ],
- "ChannelNeedBoostsForEmojiStatusDescription": [
-  "Your channel needs to reach **Level %d** to set channel emoji status. **Premium** users can boost your channel with this link:"
- ],
- "ChannelNeedBoostsForProfileColorDescription": [
-  "Your channel needs to reach **Level %d** to change channel profile color to selected. **Premium** users can boost your channel with this link:"
- ],
- "ChannelNeedBoostsForProfileIconDescription": [
-  "Your channel needs to reach **Level %d** to change channel profile icon. **Premium** users can boost your channel with this link:"
- ],
- "ChannelNeedBoostsForReplyIconDescription": [
-  "Your channel needs to reach **Level %d** to change channel link style icon. **Premium** users can boost your channel with this link:"
- ],
- "ChannelNeedBoostsForWallpaperDescription": [
-  "Your channel needs to reach **Level %d** to change channel wallpaper. **Premium** users can boost your channel with this link:"
- ],
  "ChannelNoWallpaper": [
   "No Wallpaper"
  ],
@@ -940,17 +613,11 @@
  "ChannelNotifyMembersInfoOn": [
   "Subscribers will be notified when you post."
  ],
- "ChannelOtherMembers": [
-  "Other members"
- ],
  "ChannelOtherSubscribers": [
   "Other subscribers"
  ],
  "ChannelPermissions": [
   "Permissions"
- ],
- "ChannelPermissionsHeader": [
-  "What can members of this group do?"
  ],
  "ChannelPhotoEditNotification": [
   "Channel %1$s updated its photo"
@@ -982,9 +649,6 @@
  "ChannelRemoveUser": [
   "Remove from channel"
  ],
- "ChannelRemoveUserAdmin": [
-  "Dismiss admin"
- ],
  "ChannelReplyIconOff": [
   "Off"
  ],
@@ -993,9 +657,6 @@
  ],
  "ChannelReplyLogo": [
   "Reply Logo"
- ],
- "ChannelSearchException": [
-  "Search Exceptions"
  ],
  "ChannelSettings": [
   "Settings"
@@ -1064,22 +725,6 @@
  "ChannelWallpaper2Info": [
   "Set a wallpaper that will be visible for everyone reading your channel."
  ],
- "ChannelWallpaperInfo": [
-  "Upload your own background image for the channel."
- ],
- "ChannelWallpaperRemove": [
-  "Remove Wallpaper"
- ],
- "ChannelWallpaperUpdated": [
-  "Wallpaper updated"
- ],
- "Characters": [
-  "%1$d character",
-  "%1$d characters"
- ],
- "CharactersPerMessage": [
-  "%s per message"
- ],
  "ChatAdmin": [
   "admin"
  ],
@@ -1098,9 +743,6 @@
  "ChatHistoryVisibleInfo": [
   "New members will see messages that were sent before they joined."
  ],
- "ChatLocation": [
-  "Location"
- ],
  "ChatMultipleReactionsPromo": [
   "You can send multiple reactions with Telegram Premium."
  ],
@@ -1110,27 +752,8 @@
  "ChatSetPhotoOrVideo": [
   "Set Photo"
  ],
- "ChatSetThisLocation": [
-  "Set this location"
- ],
- "Chats": [
-  "%1$d chat",
-  "%1$d chats"
- ],
- "ChatsNearbyHeader": [
-  "Groups nearby"
- ],
- "ChooseEmojiPackHeader": [
-  "Choose emoji pack"
- ],
- "ChooseEmojiPackMy": [
-  "You can create your own custom emoji packs using the @stickers bot."
- ],
  "ChooseFromGallery": [
   "Upload from Gallery"
- ],
- "ChooseFromGallery2": [
-  "Choose from Gallery"
  ],
  "ChooseFromSearch": [
   "Search web"
@@ -1162,20 +785,6 @@
  "Close": [
   "Close"
  ],
- "Comment": [
-  "Comment"
- ],
- "Comments": [
-  "%1$d Comment",
-  "%1$d Comments"
- ],
- "CommentsNoNumber": [
-  "comment",
-  "comments"
- ],
- "CommentsTitle": [
-  "Comments"
- ],
  "ContactsPermissionAlertNotNow": [
   "Not now"
  ],
@@ -1191,9 +800,6 @@
  "ConvertGroupInfo3": [
   "**Note:** this action can't be undone."
  ],
- "ConvertGroupMenu": [
-  "Convert to supergroup"
- ],
  "CopyLink": [
   "Copy Link"
  ],
@@ -1206,27 +812,29 @@
  "CreateLinkHeader": [
   "CREATE"
  ],
+ "CreateNewLink": [
+  "Create a New Link"
+ ],
  "Days": [
   "%1$d day",
   "%1$d days"
  ],
- "Delete": [
-  "Delete"
+ "DaysLeft": [
+  "%1$d day left",
+  "%1$d days left"
  ],
- "DeleteAdditionalActions": [
-  "Additional actions"
+ "DaysSchedule": [
+  "%1$d day",
+  "%1$d days"
  ],
- "DeleteAllFrom": [
-  "Delete all from %1$s"
- ],
- "DeleteAndExit": [
-  "Delete and Leave Group"
+ "DeleteAllRevokedLinks": [
+  "Delete All Revoked Links"
  ],
  "DeleteAndExitButton": [
   "Delete and leave group"
  ],
- "DeleteBan": [
-  "Ban %1$s"
+ "DeleteChannelForAll": [
+  "Delete for all subscribers"
  ],
  "DeleteForUser": [
   "Also delete for %1$s"
@@ -1234,45 +842,20 @@
  "DeleteGroupForAll": [
   "Delete the group for all members"
  ],
+ "DeleteLink": [
+  "Delete Link"
+ ],
  "DeleteMega": [
   "Delete Group"
  ],
  "DeleteMegaMenu": [
   "Delete group"
  ],
- "DeleteMessagesOption": [
-  "Unsend My Messages"
- ],
  "DeleteMessagesOptionAlsoChat": [
   "Also clear for all members"
  ],
- "DeleteOptionsTitle": [
-  "Delete %1$d Message?",
-  "Delete %1$d Messages?"
- ],
  "DeletePhoto": [
   "Remove Photo"
- ],
- "DeleteProceedBtn": [
-  "Proceed"
- ],
- "DeleteReportSpam": [
-  "Report spam"
- ],
- "DeleteRestrict": [
-  "Restrict %1$s"
- ],
- "DeleteSingleMessagesTitle": [
-  "Delete message"
- ],
- "DeleteThisGroup": [
-  "Delete group"
- ],
- "DeleteToggleBanUser": [
-  "Fully ban this user"
- ],
- "DeleteToggleRestrictUser": [
-  "Partially restrict this user"
  ],
  "DescriptionInfo": [
   "You can provide an optional description for your channel."
@@ -1289,38 +872,11 @@
  "DiscardSelectionAlertTitle": [
   "Discard selection"
  ],
- "DiscussChannel": [
-  "channel"
- ],
- "Discussion": [
-  "Discussion"
- ],
- "DiscussionChannelGroupSetHelp": [
-  "A link to **%1$s** is shown to all subscribers in the bottom panel."
- ],
- "DiscussionChannelGroupSetHelp2": [
-  "**%1$s** is selected as the group that hosts comments for your channel."
- ],
- "DiscussionChannelHelp": [
-  "Select a group chat for discussion that will be displayed in your channel."
- ],
- "DiscussionChannelHelp2": [
-  "Everything you post in the channel will be forwarded to this group."
- ],
- "DiscussionChannelHelp3": [
-  "Select a group chat that will host comments from your channel."
- ],
- "DiscussionCreateGroup": [
-  "Create a New Group"
- ],
  "DiscussionGroupHelp": [
   "This group is linked as the discussion board for %1$s."
  ],
  "DiscussionGroupHelp2": [
   "All new posts from this channel are forwarded to the group."
- ],
- "DiscussionInfo": [
-  "Add a group chat for comments"
  ],
  "DiscussionLinkGroup": [
   "Link Group"
@@ -1337,24 +893,6 @@
  "DiscussionLinkGroupPublicPrivateAlert": [
   "Make **%1$s** the discussion board for **%2$s**?Anyone from the channel will be able to see messages in this group."
  ],
- "DiscussionStarted": [
-  "Discussion started"
- ],
- "DiscussionUnlink": [
-  "Unlink"
- ],
- "DiscussionUnlinkChannel": [
-  "Unlink Channel"
- ],
- "DiscussionUnlinkChannelAlert": [
-  "Are you sure you want to unlink **%1$s** from this channel?"
- ],
- "DiscussionUnlinkGroup": [
-  "Unlink Group"
- ],
- "DiscussionUnlinkGroupAlert": [
-  "Are you sure you want to unlink **%1$s** from this group?"
- ],
  "Dismiss": [
   "Dismiss"
  ],
@@ -1364,35 +902,14 @@
  "Edit": [
   "Edit"
  ],
- "EditAdmin": [
-  "Admin Rights"
- ],
- "EditAdminAddAdmins": [
-  "Add New Admins"
- ],
- "EditAdminAddUsersViaLink": [
-  "Invite Users via Link"
- ],
  "EditAdminBanUsers": [
   "Ban Users"
- ],
- "EditAdminChangeChannelInfo": [
-  "Change Channel Info"
  ],
  "EditAdminChangeGroupInfo": [
   "Change Group Info"
  ],
- "EditAdminChannelTransfer": [
-  "Transfer Channel Ownership"
- ],
- "EditAdminDeleteMessages": [
-  "Delete Messages of Others"
- ],
  "EditAdminDeleteStories": [
   "Delete Stories of Others"
- ],
- "EditAdminEditMessages": [
-  "Edit Messages of Others"
  ],
  "EditAdminEditStories": [
   "Edit Stories of Others"
@@ -1405,9 +922,6 @@
  ],
  "EditAdminPinMessages": [
   "Pin Messages"
- ],
- "EditAdminPostMessages": [
-  "Post Messages"
  ],
  "EditAdminPostStories": [
   "Post Stories"
@@ -1424,47 +938,26 @@
  "EditAdminRemoveAdmin": [
   "Dismiss Admin"
  ],
- "EditAdminRights": [
-  "Edit admin rights"
- ],
  "EditAdminSendAnonymously": [
   "Remain Anonymous"
  ],
  "EditAdminTransferAlertText": [
   "You can transfer this group to **%1$s** only if you:"
  ],
- "EditAdminTransferAlertText1": [
-  "Enabled **Two-Step Verification** more than **7 days** ago."
- ],
- "EditAdminTransferAlertText2": [
-  "Logged in on this device more than **24 hours** ago."
- ],
  "EditAdminTransferAlertText3": [
   "Please come back later."
- ],
- "EditAdminTransferAlertTitle": [
-  "Security Check"
  ],
  "EditAdminTransferChangeOwner": [
   "Change Owner"
  ],
- "EditAdminTransferChannelToast": [
-  "**%1$s** is now the owner of the channel."
- ],
- "EditAdminTransferGroupToast": [
-  "**%1$s** is now the owner of the group."
- ],
  "EditAdminTransferReadyAlertText": [
   "This will transfer **full owner rights** for **%1$s** to **%2$s**. The new owner will be free to remove any of your admin privileges or even ban you."
  ],
- "EditAdminTransferSetPassword": [
-  "Set Password"
+ "EditLink": [
+  "Edit link"
  ],
- "EditAdminWhatCanDo": [
-  "What can this admin do?"
- ],
- "EditChannelAdminTransferAlertText": [
-  "You can transfer this channel to **%1$s** only if you have:"
+ "EnableAutoDelete": [
+  "Enable Auto-Delete"
  ],
  "EnableReactions": [
   "Enable Reactions"
@@ -1475,9 +968,6 @@
  "EnableReactionsGroupInfo": [
   "Allow members to react to group messages."
  ],
- "EnabledNotifications": [
-  "Enabled Notifications"
- ],
  "EnterChannelName": [
   "Channel name"
  ],
@@ -1487,20 +977,11 @@
  "ErrorRingtoneDurationTooLong": [
   "Maximum length is %s seconds."
  ],
- "ErrorSendRestrictedMediaAll": [
-  "Sorry, sending media is not allowed in this group."
- ],
  "ErrorSendRestrictedPolls": [
   "The admins of this group have restricted your ability to send polls."
  ],
- "ErrorSendRestrictedPollsAll": [
-  "Sorry, sending polls is not allowed in this group."
- ],
  "ErrorSendRestrictedStickers": [
   "The admins of this group have restricted your ability to send stickers."
- ],
- "ErrorSendRestrictedStickersAll": [
-  "Sorry, sending stickers is not allowed in this group."
  ],
  "EventLog": [
   "Recent Actions"
@@ -1523,26 +1004,11 @@
  "EventLogChangedEmoji": [
   "un1 changed channel emoji from %1$s to %2$s"
  ],
- "EventLogChangedEmojiPack": [
-  "un1 changed the group emoji pack"
- ],
  "EventLogChangedEmojiStatus": [
   "un1 changed channel emoji status to %2$s"
  ],
- "EventLogChangedEmojiStatusFor": [
-  "un1 changed channel emoji status to %2$s (for %3$s)"
- ],
  "EventLogChangedEmojiStatusFrom": [
   "un1 changed channel emoji status from %1$s to %2$s"
- ],
- "EventLogChangedEmojiStatusFromFor": [
-  "un1 changed channel emoji status from %1$s to %2$s (for %3$s)"
- ],
- "EventLogChangedEmojiStatusFromGroup": [
-  "un1 changed group emoji status from %1$s to %2$s"
- ],
- "EventLogChangedEmojiStatusGroup": [
-  "un1 changed group emoji status to %2$s"
  ],
  "EventLogChangedGroupLink": [
   "un1 changed the group link:"
@@ -1550,29 +1016,14 @@
  "EventLogChangedLinkedChannel": [
   "un1 linked this group to un2"
  ],
- "EventLogChangedLinkedGroup": [
-  "un1 made un2 the discussion group for this channel"
- ],
  "EventLogChangedLocation": [
   "un1 changed the group location to \"%1$s\""
- ],
- "EventLogChangedOwnership": [
-  "transferred ownership to %1$s"
  ],
  "EventLogChangedPeerColorIcon": [
   "un1 changed channel color and icon from %1$s to %2$s"
  ],
- "EventLogChangedProfileColorIcon": [
-  "un1 changed channel profile color and icon from %1$s to %2$s"
- ],
- "EventLogChangedProfileColorIconGroup": [
-  "un1 changed group profile color and icon from %1$s to %2$s"
- ],
  "EventLogChangedWallpaper": [
   "un1 changed channel wallpaper"
- ],
- "EventLogChangedWallpaperGroup": [
-  "un1 changed group wallpaper"
  ],
  "EventLogChannelJoined": [
   "un1 joined the channel"
@@ -1583,22 +1034,8 @@
  "EventLogChannelUnrestricted": [
   "unbanned %1$s"
  ],
- "EventLogDefaultPermissions": [
-  "changed default permissions"
- ],
  "EventLogDeletedMessages": [
   "un1 deleted this message:"
- ],
- "EventLogDeletedMultipleMessages": [
-  "un1 deleted message from %2$s:",
-  "un1 deleted %1$d messages from %2$s:"
- ],
- "EventLogDeletedMultipleMessagesShow": [
-  "Show all"
- ],
- "EventLogDeletedMultipleMessagesToExpand": [
-  "un1 deleted message from %2$s",
-  "un1 deleted %1$d messages from %2$s"
  ],
  "EventLogEditedCaption": [
   "un1 edited caption:"
@@ -1630,14 +1067,8 @@
  "EventLogEmpty": [
   "**No recent actions**No notable actions taken by the members and admins of this group in the last 48 hours."
  ],
- "EventLogEmpty2": [
-  "**No actions here yet**The group's members and admins have not taken any service actions in the last **48** hours."
- ],
  "EventLogEmptyChannel": [
   "**No recent actions**No notable actions takenby the admins of this channelin the last 48 hours."
- ],
- "EventLogEmptyChannel2": [
-  "**No actions here yet**The channel's admins have not taken any service actions in the last **48** hours."
  ],
  "EventLogEmptySearch": [
   "**No actions found**No recent actions that match your querywere found."
@@ -1645,29 +1076,11 @@
  "EventLogEmptyTextSearch": [
   "No recent actions that contain '**%1$s**' were found."
  ],
- "EventLogFilterAll": [
-  "All actions"
- ],
- "EventLogFilterApply": [
-  "Apply Filter"
- ],
- "EventLogFilterByActions": [
-  "Filter actions by type"
- ],
- "EventLogFilterByAdmins": [
-  "Filter actions by admins"
- ],
- "EventLogFilterByAdminsAll": [
-  "Show Actions by All Admins"
- ],
  "EventLogFilterCalls": [
   "Video Chats"
  ],
  "EventLogFilterChannelInfo": [
   "Channel info"
- ],
- "EventLogFilterDeletedMessages": [
-  "Deleted messages"
  ],
  "EventLogFilterEditedMessages": [
   "Edited messages"
@@ -1681,32 +1094,11 @@
  "EventLogFilterLeavingMembers": [
   "Members leaving"
  ],
- "EventLogFilterLeavingMembers2": [
-  "Members left the Group"
- ],
- "EventLogFilterNewAdmins": [
-  "Admin rights"
- ],
- "EventLogFilterNewMembers": [
-  "New members"
- ],
  "EventLogFilterNewRestrictions": [
   "New exceptions"
  ],
  "EventLogFilterPinnedMessages": [
   "Pinned messages"
- ],
- "EventLogFilterSectionAdmin": [
-  "New Admin Rights"
- ],
- "EventLogFilterSectionGroupSettings": [
-  "Group Settings"
- ],
- "EventLogFilterSectionMembers": [
-  "Members And Admins"
- ],
- "EventLogFilterSectionMessages": [
-  "Messages"
  ],
  "EventLogGroupJoined": [
   "un1 joined the group"
@@ -1735,20 +1127,11 @@
  "EventLogPreviousLink": [
   "Previous link"
  ],
- "EventLogPromoted": [
-  "changed privileges of %1$s"
- ],
  "EventLogPromotedAddUsers": [
   "Add users"
  ],
- "EventLogPromotedBanUsers": [
-  "Ban users"
- ],
  "EventLogPromotedChangeChannelInfo": [
   "Change channel Info"
- ],
- "EventLogPromotedChangeGroupInfo": [
-  "Edit group info"
  ],
  "EventLogPromotedDeleteMessages": [
   "Delete messages"
@@ -1765,9 +1148,6 @@
  "EventLogPromotedManageCall": [
   "Manage video chats"
  ],
- "EventLogPromotedPinMessages": [
-  "Pin messages"
- ],
  "EventLogPromotedPostMessages": [
   "Post messages"
  ],
@@ -1783,29 +1163,17 @@
  "EventLogRemovedChannelPhoto": [
   "un1 removed the channel photo"
  ],
- "EventLogRemovedEmojiPack": [
-  "un1 removed the group emoji pack"
- ],
  "EventLogRemovedGroupLink": [
   "un1 removed the group link"
  ],
  "EventLogRemovedLinkedChannel": [
   "un1 unlinked this group from un2"
  ],
- "EventLogRemovedLinkedGroup": [
-  "un1 removed the discussion group un2"
- ],
  "EventLogRemovedWGroupPhoto": [
   "un1 removed the group photo"
  ],
  "EventLogRestrictedChangeInfo": [
   "Change info"
- ],
- "EventLogRestrictedInviteUsers": [
-  "Add users"
- ],
- "EventLogRestrictedPinMessages": [
-  "Pin messages"
  ],
  "EventLogRestrictedReadMessages": [
   "Read messages"
@@ -1837,35 +1205,23 @@
  "EventLogToggledInvitesHistoryOff": [
   "un1 made the group history hidden for new members"
  ],
- "EventLogToggledInvitesOff": [
-  "un1 disabled group invites"
- ],
- "EventLogToggledInvitesOn": [
-  "un1 enabled group invites"
- ],
  "EventLogToggledSignaturesOff": [
   "un1 disabled signatures"
  ],
  "EventLogToggledSignaturesOn": [
   "un1 enabled signatures"
  ],
- "EventLogToggledSlowmodeOff": [
-  "un1 disabled the slow mode"
+ "ExpireAfter": [
+  "Expire after"
  ],
- "FeaturesBtn": [
-  "Features"
+ "Expired": [
+  "Expired"
  ],
  "FileTooLarge": [
   "File Too Large"
  ],
  "FinalResults": [
   "Final Results"
- ],
- "FollowersChartTitle": [
-  "Followers"
- ],
- "ForgotPassword": [
-  "Forgot password?"
  ],
  "ForumToggleDescription": [
   "The group chat will be divided into topics created by admins or users."
@@ -1882,8 +1238,14 @@
  "ForwardsRestrictedInfoGroup": [
   "Сopying and forwarding is not allowed from this group."
  ],
- "FragmentChannelUsername": [
-  "The **%1$s** username was acquired on **Fragment** on %2$s for **%3$s** %4$s."
+ "GetQRCode": [
+  "Get QR code"
+ ],
+ "GigagroupAlertLearnMore": [
+  "LEARN MORE"
+ ],
+ "GigagroupAlertTitle": [
+  "Limit reached"
  ],
  "GigagroupConvertAlertConver": [
   "Convert"
@@ -1894,8 +1256,23 @@
  "GigagroupConvertAlertTitle": [
   "Are you sure?"
  ],
- "GiveawayBtn": [
-  "Giveaway"
+ "GigagroupConvertCancelButton": [
+  "Leave as regular group"
+ ],
+ "GigagroupConvertInfo1": [
+  "No limit on the number of members."
+ ],
+ "GigagroupConvertInfo2": [
+  "Only admins can send messages."
+ ],
+ "GigagroupConvertInfo3": [
+  "Can't be turned back into a regular group."
+ ],
+ "GigagroupConvertProcessButton": [
+  "Convert to Broadcast Group"
+ ],
+ "GigagroupConvertTitle": [
+  "Broadcast Groups"
  ],
  "GlobalAttachGifRestricted": [
   "Sending GIFs is not allowed in this group."
@@ -1912,25 +1289,6 @@
  "GlobalSendMessageRestricted": [
   "Sending messages is not allowed in this group."
  ],
- "GroupAddMembers": [
-  "Add Members"
- ],
- "GroupAppearanceUpdated": [
-  "Group appearance has been updated"
- ],
- "GroupBoostedByUserWithDescription": [
-  "Boost **%1$s** to help it unlock new features and get a booster **badge** for your messages."
- ],
- "GroupBoostedByUserWithTimes": [
-  "**%2$s** boosted the group **%1$d** time.",
-  "**%2$s** boosted the group **%1$d** times."
- ],
- "GroupBoostsJustReachedLevelNext": [
-  "This group reached **Level %1$d** and can now post **%2$s** per day."
- ],
- "GroupContacts": [
-  "Contacts in this group"
- ],
  "GroupDescription1": [
   "Up to 200,000 members"
  ],
@@ -1943,24 +1301,6 @@
  "GroupDescription4": [
   "Admins with different rights"
  ],
- "GroupEmoji": [
-  "Group Emoji"
- ],
- "GroupEmojiPack": [
-  "Group Emoji Pack"
- ],
- "GroupEmojiPackHint": [
-  "All members of the group can use the %s pack."
- ],
- "GroupEmojiPackInfo": [
-  "Choose an emoji pack that will be available to all members within the group."
- ],
- "GroupEmojiStatus": [
-  "Group Emoji Status"
- ],
- "GroupEmojiStatusInfo": [
-  "Choose a status that will be shown next to the group's name."
- ],
  "GroupEmptyTitle1": [
   "You created a **group**"
  ],
@@ -1970,65 +1310,20 @@
  "GroupMembers": [
   "Members"
  ],
+ "GroupMembersChartTitle": [
+  "Group members"
+ ],
  "GroupName": [
   "Group name"
- ],
- "GroupNeedBoostsDescription": [
-  "Your group needs %s to enable posting stories.Ask your **Premium** members to boost your group with this link:"
- ],
- "GroupNeedBoostsDescriptionForNewFeatures": [
-  "**%1$s** needs %2$s to unlock new features."
- ],
- "GroupNeedBoostsDescriptionNextLevel": [
-  "Your group needs %1$s to be able post **%2$s** per day.Ask your Premium members to boost your group with this link:"
- ],
- "GroupNeedBoostsForCustomEmojiPackDescription": [
-  "Your group needs to reach **Level %d** to set group emoji pack. **Premium** users can boost your group with this link:"
- ],
- "GroupNeedBoostsForCustomWallpaperDescription": [
-  "Your group needs to reach **Level %d** to change group wallpaper to custom photo. **Premium** users can boost your group with this link:"
- ],
- "GroupNeedBoostsForEmojiStatusDescription": [
-  "Your group needs to reach **Level %d** to set group emoji status.**Premium** users can boost your group with this link:"
- ],
- "GroupNeedBoostsForProfileColorDescription": [
-  "Your group needs to reach **Level %d** to change group profile color to selected. **Premium** users can boost your group with this link:"
- ],
- "GroupNeedBoostsForProfileIconDescription": [
-  "Your group needs to reach **Level %d** to change group profile icon.**Premium** users can boost your group with this link:"
- ],
- "GroupNeedBoostsForWallpaperDescription": [
-  "Your group needs to reach **Level %d** to change group wallpaper. **Premium** users can boost your group with this link:"
- ],
- "GroupNotRestrictBoosters": [
-  "Do Not Restrict Boosters"
- ],
- "GroupNotRestrictBoostersInfo": [
-  "Turn this on to always allow users who boosted your group to send messages and media."
- ],
- "GroupNotRestrictBoostersInfo2": [
-  "Choose how many boosts a user must give to the group to bypass restrictions on sending messages."
  ],
  "GroupPhotosHelp": [
   "Group media into one message"
  ],
- "GroupProfileInfo": [
-  "Choose a color and a logo for the group's profile."
- ],
  "GroupSettingsChangedAlert": [
   "You have changed settings in this group. Apply changes?"
  ],
- "GroupSettingsTitle": [
-  "Group Settings"
- ],
- "GroupThemePreviewSenderName": [
-  "Monika"
- ],
  "GroupType": [
   "Group Type"
- ],
- "GroupTypeHeader": [
-  "Group type"
  ],
  "GroupUserAddLimit": [
   "Unable to join this group because it has too many members."
@@ -2045,18 +1340,6 @@
  "GroupUserLeftError": [
   "If a person has left the group in the past, you need to be in their Telegram contacts to add them back.They can still join via an invite link as long as they are not on the Removed Users list."
  ],
- "GroupWallpaper": [
-  "Group Wallpaper"
- ],
- "GroupWallpaper2Info": [
-  "Set a wallpaper that will be visible for everyone viewing your group."
- ],
- "GroupsEmojiPackUpdated": [
-  "Group emoji pack updated"
- ],
- "GrowthChartTitle": [
-  "Growth"
- ],
  "HasBeenAddedToChannel": [
   "%1$s has been added to the channel"
  ],
@@ -2070,44 +1353,42 @@
   "%1$d hour",
   "%1$d hours"
  ],
- "InactiveChannelSignature": [
-  "channel, inactive for %1$s"
- ],
- "InactiveChatSignature": [
-  "%1$s, inactive for %2$s"
- ],
  "InactiveChats": [
   "Inactive chats"
  ],
  "IncreaseLimit": [
   "Increase Limit"
  ],
- "InteractionsChartTitle": [
-  "Interactions"
+ "InvLinkToChats": [
+  "Invite link sent to **%1$s**."
  ],
- "InviteBlockedOneMessage": [
-  "You can send an invite link to the group in a private message instead."
+ "InvLinkToGroup": [
+  "Invite link sent to **%1$s**."
  ],
- "InviteBlockedTitle": [
-  "Invite via Link"
+ "InvLinkToSavedMessages": [
+  "Invite link sent to **Saved Messages**."
+ ],
+ "InvLinkToUser": [
+  "Invite link sent to **%1$s**."
+ ],
+ "InviteByQRCode": [
+  "Invite by QR Code"
  ],
  "InviteLink": [
   "Invite Link"
  ],
+ "InviteLinkCount": [
+  "%1$d invite link",
+  "%1$d invite links"
+ ],
  "InviteLinkPrivate": [
   "This topic link will only work for group members"
  ],
- "InvitePremiumBlockedOne": [
-  "**%1$s** only accepts invitations to groups from Contacts and **Premium** users."
+ "InviteLinks": [
+  "Invite Links"
  ],
- "InvitePremiumBlockedOr": [
-  "or"
- ],
- "InvitePremiumBlockedSubscribe": [
-  "Subscribe to Telegram Premium"
- ],
- "InvitePremiumBlockedTitle": [
-  "Upgrade to Premium"
+ "InviteRevokedHint": [
+  "The invite link has been revoked."
  ],
  "InviteToChannelError": [
   "Sorry, you can't add this user to channels because of their privacy settings."
@@ -2127,6 +1408,9 @@
  "InviteToGroupErrorTitleThisUser": [
   "Can't add this user"
  ],
+ "IsSendingAudio": [
+  "%1$s is sending audio..."
+ ],
  "IsSendingGame": [
   "%1$s is playing a game..."
  ],
@@ -2138,15 +1422,6 @@
  ],
  "IsTypingGroup": [
   "%1$s is typing..."
- ],
- "JoinByPeekChannelText": [
-  "This channel is private. Please join it to continue viewing its content."
- ],
- "JoinByPeekChannelTitle": [
-  "Join Channel"
- ],
- "JoinByPeekJoin": [
-  "JOIN"
  ],
  "JoinGroup": [
   "JOIN GROUP"
@@ -2161,41 +1436,23 @@
  "JoinedViaInviteLinkApproved": [
   "un1 joined via invite link un2, approved by un3"
  ],
- "KMetersAway2": [
-  "%1$s km away"
- ],
  "KickFromGroup": [
   "Remove from group"
  ],
  "KickFromSupergroup": [
   "Restrict user"
  ],
- "LanguagesChartTitle": [
-  "Languages"
- ],
  "Lately": [
   "last seen recently"
  ],
- "LearnMoreArrow": [
-  "Learn More >"
- ],
- "LeaveAComment": [
-  "Leave a comment"
- ],
  "LeaveChannel": [
   "Leave Channel"
- ],
- "LeaveChats": [
-  "Leave %1$s"
  ],
  "LimitByPeriod": [
   "Limit by time period"
  ],
  "LimitNumberOfUses": [
   "Limit by number of users"
- ],
- "LimitReached": [
-  "Limit Reached"
  ],
  "LimitReachedCommunitiesLocked": [
   "You are a member of **%1$d** groups and channels. Please leave some before joining a new one. We are working to let you increase this limit in the future."
@@ -2218,6 +1475,12 @@
  "LimitReachedFileSize": [
   "The document can’t be sent, because it is larger than **%1$s**. You can double this limit to **%2$s** per document by subscribing to **Telegram Premium**."
  ],
+ "LinkActionCopy": [
+  "Copy"
+ ],
+ "LinkActionShare": [
+  "Share"
+ ],
  "LinkAvailable": [
   "%1$s is available."
  ],
@@ -2229,6 +1492,12 @@
  ],
  "LinkCopiedPrivateInfo": [
   "This link will only work for members of this chat."
+ ],
+ "LinkCreatedeBy": [
+  "Link created by"
+ ],
+ "LinkHashExpired": [
+  "Link is no longer active"
  ],
  "LinkInUse": [
   "Sorry, this link is already taken."
@@ -2251,6 +1520,12 @@
  "LinkInvalidStartNumberMega": [
   "Public links can't start with a number."
  ],
+ "LinkIsNoActive": [
+  "This link is no longer active."
+ ],
+ "LinkLimitReached": [
+  "Limit reached"
+ ],
  "LinkNameHelp": [
   "Only admins will see this name."
  ],
@@ -2260,8 +1535,8 @@
  "LinkNotFound": [
   "Unfortunately, you can't access this message. You aren't a member of the chat where it was posted."
  ],
- "LinkedChannel": [
-  "Linked Channel"
+ "LinksCreatedByOtherAdmins": [
+  "Links created by other admins"
  ],
  "Listening": [
   "listening"
@@ -2275,17 +1550,8 @@
  "LoadingStatsDescription": [
   "Please wait a few moments whilewe generate your stats."
  ],
- "LocatedChannelsTooMuch": [
-  "Sorry, the target user owns too many location-based groups. Please ask them to delete or transfer an existing one first."
- ],
- "LocationNotifiationButtonGroup": [
-  "Notify when someone is within %1$s"
- ],
  "LoginOrSingInWithGoogle": [
   "or"
- ],
- "MainGroupProfilePhotoSetHint": [
-  "This is the main group photo now."
  ],
  "MainGroupProfileVideoSetHint": [
   "This is the main group photo now."
@@ -2313,19 +1579,6 @@
  ],
  "MarkAsRead": [
   "Mark as read"
- ],
- "MaximumReactionsHeader": [
-  "Maximum number of reactions"
- ],
- "MaximumReactionsInfo": [
-  "Limit the number of different reactions that can be added to a post, including already published ones."
- ],
- "MaximumReactionsValue": [
-  "%d reaction per post",
-  "%d reactions per post"
- ],
- "MegaAdminsInfo": [
-  "You can add admins to help you manage your group. Press and hold to remove them."
  ],
  "MegaDeleteInfo": [
   "You will lose all messages in this group."
@@ -2355,6 +1608,10 @@
   "%1$d member",
   "%1$d members"
  ],
+ "MembersAreSpeakingToast": [
+  "un1 is speaking",
+  "un1 are speaking"
+ ],
  "MembersCount": [
   "%1$d of %2$d selected"
  ],
@@ -2364,43 +1621,11 @@
  "MembersOverviewTitle": [
   "Members"
  ],
- "Mention": [
-  "Mention"
- ],
  "Message": [
   "Message"
  ],
- "MessageScheduledVoteResults": [
-  "Poll results will become available after the message is published."
- ],
- "MessagesDeleted": [
-  "Messages Deleted"
- ],
- "MessagesDeletedHint": [
-  "Message deleted",
-  "%1$d messages deleted"
- ],
- "MetersAway2": [
-  "%1$s m away"
- ],
- "MonetizationBalanceInfoNotAvailable": [
-  "In the coming weeks you will be able to collect your reward using Fragment, a third-party platform used by advertisers to pay ads. **Learn more >**"
- ],
- "MonetizationChartInTON": [
-  "%s in Grams"
- ],
- "MonetizationChartInUSD": [
-  "%s in USD"
- ],
- "MonetizationGraphRevenue": [
-  "Ad rewards"
- ],
- "MonetizationTransactionDetailProceed": [
-  "Rewards from ads displayed in"
- ],
- "MoreBoosts": [
-  "**%d** more boost",
-  "**%d** more boosts"
+ "MessagesChartTitle": [
+  "Messages"
  ],
  "MoreInfo": [
   "Learn more"
@@ -2429,9 +1654,6 @@
  "MuteNotifications": [
   "Mute Forever"
  ],
- "NearbyCreateGroup": [
-  "Create a Local Group"
- ],
  "NearbyCreateGroupInfo": [
   "Anyone close to this location (neighbors, coworkers, fellow students, event attendees) will be able to see your group in the People Nearby section."
  ],
@@ -2453,6 +1675,9 @@
  "NewLink": [
   "New Link"
  ],
+ "NewMembersBySourceChartTitle": [
+  "New members by source"
+ ],
  "NoBlockedChannel2": [
   "Users removed from the channel by admins can't rejoin via invite links."
  ],
@@ -2461,12 +1686,6 @@
  ],
  "NoBlockedUsers": [
   "No removed users"
- ],
- "NoBoostersGroupHint": [
-  "No users currently boost your group"
- ],
- "NoComments": [
-  "No comments here yet..."
  ],
  "NoLimit": [
   "No limit"
@@ -2519,9 +1738,6 @@
  "NotificationActionPinnedVideo": [
   "%1$s pinned a video in the group %2$s"
  ],
- "NotificationActionPinnedVoice": [
-  "%1$s pinned a voice message in %2$s"
- ],
  "NotificationEditedGroupName": [
   "%1$s renamed the group %2$s"
  ],
@@ -2540,9 +1756,6 @@
  "NotificationMessageGroupText": [
   "%1$s @ %2$s: %3$s"
  ],
- "NotificationsChartTitle": [
-  "Notifications"
- ],
  "OK": [
   "OK"
  ],
@@ -2556,29 +1769,33 @@
  "OpenChannel": [
   "VIEW CHANNEL"
  ],
- "OpenChannel2": [
-  "Open Channel"
- ],
  "OpenGroup": [
   "VIEW GROUP"
  ],
- "OpenProfile": [
-  "Open Profile"
+ "Participants": [
+  "%1$d participant",
+  "%1$d participants"
  ],
  "PassportDiscard": [
   "Discard"
  ],
- "PeopleNearby": [
-  "People Nearby"
+ "PaymentInfoHint": [
+  "You paid **%1$s** for **%2$s**."
  ],
- "PeopleNearbyEmpty": [
-  "Looking for users around you..."
+ "PeopleCanJoinViaLinkCount": [
+  "%s person can join via this link.",
+  "%s people can join via this link."
  ],
- "PeopleNearbyHeader": [
-  "People nearby"
+ "PeopleJoined": [
+  "%1$d person joined",
+  "%1$d people joined"
  ],
- "PeopleNearbyInfo": [
-  "Ask your friend nearby to open this page to exchange phone numbers."
+ "PeopleJoinedRemaining": [
+  "%1$d remaining",
+  "%1$d remaining"
+ ],
+ "Permanent": [
+  "Primary link"
  ],
  "PermissionOpenSettings": [
   "Settings"
@@ -2601,29 +1818,11 @@
  "PinnedMessage": [
   "Pinned Message"
  ],
- "PleaseEnterCurrentPasswordTransfer": [
-  "Please enter your password to complete the transfer."
- ],
- "PollSubmitVotes": [
-  "VOTE"
- ],
- "PollViewResults": [
-  "VIEW RESULTS"
- ],
  "PostStatistics": [
   "Post Statistics"
  ],
  "PostingMembers": [
   "Posting Members"
- ],
- "PremiumMembers": [
-  "Premium members"
- ],
- "PremiumNeeded": [
-  "Premium needed"
- ],
- "PremiumNeededForBoostingGroup": [
-  "Only **Telegram Premium** subscribers can boost groups. Do you want to subscribe to **Telegram Premium**?"
  ],
  "PremiumStickerTooltip": [
   "This set contains premium stickers like this one."
@@ -2635,6 +1834,9 @@
   "%1$d-month",
   "%1$d-month"
  ],
+ "PrivateShares": [
+  "Private Shares"
+ ],
  "ProfileJoinChannel": [
   "Join Channel"
  ],
@@ -2644,27 +1846,17 @@
  "ProximityTooltioGroup": [
   "Alert when other members of the group are close."
  ],
- "PublicPoll": [
-  "Poll"
- ],
- "PublicPollCantForward": [
-  "Sorry, polls with visible votes can’t be forwarded to channels."
- ],
- "PublicSharesCount": [
-  "%1$s public share",
-  "%1$s public shares"
+ "PublicLink": [
+  "Public link"
  ],
  "QRCodeLinkHelpGroup": [
   "Everyone on Telegram can scan this code to join your group."
- ],
- "QuizPoll": [
-  "Quiz"
  ],
  "RateTranscription": [
   "Rate transcription"
  ],
  "ReactionAddEmojiFromAnyPack": [
-  "You can add emoji from any emoji pack as reactions."
+  "You can add emoji from any emoji set as reactions."
  ],
  "ReactionAddReactionsHint": [
   "Add Reactions..."
@@ -2673,7 +1865,7 @@
   "You have changed the list of reactions. Apply changes?"
  ],
  "ReactionCreateOwnPack": [
-  "You can also **create your own** emoji packs and use them."
+  "You can also **create your own** emoji sets and use them."
  ],
  "ReactionCustomReactions": [
   "Custom Reactions"
@@ -2718,20 +1910,11 @@
  "ReadAllReactions": [
   "Read all reactions"
  ],
- "RecentPosts": [
-  "Recent posts"
- ],
  "RecentPostsCapitalize": [
   "Recent Posts"
  ],
  "RecentlyUsed": [
   "Recently Used"
- ],
- "ReleaseToGoNextUnreadTopic": [
-  "Release to go to the next unread topic"
- ],
- "RemoveAds": [
-  "Remove Ads"
  ],
  "RemoveGroupStickerSet": [
   "Remove Group Sticker Set"
@@ -2739,25 +1922,6 @@
  "RemovedUser": [
   "%1$d removed user",
   "%1$d removed users"
- ],
- "Replies": [
-  "%1$d Reply",
-  "%1$d Replies"
- ],
- "RepliesChatInfo": [
-  "This chat helps you keep track of replies to your comments in Channels."
- ],
- "RepliesTitle": [
-  "Replies"
- ],
- "ReportAd": [
-  "Report Ad"
- ],
- "ReportAdLearnMore": [
-  "Learn more about our [Ad Policies and Guidelines](https://ads.telegram.org/guidelines)."
- ],
- "ReportChat": [
-  "Report"
  ],
  "ReportChatChild": [
   "Child Abuse"
@@ -2801,26 +1965,17 @@
  "ReportSpamAndLeave": [
   "REPORT SPAM AND LEAVE"
  ],
- "ReportSpamLocation": [
-  "GROUP UNRELATED TO LOCATION?"
- ],
  "ReportSpamTitle": [
   "Report spam"
  ],
  "ReportTitleChild": [
   "Report Child Abuse"
  ],
- "ReportUnrelatedGroup": [
-  "Report unrelated group"
- ],
- "ReportUnrelatedGroupText": [
-  "Please let us know if this group is not related to this location:**%1$s**"
+ "ReportTitleSpam": [
+  "Report Spam"
  ],
  "RepostToStory": [
   "Repostto Story"
- ],
- "RepostedToChannelProfile": [
-  "Message reposted to **%s**."
  ],
  "RepostedToProfile": [
   "Message reposted to your profile."
@@ -2882,8 +2037,11 @@
  "RevokeLinkAlertChannel": [
   "Are you sure you want to revoke the link **%1$s**?The channel \"**%2$s**\" will become private."
  ],
- "Save": [
-  "Save"
+ "RevokedLink": [
+  "Revoked Link"
+ ],
+ "RevokedLinks": [
+  "Revoked Links"
  ],
  "SaveForNotifications": [
   "Save for Notifications"
@@ -2897,29 +2055,17 @@
  "SaveLinkHeader": [
   "SAVE"
  ],
- "SavedMessagesProfileHint": [
-  "Messages you sent to Saved Messages"
- ],
- "SavedMessagesTab2": [
-  "Saved"
- ],
  "SavingContentTitle": [
   "Content protection"
  ],
  "Search": [
   "Search"
  ],
- "SearchForPeople": [
-  "Search for people..."
- ],
  "SearchFrom": [
   "from:"
  ],
  "SearchMemberRequests": [
   "Search join requests"
- ],
- "SearchMembers": [
-  "Search Members"
  ],
  "SearchReactionsHint": [
   "Search reactions"
@@ -2932,12 +2078,6 @@
  ],
  "SelectSendAsPeerPremiumOpen": [
   "Open"
- ],
- "SendAnonymously": [
-  "Send anonymously"
- ],
- "SendInviteLink": [
-  "Send Invite Link"
  ],
  "SendLiveLocationFor15m": [
   "for 15 minutes"
@@ -2975,9 +2115,6 @@
  "SendMediaPolls": [
   "Polls"
  ],
- "SendMessage": [
-  "Send Message"
- ],
  "SendMessageAsTitle": [
   "Send message as..."
  ],
@@ -2986,9 +2123,6 @@
  ],
  "SendMessageTo": [
   "Who would you like to add?"
- ],
- "SetAdmins": [
-  "Add admins"
  ],
  "SetAdminsAll": [
   "All Members Are Admins"
@@ -3002,11 +2136,11 @@
  "SetAsAdmin": [
   "Promote to admin"
  ],
- "SetAsGroupEmojiPackSet": [
-  "Set as Group Emoji Pack"
- ],
  "SetAsGroupStickerSet": [
   "Set as Group Sticker Set"
+ ],
+ "SetTimeLimit": [
+  "Set Time Limit"
  ],
  "Settings": [
   "Settings"
@@ -3017,22 +2151,11 @@
  "ShareLink": [
   "Share Link"
  ],
- "Shared": [
-  "%1$s shared",
-  "%1$s shared"
+ "ShareQrCode": [
+  "Share QR Code"
  ],
  "SharedMedia": [
   "Shared Media"
- ],
- "SharedToPrivateMessagesAndGroups": [
-  "to private messages and groups"
- ],
- "Shares": [
-  "%1$s share",
-  "%1$s shares"
- ],
- "SharesPerPost": [
-  "Shares Per Post"
  ],
  "SharesPerStory": [
   "Shares Per Story"
@@ -3052,9 +2175,6 @@
  "SlowmodeHours": [
   "%1$dh"
  ],
- "SlowmodeInfoOff": [
-  "Choose how long each member must wait before sending their next message."
- ],
  "SlowmodeInfoSelected": [
   "Members will be able to send only one message every %1$s."
  ],
@@ -3072,9 +2192,6 @@
  ],
  "SlowmodeSendErrorTooLong": [
   "This text is too long to send as one message.Slow Mode is active. You can't send more than one message at once."
- ],
- "SoftUserLimitAlert": [
-  "You will be able to add more members after you create the group."
  ],
  "SoundAdded": [
   "Sound added"
@@ -3094,29 +2211,32 @@
  "SoundOnHint": [
   "You will receive notifications with sound."
  ],
- "Speaking": [
-  "speaking"
+ "SpeakingWithVolume": [
+  "%1$d%% speaking"
  ],
  "SpeedHint": [
   "Long press for more speed options."
  ],
- "SponsoredMessageAd": [
-  "Ad"
- ],
- "SponsoredMessageAdWhatIsThis": [
-  "what's this?"
- ],
- "SponsoredMessageSponsorReportable": [
-  "Sponsor Info"
- ],
  "Start": [
   "Start"
+ ],
+ "StartDayAt": [
+  "'Start on' MMM d 'at' HH:mm"
+ ],
+ "StartShortDayAt": [
+  "MMM d',' HH:mm"
+ ],
+ "StartShortTodayAt": [
+  "'Today,' HH:mm"
  ],
  "StartTodayAt": [
   "'Start today at' HH:mm"
  ],
  "StartVoipChannel": [
   "Start Live Stream"
+ ],
+ "StartVoipChannelTitle": [
+  "Live Stream"
  ],
  "StartVoipChatPermission": [
   "Manage Live Streams"
@@ -3127,17 +2247,8 @@
  "StartsTodayAt": [
   "'Starts today at' HH:mm"
  ],
- "StatisticOpenProfile": [
-  "Open Profile"
- ],
- "StatisticOverview": [
-  "Overview"
- ],
- "StatisticSearchUserHistory": [
-  "View Messages"
- ],
- "Statistics": [
-  "Statistics"
+ "StatisticViews": [
+  "Views"
  ],
  "StoryInteractionsChartTitle": [
   "Story Views and Shares"
@@ -3155,14 +2266,11 @@
   "%1$d subscriber",
   "%1$d subscribers"
  ],
- "SwipeToGoNextTopicEnd": [
-  "No more unread topics in %1$s"
- ],
- "SwipeToGoNextUnreadTopic": [
-  "Pull up to go to the next unread topic"
- ],
  "TapToAddBio": [
   "tap to add a bio"
+ ],
+ "TapToAddDescription": [
+  "tap to add description"
  ],
  "TapToAddPhotoOrBio": [
   "tap to add photo or bio"
@@ -3194,20 +2302,11 @@
  "TooManyCommunitiesHintJoin": [
   "Sorry, you are a member of too many groups or channels. Please leave one before joining another."
  ],
- "TopHoursChartTitle": [
-  "Views by hours (UTC)"
- ],
- "TopMembers": [
-  "Top members"
+ "TopDaysOfWeekChartTitle": [
+  "Top days of week"
  ],
  "TranscriptionReportSent": [
   "Thank you for your feedback."
- ],
- "TranslateMessage": [
-  "Translate"
- ],
- "TwoStepVerificationTitle": [
-  "Two-Step Verification"
  ],
  "TypeLocationGroup": [
   "Public Link"
@@ -3235,9 +2334,6 @@
  ],
  "TypePublicGroup": [
   "Public"
- ],
- "UnlockBoostChannelFeatures": [
-  "Unlock Features"
  ],
  "UnlockPremiumReactions": [
   "Unlock Premium Reactions"
@@ -3276,9 +2372,6 @@
  "UpgradeGroup": [
   "Upgrade to Supergroup"
  ],
- "UseProxySponsorInfo": [
-  "This channel is shown by your proxy server. To remove this channel from your chat list, disable the proxy in Telegram Settings > Data and Storage."
- ],
  "UserRemovedBy": [
   "Removed by %1$s"
  ],
@@ -3309,62 +2402,14 @@
  "UserRestrictionsCantModifyEnabled": [
   "This action is enabled for all members. Please change it in Group Permissions."
  ],
- "UserRestrictionsChangeInfo": [
-  "Change Chat Info"
- ],
- "UserRestrictionsCustom": [
-  "Custom"
- ],
- "UserRestrictionsDisabled": [
-  "This option is disabled for all members in Group Permissions"
- ],
  "UserRestrictionsDuration": [
   "Duration"
- ],
- "UserRestrictionsEmbedLinks": [
-  "Embed Links"
- ],
- "UserRestrictionsInviteUsers": [
-  "Add Users"
- ],
- "UserRestrictionsNoChangeInfo": [
-  "can't change Info"
- ],
- "UserRestrictionsNoEmbedLinks": [
-  "no embed links"
  ],
  "UserRestrictionsNoInviteUsers": [
   "can't add users"
  ],
  "UserRestrictionsNoPinMessages": [
   "no pinning"
- ],
- "UserRestrictionsNoSend": [
-  "can't send messages"
- ],
- "UserRestrictionsNoSendMedia": [
-  "no media"
- ],
- "UserRestrictionsNoSendPolls": [
-  "no polls"
- ],
- "UserRestrictionsNoSendStickers": [
-  "no stickers & GIFs"
- ],
- "UserRestrictionsPinMessages": [
-  "Pin Messages"
- ],
- "UserRestrictionsSend": [
-  "Send Messages"
- ],
- "UserRestrictionsSendMedia": [
-  "Send Media"
- ],
- "UserRestrictionsSendPolls": [
-  "Send Polls"
- ],
- "UserRestrictionsSendStickers": [
-  "Send Stickers and GIFs"
  ],
  "UserRestrictionsSendText": [
   "Send Text Messages"
@@ -3375,14 +2420,6 @@
  "UserSetAsAdminHint": [
   "**%1$s** promoted to admin."
  ],
- "UsersBanned": [
-  "%1$d user banned.",
-  "%1$d users banned."
- ],
- "UsersRestricted": [
-  "%1$d user restricted.",
-  "%1$d users restricted."
- ],
  "UsesLimitHelp": [
   "You can make the link work only for a certain number of users."
  ],
@@ -3392,18 +2429,17 @@
  "ViewAction": [
   "View"
  ],
+ "ViewChannelStats": [
+  "View Channel Stats"
+ ],
  "ViewDiscussion": [
   "View Discussion"
  ],
- "ViewInChat": [
-  "View in chat"
+ "ViewMessage": [
+  "Open Message"
  ],
- "ViewReplies": [
-  "View %1$d Reply",
-  "View %1$d Replies"
- ],
- "ViewThread": [
-  "View Thread"
+ "ViewMessageStatistic": [
+  "Message Statistics"
  ],
  "ViewersWatching": [
   "%1$d viewer",
@@ -3415,18 +2451,8 @@
  "ViewingMembers": [
   "Viewing Members"
  ],
- "Views": [
-  "%1$s view",
-  "%1$s views"
- ],
  "ViewsAndSharesChartTitle": [
   "Views and Shares"
- ],
- "ViewsBySourceChartTitle": [
-  "Views by source"
- ],
- "ViewsPerPost": [
-  "Views Per Post"
  ],
  "ViewsPerStory": [
   "Views Per Story"
@@ -3437,26 +2463,86 @@
  "VoipAddDescription": [
   "Add Description"
  ],
- "VoipAudioRoutingHeadset": [
-  "Headset"
+ "VoipAudioRoutingPhone": [
+  "Phone"
+ ],
+ "VoipAudioRoutingSpeaker": [
+  "Speaker"
+ ],
+ "VoipCamera": [
+  "Camera"
+ ],
+ "VoipChannelCancelChat": [
+  "Cancel live stream"
+ ],
+ "VoipChannelChatJoined": [
+  "**%1$s** joined the live stream."
+ ],
+ "VoipChannelEditTitle": [
+  "Edit live stream title"
+ ],
+ "VoipChannelEndAlertTitle": [
+  "End live stream"
+ ],
+ "VoipChannelEndChat": [
+  "End live stream"
+ ],
+ "VoipChannelRecordVoiceChat": [
+  "Record live stream"
+ ],
+ "VoipChannelRecording": [
+  "Live stream is being recorded"
  ],
  "VoipChannelScheduleInfo": [
   "Subscribers of the channel will be notified that the live stream starts in %1$s."
  ],
+ "VoipChannelScheduleVoiceChat": [
+  "Schedule Live Stream"
+ ],
  "VoipChannelScheduledVoiceChat": [
   "Scheduled Live Stream"
+ ],
+ "VoipChannelStartVoiceChat": [
+  "Start Live Stream"
+ ],
+ "VoipChannelTitle": [
+  "Live stream title"
  ],
  "VoipChannelUserChanged": [
   "Participants of this live stream will now see you as **%1$s**."
  ],
+ "VoipChannelUserJoined": [
+  "**%1$s** joined the live stream."
+ ],
+ "VoipChannelVoiceChat": [
+  "Live Stream"
+ ],
  "VoipChatDisplayedAs": [
   "You will be displayed as:"
+ ],
+ "VoipChatLateBy": [
+  "Late by"
+ ],
+ "VoipChatReminderHint": [
+  "We will notify you when it starts."
+ ],
+ "VoipChatShare": [
+  "Share"
+ ],
+ "VoipChatStartScreenCapture": [
+  "Share screen"
+ ],
+ "VoipChatStartsIn": [
+  "Starts in"
  ],
  "VoipChatStopScreenCapture": [
   "Stop sharing screen"
  ],
  "VoipChatUserJoined": [
   "**%1$s** joined the video chat."
+ ],
+ "VoipEditDescription": [
+  "Edit description"
  ],
  "VoipEditName": [
   "Edit Name"
@@ -3470,8 +2556,20 @@
  "VoipGroupAllCanSpeak": [
   "New participants can speak"
  ],
+ "VoipGroupAudio": [
+  "Audio"
+ ],
+ "VoipGroupAudioRecordSaved": [
+  "Audio saved to **Saved Messages**."
+ ],
  "VoipGroupAudioRecordStarted": [
   "Audio recording started."
+ ],
+ "VoipGroupCancelRaiseHand": [
+  "Cancel request to speak"
+ ],
+ "VoipGroupContinueAs": [
+  "Continue as %1$s"
  ],
  "VoipGroupDisplayAs": [
   "Display me as..."
@@ -3497,11 +2595,20 @@
  "VoipGroupExpandStream": [
   "Expand"
  ],
+ "VoipGroupInviteCanSpeak": [
+  "Can speak"
+ ],
+ "VoipGroupInviteListenOnly": [
+  "Listen only"
+ ],
  "VoipGroupInviteText": [
   "Hey! Join our video chat: %1$s"
  ],
- "VoipGroupLeave": [
-  "Leave"
+ "VoipGroupJoinAsLinstener": [
+  "JOIN AS LISTENER"
+ ],
+ "VoipGroupJoinAsSpeaker": [
+  "JOIN AS SPEAKER"
  ],
  "VoipGroupLeaveAlertEndChat": [
   "End video chat"
@@ -3515,8 +2622,26 @@
  "VoipGroupMinimizeStream": [
   "Minimize"
  ],
+ "VoipGroupMute": [
+  "Mute"
+ ],
+ "VoipGroupMuteForMe": [
+  "Mute for me"
+ ],
  "VoipGroupOnlyAdminsCanSpeak": [
   "New participants are muted"
+ ],
+ "VoipGroupOpenChannel": [
+  "Open Channel"
+ ],
+ "VoipGroupOpenChat": [
+  "Open Chat"
+ ],
+ "VoipGroupOpenProfile": [
+  "Open Profile"
+ ],
+ "VoipGroupPersonalAccount": [
+  "personal account"
  ],
  "VoipGroupRecordCall": [
   "Start recording"
@@ -3526,6 +2651,9 @@
  ],
  "VoipGroupRemoveMemberAlertText2": [
   "Do you want to remove %1$s from the video chat and ban them in %2$s?"
+ ],
+ "VoipGroupRemoveMemberAlertTitle2": [
+  "Remove participant"
  ],
  "VoipGroupSaveFileHint": [
   "Recording Title"
@@ -3541,6 +2669,9 @@
  ],
  "VoipGroupShareInviteLink": [
   "Share invite link"
+ ],
+ "VoipGroupShareLink": [
+  "Share Invite Link"
  ],
  "VoipGroupStart2": [
   "Members of this group will be notified once you start the video chat."
@@ -3560,11 +2691,26 @@
  "VoipGroupStartVoiceChat": [
   "Start Video Chat"
  ],
+ "VoipGroupStopRecordCall": [
+  "Stop recording"
+ ],
+ "VoipGroupStopRecordingTitle": [
+  "Stop recording"
+ ],
  "VoipGroupTitle": [
   "Video chat title"
  ],
+ "VoipGroupUnmuteForMe": [
+  "Unmute for me"
+ ],
+ "VoipGroupUserCanNowSpeakForYou": [
+  "**%1$s** is now unmuted for you."
+ ],
  "VoipGroupUserChanged": [
   "Participants of this video chat will now see you as **%1$s**"
+ ],
+ "VoipGroupUserRemove": [
+  "Remove"
  ],
  "VoipGroupVideoRecordStarted": [
   "Video recording started."
@@ -3572,8 +2718,20 @@
  "VoipGroupViewVoiceChat": [
   "VIEW VIDEO CHAT"
  ],
+ "VoipGroupVoiceChat": [
+  "Video Chat"
+ ],
+ "VoipGroupYouCanNowSpeak": [
+  "You can now speak."
+ ],
+ "VoipGroupYouCanNowSpeakIn": [
+  "You can now speak in **%1$s**."
+ ],
  "VoipHoldAndTalk": [
   "or hold and speak"
+ ],
+ "VoipMute": [
+  "Mute"
  ],
  "VoipMutedByAdmin": [
   "Muted by admin"
@@ -3581,11 +2739,20 @@
  "VoipMutedByAdminInfo": [
   "You are in Listen Only Mode"
  ],
+ "VoipMutedByAdminShort": [
+  "Muted"
+ ],
  "VoipNeedCameraPermission": [
   "Telegram needs access to your camera so that you can make video calls.Tap Settings > Permissions, and turn Camera on."
  ],
+ "VoipNoiseCancellation": [
+  "Noise suppression"
+ ],
  "VoipNoiseCancellationDisabled": [
   "Disabled"
+ ],
+ "VoipNoiseCancellationEnabled": [
+  "Enabled"
  ],
  "VoipOngoingAlert2": [
   "End call with **%1$s** and start a video chat in **%2$s**?"
@@ -3596,12 +2763,6 @@
  "VoipOngoingChatAlert": [
   "Leave video chat in **%1$s** and start a new one in **%2$s**?"
  ],
- "VoipOngoingChatAlert2": [
-  "Leave video chat in **%1$s** and call **%2$s**?"
- ],
- "VoipOngoingChatAlertTitle": [
-  "Another video chat in progress"
- ],
  "VoipRecordAudio": [
   "AUDIO ONLY"
  ],
@@ -3611,8 +2772,17 @@
  "VoipRecordPortrait": [
   "PORTRAIT VIDEO"
  ],
+ "VoipRecordStart": [
+  "Start Recording"
+ ],
  "VoipRecordVoiceChat": [
   "Record video chat"
+ ],
+ "VoipRecordVoiceChatInfo": [
+  "Choose how to record this chat"
+ ],
+ "VoipSelectAudioOutput": [
+  "Select audio output"
  ],
  "VoipSetNewPhoto": [
   "Add Photo"
@@ -3620,18 +2790,27 @@
  "VoipSpeaker": [
   "Speaker"
  ],
- "VoipTapToMute": [
-  "You're Live"
- ],
  "VoipUnmute": [
   "Unmute"
+ ],
+ "VoipVideoNotAvailable": [
+  "To watch the video stream, updateTelegram to the latest version."
  ],
  "VoipVideoOnPause": [
   "Video on Pause"
  ],
+ "VoipVideoScreenSharing": [
+  "You are sharing your screen"
+ ],
+ "VoipVideoScreenStopSharing": [
+  "STOP SHARING"
+ ],
  "Vote": [
   "%1$d vote",
   "%1$d votes"
+ ],
+ "WantsToSpeak": [
+  "wants to speak"
  ],
  "Weeks": [
   "%1$d week",
@@ -3646,20 +2825,14 @@
  "YouBlockedUser": [
   "Sorry, you can't add this user or bot to groups because you've blocked them. Please unblock to proceed."
  ],
- "YouBoostedChannel2": [
-  "You boosted %s!"
- ],
- "YouBoostedGroup": [
-  "You boosted the group"
- ],
  "YouLeft": [
   "You left the group"
  ],
- "YouWereKicked": [
-  "you were removed"
+ "YourBioChanged": [
+  "Bio updated."
  ],
- "ZoomOut": [
-  "Zoom out"
+ "YourNameChanged": [
+  "Name updated."
  ],
  "formatterBannedUntil12H": [
   "MMM dd yyyy, h:mm a"
@@ -3672,9 +2845,5 @@
  ],
  "formatterBannedUntilThisYear24H": [
   "MMM dd, HH:mm"
- ],
- "messages": [
-  "%1$d message",
-  "%1$d messages"
  ]
 }

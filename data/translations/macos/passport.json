@@ -11,15 +11,6 @@
  "Chat.Service.SecureId.AccessGranted": [
   "%@ received the following documents: %@"
  ],
- "InputData.Date.Day.Placeholder1": [
-  "Day"
- ],
- "InputData.Date.Month.Placeholder1": [
-  "Month"
- ],
- "InputData.Date.Year.Placeholder1": [
-  "Year"
- ],
  "Login.InvalidCountryCode": [
   "Invalid Country Code"
  ],
@@ -144,6 +135,9 @@
  "SecureId.CreatePassword.Email.Placeholder": [
   "Email"
  ],
+ "SecureId.CreatePassword.Header": [
+  "PASSWORD"
+ ],
  "SecureId.CreatePassword.Hint.Header": [
   "HINT"
  ],
@@ -168,9 +162,6 @@
  "SecureId.CreatePassword.Title": [
   "Password & Email"
  ],
- "SecureId.Delete.Confirm.PersonalDetails": [
-  "Are you sure you want to delete personal details?"
- ],
  "SecureId.Delete.PersonalDetails": [
   "Delete Personal Details"
  ],
@@ -185,9 +176,6 @@
  ],
  "SecureId.DiscardChanges.Header": [
   "Discard Changes"
- ],
- "SecureId.DiscardChanges.Text": [
-  "Are you sure you want to discard all changes?"
  ],
  "SecureId.Edit.BankStatement": [
   "Edit Bank Statement"
@@ -306,6 +294,9 @@
  "SecureId.Identity.DriverLicense": [
   "Driver's License"
  ],
+ "SecureId.Identity.Id": [
+  "Identity Card"
+ ],
  "SecureId.Identity.InputPlaceholder.FirstName": [
   "Name"
  ],
@@ -369,11 +360,23 @@
  "SecureId.Identity.Selfie": [
   "Selfie"
  ],
+ "SecureId.Identity.SelfieHelp": [
+  "Upload a photo of yourself holding your document. Make sure the ID and your face are clearly visible."
+ ],
+ "SecureId.Identity.SelfieTitle": [
+  "SELFIE VERIFICATION"
+ ],
+ "SecureId.Identity.SelfieUpload": [
+  "Add Selfie"
+ ],
  "SecureId.Identity.SelfieUploadNew": [
   "Retake Selfie"
  ],
  "SecureId.Identity.TenancyAgreement": [
   "Tenancy Agreement"
+ ],
+ "SecureId.Identity.UtilityBill": [
+  "Utility Bill"
  ],
  "SecureId.IdentityDocument": [
   "Identity Document"
@@ -392,9 +395,6 @@
  ],
  "SecureId.Info.Title": [
   "What is Telegram Passport?"
- ],
- "SecureId.InputError.LatinOnly": [
-  "Please use latin characters only"
  ],
  "SecureId.InsertPassword.Description": [
   "Please enter your password to access your personal data"

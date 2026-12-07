@@ -1,17 +1,616 @@
 {
- "CustomTitle": [
-  "Member tag"
+ "ActionChannelChangedPhoto": [
+  "Channel photo changed"
  ],
- "CustomTitleTooBig": [
-  "Member tag is too long"
+ "ActionCreateChannel": [
+  "Channel created"
  ],
- "Settings": [
-  "Settings"
+ "ActionPinnedGame": [
+  "%1$s pinned %2$s"
  ],
- "SponsoredInfoMenu": [
-  "What are sponsored messages?"
+ "ActionPinnedGeo": [
+  "%1$s pinned a **location**"
  ],
- "SponsoredSign": [
-  "ad"
+ "ActionPinnedGeoLive": [
+  "%1$s pinned a **live location**"
+ ],
+ "ActionPinnedGif": [
+  "%1$s pinned a **GIF**"
+ ],
+ "ActionPinnedPhoto": [
+  "%1$s pinned a **photo**"
+ ],
+ "ActionPinnedRound": [
+  "%1$s pinned a **video message**"
+ ],
+ "ActionPinnedSticker": [
+  "%1$s pinned a **sticker**"
+ ],
+ "ActionPinnedText": [
+  "%1$s pinned \"%2$s\""
+ ],
+ "ActionPinnedVideo": [
+  "%1$s pinned a **video**"
+ ],
+ "ActionPinnedVoice": [
+  "%1$s pinned a **voice message**"
+ ],
+ "AddMemberBtn": [
+  "Add"
+ ],
+ "AreRecordingVideo": [
+  "%1$s are recording videos"
+ ],
+ "AreSendingFile": [
+  "%1$s are sending files"
+ ],
+ "AreSendingGame": [
+  "%1$s are playing"
+ ],
+ "AreSendingPhoto": [
+  "%1$s are sending photos"
+ ],
+ "AreSendingRound": [
+  "%1$s are sending video messages"
+ ],
+ "AreSendingVideos": [
+  "%1$s are sending videos"
+ ],
+ "AreTypingGroup": [
+  "%1$s are typing"
+ ],
+ "BannedWillBeShownHere": [
+  "Banned members will be shown here"
+ ],
+ "BlockFor": [
+  "Block for"
+ ],
+ "Cancel": [
+  "Cancel"
+ ],
+ "ChannelBroadcast": [
+  "Broadcast"
+ ],
+ "ChannelName": [
+  "Channel Name"
+ ],
+ "ChannelRemoveUser": [
+  "Remove from channel"
+ ],
+ "ChatAccessPrivateChannel": [
+  "This channel is private"
+ ],
+ "ChatAccessRestrictedChannel": [
+  "You were banned in this channel"
+ ],
+ "ChatAccessRestrictedGroup": [
+  "You were banned in this group"
+ ],
+ "ChatHistoryHidden": [
+  "Hidden"
+ ],
+ "ChatHistoryHiddenInfo": [
+  "New members won't see earlier messages."
+ ],
+ "ChatHistoryVisible": [
+  "Visible"
+ ],
+ "ChatHistoryVisibleInfo": [
+  "New members will see messages that were sent before they joined."
+ ],
+ "ChatLinkRemove": [
+  "Remove Link"
+ ],
+ "ChatLinkRemoveAlert": [
+  "Wait! Are you sure you want to make %1$s private and release its public link? While free, it might be taken by any other user."
+ ],
+ "Copy": [
+  "Copy"
+ ],
+ "CopyLink": [
+  "Copy link"
+ ],
+ "CustomDate": [
+  "Custom date"
+ ],
+ "Delete": [
+  "Delete"
+ ],
+ "DeleteForEveryone": [
+  "Delete for everyone"
+ ],
+ "Description": [
+  "Description"
+ ],
+ "DescriptionInfo": [
+  "You can provide an optional description for your channel."
+ ],
+ "DestroyChannel": [
+  "Destroy channel"
+ ],
+ "DestroyGroup": [
+  "Destroy group"
+ ],
+ "DestroyX": [
+  "Destroy %2$s? It will disappear for you and %1$s other member.",
+  "Destroy %2$s? It will disappear for you and %1$s other members."
+ ],
+ "DestroyXNoMembers": [
+  "Destroy %1$s?"
+ ],
+ "DismissAdmin": [
+  "Dismiss admin"
+ ],
+ "EditAdmin": [
+  "Edit Admin"
+ ],
+ "EditAdminGroupDeleteMessages": [
+  "Delete Messages"
+ ],
+ "EditAdminPostMessages": [
+  "Post Messages"
+ ],
+ "EditAdminRights": [
+  "Edit Admin Rights"
+ ],
+ "EditUserRestrictions": [
+  "Edit User Restrictions"
+ ],
+ "EnableNotifications": [
+  "Enable notifications"
+ ],
+ "EventLogAllEvents": [
+  "All actions"
+ ],
+ "EventLogChangedChannelLink": [
+  "%1$s changed the channel link:"
+ ],
+ "EventLogChannelRestricted": [
+  "banned %1$s"
+ ],
+ "EventLogChannelUnrestricted": [
+  "unbanned %1$s"
+ ],
+ "EventLogDeletedMessages": [
+  "%1$s deleted this message:"
+ ],
+ "EventLogEditedCaption": [
+  "%1$s edited caption:"
+ ],
+ "EventLogEditedChannelDescription": [
+  "%1$s edited the channel description:"
+ ],
+ "EventLogEditedGroupDescription": [
+  "%1$s edited the group description:"
+ ],
+ "EventLogEditedMessages": [
+  "%1$s edited this message:"
+ ],
+ "EventLogEmptyFilter": [
+  "Please specify at least one filter"
+ ],
+ "EventLogGroupBanned": [
+  "banned %1$sDuration: %2$s"
+ ],
+ "EventLogOriginalCaption": [
+  "Original caption"
+ ],
+ "EventLogOriginalCaptionEmpty": [
+  "Empty"
+ ],
+ "EventLogOriginalMessages": [
+  "Original message"
+ ],
+ "EventLogPreviousGroupDescription": [
+  "Previous description"
+ ],
+ "EventLogPreviousLink": [
+  "Previous link"
+ ],
+ "EventLogRemovedCaption": [
+  "%1$s removed caption:"
+ ],
+ "EventLogRemovedChannelDescription": [
+  "%1$s removed the channel description"
+ ],
+ "EventLogRemovedChannelLink": [
+  "%1$s removed channel link"
+ ],
+ "EventLogRemovedGroupDescription": [
+  "%1$s removed the group description"
+ ],
+ "EventLogToggledInvitesOff": [
+  "%1$s disabled group invites"
+ ],
+ "EventLogToggledInvitesOn": [
+  "%1$s enabled group invites"
+ ],
+ "EventLogToggledSignaturesOff": [
+  "%1$s disabled signatures"
+ ],
+ "EventLogToggledSignaturesOn": [
+  "%1$s enabled signatures"
+ ],
+ "Follow": [
+  "Follow"
+ ],
+ "FollowChannelX": [
+  "Follow channel %1$s?"
+ ],
+ "ForwardLastXMessages": [
+  "Forward last %1$s message",
+  "Forward last %1$s messages"
+ ],
+ "FoundMessagesFromSelf": [
+  "messages from you"
+ ],
+ "GeneratingLink": [
+  "Generating Link…"
+ ],
+ "GroupDontAdd": [
+  "Do not add to the group"
+ ],
+ "GroupEnterValidName": [
+  "Please enter a valid group name"
+ ],
+ "GroupLink": [
+  "Group Link"
+ ],
+ "GroupUpgraded": [
+  "Group upgraded to supergroup"
+ ],
+ "GroupUpgradedFrom": [
+  "Group upgraded to supergroup. Tap here to view older history."
+ ],
+ "GroupUpgradedTo": [
+  "Group upgraded to supergroup."
+ ],
+ "HideForYourself": [
+  "Dismiss for yourself"
+ ],
+ "InviteBackToChannel": [
+  "Invite back to channel"
+ ],
+ "InviteLinkInvalid": [
+  "Invite link is invalid or not active anymore"
+ ],
+ "IsRecordingAudio": [
+  "%1$s is recording voice"
+ ],
+ "IsSendingFile": [
+  "%1$s is sending file"
+ ],
+ "IsSendingGame": [
+  "%1$s is playing"
+ ],
+ "IsSendingPhoto": [
+  "%1$s is sending photo"
+ ],
+ "IsSendingVoice": [
+  "%1$s is sending voice"
+ ],
+ "IsTypingGroup": [
+  "%1$s is typing"
+ ],
+ "JoinChannel": [
+  "Join Channel"
+ ],
+ "JoinChat": [
+  "Join Chat"
+ ],
+ "JoinGroupX": [
+  "Join group %1$s?"
+ ],
+ "LeaveChatAdminHint": [
+  "Warning: you will lose all your admin rights after leaving"
+ ],
+ "LinkChecking": [
+  "Checking link availability…"
+ ],
+ "LinkInUse": [
+  "Sorry, this public link is already taken."
+ ],
+ "LinkInvalid": [
+  "Sorry, this public link is invalid."
+ ],
+ "LinkInvalidStartNumber": [
+  "Sorry, a link can't start with a number."
+ ],
+ "LoadingActions": [
+  "Loading actions…"
+ ],
+ "ManageChannel": [
+  "Manage Channel"
+ ],
+ "MessagePin": [
+  "Pin"
+ ],
+ "MessageReport": [
+  "Report message"
+ ],
+ "MessageUnpin": [
+  "Unpin"
+ ],
+ "MuteForXDays": [
+  "Mute for %1$s day",
+  "Mute for %1$s days"
+ ],
+ "MuteForXHours": [
+  "Mute for %1$s hour",
+  "Mute for %1$s hours"
+ ],
+ "MuteForever": [
+  "Mute forever"
+ ],
+ "NewPinnedMessage": [
+  "Pinned message: %1$s"
+ ],
+ "NoDocumentsToShowInChannel": [
+  "Published documents and fileswill be shown here."
+ ],
+ "NoLinksToShowInChannel": [
+  "Published links and articleswill be shown here."
+ ],
+ "NoMembersToShow": [
+  "No members to show"
+ ],
+ "NoMembersToShowDesc": [
+  "Try changing your search query.Found members will be shown here."
+ ],
+ "NoMessages": [
+  "No messages here yet…"
+ ],
+ "NoMusicToShowInChannel": [
+  "Published music and audio fileswill be shown here."
+ ],
+ "NoVideoToShow": [
+  "No video messages to show"
+ ],
+ "NoVideoToShowInChannel": [
+  "Published video messageswill be shown here."
+ ],
+ "NotificationsCustomize": [
+  "Customize"
+ ],
+ "NotificationsDefault": [
+  "Use global settings (%1$s)"
+ ],
+ "NotificationsDefaultDisabled": [
+  "Disabled"
+ ],
+ "NotificationsDefaultInfo": [
+  "Notifications from this chat are explicitly enabled."
+ ],
+ "NotificationsDefaultValue": [
+  "%1$s (default)"
+ ],
+ "OnlyAdmins": [
+  "Only admins"
+ ],
+ "OpenMessage": [
+  "View Message"
+ ],
+ "Other": [
+  "Other"
+ ],
+ "PinMessageInThisChannel": [
+  "Pin this message in this channel?"
+ ],
+ "PinNotify": [
+  "Notify all members"
+ ],
+ "PinnedMessage": [
+  "Pinned message"
+ ],
+ "Pornography": [
+  "Pornography"
+ ],
+ "PostNotFound": [
+  "Post not found"
+ ],
+ "ProgressCreateChannel": [
+  "Creating channel…"
+ ],
+ "PromotedByX": [
+  "Promoted by %1$s"
+ ],
+ "PublicLinkTooShort": [
+  "Public link is too short"
+ ],
+ "QAddXToChannel": [
+  "Add %1$s to the channel?"
+ ],
+ "QUnblockX": [
+  "Unblock %1$s?"
+ ],
+ "RemoveFromGroup": [
+  "Remove from group"
+ ],
+ "RemoveRestrictions": [
+  "Remove restrictions"
+ ],
+ "Reply": [
+  "Reply"
+ ],
+ "Report": [
+  "Report"
+ ],
+ "ReportChatSent": [
+  "Report sent"
+ ],
+ "ReportMessage": [
+  "Report %1$s's message"
+ ],
+ "ReportMessages": [
+  "Report %1$s's messages"
+ ],
+ "RestrictFor": [
+  "Restrict for"
+ ],
+ "RightAddNewAdmins": [
+  "Add New Admins"
+ ],
+ "RightChangeChannelInfo": [
+  "Change Channel Info"
+ ],
+ "RightEditMessages": [
+  "Edit Messages"
+ ],
+ "RightInviteViaLink": [
+  "Add Users"
+ ],
+ "Save": [
+  "Save"
+ ],
+ "SaveToGallery": [
+  "Save to Gallery"
+ ],
+ "Select": [
+  "Select"
+ ],
+ "SelectedSuffix": [
+  " selected",
+  " selected"
+ ],
+ "SetAsAdmin": [
+  "Promote to Admin"
+ ],
+ "Share": [
+  "Share"
+ ],
+ "Spam": [
+  "Spam"
+ ],
+ "TabDocs": [
+  "Docs"
+ ],
+ "TabLinks": [
+  "Links"
+ ],
+ "TabMedia": [
+  "Media"
+ ],
+ "TabVideoMessages": [
+  "Video"
+ ],
+ "TooManyPublicChannels": [
+  "Sorry, you have created too many public channels. You can either create a private channel or delete one of your existing channels first."
+ ],
+ "Unban": [
+  "Unban"
+ ],
+ "Unpin": [
+  "Unpin"
+ ],
+ "UnpinMessage": [
+  "Unpin message"
+ ],
+ "UntilX": [
+  "Until %1$s"
+ ],
+ "UserRestrictionsUntilForever": [
+  "Forever"
+ ],
+ "ViewAdminRights": [
+  "View Admin Rights"
+ ],
+ "ViewMessagesFromUser": [
+  "Messages from %1$s"
+ ],
+ "ViewMessagesFromYou": [
+  "Messages from you"
+ ],
+ "Violence": [
+  "Violence"
+ ],
+ "WhatThisAdminCanDo": [
+  "What can this admin do?"
+ ],
+ "XMadeGroupHistoryHidden": [
+  "%1$s made group history hidden for new members"
+ ],
+ "XMadeGroupHistoryVisible": [
+  "%1$s made group history visible for new members"
+ ],
+ "Yesterday": [
+  "Yesterday"
+ ],
+ "edit": [
+  "Edit"
+ ],
+ "format_membersAndOnline": [
+  "%1$s, %2$s"
+ ],
+ "group_photo_changed": [
+  "%1$s changed the group photo"
+ ],
+ "group_user_add": [
+  "%1$s joined the group"
+ ],
+ "group_user_added": [
+  "%1$s added %2$s"
+ ],
+ "group_user_removed": [
+  "%1$s kicked %2$s"
+ ],
+ "inactiveGroup": [
+  "inactive group"
+ ],
+ "justAdd": [
+  "Just add to group"
+ ],
+ "location_personNearby": [
+  "is nearby"
+ ],
+ "notInChat": [
+  "you are not in chat"
+ ],
+ "returnToChannel": [
+  "Return to Channel"
+ ],
+ "returnToGroup": [
+  "Return to Group"
+ ],
+ "timestampShort_today": [
+  "%1$s"
+ ],
+ "timestamp_today": [
+  "today at %1$s"
+ ],
+ "xBanned": [
+  "%1$s banned",
+  "%1$s banned"
+ ],
+ "xDays": [
+  "%1$s day",
+  "%1$s days"
+ ],
+ "xMembers": [
+  "%1$s member",
+  "%1$s members"
+ ],
+ "xMonths": [
+  "%1$s month",
+  "%1$s months"
+ ],
+ "xOnline": [
+  "%1$s online",
+  "%1$s online"
+ ],
+ "xOtherPeopleNames": [
+  "and %1$s other",
+  "and %1$s others"
+ ],
+ "xSubscribers": [
+  "%1$s subscriber",
+  "%1$s subscribers"
+ ],
+ "xViews": [
+  "%1$s view",
+  "%1$s views"
+ ],
+ "xWeeks": [
+  "%1$s week",
+  "%1$s weeks"
  ]
 }

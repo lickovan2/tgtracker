@@ -102,9 +102,6 @@
  "AccDescr.RevealMedia": [
   "Reveal hidden media"
  ],
- "AccDescr.ShowPassword": [
-  "Show password"
- ],
  "AccDescr.ShowStreamKey": [
   "Show stream key"
  ],
@@ -141,6 +138,9 @@
  "AccDescrCollage": [
   "Collage"
  ],
+ "AccDescrContactSorting": [
+  "Change sorting"
+ ],
  "AccDescrIVFormula": [
   "Formula"
  ],
@@ -156,55 +156,11 @@
  "AccDescrRateTranscriptionUp": [
   "Rate up"
  ],
- "AccDescrTopic": [
-  "Topic"
- ],
- "AccountSettings.Filters.SearchKeywords": [
-  "folders, filters, tabs"
- ],
- "AccountSettings.Language.SearchKeywords": [
-  "language, locale, translation"
- ],
- "AccountSettings.SpeakersAndCamera.SearchKeywords": [
-  "microphone, camera, speaker, audio, video, devices"
- ],
  "Action.SuggestedProfilePhoto": [
   "un1 suggests this photo for your Telegram profile"
  ],
  "Action.YouSuggestedProfilePhoto": [
   "You suggested un1 to use this profile photo"
- ],
- "ActionGiftSentChannel": [
-  "**%2$s** sent a gift to **%3$s** for **%1$d Star**",
-  "**%2$s** sent a gift to **%3$s** for **%1$d Stars**"
- ],
- "ActionGiftSentChannelTon": [
-  "**%2$s** sent a gift to **%3$s** for **%1$s Grams**"
- ],
- "ActionGiftSentSelfChannel": [
-  "You sent a gift to **%2$s** for **%1$d Star**",
-  "You sent a gift to **%2$s** for **%1$d Stars**"
- ],
- "ActionGiftSentSelfChannelTon": [
-  "You sent a gift to **%2$s** for **%1$s Grams**"
- ],
- "ActionGiftTransferredChannel": [
-  "%1$s transferred a gift to %2$s"
- ],
- "ActionGiftTransferredSelfChannel": [
-  "You transferred a gift to %s"
- ],
- "ActionGiftUpgradedChannel": [
-  "%1$s turned this gift to %2$s into a unique collectible"
- ],
- "ActionGiftUpgradedHelped": [
-  "%s unpacked the gift that you helped to upgrade."
- ],
- "ActionGiftUpgradedHelpedSelf": [
-  "You unpacked the gift that %s helped to upgrade."
- ],
- "ActionGiftUpgradedSelfChannel": [
-  "You turned this gift to %s into a unique collectible"
  ],
  "ActionUserScored": [
   "un1 scored %2$s"
@@ -218,11 +174,14 @@
  "AddDate": [
   "Add Date"
  ],
- "AddStickersCount": [
-  "ADD %1$s"
+ "AddEmojiNotFound": [
+  "Emoji set not found."
  ],
- "AddToFolderSearch": [
-  "Type to search quickly"
+ "AddUserErrorBlacklisted": [
+  "Sorry, you can't add this user because they are in the Removed Users list and you can't unban them."
+ ],
+ "AdminLog.ChangeEmojiStickerSet": [
+  "%s changed the emoji set"
  ],
  "AdminLog.DiscardGroupCall": [
   "%s ended the video chat"
@@ -236,8 +195,8 @@
  "AdminLog.ToggleSignatureProfilesEnabled": [
   "%s enabled author profile visibility"
  ],
- "AdminRecentActionMessage.ChangeRank": [
-  "Changed a tag"
+ "AdminRecentActionMessage.ChangeEmojiStickerSet": [
+  "Changed emoji set"
  ],
  "AdminRecentActionMessage.ParticipantJoinedByPublicRequest": [
   "Member joined via public request"
@@ -274,45 +233,6 @@
  ],
  "AiEditor.AlwaysUse.Summary.WithEmoji": [
   "%s + emoji"
- ],
- "AiEditor.ApplyOnSend.Error": [
-  "The AI editor couldn't rewrite the message, so it wasn't sent. [Send as Written]()"
- ],
- "AiEditor.ApplyOnSend.Label.Fix": [
-  "Spelling fix"
- ],
- "AiEditor.ApplyOnSend.Label.Prompt": [
-  "Custom prompt"
- ],
- "AiEditor.ApplyOnSend.Label.Style": [
-  "%s style"
- ],
- "AiEditor.ApplyOnSend.Label.Translate": [
-  "Translation to %s"
- ],
- "AiEditor.ApplyOnSend.Label.WithEmoji": [
-  "%s with emoji"
- ],
- "AiEditor.ApplyOnSend.PremiumFlood": [
-  "You have hit the AI editor's limit for now, so the message wasn't sent. [Send as Written]() or get [Telegram Premium]() to raise the limit."
- ],
- "AiEditor.ApplyOnSend.Removed": [
-  "Messages in this chat will be sent as written."
- ],
- "AiEditor.ApplyOnSend.SendAsIs": [
-  "Send as Written"
- ],
- "AiEditor.ApplyOnSend.SendLabel": [
-  "%1$s, AI editor: %2$s"
- ],
- "AiEditor.ApplyOnSend.Stop": [
-  "Stop Rewriting"
- ],
- "AiEditor.ApplyOnSend.StyleMissing": [
-  "%1$s is no longer available, so the message wasn't sent and the style is turned off. [Send as Written]()"
- ],
- "AiEditor.ApplyOnSend.TurnOff": [
-  "Turn Off %s"
  ],
  "AiEditor.Chat.ViewStyle": [
   "View Style"
@@ -460,12 +380,6 @@
  "AiEditor.ViewStyle.SaveStyle": [
   "Save Style"
  ],
- "AlertClearHistory": [
-  "Clear History"
- ],
- "AllReactions": [
-  "All reactions"
- ],
  "AllViewers": [
   "All viewers"
  ],
@@ -474,6 +388,15 @@
  ],
  "Apply": [
   "Apply"
+ ],
+ "ApplyWallpaperForMe": [
+  "Apply for Me"
+ ],
+ "ApplyWallpaperForMeAndPeer": [
+  "Apply for Me and %s"
+ ],
+ "ApplyWallpaperForThisChat": [
+  "Apply For This Chat"
  ],
  "Archive.HideFromChatList": [
   "Hide from Chat List"
@@ -486,9 +409,6 @@
  ],
  "Archive.ShowInChatList": [
   "Show in Chat List"
- ],
- "ArchiveAndMute.SearchKeywords": [
-  "archive, mute, new chats, spam"
  ],
  "ArchiveFeatureDetails.Button": [
   "Got it"
@@ -553,80 +473,35 @@
  "ArchiveSettings.UnmutedChats.Title": [
   "Unmuted Chats"
  ],
- "AreYouSureClearHistory": [
-  "Are you sure you want to delete all messages in this chat?"
+ "ArchivedStickers": [
+  "Archived Stickers"
  ],
- "AreYouSureClearHistorySavedMessages": [
-  "Are you sure you want to clear **Saved Messages**?"
+ "ArchivedStickers.SearchKeywords": [
+  "archive, archived, old stickers, unarchive, restore stickers"
  ],
- "AreYouSureClearHistoryWithChannel": [
-  "Are you sure you want to clear the channel history in **%1$s**?"
+ "ArchivedStickersEmpty": [
+  "No archived stickers"
  ],
- "AreYouSureClearHistoryWithUser": [
-  "Are you sure you want to clear your chat history with **%1$s**?"
+ "ArchivedStickersInfo": [
+  "You can add up to 200 sticker sets.Unused sets are archived when you add more."
  ],
  "AreYouSureDeleteFewChats": [
   "Are you sure you want to delete selected chats?"
  ],
- "AreYouSureDeleteSingleMessageMega": [
-  "Are you sure you want to delete this message for everyone?"
+ "AreYouSureShareMyContactInfoBotUnblock": [
+  "This will also unblock the bot."
  ],
- "AreYouSureShareMyContactInfoUser": [
-  "Are you sure you want to share your phone number %1$s with **%2$s**?"
+ "AskAQuestionInfo": [
+  "Please note that Telegram Support is done by volunteers. We try to respond as quickly as possible, but it may take a while.Please take a look at the [Telegram FAQ](https://telegram.org/faq#general-questions): it has answers to most questions and important tips for [troubleshooting](https://telegram.org/faq#troubleshooting)."
  ],
- "AskAQuestion.SearchKeywords": [
-  "help, support, contact, feedback"
+ "AskButton": [
+  "Ask a volunteer"
  ],
  "Attach.FileEmpty": [
   "File: %s is empty and can't be sent."
  ],
- "AuthSessions.DeviceName": [
-  "Device name"
- ],
- "AuthSessions.IncompleteAttempts": [
-  "Incomplete login attempts"
- ],
- "AuthSessions.IncompleteAttemptsInfo": [
-  "These devices have no access to your account. The code was entered correctly, but no correct password was given."
- ],
- "AuthSessions.RenameDevice": [
-  "Rename current device"
- ],
- "AuthSessions.TerminateIfAwayFor": [
-  "If Inactive For"
- ],
- "AuthSessions.TerminateIfAwayTitle": [
-  "Automatically Terminate Old Sessions"
- ],
- "AuthSessions.View.AcceptIncomingCalls": [
-  "Incoming Calls"
- ],
- "AuthSessions.View.AcceptSecretChats": [
-  "New Secret Chats"
- ],
- "AuthSessions.View.AcceptTitle": [
-  "Accept on This Device"
- ],
- "AuthSessions.View.Application": [
-  "Application"
- ],
- "AuthSessions.View.Device": [
-  "Device"
- ],
- "AuthSessions.View.Location": [
-  "Location"
- ],
- "AuthSessions.View.LocationInfo": [
-  "This location estimate is based on the IP address and may not always be accurate."
- ],
- "AuthSessions.View.System": [
-  "System version"
- ],
- "AuthSessions.View.TerminateSession": [
-  "Terminate Session"
- ],
- "AutoDeleteMessages.SearchKeywords": [
-  "auto delete, self destruct, ttl, timer"
+ "AttachWidget": [
+  "Widget"
  ],
  "AutodeleteTimerDisabledForChats": [
   "Self-destruct timer has been disabled in %1$s."
@@ -634,17 +509,20 @@
  "AutodeleteTimerEnabledForChats": [
   "Self-destruct timer for **%1$s** has been enabled in %2$s."
  ],
- "AvailableReactions": [
-  "Available reactions"
+ "BackgroundBlurred": [
+  "Blurred"
+ ],
+ "BackgroundColorSinglePreviewLine3": [
+  "Apply the wallpaper in this chat."
+ ],
+ "BackgroundPreviewLooksGood": [
+  "Looks good."
  ],
  "BlockUser.DeleteAllReplies": [
   "Delete all replies from %s"
  ],
  "BlockUser.DeleteReply": [
   "Delete this reply"
- ],
- "BlockedUsers.SearchKeywords": [
-  "block, blacklist, unblock, ban"
  ],
  "Boost.DescriptionJustReachedLevel.Group": [
   "This group reached **Level %1$d** and can now post %2$s per day."
@@ -661,9 +539,6 @@
  ],
  "BoostsViaGifts.InvalidEndDate": [
   "Please choose an end date within the allowed range."
- ],
- "Bot": [
-  "bot"
  ],
  "BotAddAsAdminChannelConfirm": [
   "Are you sure you want to add this bot as an admin in **%1$s**? It will have access to lists of channel admins and subscribers."
@@ -699,8 +574,44 @@
  "BotProfileOpenApp": [
   "Open App"
  ],
- "BusinessHours.SearchKeywords": [
-  "opening hours, working hours, schedule, timetable, open, closed"
+ "BusinessHours": [
+  "Business Hours"
+ ],
+ "BusinessHoursDayAdd": [
+  "Add a Set of Hours"
+ ],
+ "BusinessHoursDayCloseHour": [
+  "Closing Time"
+ ],
+ "BusinessHoursDayCloseHourPicker": [
+  "Choose closing time"
+ ],
+ "BusinessHoursDayClosed": [
+  "Closed"
+ ],
+ "BusinessHoursDayFullOpened": [
+  "Open 24 hours"
+ ],
+ "BusinessHoursDayInfo": [
+  "Specify your working hours during the day."
+ ],
+ "BusinessHoursDayOpen": [
+  "Open On This Day"
+ ],
+ "BusinessHoursDayOpenHour": [
+  "Opening Time"
+ ],
+ "BusinessHoursDayOpenHourPicker": [
+  "Choose opening time"
+ ],
+ "BusinessHoursInfo": [
+  "Turn this on to show your opening hours schedule to your customers."
+ ],
+ "BusinessHoursShow": [
+  "Show Business Hours"
+ ],
+ "BusinessHoursTimezone": [
+  "Time Zone"
  ],
  "BusinessIntroInfo": [
   "You can customize the message people see before they start a chat with you."
@@ -735,6 +646,9 @@
  "BusinessLinkSaved": [
   "Preset message saved."
  ],
+ "BusinessLinksAdd": [
+  "Create a Link to Chat"
+ ],
  "BusinessLinksDeleteMessage": [
   "Are you sure you want to delete this chat link?"
  ],
@@ -743,6 +657,15 @@
  ],
  "BusinessLinksEnter": [
   "Add Preset Message"
+ ],
+ "BusinessLinksFooterOneLink": [
+  "You can also use a simple link for a chat with you — %s."
+ ],
+ "BusinessLinksFooterTwoLinks": [
+  "You can also use a simple link for a chat with you — %s or %s."
+ ],
+ "BusinessLinksInfo": [
+  "Give your customers short links that start a chat with you — and suggest the first message from them to you."
  ],
  "BusinessLinksIntro": [
   "Add a message that will be entered in the message field for anyone who starts a chat with you using the link:"
@@ -756,8 +679,29 @@
  "BusinessLinksRenameTitle": [
   "Link Name"
  ],
+ "BusinessLocation": [
+  "Location"
+ ],
  "BusinessLocation.SearchKeywords": [
   "address, map, place, business location"
+ ],
+ "BusinessLocationAddress": [
+  "Enter Address"
+ ],
+ "BusinessLocationClear": [
+  "Remove Location"
+ ],
+ "BusinessLocationClearMessage": [
+  "Are you sure you want to remove business location?"
+ ],
+ "BusinessLocationInfo": [
+  "Display the location of your business on your account."
+ ],
+ "BusinessLocationMap": [
+  "Set Location on Map"
+ ],
+ "BusinessLocationMapUnsupported": [
+  "Picking a point on the map isn't supported on Telegram Web yet — set it from a mobile app."
  ],
  "Calendar.ClearHistory.Confirm": [
   "Are you sure you want to delete all messages for the %1$@?"
@@ -805,6 +749,9 @@
  "Call.Toast.LowBattery": [
   "%@'s battery is low"
  ],
+ "CallBack": [
+  "Call Back"
+ ],
  "CallLink.About": [
   "Anyone on Telegram can join your call by following the link below."
  ],
@@ -823,23 +770,80 @@
  "CallLink.Title": [
   "Call Link"
  ],
+ "CallMessageIncomingDeclined": [
+  "Declined Call"
+ ],
+ "CallMessageIncomingMissed": [
+  "Missed Call"
+ ],
  "CallMessageOutgoingMissed": [
   "Canceled Call"
+ ],
+ "CallMessageReportProblem": [
+  "Rate Call"
+ ],
+ "CallMessageVideoIncomingDeclined": [
+  "Declined Video Call"
+ ],
+ "CallMessageVideoIncomingMissed": [
+  "Missed Video Call"
  ],
  "CallMessageVideoOutgoingMissed": [
   "Canceled Video Call"
  ],
+ "CallReportHint": [
+  "What went wrong?"
+ ],
  "CallSettings.AcceptCalls": [
   "Accept calls on this device"
+ ],
+ "CallSettings.AcceptCalls.Caption": [
+  "Turn off to stop receiving incoming calls and group video chats on this device."
+ ],
+ "CallSettings.CameraOff": [
+  "Off"
+ ],
+ "CallSettings.CameraSection": [
+  "Camera"
  ],
  "CallSettings.CameraUnavailable": [
   "Camera is unavailable. Check camera access and try again."
  ],
+ "CallSettings.DeviceDefault": [
+  "Default"
+ ],
+ "CallSettings.EndCall": [
+  "End Call"
+ ],
+ "CallSettings.InputDevice": [
+  "Input device"
+ ],
+ "CallSettings.InputSection": [
+  "Microphone"
+ ],
  "CallSettings.MicrophoneUnavailable": [
   "Microphone is unavailable. Check microphone access and try again."
  ],
+ "CallSettings.NoDevices": [
+  "No devices available"
+ ],
+ "CallSettings.OutputDevice": [
+  "Output device"
+ ],
+ "CallSettings.OutputSection": [
+  "Speakers"
+ ],
  "CallSettings.Title": [
   "Settings"
+ ],
+ "Calls": [
+  "Calls"
+ ],
+ "Calls.ActiveVideoChats": [
+  "Active video chats"
+ ],
+ "Calls.Status.Group": [
+  "(%1$s) %2$s"
  ],
  "CancelPollConfirm.Button": [
   "Cancel Sending"
@@ -853,20 +857,14 @@
  "CancelPollConfirm.Title": [
   "Cancel Sending Poll"
  ],
+ "CantAddBotAsAdmin": [
+  "Sorry, bots can only be added to channels as administrators."
+ ],
  "CantBoostChat": [
   "Sorry, you can't boost this group or channel."
  ],
- "CantBoostTooOftenDescription": [
-  "You can only change the channel you boost once a day. You will be able to boost in **%s**."
- ],
- "ChannelAutotranslation.BoostDescription": [
-  "Your channel needs to reach **Level %d** to enable autotranslation of messages."
- ],
- "ChannelAutotranslation.BoostTitle": [
-  "Autotranslation of Messages"
- ],
- "ChannelBroadcast": [
-  "Broadcast"
+ "CardNumberCopied": [
+  "Card number copied to clipboard"
  ],
  "ChannelEnablePaidReactions": [
   "Enable Paid Reactions"
@@ -874,38 +872,11 @@
  "ChannelEnablePaidReactionsInfo": [
   "Switch this on to let your subscribers react to posts with Telegram Stars, which you will be able to withdraw as Grams. [Learn More >](https://telegram.org/tos/content-creator-rewards#2-3-subscriber-donations)"
  ],
- "ChannelPrivate": [
-  "Private Channel"
- ],
- "ChannelPrivateInfo": [
-  "Private channels can only be joined via an invite link."
- ],
- "ChannelPrivateLinkHelp": [
-  "People can join your channel by following this link. You can revoke the link any time."
- ],
- "ChannelPublic": [
-  "Public Channel"
- ],
- "ChannelPublicInfo": [
-  "Public channels can be found in search, anyone can join them."
- ],
  "ChannelSettingsJoinRequestChannel": [
   "Approve new subscribers"
  ],
- "Chat.Accessory.Forward": [
-  "Forward Message",
-  "Forward %d Messages"
- ],
- "Chat.Alert.Forward.Action.Another": [
-  "Forward to Another Chat"
- ],
- "Chat.Alert.Forward.Action.Hide1": [
-  "Hide Sender's Name",
-  "Hide Senders' Names"
- ],
- "Chat.Alert.Forward.Action.Show1": [
-  "Show Sender's Name",
-  "Show Senders' Names"
+ "ChannelUserCantBot": [
+  "Sorry, too many bots in this channel."
  ],
  "Chat.BotCommands": [
   "Bot commands"
@@ -916,13 +887,6 @@
  ],
  "Chat.CallMessage.TimeAndDuration": [
   "%1$@, %2$@"
- ],
- "Chat.Context.Reacted": [
-  "%1$@/%2$@ Reacted"
- ],
- "Chat.Context.ReactedFast": [
-  "",
-  "%d Reacted"
  ],
  "Chat.DownloadLimit.Text": [
   "Subscribe to [Telegram Premium]() to increase download speeds %1$d time.",
@@ -1147,12 +1111,6 @@
  "Chat.Input.Editor.Placeholder.Caption": [
   "Add caption..."
  ],
- "Chat.Input.Editor.Placeholder.DetailsHeader": [
-  "Header Details"
- ],
- "Chat.Input.Editor.Placeholder.DetailsText": [
-  "Text Details"
- ],
  "Chat.Input.Editor.Placeholder.Footer": [
   "Footer"
  ],
@@ -1375,12 +1333,6 @@
  "Chat.Input.Record.Voice": [
   "Voice Message"
  ],
- "Chat.Input.ReplyToAnswer": [
-  "Reply to message in topics"
- ],
- "Chat.Menu.Hint": [
-  "To **edit** or **reply**, close this menu.Then tap next to a message."
- ],
  "Chat.Poll.AttachLink": [
   "Add Link"
  ],
@@ -1396,14 +1348,8 @@
  "Chat.Search.PreviousResult": [
   "Previous search result"
  ],
- "Chat.SearchSelected": [
-  "Search Selected Text"
- ],
  "Chat.Send.WithCaption": [
   "Send GIF with caption"
- ],
- "Chat.SendAs.PersonalAccount": [
-  "personal account"
  ],
  "Chat.Service.ChangeCreator": [
   "%s made %s the new owner of the group."
@@ -1444,29 +1390,11 @@
  "Chat.Service.ConferenceCall.Ongoing": [
   "Ongoing group call"
  ],
- "Chat.Service.Group.TopicEdited.Icon": [
-  "%1$@ changed topic icon to %2$@"
+ "Chat.Service.JoinedViaCommunity": [
+  "%1$s joined the group via the %2$s community"
  ],
- "Chat.Service.Group.TopicEdited.Paused": [
-  "%1$@ closed the topic"
- ],
- "Chat.Service.Group.TopicEdited.Resumed": [
-  "%1$@ reopened the topic"
- ],
- "Chat.Service.Group.TopicEdited.Title": [
-  "%1$@ changed topic name to \"%2$@\""
- ],
- "Chat.Service.Group.TopicEdited.You.Icon": [
-  "You changed topic icon to %1$@"
- ],
- "Chat.Service.Group.TopicEdited.You.Paused": [
-  "You closed the topic"
- ],
- "Chat.Service.Group.TopicEdited.You.Resumed": [
-  "You reopened the topic"
- ],
- "Chat.Service.Group.TopicEdited.You.Title": [
-  "You changed topic name to \"%1$@\""
+ "Chat.Service.JoinedViaCommunity.Unknown": [
+  "%1$s joined the group via a community"
  ],
  "Chat.Service.NewCreatorPending": [
   "%s will become the new owner in 7 days if %s does not return."
@@ -1495,52 +1423,21 @@
  "Chat.Service.NoForwardsToggle.You.Enabled": [
   "You disabled sharing in this chat"
  ],
- "Chat.Service.PaymentSent1NoTitle": [
-  "You have successfully transferred **%1$@** to **%2$@**"
- ],
  "Chat.Service.PeerRequest.Confirm.Add": [
   "Are you sure you want to send %1$@ to %2$@? This will also add %3$@ to %4$@."
- ],
- "Chat.Service.TopicEdited.Mixed": [
-  "%1$@ changed the topic name and icon to %2$@"
- ],
- "Chat.Service.TopicEdited.Mixed.IconRemoved": [
-  "%1$@ changed the topic name to \"%1$@\" and removed icon"
- ],
- "Chat.Service.TopicEdited.You.Mixed": [
-  "You changed the topic name and icon to %2$@"
- ],
- "Chat.Service.TopicEdited.You.Mixed.IconRemoved": [
-  "You changed the topic name to \"%1$@\" and removed icon"
- ],
- "Chat.Service.VoiceChatFinished": [
-  "%1$@ ended the video chat (%2$@)"
- ],
- "Chat.Service.VoiceChatFinished.Channel": [
-  "Live Stream ended (%1$@)"
- ],
- "Chat.Service.VoiceChatStarted": [
-  "%1$@ started a [video chat](open)"
- ],
- "Chat.Service.VoiceChatStarted.Channel": [
-  "[Live Stream](open) started"
- ],
- "Chat.Title.Comments": [
-  "%d Comment",
-  "%d Comments"
  ],
  "Chat.UploadLimit.Text": [
   "Subscribe to [Telegram Premium]() to increase upload speeds %1$d time.",
   "Subscribe to [Telegram Premium]() to increase upload speeds %1$d times."
+ ],
+ "ChatApplyTheme": [
+  "Apply Theme"
  ],
  "ChatAutomation.AccessibleChats": [
   "Chats the bot can access"
  ],
  "ChatAutomation.Add": [
   "Add"
- ],
- "ChatAutomation.AllExcept": [
-  "All Private Chats Except..."
  ],
  "ChatAutomation.BotDescription": [
   "Enter the username or URL of the Telegram bot that you want to automatically process your chats."
@@ -1565,9 +1462,6 @@
  ],
  "ChatAutomation.ChangeGiftSettings": [
   "Change Gift Settings"
- ],
- "ChatAutomation.ChooseBot": [
-  "Choose a bot to manage your chats automatically."
  ],
  "ChatAutomation.ConnectedFrom": [
   "Connected from"
@@ -1632,20 +1526,11 @@
  "ChatAutomation.GiftsWarning": [
   "The bot **%s** will be able to **manage your gifts**, including giving them away to other users."
  ],
- "ChatAutomation.HeroDescription": [
-  "Add a bot to your account to help you automatically process and respond to the messages you receive. [Learn More >]()"
- ],
- "ChatAutomation.HeroTitle": [
-  "Chatbots"
- ],
  "ChatAutomation.IncludedChats": [
   "Included Chats"
  ],
  "ChatAutomation.IncludedDescription": [
   "Select chats or entire chat categories which the bot **WILL** have access to."
- ],
- "ChatAutomation.LoadFailed": [
-  "Couldn't load"
  ],
  "ChatAutomation.ManageAutomation": [
   "Manage Chat Automation"
@@ -1674,9 +1559,6 @@
  "ChatAutomation.NonContacts": [
   "Non-Contacts"
  ],
- "ChatAutomation.Off": [
-  "Off"
- ],
  "ChatAutomation.OnlySelected": [
   "Only Selected Chats"
  ],
@@ -1691,12 +1573,6 @@
  ],
  "ChatAutomation.PermissionsDescription": [
   "The bot can only reply on your behalf in chats that were active during the last 24h."
- ],
- "ChatAutomation.ProfileDescription": [
-  "Add a bot to answer messages on your behalf."
- ],
- "ChatAutomation.ProfileLabel": [
-  "Chat automation"
  ],
  "ChatAutomation.ReadMessages": [
   "Read Messages"
@@ -1776,9 +1652,6 @@
  "ChatAutomation.TerminateSession": [
   "Terminate Session"
  ],
- "ChatAutomation.Title": [
-  "Chat Automation"
- ],
  "ChatAutomation.TransferGifts": [
   "Transfer and Upgrade Gifts"
  ],
@@ -1794,20 +1667,11 @@
  "ChatAutomation.ViewGifts": [
   "View Gifts"
  ],
- "ChatBackground.SearchKeywords": [
-  "wallpaper, background, picture"
+ "ChatBackgroundHint": [
+  "%s will be able to apply this wallpaper"
  ],
- "ChatHistory": [
-  "Chat history for new members"
- ],
- "ChatList.Filter.Confirm.Remove.Header": [
-  "Remove Folder"
- ],
- "ChatList.Filter.Confirm.Remove.Text": [
-  "Are you sure you want to remove this folder? Your chats will not be deleted."
- ],
- "ChatList.Menu.SwitchTo.A.Passcode": [
-  "To switch to the A version, disable your local passcode first."
+ "ChatChangeWallpaper": [
+  "Change Wallpaper"
  ],
  "ChatList.ShowAllChats": [
   "Show All Chats"
@@ -1824,8 +1688,11 @@
  "ChatList.UnreadOnly.Title": [
   "Unread chats only"
  ],
- "ChatMigration.From": [
-  "Migrated from %s"
+ "ChatNoTheme": [
+  "No Theme"
+ ],
+ "ChatThemeCantVoice": [
+  "Sorry, you can't change the chat theme while you have an unsent voice message."
  ],
  "ChatTips.Appearance": [
   "Appearance"
@@ -1875,44 +1742,15 @@
  "ChatTips.Title": [
   "Tips"
  ],
- "ChatWithAdminChannelTitle": [
-  "Chat with channel's admin"
+ "ClearRecentReactionsAlertMessage": [
+  "Do you want to clear your recent reaction emoji from suggestions?"
  ],
- "ChatWithAdminGroupTitle": [
-  "Chat with group's admin"
+ "ClearRecentReactionsAlertTitle": [
+  "Clear recent emoji"
  ],
- "ChatWithAdminMessage": [
-  "You received this message because you requested to join **%1$s** on %2$s"
- ],
- "ChatWithChannelAdmin": [
-  "**%1$s** is an admin of **%2$s**, a channel you requested to join."
- ],
- "ChatWithGroupAdmin": [
-  "**%1$s** is an admin of **%2$s**, a group you requested to join."
- ],
- "ChatYourSelf": [
-  "forward here to save"
- ],
- "ChatYourSelfDescription1": [
-  "Forward messages here to save them"
- ],
- "ChatYourSelfDescription2": [
-  "Send media and files to store them"
- ],
- "ChatYourSelfDescription3": [
-  "Access this chat from any device"
- ],
- "ChatYourSelfDescription4": [
-  "Use search to quickly find things"
- ],
- "ChatYourSelfTitle": [
-  "Your cloud storage"
- ],
- "ClearHistory": [
-  "Clear history"
- ],
- "ClearHistoryOptionAlso": [
-  "Also clear history for %1$s"
+ "Clicks": [
+  "%d click",
+  "%d clicks"
  ],
  "ClientPip.Exit": [
   "Exit Picture-in-Picture"
@@ -1928,9 +1766,6 @@
  ],
  "ClientPip.ReturnToTab": [
   "Return to tab"
- ],
- "CloseTopic": [
-  "Close topic"
  ],
  "ColorBlue": [
   "Blue"
@@ -1950,14 +1785,8 @@
  "ColorRed": [
   "Red"
  ],
- "ColorTheme.SearchKeywords": [
-  "theme, colour, accent, dark mode, night mode"
- ],
  "ColorViolet": [
   "Violet"
- ],
- "Comment": [
-  "Comment"
  ],
  "Community.AddAll": [
   "Add All"
@@ -2523,12 +2352,51 @@
  "ConferenceEncryptedSyncing": [
   "End-to-End Encrypted"
  ],
+ "ContactDetails": [
+  "Contact details"
+ ],
+ "ContactDetails.Address": [
+  "Address"
+ ],
+ "ContactDetails.Email": [
+  "Email"
+ ],
+ "ContactDetails.Name": [
+  "Name"
+ ],
+ "ContactDetails.Note": [
+  "Note"
+ ],
+ "ContactDetails.Organization": [
+  "Organization"
+ ],
+ "ContactDetails.PhoneHome": [
+  "Home Phone"
+ ],
+ "ContactDetails.PhoneMain": [
+  "Main Phone"
+ ],
+ "ContactDetails.PhoneMobile": [
+  "Mobile Phone"
+ ],
+ "ContactDetails.PhoneOther": [
+  "Other Phone"
+ ],
+ "ContactDetails.PhoneWork": [
+  "Work Phone"
+ ],
+ "ContactDetails.Url": [
+  "URL"
+ ],
+ "ContactLinkInvalid": [
+  "This link is invalid or has expired."
+ ],
  "ContactsSelected": [
   "%d contact selected",
   "%d contacts selected"
  ],
- "Conversation.ShareMyPhoneNumber.StatusSuccess": [
-  "%@ can now see your phone number."
+ "CopyCardNumber": [
+  "Copy Card Number"
  ],
  "CopyRestricted.User": [
   "Copying is restricted in this chat."
@@ -2593,23 +2461,26 @@
  "CreateBot.Username.TooShort": [
   "Username is too short."
  ],
- "CreateGeneralTopicTitle": [
-  "Choose topic name"
- ],
- "CreateTopicTitle": [
-  "Choose a topic name and icon"
- ],
- "DataSettings.SearchKeywords": [
-  "storage, cache, data usage, auto download, traffic"
- ],
  "Deactivated.LoadFailed.Subtitle": [
   "Part of the app could not be downloaded. Check your connection.Click anywhere to reload this tab."
  ],
  "Deactivated.LoadFailed.Title": [
   "Telegram didn't load..."
  ],
- "DeleteAccountIfAwayFor2.SearchKeywords": [
-  "delete, destroy, inactive, account"
+ "DeleteAccountHelp": [
+  "If you don't come online at least once within this period, your account will be deleted along with all groups, messages and contacts."
+ ],
+ "DeleteAccountIfAwayFor2": [
+  "Delete my account if away for"
+ ],
+ "DeleteAccountTitle": [
+  "Account self-destruct"
+ ],
+ "DeleteAllCalls": [
+  "Delete All Calls"
+ ],
+ "DeleteAllCallsText": [
+  "Do you want to delete all recent calls?"
  ],
  "DeleteAllMessages": [
   "Delete all messages"
@@ -2617,36 +2488,33 @@
  "DeleteAllReactions": [
   "Delete all reactions"
  ],
- "DeleteAndExitButton": [
-  "Delete and Leave Group"
+ "DeleteCalls": [
+  "Delete calls"
+ ],
+ "DeleteCallsForEveryone": [
+  "Delete for everyone"
+ ],
+ "DeleteContactsSubtitle": [
+  "Are you sure you want to delete these contacts?"
+ ],
+ "DeleteContactsTitle": [
+  "Delete %d contact",
+  "Delete %d contacts"
  ],
  "DeleteMessagesForBothSidesWherePossible": [
   "Delete for both sides where possible"
  ],
- "DeleteMessagesOptionAlsoChat": [
-  "Also clear for all members"
- ],
  "DeleteReaction": [
   "Delete Reaction"
  ],
- "DeleteSelectedTopic": [
-  "Are you sure you want delete %s?"
- ],
- "DeleteSingleMessagesTitle": [
-  "Delete message"
- ],
- "DeleteTopics": [
-  "Delete topic",
-  "Delete topics"
+ "DeleteSelectedTopics": [
+  "Are you sure you want delete these topics?"
  ],
  "DeletedFromYourContacts": [
   "%s deleted from your contacts"
  ],
  "Dice.Tooltip": [
   "Send a %s emoji to try your luck. [Send]()"
- ],
- "DisableReactionsInfo": [
-  "Members of the group can’t add any reactions to messages."
  ],
  "DisableSharing": [
   "Disable Sharing"
@@ -2663,21 +2531,6 @@
  "DisableSharing.Row2.Title": [
   "No Saving"
  ],
- "DiscardVoiceMessageAction": [
-  "Discard"
- ],
- "DiscardVoiceMessageDescription": [
-  "Are you sure you want to stop recording and discard your voice message?"
- ],
- "DiscardVoiceMessageTitle": [
-  "Discard Voice Message"
- ],
- "DiscussionStarted": [
-  "Discussion started"
- ],
- "DistanceUnitsTitle.SearchKeywords": [
-  "miles, kilometers, distance, units"
- ],
  "DoNotRestrictBoosters": [
   "Do Not Restrict Boosters"
  ],
@@ -2690,14 +2543,15 @@
  "DynamicPackOrderInfo": [
   "Automatically place recently used sticker sets at the front of the panel."
  ],
- "EditAdminManageRanks": [
-  "Edit Member Tags"
- ],
  "EditAdminRank": [
   "Member tag"
  ],
  "EditDate": [
   "Edit Date"
+ ],
+ "EditLimitReached": [
+  "You've reached the message text limit. Please make the text shorter by %d character.",
+  "You've reached the message text limit. Please make the text shorter by %d characters."
  ],
  "EditProfile.PersonalChannel.Add": [
   "Add"
@@ -2723,51 +2577,18 @@
  "EditThisGIF": [
   "Edit this GIF"
  ],
- "EditTopicHide": [
-  "Show in Topics"
- ],
- "EditTopicHideInfo": [
-  "If the 'General' topic is hidden, group members can pull down in the topic list to view it."
- ],
  "EditedMessage.At": [
   "edited at %1$s"
  ],
  "EditedMessage.On": [
   "edited on %1$s at %2$s"
  ],
- "Emoji.ActivityAndSport": [
-  "Activity & Sport"
- ],
- "Emoji.AnimalsAndNature": [
-  "Animals & Nature"
- ],
- "Emoji.Flags": [
-  "Flags"
- ],
- "Emoji.FoodAndDrink": [
-  "Food & Drink"
- ],
- "Emoji.Objects": [
-  "Objects"
- ],
- "Emoji.Recent": [
-  "Frequently Used"
- ],
- "Emoji.SmilesAndPeople": [
-  "Smileys & People"
- ],
- "Emoji.TravelAndPlaces": [
-  "Travel & Places"
- ],
- "EmojiCount": [
-  "",
-  "%1$d emoji"
+ "EmojiPackCount": [
+  "%1$d Emoji Set",
+  "%1$d Emoji Sets"
  ],
  "EmptyPeer.Description": [
   "Select a chat to start messaging"
- ],
- "EnableAllReactionsInfo": [
-  "Members of the group can use any emoji as reactions to messages."
  ],
  "EnableSharing": [
   "Enable Sharing"
@@ -2798,9 +2619,6 @@
  ],
  "EnableSharingRequestedList3": [
   "Copying messages"
- ],
- "EnableSomeReactionsInfo": [
-  "Members of the group can use only certain approved emoji as reactions to messages."
  ],
  "Ephemeral.About": [
   "Only you can see this message. It will disappear after you restart the app."
@@ -2871,60 +2689,6 @@
  "EventLogRankSelfRemove": [
   "%1$s removed their «%3$s» tag"
  ],
- "Experimental.BubbleSandbox": [
-  "Bubble Sandbox"
- ],
- "Experimental.DebugInfoCopied": [
-  "Debug info copied to clipboard."
- ],
- "Experimental.HideNonContactLinks": [
-  "Hide Links from Non-Contacts"
- ],
- "Experimental.HideNonContactLinks.Subtitle": [
-  "Even where the server does not ask to"
- ],
- "Experimental.Logs.Cleared": [
-  "Logs cleared."
- ],
- "Experimental.Logs.Collect.Debug": [
-  "Always on in debug mode"
- ],
- "Experimental.Logs.Empty": [
-  "There are no logs yet. Turn on Collect Logs and repeat what went wrong."
- ],
- "Experimental.Logs.Ready": [
-  "The logs are ready to share."
- ],
- "Experimental.Logs.SentTo": [
-  "Logs sent to %s."
- ],
- "Experimental.Logs.SentToSavedMessages": [
-  "Logs saved to **Saved Messages**."
- ],
- "Experimental.OnNotice": [
-  "Experimental settings are on"
- ],
- "Experimental.PopupSandbox": [
-  "Popup Sandbox"
- ],
- "Experimental.ResetAll": [
-  "Reset All"
- ],
- "Experimental.Restart": [
-  "Restart"
- ],
- "Experimental.Restart.EveryTab": [
-  "The changes apply after a restart: every Telegram tab of this site reloads."
- ],
- "Experimental.Restart.ThisTab": [
-  "The changes apply after this tab reloads."
- ],
- "Experimental.Restart.Title": [
-  "Restart Telegram"
- ],
- "Experimental.WidgetSandbox": [
-  "Widget Sandbox"
- ],
  "ExpiredViewsStub": [
   "List of viewers isn't available after **24 hours** of story expiration."
  ],
@@ -2936,9 +2700,6 @@
  ],
  "FileSize.TB": [
   "%@ TB"
- ],
- "FiltersSetupPinAlert": [
-  "Set Up Folders"
  ],
  "FolderShowTags": [
   "Show Folder Tags"
@@ -3029,27 +2790,6 @@
   "%1$d year ago",
   "%1$d years ago"
  ],
- "ForumToggleDescription": [
-  "The group chat will be divided into topics created by admins or users."
- ],
- "ForumTopic.Context.ApplyToJoin": [
-  "Apply to Join"
- ],
- "ForumTopic.Context.Info": [
-  "Group Info"
- ],
- "ForumTopic.Context.New": [
-  "Create Topic"
- ],
- "ForumTopic.Context.ShowAsMessages": [
-  "View as Messages"
- ],
- "ForumTopic.Name.Placeholder": [
-  "Topic Name"
- ],
- "ForumTopic.Title.Edit": [
-  "Edit Topic"
- ],
  "ForwardsRestrictedInfoBot": [
   "Copying and forwarding is not allowed from this bot."
  ],
@@ -3083,9 +2823,6 @@
  "FragmentUsernameTitle": [
   "**%s** is a collectible username that belongs to"
  ],
- "General.TimeFormat.SearchKeywords": [
-  "clock, 24 hour, 12 hour, am, pm"
- ],
  "GeneralSettings.IncreaseContrast": [
   "Increase Contrast"
  ],
@@ -3110,6 +2847,18 @@
  "GiftRecipientDoesNotAccept": [
   "This user doesn’t accept gifts."
  ],
+ "GiftThemesSetByOther": [
+  "%1$s set %2$s as a new theme for this chat."
+ ],
+ "GiftThemesSetByYou": [
+  "You set %s as a new theme for this chat."
+ ],
+ "GiftThemesSetIn": [
+  "Set as Theme in..."
+ ],
+ "GiftThemesSetInReuseInfo": [
+  "This gift is already your theme in the chat with **%s**. Remove it there and use it here instead?"
+ ],
  "GlobalAutoDeleteInfo": [
   "If enabled, all new messages in chats you start will be automatically deleted for everyone at some point after they are sent. You can also [apply this setting for your existing chats]()."
  ],
@@ -3117,37 +2866,34 @@
   "Gram Balance"
  ],
  "GroupEmojiPack": [
-  "Group Emoji Pack"
+  "Group Emoji Set"
  ],
  "GroupEmojiPack.BoostDescription": [
-  "Your group needs to reach **Level %d** to set emoji pack."
+  "Your group needs to reach **Level %d** to add emoji set."
  ],
  "GroupEmojiPack.BoostTitle": [
-  "Enable emoji pack"
+  "Enable emoji set"
  ],
  "GroupEmojiPack.CreateInfo": [
-  "You can create your own custom emoji packs using the [@stickers]() bot."
+  "You can create your own custom emoji sets using the [@stickers]() bot."
  ],
  "GroupEmojiPack.LevelMin": [
-  "Your group needs to reach Level %d to set a group emoji pack. [Boost group]()."
- ],
- "GroupEmojiPack.LinkInfo": [
-  "All members will be able to use these emoji in the group, even if they don't have Telegram Premium."
+  "Your group needs to reach Level %d to add a group emoji set. [Boost group]()."
  ],
  "GroupEmojiPack.LinkPlaceholder": [
-  "Emoji pack link"
+  "Emoji set link"
  ],
  "GroupEmojiPack.MyPacks": [
-  "My emoji packs"
+  "My emoji sets"
  ],
  "GroupEmojiPack.Remove": [
-  "Remove Group Emoji Pack"
+  "Remove Group Emoji Set"
  ],
  "GroupEmojiPack.Removed": [
-  "Group emoji pack removed"
+  "Group emoji set removed"
  ],
  "GroupEmojiPack.Updated": [
-  "Group emoji pack updated"
+  "Group emoji set updated"
  ],
  "GroupNeedBoostsDescriptionLevel1": [
   "This group needs %s to enable stories. Help make it possible!"
@@ -3170,35 +2916,8 @@
  "GroupRequestSentChannel": [
   "You will be added to the channel once its admins approve your request."
  ],
- "GroupStickers": [
-  "Group Stickers"
- ],
- "GroupStickers.CreateInfo": [
-  "You can create your own custom sticker sets using the [@stickers]() bot."
- ],
- "GroupStickers.LinkInfo": [
-  "You can choose a sticker set that will be available to all members of this group."
- ],
- "GroupStickers.LinkPlaceholder": [
-  "Sticker set link"
- ],
- "GroupStickers.MySets": [
-  "My sticker sets"
- ],
- "GroupStickers.NotFound": [
-  "Sticker set not found."
- ],
- "GroupStickers.Remove": [
-  "Remove Group Sticker Set"
- ],
- "GroupStickers.Removed": [
-  "Group sticker set removed"
- ],
- "GroupStickers.SectionInfo": [
-  "You can choose a sticker set which will be available for every member while in the group chat."
- ],
- "GroupStickers.Updated": [
-  "Group sticker set updated"
+ "GroupUserCantBot": [
+  "Sorry, too many bots in this group."
  ],
  "GuardBotEnable": [
   "Enable"
@@ -3230,27 +2949,8 @@
  "GuestChatFor": [
   "for"
  ],
- "HashtagStoriesFound": [
-  "%d Story found",
-  "%d Stories found"
- ],
- "HashtagStoriesFoundSubtitle": [
-  "View stories with %s"
- ],
  "HelpUpgradeGroup": [
   "Help upgrade this group"
- ],
- "Hide": [
-  "Hide"
- ],
- "HideReadTimeInfo": [
-  "Hide the time when you read messages from people who can't see your last seen. If you turn this on, their read time will also be hidden from you (unless you are a Premium user).This setting does not affect group chats."
- ],
- "IUnderstand": [
-  "I understand"
- ],
- "IdCopied": [
-  "ID copied to clipboard."
  ],
  "InAppBrowser.Minimize": [
   "Minimize"
@@ -3285,47 +2985,35 @@
  "IsSelectingLocation": [
   "%1$s is selecting location to share"
  ],
+ "JoinRequestAcceptAll": [
+  "Accept all"
+ ],
+ "JoinRequestAcceptAllDescription": [
+  "Are you sure you want to accept all requests?"
+ ],
+ "JoinRequestAcceptAllTitle": [
+  "Accept all requests?"
+ ],
+ "JoinRequestDismissAll": [
+  "Dismiss all"
+ ],
+ "JoinRequestRejectAllDescription": [
+  "Are you sure you want to reject all requests?"
+ ],
+ "JoinRequestRejectAllTitle": [
+  "Reject all requests?"
+ ],
  "KeyboardShortcuts.Action.Bold": [
   "Bold"
- ],
- "KeyboardShortcuts.Action.EditLast": [
-  "Edit last message"
  ],
  "KeyboardShortcuts.Action.Italic": [
   "Italic"
  ],
- "KeyboardShortcuts.Action.JumpToInputEnd": [
-  "Jump to end of input"
- ],
- "KeyboardShortcuts.Action.JumpToInputStart": [
-  "Jump to start of input"
- ],
- "KeyboardShortcuts.Action.Link": [
-  "Add Link"
- ],
  "KeyboardShortcuts.Action.Monospace": [
   "Monospace"
  ],
- "KeyboardShortcuts.Action.NewLine": [
-  "New line"
- ],
- "KeyboardShortcuts.Action.NextChat": [
-  "Next chat"
- ],
- "KeyboardShortcuts.Action.OpenSearch": [
-  "Open search"
- ],
- "KeyboardShortcuts.Action.PreviousChat": [
-  "Previous chat"
- ],
  "KeyboardShortcuts.Action.ReplyToPrevious": [
   "Reply to previous message"
- ],
- "KeyboardShortcuts.Action.Send": [
-  "Send message"
- ],
- "KeyboardShortcuts.Action.Spoiler": [
-  "Spoiler"
  ],
  "KeyboardShortcuts.Action.Strikethrough": [
   "Strikethrough"
@@ -3369,17 +3057,11 @@
  "KeyboardShortcuts.Title": [
   "Keyboard Shortcuts"
  ],
- "KeyboardShortcuts.Title.SearchKeywords": [
-  "hotkeys, shortcuts, keyboard"
- ],
  "LearnMore": [
   "Learn More"
  ],
  "LeastActiveCommunities": [
   "Least active communities"
- ],
- "LeaveAComment": [
-  "Leave a comment"
  ],
  "LeaveCommunities": [
   "Leave %d community",
@@ -3406,14 +3088,8 @@
  "LimitReachedFavoriteStickersSubtitlePremium": [
   "An older sticker was replaced with this one."
  ],
- "LimitReachedPinnedTopics": [
-  "Sorry, you can't pin more than %d topics to the top."
- ],
  "Link.NotSupported": [
   "This link is not supported on Telegram Web."
- ],
- "LiteMode.EnableText.SearchKeywords": [
-  "power saving, battery, animations, performance"
  ],
  "LiteMode.Key.motion.HeldBySystem": [
   "Off while reduced motion is enabled in your system accessibility settings."
@@ -3426,10 +3102,6 @@
  ],
  "LiteMode.Key.motion.Title.SearchKeywords": [
   "reduce motion, reduced animations, slide, zoom, transitions, fade"
- ],
- "LocationStories": [
-  "%d story from this location",
-  "%d stories from this location"
  ],
  "Login.Code.CallAvailableIn": [
   "You can request a call in %s"
@@ -3469,9 +3141,6 @@
  ],
  "Login.Code.SmsAvailableIn": [
   "You can request an SMS in %s"
- ],
- "Login.Code.TooManyAttempts": [
-  "Too many attempts, try again in %s"
  ],
  "Login.Code.WordBeginningInvalid": [
   "Incorrect word"
@@ -3632,44 +3301,14 @@
  "MediaViewer.ProfilePublicPhoto": [
   "Public Photo"
  ],
- "MemberTag.About": [
-  "Add a short tag next to %1$s’s name."
- ],
- "MemberTag.AboutSelf": [
-  "Share your role, title, or how you’re known in this group. Your tag is visible to all members."
- ],
- "MemberTag.AddMember": [
-  "Add member tag"
- ],
- "MemberTag.AddMine": [
-  "Add tag"
- ],
- "MemberTag.EditMember": [
-  "Edit member tag"
- ],
- "MemberTag.EditMine": [
-  "Edit tag"
- ],
- "MemberTag.EditTitle": [
-  "Edit tag"
- ],
- "MemberTag.Info.AddMine": [
-  "Add My Tag"
- ],
  "MemberTag.Info.AdminsOnly": [
   "Only admins can change tags in this group."
  ],
  "MemberTag.Info.EditMine": [
   "Edit My Tag"
  ],
- "MemberTag.Info.PreviewAdmin": [
-  "Admin Tag"
- ],
  "MemberTag.Info.PreviewMember": [
   "Member Tag"
- ],
- "MemberTag.Info.PreviewOwner": [
-  "Owner Tag"
  ],
  "MemberTag.Info.TextAdmin": [
   "This green tag %1$s is **%2$s**’s admin tag in **%3$s**."
@@ -3680,20 +3319,8 @@
  "MemberTag.Info.TextOwner": [
   "This purple tag %1$s is **%2$s**’s owner tag in **%3$s**."
  ],
- "MemberTag.Info.TitleAdmin": [
-  "Admin Tags"
- ],
- "MemberTag.Info.TitleMember": [
-  "Member Tags"
- ],
- "MemberTag.Info.TitleOwner": [
-  "Owner Tags"
- ],
  "MemberTag.Info.Understood": [
   "Understood"
- ],
- "MemberTag.Label": [
-  "Tag"
  ],
  "MenuTelegramStarsTon": [
   "My Grams"
@@ -3707,8 +3334,15 @@
  "MessageAuthorSentBy": [
   "Sent by **%s**"
  ],
- "MessageContext.CopyMessageLink1": [
-  "Copy Message Link"
+ "MessageContainsEmojiPack": [
+  "This message contains emoji from %s set."
+ ],
+ "MessageContainsEmojiPacks": [
+  "",
+  "This message contains emoji from **%d Sets**."
+ ],
+ "MessageContainsReactionPack": [
+  "This reaction is an emoji from %s set."
  ],
  "MiniApps.Collapsed.Many": [
   "",
@@ -3719,15 +3353,6 @@
  ],
  "MultiAccount.AllAccounts": [
   "All Accounts"
- ],
- "MultiAccount.Switched": [
-  "Switched to %s"
- ],
- "MusicSearch.Global": [
-  "Global Search"
- ],
- "MusicSearch.Profile": [
-  "Profile Music"
  ],
  "MuteForPopup": [
   "Mute for..."
@@ -3827,20 +3452,14 @@
  "NewPoll.ShuffleOptionsSubtitle": [
   "Answers appear in random order for each voter"
  ],
- "NewTopic": [
-  "New Topic"
- ],
  "Next": [
   "Next"
  ],
+ "NoClicks": [
+  "no clicks"
+ ],
  "NoContactsViewed": [
   "None of your contacts viewed this story."
- ],
- "NoHashtagStoriesTitle": [
-  "No stories found"
- ],
- "NoMessages": [
-  "No messages here yet..."
  ],
  "NoMessagesYet": [
   "No messages yet"
@@ -3863,11 +3482,14 @@
  "NoPaidMessagesToken.UserInvalid": [
   "This free messages link can't be used."
  ],
- "NoReactions": [
-  "No reactions"
- ],
  "NoReactionsStub": [
   "No one has reacted to this story so far."
+ ],
+ "NoRecentCalls": [
+  "No recent calls"
+ ],
+ "NoRecentCallsInfo": [
+  "Your recent voice and video calls will appear here."
  ],
  "NoTopics": [
   "No topics"
@@ -3878,14 +3500,20 @@
  "NoViewsStub": [
   "No one has viewed this story so far."
  ],
- "NotificationsChannels.SearchKeywords": [
-  "channels, broadcast"
+ "NotificationsAddAnException": [
+  "Add an Exception"
  ],
- "NotificationsGroups.SearchKeywords": [
-  "groups, supergroups"
+ "NotificationsDeleteAllException": [
+  "Delete All Exceptions"
  ],
- "NotificationsPrivateChats.SearchKeywords": [
-  "private, direct messages, dm"
+ "NotificationsDeleteAllExceptionAlert": [
+  "Are you sure you want to delete all exceptions?"
+ ],
+ "NotificationsDeleteAllExceptionTitle": [
+  "Delete all exceptions"
+ ],
+ "NotificationsExceptions": [
+  "Exceptions"
  ],
  "NotificationsStoriesDisplayAuthor": [
   "Show Sender's Name"
@@ -3902,17 +3530,8 @@
  "OffThreadMessage": [
   "Off-Topic Message"
  ],
- "OnlyAllowThisReactions": [
-  "Only allow these reactions"
- ],
  "OpenEmojiSet": [
   "VIEW EMOJI"
- ],
- "OtherWebSessions": [
-  "Connected websites"
- ],
- "PasscodeLock.Item.Title.SearchKeywords": [
-  "passcode, pin, lock, screen lock"
  ],
  "PasscodeLock.WrongPasscode": [
   "Wrong passcode. Please try again."
@@ -3920,44 +3539,11 @@
  "Pause": [
   "Pause"
  ],
- "PaymentConnectionFailed": [
-  "Unable to reach payment server. Please check your internet connection and try again."
- ],
- "PaymentFailed": [
-  "Sorry, the payment was declined."
- ],
  "PaymentInvoiceDisabledStarsText": [
   "Not enough Stars"
  ],
  "PaymentPrecheckoutFailed": [
   "Sorry, the payment was canceled by the bot."
- ],
- "Peer.Activity.Chat.Pair.ChoosingSticker": [
-  "%1$@ and %2$@ are choosing stickers"
- ],
- "Peer.Activity.Chat.Pair.PlayingGame": [
-  "%1$@ and %2$@ are playing a game"
- ],
- "Peer.Activity.Chat.Pair.RecordingAudio": [
-  "%1$@ and %2$@ are recording voice"
- ],
- "Peer.Activity.Chat.Pair.RecordingVideo": [
-  "%1$@ and %2$@ are recording video"
- ],
- "Peer.Activity.Chat.Pair.SendingFile": [
-  "%1$@ and %2$@ are sending files"
- ],
- "Peer.Activity.Chat.Pair.SendingPhoto": [
-  "%1$@ and %2$@ are sending photos"
- ],
- "Peer.Activity.Chat.Pair.SendingVideo": [
-  "%1$@ and %2$@ are sending videos"
- ],
- "Peer.Activity.Chat.Pair.TypingText": [
-  "%1$@ and %2$@ are typing"
- ],
- "Peer.Status.LastSeenAt": [
-  "last seen %@ at %@"
  ],
  "PeerInfo.AppFooter": [
   "By launching this mini app, you agree to the [Terms of Service for Mini Apps](https://telegram.org/privacy)."
@@ -3965,20 +3551,11 @@
  "PeerInfo.AppFooterAdmin": [
   "By publishing this mini app, you agree to the [Telegram Terms of Service for Developers](https://telegram.org/privacy)."
  ],
- "PeerInfo.DataCenter": [
-  "DC %d"
- ],
- "PeerInfo.Id": [
-  "ID"
- ],
  "PhoneNumber.Code.Fragment.Info": [
   "Get the code in the Numbers section on [Fragment]()"
  ],
  "PictureInPicture": [
   "Picture-in-Picture"
- ],
- "PinToTopLimitReached2": [
-  "Sorry, you can only pin %1$s to the top in the main list. More chats can be pinned in Chat Folders and your Archive."
  ],
  "Play": [
   "Play"
@@ -4013,6 +3590,9 @@
  "PollStats.Votes": [
   "Poll votes"
  ],
+ "Premium.Boarding.Emoji.Info": [
+  "Include animated emoji from different sets in any message you send."
+ ],
  "Premium.Boarding.NoForwards.Info": [
   "Prevent forwarding, saving and copying content in private chats."
  ],
@@ -4027,6 +3607,9 @@
  ],
  "PremiumBusinessChatLinks": [
   "Links to Chat"
+ ],
+ "PremiumBusinessChatLinks.SearchKeywords": [
+  "link, chat link, short link, preset message, business"
  ],
  "PremiumBusinessChatLinksDescription": [
   "Create links that start a chat with you, suggesting the first message."
@@ -4052,6 +3635,15 @@
  "PremiumBusinessIntroDescription": [
   "Customize the message people see before they start a chat with you."
  ],
+ "PremiumBusinessLocation": [
+  "Location"
+ ],
+ "PremiumBusinessLocationDescription": [
+  "Display the location of your business on your account."
+ ],
+ "PremiumBusinessOpeningHours": [
+  "Opening Hours"
+ ],
  "PremiumBusinessOpeningHoursDescription": [
   "Show to your customers when you are open for business."
  ],
@@ -4060,6 +3652,12 @@
  ],
  "PremiumBusinessQuickRepliesDescription": [
   "Set up shortcuts with rich text and media to respond to messages faster."
+ ],
+ "PremiumPreviewFolderTags": [
+  "Tag Your Chats"
+ ],
+ "PremiumPreviewFolderTagsDescription": [
+  "Display folder names for each chat in the chat list."
  ],
  "PreviewSender.SendGif": [
   "Send GIF",
@@ -4076,10 +3674,6 @@
  ],
  "Privacy.SavedMusicRow": [
   "Who can see my saved music?"
- ],
- "Privacy.Websites": [
-  "%1$d website",
-  "%1$d websites"
  ],
  "PrivacyPremium": [
   "Premium Users"
@@ -4119,9 +3713,6 @@
  ],
  "PrivacyUsersAndGroups": [
   "Users and groups"
- ],
- "Proceed": [
-  "Proceed"
  ],
  "ProfileBotPreviewTab": [
   "Preview"
@@ -4237,17 +3828,44 @@
  "QRCode.Show": [
   "Show QR code"
  ],
- "Quote": [
-  "Quote"
- ],
  "Rank.Label": [
   "Title"
+ ],
+ "RateCallDistorted": [
+  "Speech was distorted"
+ ],
+ "RateCallDropped": [
+  "Call ended unexpectedly"
+ ],
+ "RateCallEcho": [
+  "I heard my own voice"
+ ],
+ "RateCallInterruptions": [
+  "The other side kept disappearing"
+ ],
+ "RateCallNoise": [
+  "I heard background noise"
+ ],
+ "RateCallSilentLocal": [
+  "I couldn't hear the other side"
+ ],
+ "RateCallSilentRemote": [
+  "The other side couldn't hear me"
+ ],
+ "RateCallVideoDistorted": [
+  "Video was distorted"
+ ],
+ "RateCallVideoPixelated": [
+  "Video was pixelated"
  ],
  "RateTranscription": [
   "Rate transcription"
  ],
+ "Reaction.Tag.From": [
+  "This tag is from **%s set**."
+ ],
  "ReactionAddEmojiFromAnyPack": [
-  "You can add emoji from any emoji pack as reactions."
+  "You can add emoji from any emoji set as reactions."
  ],
  "ReactionAddReactionsHint": [
   "Add Reactions..."
@@ -4256,7 +3874,7 @@
   "You have changed the list of reactions. Apply changes?"
  ],
  "ReactionCreateOwnEmojiPacks": [
-  "You can also [create your own](https://t.me/stickers) emoji packs and use them."
+  "You can also [create your own](https://t.me/stickers) emoji sets and use them."
  ],
  "ReactionCustomReactions": [
   "Custom Reactions"
@@ -4268,9 +3886,6 @@
  "ReactionReachLvlForReactionShort": [
   "Your channel needs to reach Level **%2$d** to add **%1$d** custom emoji as reactions.",
   "Your channel needs to reach Level **%2$d** to add **%1$d** custom emoji as reactions."
- ],
- "Reactions": [
-  "Reactions"
  ],
  "ReactionsNotifyContacts": [
   "My Contacts"
@@ -4284,11 +3899,17 @@
  "ReactionsNotifyMessages": [
   "Reactions to my Messages"
  ],
+ "ReactionsNotifyPollVotes": [
+  "Votes in my Polls"
+ ],
  "ReactionsNotifyStories": [
   "Reactions to my Stories"
  ],
  "ReactionsTooltip": [
   "Reactions: %1$s"
+ ],
+ "RecentCalls": [
+  "Recent calls"
  ],
  "ReduceAnimations": [
   "Reduce Animations"
@@ -4298,6 +3919,9 @@
  ],
  "RemoveDate": [
   "Remove Date"
+ ],
+ "RemoveWallpaperMessage": [
+  "Are you sure you want to reset the wallpaper?"
  ],
  "Rename": [
   "Rename"
@@ -4324,26 +3948,29 @@
  "Report2SelectMessages": [
   "Please select messages to report."
  ],
- "ReportChat": [
-  "Report"
+ "ReportChannelPhotoTitle": [
+  "Report channel photo"
  ],
- "ReportSpamUserEmojiStatusHint": [
-  "This account uses %1$s as a custom status next to its name. Such emoji statuses are available to all subscribers of %2$s."
+ "ReportChatCopyright": [
+  "Copyright"
  ],
- "RestartTopic": [
-  "Reopen topic"
+ "ReportGroupPhotoTitle": [
+  "Report group photo"
  ],
- "RestrictSavingContent": [
-  "Restrict saving content"
+ "ReportProfilePhotoTitle": [
+  "Report profile photo"
  ],
- "RestrictSavingContentInfoChannel": [
-  "Subscribers won't be able to copy, save or forward content from this channel."
+ "ResetAllNotifications": [
+  "Reset All Notifications"
  ],
- "RevenueSharingAdsInfo1Subtitle": [
-  "We don't use the contents of your private chats or contacts lists for ad targeting or other commercial purposes. "
+ "ResetNotificationsAlert": [
+  "Are you sure you want to reset all notification settings to default?"
  ],
- "RevenueSharingAdsInfo4Subtitle2": [
-  "Anyone can post ads on Telegram — with minimal budgets. Check out the **Telegram Ad Platform** for details. %1$s"
+ "ResetNotificationsAlertTitle": [
+  "Reset all notifications"
+ ],
+ "ResetNotificationsText": [
+  "All notification settings reset to default"
  ],
  "RichMessage.Error.InsertTargetChanged": [
   "The message changed before the file could be inserted. Try again."
@@ -4411,32 +4038,8 @@
  "Rtmp.Topbar.Join": [
   "Join"
  ],
- "SavedMusic.AddToProfile": [
-  "Add to Profile"
- ],
- "SavedMusic.Added": [
-  "Audio added to your Profile."
- ],
- "SavedMusic.RemoveConfirm": [
-  "Do you want to remove this file from your profile?"
- ],
- "SavedMusic.RemoveFromProfile": [
-  "Remove from Profile"
- ],
- "SavedMusic.Removed": [
-  "Audio removed from your Profile."
- ],
- "SavedMusic.Sort": [
-  "Sort"
- ],
  "SavedMusicTab": [
   "Playlist"
- ],
- "SavedMusicTabMine": [
-  "Your Playlist"
- ],
- "SavingContentTitle": [
-  "Content protection"
  ],
  "Schedule.Repeat": [
   "Repeat"
@@ -4489,6 +4092,9 @@
  "SelectChats": [
   "Select Chats"
  ],
+ "SelectTheme": [
+  "Select theme"
+ ],
  "SelectingContact": [
   "selecting a contact to share"
  ],
@@ -4534,8 +4140,8 @@
  "SendAnotherGift": [
   "Send Another Gift"
  ],
- "SendMessageAsTitle": [
-  "Send message as..."
+ "SendGameToText": [
+  "Do you want to share this game to **%1$s**?"
  ],
  "SendRequest": [
   "Send Request"
@@ -4549,20 +4155,11 @@
  "ServerErrorViewersTitle": [
   "Oops"
  ],
- "SessionsInfo": [
-  "Manage your sessions on all your devices."
- ],
- "SessionsTitle.SearchKeywords": [
-  "devices, sessions, log out, terminate"
- ],
  "Set": [
   "Set"
  ],
  "SetAsMain": [
   "Set as Main"
- ],
- "SetProfilePhoto": [
-  "Set Profile Photo"
  ],
  "SetWallpapers": [
   "Change Wallpaper"
@@ -4573,11 +4170,23 @@
  "ShareAtTimeWith": [
   "Share at %1$s with"
  ],
- "ShareMyPhoneNoCaps": [
-  "Share my phone number"
+ "ShareYouLocationInfo": [
+  "This will send your current location to the bot."
  ],
- "SharedPlace": [
-  "Place"
+ "ShareYouLocationTitle": [
+  "Share your location?"
+ ],
+ "ShareYouLocationUnable": [
+  "App was unable to determine your current location"
+ ],
+ "SharedContactAdd": [
+  "ADD"
+ ],
+ "SharedContactMessage": [
+  "MESSAGE"
+ ],
+ "SharedGIFsTab2": [
+  "GIFs"
  ],
  "SharesTooltip": [
   "Shares: %1$s"
@@ -4617,9 +4226,6 @@
  "SimilarChannels.Unlock": [
   "Subscribe to **[Telegram Premium]()** to unlock up to **%1$d** similar channel.",
   "Subscribe to **[Telegram Premium]()** to unlock up to **%1$d** similar channels."
- ],
- "SomeReactions": [
-  "Some reactions"
  ],
  "SortByReactions": [
   "Reactions First"
@@ -4699,12 +4305,6 @@
  "StarGiftSentMessageIncoming": [
   "**%2$s** sent you a gift for **%1$d Star**",
   "**%2$s** sent you a gift for **%1$d Stars**"
- ],
- "StarGiftSentMessageIncomingTon": [
-  "**%2$s** sent you a gift for **%1$s Grams**"
- ],
- "StarGiftSentMessageOutgoingTon": [
-  "**You** sent a gift for **%s Grams**"
  ],
  "StarGiftSentMessagePrepaidChannel": [
   "You sent an upgrade worth **%1$d Star** for your gift to **%2$s**",
@@ -4938,9 +4538,6 @@
  "Stickers.Trending": [
   "Trending Stickers"
  ],
- "StickersName.SearchKeywords": [
-  "stickers, emoji, gifs, masks, reactions"
- ],
  "Stories.Albums.AddAlbum": [
   "Add Album"
  ],
@@ -4992,122 +4589,25 @@
  "Stories.Albums.RenameTitle": [
   "Rename Album"
  ],
- "Stories.Reorder": [
-  "Reorder"
+ "StoriesRemoveFromRecent": [
+  "Remove from Recent"
  ],
- "Story.AddedToAlbum": [
-  "This story has been added to **%s** album."
- ],
- "Story.BoostToUnrestrict": [
-  "Boost the group %1$s to remove messaging restrictions. Your boosts will help **%2$s** to unlock new features."
- ],
- "Story.BoostToUnrestrict.Times": [
-  "**%d** time",
-  "**%d** times"
- ],
- "Story.CommentPlaceholder": [
-  "Comment Story..."
- ],
- "Story.CommentsRestricted": [
-  "Comments restricted"
+ "StoriesRemovedFromRecent": [
+  "Stories of **%s** were removed from Recent."
  ],
  "Story.ContainsEmoji": [
-  "This story contains emoji from **%d pack**.",
-  "This story contains emoji from **%d packs**."
- ],
- "Story.ContainsEmojiFrom": [
-  "This story contains emoji from **%s**."
+  "This story contains emoji from **%d set**.",
+  "This story contains emoji from **%d sets**."
  ],
  "Story.ContainsStickers": [
   "This story contains stickers from **%d set**.",
   "This story contains stickers from **%d sets**."
  ],
- "Story.ContainsStickersFrom": [
-  "This story contains stickers from **%s**."
- ],
- "Story.ContextMenuHD": [
-  "Increase Quality"
- ],
- "Story.ContextMenuSD": [
-  "Decrease Quality"
- ],
- "Story.HideTranslation": [
-  "Hide Translation"
- ],
  "Story.Notification": [
   "posted a story"
  ],
- "Story.Notification.Reacted": [
-  "%1$s to your story"
- ],
- "Story.Notification.ReactedHidden": [
-  "New reaction to your story"
- ],
- "Story.Notification.ReactedHiddenSender": [
-  "Story Reaction"
- ],
- "Story.PlaybackSpeed": [
-  "Playback Speed"
- ],
- "Story.ReactionsHint.LongTap": [
-  "Long tap for more reactions"
- ],
- "Story.ReactionsHint.RightClick": [
-  "Right-click for more reactions"
- ],
- "Story.SendReactionAsGroupMessage": [
-  "Send reaction as a message"
- ],
- "Story.SendReactionAsMessage": [
-  "Send reaction as a private message"
- ],
- "Story.SlideToSeek": [
-  "Slide left or right to seek"
- ],
- "Story.StealthModeConfirm.Text": [
-  "If you send a reply or reaction, the creator of the story will also see you in the list of viewers."
- ],
- "Story.StealthModeConfirm.Title": [
-  "You are in Stealth Mode now"
- ],
- "Story.ToastPremiumSaveToGallery": [
-  "Subscribe to [Telegram Premium]() to save other people's unprotected stories."
- ],
- "Story.ToastQualityHD.Text": [
-  "You can lower the quality later for faster downloads."
- ],
- "Story.ToastQualityHD.Title": [
-  "Quality Increased"
- ],
- "Story.ToastQualitySD.Text": [
-  "Stories will now download faster."
- ],
- "Story.ToastQualitySD.Title": [
-  "Quality Lowered"
- ],
- "Story.ToastStealthModeActiveText": [
-  "The creators of stories you will view in the next **%s** won't see you in the viewers' lists."
- ],
- "Story.ToastStealthModeActiveTitle": [
-  "You are in Stealth Mode now"
- ],
- "Story.Tooltip.ReactionSent": [
-  "Reaction Sent."
- ],
- "Story.Unsupported": [
-  "This story is not supported on Telegram Web yet. Try opening it in another Telegram app."
- ],
- "Story.UpgradeQuality.Action": [
-  "Increase Quality"
- ],
- "Story.UpgradeQuality.Text": [
-  "Subscribe to Premium to view stories in higher resolution."
- ],
- "Story.UpgradeQuality.Title": [
-  "High-Quality Stories"
- ],
- "Story.ViewGift": [
-  "View Gift"
+ "StoryAllowScreenshots": [
+  "Allow Screenshots"
  ],
  "StoryArchivedFromChannel": [
   "This story is hidden from the channel profile."
@@ -5117,6 +4617,9 @@
  ],
  "StoryAudioAddToSavedMessages": [
   "Add to Saved Messages"
+ ],
+ "StoryAudioAddToSavedMessagesToast": [
+  "Saved in **Saved Messages**."
  ],
  "StoryChannelArchived": [
   "%d story removed from the channel profile",
@@ -5135,14 +4638,52 @@
  "StoryHideFrom": [
   "Hide My Stories From %s"
  ],
- "StoryKeep": [
-  "Post to My Profile"
+ "StoryKeepChannel": [
+  "Post to Channel Page"
+ ],
+ "StoryKeepGroup": [
+  "Post to Group Page"
  ],
  "StoryPinnedToChannel": [
   "Story posted to the channel profile."
  ],
  "StoryPinnedToGroup": [
   "Story posted to the group profile."
+ ],
+ "StoryPrivacyAlertExcludeFromEveryoneTitle": [
+  "Everyone except…"
+ ],
+ "StoryPrivacyAlertExcludedContactsTitle": [
+  "Excluded Contacts"
+ ],
+ "StoryPrivacyAlertSelectContactsTitle": [
+  "Select Contacts"
+ ],
+ "StoryPrivacyButtonSave": [
+  "SAVE SETTINGS"
+ ],
+ "StoryPrivacyOptionCloseFriends": [
+  "Close Friends"
+ ],
+ "StoryPrivacyOptionCloseFriendsDetail": [
+  "edit list"
+ ],
+ "StoryPrivacyOptionContactsDetail": [
+  "exclude people"
+ ],
+ "StoryPrivacyOptionDetail": [
+  "%s >"
+ ],
+ "StoryPrivacyOptionExcludePeople": [
+  "except %d person",
+  "except %d people"
+ ],
+ "StoryPrivacyOptionPeople": [
+  "%d person",
+  "%d people"
+ ],
+ "StoryPrivacyOptionSelectedContacts": [
+  "Selected Contacts"
  ],
  "StoryReactionsSortDescription": [
   "Choose the order for the list of reactions."
@@ -5158,14 +4699,32 @@
   "%d story posted to the group profile",
   "%d stories posted to the group profile"
  ],
+ "StorySettings": [
+  "Story Settings"
+ ],
  "StorySettingsHiddenPeople": [
   "[%s]() will never see your stories."
  ],
- "StorySettingsKeepInfo": [
-  "Keep this story on your profile even after it expires in %s. Privacy settings will apply."
+ "StorySettingsHideFrom": [
+  "Hide My Stories From"
+ ],
+ "StorySettingsKeepChannelInfo": [
+  "Keep this story on the channel page after it expires."
+ ],
+ "StorySettingsKeepGroupInfo": [
+  "Keep this story on the group page after it expires."
+ ],
+ "StorySettingsLoadError": [
+  "Could not load story settings. Please try again."
  ],
  "StorySettingsPrivacyInfo": [
   "[Select people]() who will never see your stories."
+ ],
+ "StorySettingsSaveError": [
+  "Could not save settings. Please try again."
+ ],
+ "StorySettingsWhoCanView": [
+  "Who can view this story"
  ],
  "StoryShowBackTo": [
   "Do Not Hide My Stories From %s"
@@ -5179,8 +4738,11 @@
  "StoryViewsSortDescription": [
   "Choose the order for the list of viewers."
  ],
- "SuggestContacts.SearchKeywords": [
-  "suggest, frequent, top, people"
+ "SuggestContacts": [
+  "Suggest Frequent Contacts"
+ ],
+ "SuggestContactsInfo": [
+  "Display people you message frequently at the top of the search section for quick access."
  ],
  "SuggestedPosts.TONAmount": [
   "%d Grams"
@@ -5213,29 +4775,44 @@
  "TapAndHoldToDeleteReaction": [
   "Tap and hold to delete reaction."
  ],
+ "TelegramBusiness": [
+  "Telegram Business"
+ ],
  "TelegramBusiness.SearchKeywords": [
   "business, shop, company, work"
  ],
- "TelegramFaq.SearchKeywords": [
-  "help, support, questions"
+ "TelegramBusinessSubscribedSubtitle": [
+  "You have now unlocked these additional business features."
+ ],
+ "TelegramBusinessSubtitle": [
+  "Subscribe to **Telegram Premium** to unlock these additional business features."
+ ],
+ "TelegramFaq": [
+  "Telegram FAQ"
  ],
  "TelegramFaqUrl": [
   "https://telegram.org/faq#general-questions"
  ],
- "Text.CopyLabel_Id": [
-  "Copy ID"
- ],
- "TextCopied": [
-  "Text copied to clipboard"
- ],
  "TextCopyFailed": [
   "Failed to copy text to clipboard"
  ],
- "TextSize.SearchKeywords": [
-  "font, text size, bigger, smaller"
- ],
  "ThemeDay": [
   "Classic"
+ ],
+ "TimezoneDetectAutomatically": [
+  "Detect automatically"
+ ],
+ "TimezoneDetectAutomaticallyInfo": [
+  "The time zone for your business is set to %s."
+ ],
+ "TimezoneHeader": [
+  "Select your time zone"
+ ],
+ "TimezoneNotFound": [
+  "Timezone not found"
+ ],
+ "TimezoneTitle": [
+  "Time Zone"
  ],
  "TimezoneTitle.SearchKeywords": [
   "timezone, time zone, utc, gmt, offset"
@@ -5249,14 +4826,9 @@
  "TonNeededTitle": [
   "%s Grams Needed"
  ],
- "TopicProfileStatus": [
-  "In %s"
- ],
- "TopicWasCreatedAction": [
-  "%s was created"
- ],
- "Topics": [
-  "Topics"
+ "TopicsSelected": [
+  "%d topic selected",
+  "%d topics selected"
  ],
  "TranscriptionReportSent": [
   "Thank you for your feedback."
@@ -5266,9 +4838,6 @@
  ],
  "Translation": [
   "Translation"
- ],
- "TwoStepVerification.SearchKeywords": [
-  "2fa, two step, cloud password, security"
  ],
  "UnconfirmedAuthConfirm": [
   "Yes, it’s me"
@@ -5310,20 +4879,17 @@
  "UnsavedChangesDescription.Archive": [
   "You have changed some archive settings. Save changes?"
  ],
+ "UnsavedChangesDescription.BusinessHours": [
+  "You have changed your business hours. Save changes?"
+ ],
+ "UnsavedChangesDescription.BusinessLocation": [
+  "You have changed the business location. Save changes?"
+ ],
  "UnsavedChangesDescription.ChatAutomation": [
   "You have changed your chat automation settings. Save changes?"
  ],
- "UnsavedChangesDescription.Experimental": [
-  "Some settings you have changed apply only after a restart. Restart now?"
- ],
  "UnsupportedAttachment": [
   "Unsupported attachment"
- ],
- "UnsupportedMessageMessage": [
-  "Update Telegram to view this message"
- ],
- "UnsupportedMessageTitle": [
-  "Unsupported Message"
  ],
  "UserBoostedGroup": [
   "**%s** boosted the group %s times",
@@ -5389,14 +4955,14 @@
  "UserPermissions.RestrictedBy": [
   "Restricted by %s on %s"
  ],
- "UserRestrictionsEditRank": [
-  "Edit Own Tags"
+ "ViewContact": [
+  "VIEW CONTACT"
  ],
- "UserRestrictionsEditRankSingle": [
-  "Edit Own Tag"
+ "ViewPackPreview": [
+  "View Set"
  ],
- "UserRestrictionsNoEditRank": [
-  "no own tag"
+ "ViewWallpaperAction": [
+  "View Wallpaper"
  ],
  "ViewsTooltip": [
   "Views: %1$s"
@@ -5447,27 +5013,11 @@
  "VoiceChat.StartAs.Channel": [
   "Start Live Stream as..."
  ],
- "VoiceChat.Status.Listening": [
-  "listening"
- ],
- "VoiceChat.Status.Members": [
-  "%d participant",
-  "%d participants"
- ],
- "VoiceChat.Status.Speaking": [
-  "speaking"
- ],
- "VoiceChat.Status.You": [
-  "This is you"
- ],
  "VoiceChat.TitleChanged": [
   "Video chat title changed to **%1$@**"
  ],
  "VoiceChat.TitleChanged.Channel": [
   "Live stream title changed to **%1$@**"
- ],
- "VoiceChat.Topbar.Join": [
-  "Join"
  ],
  "VoiceChat.UnpinScreencast": [
   "Unpin Screencast"
@@ -5486,6 +5036,9 @@
  ],
  "VoipChannelUserChanged": [
   "Participants of this live stream will now see you as **%1$@**"
+ ],
+ "VoipFeedbackCommentHint": [
+  "Add an optional comment"
  ],
  "VoipGroupDisplayAs": [
   "Display me as..."
@@ -5510,6 +5063,12 @@
  ],
  "VoipGroupUserChanged": [
   "Participants of this video chat will now see you as **%1$@**"
+ ],
+ "VoipRateCallAlert": [
+  "Please rate the quality of your Telegram call"
+ ],
+ "VoipWeakNetwork": [
+  "Weak network signal"
  ],
  "Wallet.About.FeesText": [
   "First %d transfer each day is free, the rest cost almost nothing.",
@@ -5538,6 +5097,39 @@
  ],
  "Wallet.Action.WithComment": [
   "%1$s: %2$s"
+ ],
+ "Wallet.Apps.AllDisconnected": [
+  "All apps disconnected."
+ ],
+ "Wallet.Apps.DisconnectAll": [
+  "Disconnect All Apps"
+ ],
+ "Wallet.Apps.DisconnectAllAction": [
+  "Disconnect All"
+ ],
+ "Wallet.Apps.DisconnectAllError": [
+  "Unable to disconnect these apps. Please try again."
+ ],
+ "Wallet.Apps.DisconnectAllText": [
+  "These apps will lose access to your wallet. You can connect them again at any time."
+ ],
+ "Wallet.Apps.DisconnectAllTitle": [
+  "Disconnect All Apps?"
+ ],
+ "Wallet.Apps.DisconnectError": [
+  "Unable to disconnect this app. Please try again."
+ ],
+ "Wallet.Apps.Disconnected": [
+  "%s disconnected."
+ ],
+ "Wallet.Apps.Disconnecting": [
+  "disconnecting"
+ ],
+ "Wallet.Apps.Empty": [
+  "No connected apps"
+ ],
+ "Wallet.Apps.Unknown": [
+  "Unknown app"
  ],
  "Wallet.Auth.BackupDisabledText": [
   "Enable encrypted backup before restoring the secret phrase from Telegram."
@@ -5686,8 +5278,18 @@
  "Wallet.Card.Address": [
   "Wallet address"
  ],
+ "Wallet.Card.Anonymous": [
+  "Anonymous"
+ ],
+ "Wallet.Card.DecryptComment": [
+  "Decrypt the comment"
+ ],
  "Wallet.Card.Name": [
   "Balance card"
+ ],
+ "Wallet.Card.Ticker": [
+  "Gram",
+  "Grams"
  ],
  "Wallet.ChatList.UnreadTransfer": [
   "Unread transfer"
@@ -5746,14 +5348,32 @@
  "Wallet.Connect.Error": [
   "Unable to connect this app. Please try again."
  ],
+ "Wallet.Connect.Expired": [
+  "This connection request is no longer valid. Start the connection again from the app."
+ ],
+ "Wallet.Connect.Failed": [
+  "Couldn’t answer the request."
+ ],
+ "Wallet.Connect.HandledElsewhere": [
+  "This request was handled on another device."
+ ],
+ "Wallet.Connect.InvalidLink": [
+  "This TON Connect link is invalid."
+ ],
  "Wallet.Connect.KeyChanging": [
   "Your secret phrase is being updated. Try again once the update is confirmed."
+ ],
+ "Wallet.Connect.KeyMismatch": [
+  "This app was connected with a different key of this wallet, so this device can’t answer it."
  ],
  "Wallet.Connect.ManifestInvalid": [
   "This app’s details are invalid or belong to another domain, so the wallet was not connected."
  ],
  "Wallet.Connect.ManifestMissing": [
   "Couldn’t load this app’s details, so the wallet was not connected."
+ ],
+ "Wallet.Connect.OutcomeUnknown": [
+  "This operation may already have been signed or sent. It will not be signed again. Check the wallet history."
  ],
  "Wallet.Connect.Proof": [
   "It will ask you to prove ownership of this wallet to %s."
@@ -6008,6 +5628,39 @@
  "Wallet.Replace.Title": [
   "Replace Wallet"
  ],
+ "Wallet.Request.DeployContract": [
+  "Deploy Contract"
+ ],
+ "Wallet.Request.Excess": [
+  "Excess"
+ ],
+ "Wallet.Request.Expired": [
+  "The request has expired."
+ ],
+ "Wallet.Request.FeeFailed": [
+  "Couldn’t estimate the network fee."
+ ],
+ "Wallet.Request.FeeLoading": [
+  "Estimating the network fee…"
+ ],
+ "Wallet.Request.NotSent": [
+  "The transaction wasn’t sent. The app was told it failed."
+ ],
+ "Wallet.Request.Sent": [
+  "The transaction was sent."
+ ],
+ "Wallet.Request.TitleUnknown": [
+  "App Request"
+ ],
+ "Wallet.Request.TraceFailed": [
+  "The preview shows that part of this transaction may fail."
+ ],
+ "Wallet.Request.TraceIncomplete": [
+  "The preview of this transaction is incomplete."
+ ],
+ "Wallet.Request.UnknownOperation": [
+  "Unknown Operation"
+ ],
  "Wallet.Restore.BackupText": [
   "Enter your Two-Step Verification password to restore the key to this wallet from your encrypted backup."
  ],
@@ -6058,6 +5711,9 @@
  ],
  "Wallet.Sent": [
   "🎉 Grams have been sent to %s."
+ ],
+ "Wallet.Sign.Done": [
+  "The data was signed."
  ],
  "Wallet.Transfer.CommentEncryptionErrorText": [
   "The comment could not be encrypted for this wallet. Check the network connection and try again."
@@ -6678,6 +6334,12 @@
  "WalletYourRecoveryPhrase": [
   "Your Secret Phrase"
  ],
+ "WallpaperDimming": [
+  "Wallpaper dimming"
+ ],
+ "WallpaperPreview": [
+  "Wallpaper Preview"
+ ],
  "WebAppGuardDisclaimerText": [
   "**%1$s** uses **%2$s** to welcome new members. You must agree to the [Terms of Use]() of mini apps to continue."
  ],
@@ -6705,6 +6367,30 @@
  ],
  "WelcomeMessages.Title": [
   "Welcome Message"
+ ],
+ "Widget.Copied": [
+  "Copied: %1$s"
+ ],
+ "Widget.Failed": [
+  "The widget couldn't be started."
+ ],
+ "Widget.NetworkMarker": [
+  "Tapping this widget may send data to the bot."
+ ],
+ "Widget.Restart": [
+  "Restart"
+ ],
+ "Widget.Stopped": [
+  "Widget stopped"
+ ],
+ "Widget.Title": [
+  "Interactive widget"
+ ],
+ "Widget.Unsupported": [
+  "This browser can't run widgets yet."
+ ],
+ "YouBlockedUser": [
+  "Sorry, you can't add this user or bot to groups because you've blocked them. Please unblock to proceed."
  ],
  "YouBoostedGroup": [
   "You boosted the group"

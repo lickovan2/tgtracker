@@ -8,6 +8,9 @@
  "lng_action_bot_invited_you": [
   "{user} invited you to this bot."
  ],
+ "lng_action_change_creator": [
+  "{from} made {user} the new owner of the group."
+ ],
  "lng_action_community_added_unknown": [
   "{from} added this group to a community."
  ],
@@ -101,6 +104,9 @@
  ],
  "lng_action_gram_transfer_sent_unknown": [
   "You sent {amount}"
+ ],
+ "lng_action_new_creator_pending": [
+  "{user} will become the new owner in 7 days if {from} does not return."
  ],
  "lng_action_no_forwards_request_expired": [
   "Sharing request has expired"
@@ -205,12 +211,6 @@
  "lng_action_you_no_paid_token_used": [
   "You started a chat via a free messages link"
  ],
- "lng_add_channel_to_filter_selector": [
-  "You can add the channel to your folder"
- ],
- "lng_add_group_to_filter_selector": [
-  "You can add the group to your folder"
- ],
  "lng_admin_log_antispam_menu_report": [
   "Report False Positive"
  ],
@@ -293,9 +293,6 @@
  ],
  "lng_animated_emoji_text": [
   "Subscribe to **Telegram Premium** to unlock this emoji."
- ],
- "lng_archived_last_list": [
-  "{accumulated}, {chat}"
  ],
  "lng_article_insert_blockquote": [
   "Blockquote"
@@ -476,14 +473,8 @@
  "lng_bot_allow_write_title": [
   "Allow messaging"
  ],
- "lng_bot_download_failed": [
-  "Failed. {retry}"
- ],
- "lng_bot_download_retry": [
-  "Retry"
- ],
- "lng_bot_download_starting": [
-  "Starting..."
+ "lng_bot_commands_start": [
+  "Bot commands start"
  ],
  "lng_bot_earn_available": [
   "Available balance"
@@ -560,6 +551,12 @@
  ],
  "lng_bot_invite_title": [
   "Invite to Bot"
+ ],
+ "lng_bot_keyboard_hide": [
+  "Hide bot keyboard"
+ ],
+ "lng_bot_keyboard_show": [
+  "Show bot keyboard"
  ],
  "lng_bot_languages_add": [
   "Add Language"
@@ -736,9 +733,6 @@
  "lng_bot_media_previews_use_cover": [
   "Use Current Frame as Cover"
  ],
- "lng_bot_menu_not_supported": [
-  "This bot can't be added to the attachment menu."
- ],
  "lng_bot_share_story_failed": [
   "Couldn't load media to share."
  ],
@@ -809,6 +803,9 @@
  ],
  "lng_bots_password_confirm_title": [
   "Two-step verification"
+ ],
+ "lng_broadcast_silent": [
+  "Silent broadcast"
  ],
  "lng_call_accept": [
   "Accept"
@@ -891,9 +888,6 @@
  "lng_channel_earn_out_amount_too_small": [
   "The amount is too small to withdraw."
  ],
- "lng_channel_earn_transfer_sure_about2": [
-  "This action can not be undone. If the address above is incorrect you will lose your Grams."
- ],
  "lng_channel_invite_private": [
   "This channel is private.Please join it to continue viewing its content."
  ],
@@ -927,9 +921,6 @@
  ],
  "lng_chatbots_add": [
   "Add"
- ],
- "lng_choose_cover_bad": [
-  "Can't use this file as a cover."
  ],
  "lng_cloud_password_reset_cancel_title": [
   "Cancel reset"
@@ -1065,21 +1056,32 @@
  "lng_contact_details_social": [
   "Social profile"
  ],
- "lng_contact_link_invalid": [
-  "This link is invalid or has expired."
- ],
  "lng_contacts_selected": [
   "{count} contact selected",
   "{count} contacts selected"
  ],
- "lng_context_add_factcheck": [
-  "Add Fact Check"
+ "lng_context_animated_emoji": [
+  "This message contains emoji from **{name} set**."
+ ],
+ "lng_context_animated_emoji_many": [
+  "This message contains emoji from **{count} set**.",
+  "This message contains emoji from **{count} sets**."
  ],
  "lng_context_animated_emoji_preview": [
-  "This emoji is from the **{name}** pack."
+  "This emoji is from the **{name}** set."
  ],
- "lng_context_ban_user": [
-  "Ban"
+ "lng_context_animated_reaction": [
+  "This reaction is from the **{name}** set."
+ ],
+ "lng_context_animated_reactions": [
+  "Reactions contain emoji from **{name} set**."
+ ],
+ "lng_context_animated_reactions_many": [
+  "Reactions contain emoji from **{count} set**.",
+  "Reactions contain emoji from **{count} sets**."
+ ],
+ "lng_context_animated_tag": [
+  "This tag is from **{name} set**."
  ],
  "lng_context_copy_in_reply_to": [
   "in reply to {name}"
@@ -1093,23 +1095,8 @@
  "lng_context_copy_wallet_address": [
   "Copy Wallet Address"
  ],
- "lng_context_deselect_msg": [
-  "Deselect"
- ],
- "lng_context_edit_factcheck": [
-  "Edit Fact Check"
- ],
- "lng_context_hide_psa": [
-  "Hide this announcement"
- ],
- "lng_context_mark_read_all": [
-  "Mark all chats as read"
- ],
  "lng_context_mark_read_archive_sure": [
   "Are you sure you want to mark all archived chats as read?"
- ],
- "lng_context_mark_read_poll_votes_all": [
-  "Read all votes"
  ],
  "lng_context_new_window": [
   "Open in new window"
@@ -1117,42 +1104,11 @@
  "lng_context_noforwards_info_bot": [
   "Copying and forwarding is not allowed from this chat."
  ],
- "lng_context_open_community": [
-  "Open Community"
- ],
- "lng_context_open_group": [
-  "Open Group"
- ],
- "lng_context_read_hidden": [
-  "read"
- ],
- "lng_context_read_show": [
-  "show when"
- ],
  "lng_context_save_documents_selected": [
   "Download Selected"
  ],
  "lng_context_save_images_selected": [
   "Save Selected"
- ],
- "lng_context_seen_listened_none": [
-  "Nobody Listened"
- ],
- "lng_context_seen_reacted_none": [
-  "Nobody Reacted"
- ],
- "lng_context_seen_text_none": [
-  "Nobody Viewed"
- ],
- "lng_context_seen_watched": [
-  "{count} Listened",
-  "{count} Listened"
- ],
- "lng_context_seen_watched_none": [
-  "Nobody Listened"
- ],
- "lng_context_sent_yesterday": [
-  "Sent yesterday at {time}"
  ],
  "lng_context_translate": [
   "Translate"
@@ -1160,14 +1116,8 @@
  "lng_context_translate_selected": [
   "Translate Selected Text"
  ],
- "lng_context_unban_done": [
-  "User unbanned"
- ],
  "lng_context_unban_sure": [
   "Unban {user} in this group?"
- ],
- "lng_context_unban_user": [
-  "Unban"
  ],
  "lng_context_view_topic": [
   "View topic info"
@@ -1217,9 +1167,6 @@
  ],
  "lng_credits_buy_button_short": [
   "Top Up"
- ],
- "lng_credits_currency_summary_subtitle": [
-  "You can withdraw your Grams using Fragment."
  ],
  "lng_credits_currency_withdraw_button": [
   "Withdraw"
@@ -1296,85 +1243,9 @@
  "lng_custom_emoji_used_sets": [
   "Sets of used emoji"
  ],
- "lng_date_relative_days_ago": [
-  "{count} day ago",
-  "{count} days ago"
- ],
- "lng_date_relative_hours_ago": [
-  "{count} hour ago",
-  "{count} hours ago"
- ],
- "lng_date_relative_in_days": [
-  "in {count} day",
-  "in {count} days"
- ],
- "lng_date_relative_in_hours": [
-  "in {count} hour",
-  "in {count} hours"
- ],
- "lng_date_relative_in_minutes": [
-  "in {count} minute",
-  "in {count} minutes"
- ],
- "lng_date_relative_in_months": [
-  "in {count} month",
-  "in {count} months"
- ],
- "lng_date_relative_in_seconds": [
-  "in {count} second",
-  "in {count} seconds"
- ],
- "lng_date_relative_in_years": [
-  "in {count} year",
-  "in {count} years"
- ],
- "lng_date_relative_minutes_ago": [
-  "{count} minute ago",
-  "{count} minutes ago"
- ],
- "lng_date_relative_months_ago": [
-  "{count} month ago",
-  "{count} months ago"
- ],
- "lng_date_relative_now": [
-  "now"
- ],
- "lng_date_relative_seconds_ago": [
-  "{count} second ago",
-  "{count} seconds ago"
- ],
- "lng_date_relative_years_ago": [
-  "{count} year ago",
-  "{count} years ago"
- ],
  "lng_days_badge": [
   "{count}d",
   "{count}d"
- ],
- "lng_delete_for_other_my": [
-  "Unsend my messages"
- ],
- "lng_dialogs_suggestions_credits_sub_low_about": [
-  "Insufficient funds to cover your subscription."
- ],
- "lng_dialogs_suggestions_credits_sub_low_title": [
-  "{emoji} {count} Star needed for {channels}",
-  "{emoji} {count} Stars needed for {channels}"
- ],
- "lng_dialogs_suggestions_premium_grace_about": [
-  "Don’t lose access to exclusive features."
- ],
- "lng_dialogs_suggestions_premium_grace_title": [
-  "⚠️ Your Premium subscription is expiring!"
- ],
- "lng_dialogs_suggestions_premium_upgrade_about": [
-  "Upgrade to the annual payment plan for Telegram Premium now to get the discount."
- ],
- "lng_dialogs_suggestions_premium_upgrade_title": [
-  "Telegram Premium with a {text} discount"
- ],
- "lng_dialogs_text_from_in_topic": [
-  "{from} {topic}"
  ],
  "lng_dictation_about": [
   "Speak a voice message and send it as text."
@@ -1557,6 +1428,9 @@
  "lng_emoji_status_undo": [
   "Undo"
  ],
+ "lng_emoji_sticker_gif": [
+  "Choose emoji, sticker or gif"
+ ],
  "lng_enable_sharing": [
   "Enable Sharing"
  ],
@@ -1593,9 +1467,6 @@
  "lng_export_html_embed": [
   "Embedded content"
  ],
- "lng_export_html_failed": [
-  "Could not save the message as HTML."
- ],
  "lng_export_html_media_missing": [
   "Media unavailable"
  ],
@@ -1610,27 +1481,6 @@
  ],
  "lng_export_skip_file": [
   "Skip this file"
- ],
- "lng_factcheck_about": [
-  "This clarification was provided by Telegram."
- ],
- "lng_factcheck_add_done": [
-  "Fact check added."
- ],
- "lng_factcheck_edit_done": [
-  "Fact check edited."
- ],
- "lng_factcheck_links": [
-  "Only **t.me/** links are allowed."
- ],
- "lng_factcheck_remove_done": [
-  "Fact check removed."
- ],
- "lng_factcheck_title": [
-  "Fact Check"
- ],
- "lng_factcheck_whats_this": [
-  "what's this?"
  ],
  "lng_fake_badge": [
   "FAKE"
@@ -1659,9 +1509,6 @@
  ],
  "lng_folder_archive_failed": [
   "Failed to create archive."
- ],
- "lng_formatting_button_no_user": [
-  "Choose a user for this button."
  ],
  "lng_formatting_math_source": [
   "Formula"
@@ -1710,12 +1557,6 @@
  ],
  "lng_forward_header_short": [
   "Forward"
- ],
- "lng_forward_your_channel": [
-  "Your Channel"
- ],
- "lng_forward_your_chats": [
-  "Your Chats"
  ],
  "lng_forwarded_forwarded_date": [
   "Forwarded date: {date}"
@@ -1779,6 +1620,9 @@
  ],
  "lng_gift_craft_search_none": [
   "Could not find other gifts from this collection."
+ ],
+ "lng_gift_craft_select_about": [
+  "You can add up to **4 gifts** from the same collection for crafting."
  ],
  "lng_gift_craft_select_none": [
   "You don't have other gifts from this collection."
@@ -2273,12 +2117,6 @@
  "lng_limit_upload_increase_speed": [
   "by **{percent}**"
  ],
- "lng_link_enlarge_video": [
-  "Enlarge Video"
- ],
- "lng_link_shrink_video": [
-  "Shrink Video"
- ],
  "lng_links_limit_title": [
   "Too Many Public Links"
  ],
@@ -2392,23 +2230,6 @@
  "lng_media_color_theme": [
   "Color theme"
  ],
- "lng_mediaview_disappearing_photo": [
-  "Disappearing Photo"
- ],
- "lng_mediaview_disappearing_video": [
-  "Disappearing Video"
- ],
- "lng_mediaview_hours_ago": [
-  "{count} hour ago",
-  "{count} hours ago"
- ],
- "lng_mediaview_just_now": [
-  "just now"
- ],
- "lng_mediaview_minutes_ago": [
-  "{count} minute ago",
-  "{count} minutes ago"
- ],
  "lng_mediaview_profile_public_photo": [
   "Public Photo"
  ],
@@ -2420,9 +2241,6 @@
  ],
  "lng_mediaview_ttl_in": [
   "Disappears in {time}"
- ],
- "lng_mediaview_video_saved_to": [
-  "Video file was saved to your {downloads} folder"
  ],
  "lng_menu_change_status": [
   "Change Emoji Status"
@@ -2438,9 +2256,6 @@
  ],
  "lng_menu_start_group_call_options": [
   "Video chat"
- ],
- "lng_message_tagged_with": [
-  "Message tagged with {emoji}"
  ],
  "lng_messages_privacy_charge": [
   "Charge for messages"
@@ -2569,9 +2384,6 @@
  "lng_open_link_unsupported": [
   "Telegram can't open this link."
  ],
- "lng_paid_admin_title": [
-  "Receive Stars from Viewers"
- ],
  "lng_participant_invite_history": [
   "Show the last 100 messages"
  ],
@@ -2619,27 +2431,6 @@
  ],
  "lng_passport_email_validate": [
   "Validate"
- ],
- "lng_payments_already_paid": [
-  "You have already paid for this item."
- ],
- "lng_payments_card_declined": [
-  "Your card was declined."
- ],
- "lng_payments_payment_failed": [
-  "Payment failed. Your card has not been billed."
- ],
- "lng_payments_precheckout_failed": [
-  "The bot couldn't process your payment. Your card has not been billed."
- ],
- "lng_payments_precheckout_stars_timeout": [
-  "The bot didn't respond in time."
- ],
- "lng_payments_precheckout_timeout": [
-  "The bot didn't respond in time. Your card has not been billed."
- ],
- "lng_payments_shipping_not_available": [
-  "Shipping to the selected country is not available."
  ],
  "lng_payments_webview_install_webkit": [
   "Please install WebKitGTK (webkitgtk-6.0/webkit2gtk-4.1/webkit2gtk-4.0) using your package manager."
@@ -3036,27 +2827,32 @@
  "lng_record_audio_problem": [
   "Could not start audio recording. Please check your microphone."
  ],
+ "lng_record_cancel_recording": [
+  "Cancel recording"
+ ],
+ "lng_record_lock": [
+  "Lock recording"
+ ],
+ "lng_record_lock_delete": [
+  "Delete recording"
+ ],
+ "lng_record_lock_pause": [
+  "Pause recording"
+ ],
+ "lng_record_lock_play": [
+  "Play recording"
+ ],
+ "lng_record_lock_resume": [
+  "Resume recording"
+ ],
  "lng_record_video_problem": [
   "Could not start video recording. Please check your camera."
- ],
- "lng_reminder_scheduled_in": [
-  "Reminder scheduled in {link}."
- ],
- "lng_replies_header": [
-  "{count} reply",
-  "{count} replies"
- ],
- "lng_replies_header_none": [
-  "Replies"
  ],
  "lng_replies_view_thread": [
   "View Thread"
  ],
  "lng_replies_view_topic": [
   "View in Topic"
- ],
- "lng_reply_cant": [
-  "You can't reply to messages from before this group was upgraded to a supergroup.Groups get automatically upgraded when they reach 200 members or when you start using advanced features like chat history permissions or granular admin settings."
  ],
  "lng_report_channel_photo_title": [
   "Report channel photo"
@@ -3182,9 +2978,6 @@
   "Limit of {count} GIF Reached",
   "Limit of {count} GIFs Reached"
  ],
- "lng_search_messages_n_of_amount": [
-  "{n} of {amount}"
- ],
  "lng_seconds": [
   "{count} second",
   "{count} seconds"
@@ -3209,9 +3002,6 @@
  ],
  "lng_send_image": [
   "Send an image"
- ],
- "lng_send_media_invalid_files": [
-  "Sorry, no valid files found."
  ],
  "lng_send_reply_to_forward": [
   "Reply to forward"
@@ -3248,9 +3038,6 @@
  ],
  "lng_send_video": [
   "Send a video file"
- ],
- "lng_send_video_preparing": [
-  "Preparing… {progress}%"
  ],
  "lng_send_voice_file_failed": [
   "This file could not be sent as a voice message."
@@ -3386,14 +3173,8 @@
  "lng_sr_ai_compose_collapse_original": [
   "Collapse original"
  ],
- "lng_sr_ai_compose_copy_result": [
-  "Copy result"
- ],
  "lng_sr_ai_compose_expand_original": [
   "Expand original"
- ],
- "lng_sr_ai_compose_info": [
-  "About AI Editor"
  ],
  "lng_sr_bot_verified_badge": [
   "Verified Bot"
@@ -3401,172 +3182,20 @@
  "lng_sr_cancel_search": [
   "Cancel search"
  ],
- "lng_sr_chat_autodelete": [
-  "Auto-delete enabled"
- ],
  "lng_sr_chat_bot": [
   "Bot"
- ],
- "lng_sr_chat_channel": [
-  "Channel"
- ],
- "lng_sr_chat_column_activity": [
-  "Activity"
- ],
- "lng_sr_chat_column_autodelete": [
-  "Auto-delete"
- ],
- "lng_sr_chat_column_closed": [
-  "Closed"
- ],
- "lng_sr_chat_column_delivery": [
-  "Delivery"
- ],
- "lng_sr_chat_column_draft": [
-  "Draft"
- ],
- "lng_sr_chat_column_folders": [
-  "Folders"
- ],
- "lng_sr_chat_column_forward": [
-  "Forward"
- ],
- "lng_sr_chat_column_mention": [
-  "Mention"
- ],
- "lng_sr_chat_column_message": [
-  "Message"
- ],
- "lng_sr_chat_column_muted": [
-  "Muted"
- ],
- "lng_sr_chat_column_name": [
-  "Name"
- ],
- "lng_sr_chat_column_pinned": [
-  "Pinned"
- ],
- "lng_sr_chat_column_premium": [
-  "Premium"
- ],
- "lng_sr_chat_column_reactions": [
-  "Reactions"
- ],
- "lng_sr_chat_column_sender": [
-  "Sender"
- ],
- "lng_sr_chat_column_sponsored": [
-  "Sponsored"
- ],
- "lng_sr_chat_column_stories": [
-  "Stories"
- ],
- "lng_sr_chat_column_subscription": [
-  "Subscription"
- ],
- "lng_sr_chat_column_time": [
-  "Time"
- ],
- "lng_sr_chat_column_type": [
-  "Type"
- ],
- "lng_sr_chat_column_unread": [
-  "Unread"
- ],
- "lng_sr_chat_column_verified": [
-  "Verified"
- ],
- "lng_sr_chat_column_warning": [
-  "Warning"
- ],
- "lng_sr_chat_failed": [
-  "Failed"
- ],
- "lng_sr_chat_fake": [
-  "Fake"
- ],
- "lng_sr_chat_folder": [
-  "Folder"
- ],
- "lng_sr_chat_forwarded": [
-  "Forwarded"
- ],
- "lng_sr_chat_group": [
-  "Group"
- ],
- "lng_sr_chat_hashtag": [
-  "Hashtag"
- ],
- "lng_sr_chat_mention": [
-  "Mentioned"
- ],
- "lng_sr_chat_message_reactions": [
-  "Reactions: {reactions}"
- ],
- "lng_sr_chat_online": [
-  "Online"
- ],
- "lng_sr_chat_pinned": [
-  "Pinned"
- ],
- "lng_sr_chat_reaction_custom": [
-  "custom reaction"
- ],
- "lng_sr_chat_reaction_star": [
-  "star"
- ],
- "lng_sr_chat_received": [
-  "Received"
- ],
- "lng_sr_chat_scam": [
-  "Scam"
- ],
- "lng_sr_chat_sending": [
-  "Sending"
  ],
  "lng_sr_chat_sent": [
   "Sent"
  ],
- "lng_sr_chat_service": [
-  "Service Notifications"
- ],
  "lng_sr_chat_spam": [
   "Spam"
- ],
- "lng_sr_chat_sponsored": [
-  "Sponsored"
- ],
- "lng_sr_chat_stories_read": [
-  "Has stories"
- ],
- "lng_sr_chat_stories_unread": [
-  "{count} unread story",
-  "{count} unread stories"
- ],
- "lng_sr_chat_story_reply": [
-  "Story reply"
- ],
- "lng_sr_chat_subscribed": [
-  "Subscribed"
- ],
- "lng_sr_chat_topic": [
-  "Topic"
- ],
- "lng_sr_chat_unread": [
-  "{count} new message",
-  "{count} new messages"
- ],
- "lng_sr_chat_verified": [
-  "Verified"
  ],
  "lng_sr_clear_search": [
   "Clear search"
  ],
  "lng_sr_close_panel": [
   "Close panel"
- ],
- "lng_sr_country_column_name": [
-  "Country name"
  ],
  "lng_sr_folder_locked": [
   "{text}, Premium required"
@@ -3586,38 +3215,11 @@
  "lng_sr_group_call_menu": [
   "Video chat menu"
  ],
- "lng_sr_languages_column_name": [
-  "Language name"
- ],
- "lng_sr_languages_column_native": [
-  "Native name"
- ],
- "lng_sr_message_column_artist": [
-  "Artist"
- ],
  "lng_sr_message_column_contact_name": [
   "Contact name"
  ],
  "lng_sr_message_column_contact_phone": [
   "Contact phone"
- ],
- "lng_sr_message_column_dice": [
-  "Dice"
- ],
- "lng_sr_message_column_dimensions": [
-  "Dimensions"
- ],
- "lng_sr_message_column_duration": [
-  "Duration"
- ],
- "lng_sr_message_column_factcheck": [
-  "Fact check"
- ],
- "lng_sr_message_column_file_size": [
-  "File size"
- ],
- "lng_sr_message_column_filename": [
-  "Filename"
  ],
  "lng_sr_message_column_forward_author": [
   "Forward author"
@@ -3628,26 +3230,11 @@
  "lng_sr_message_column_game_description": [
   "Game description"
  ],
- "lng_sr_message_column_game_title": [
-  "Game title"
- ],
- "lng_sr_message_column_gift": [
-  "Gift"
- ],
- "lng_sr_message_column_giveaway": [
-  "Giveaway"
- ],
  "lng_sr_message_column_invoice_amount": [
   "Invoice amount"
  ],
  "lng_sr_message_column_invoice_title": [
   "Invoice title"
- ],
- "lng_sr_message_column_location": [
-  "Location"
- ],
- "lng_sr_message_column_media_type": [
-  "Media type"
  ],
  "lng_sr_message_column_paid_reactions": [
   "Paid reactions"
@@ -3655,20 +3242,8 @@
  "lng_sr_message_column_poll_question": [
   "Poll question"
  ],
- "lng_sr_message_column_poll_status": [
-  "Poll status"
- ],
- "lng_sr_message_column_signature": [
-  "Signature"
- ],
- "lng_sr_message_column_spoiler": [
-  "Spoiler"
- ],
  "lng_sr_message_column_sticker_emoji": [
   "Sticker emoji"
- ],
- "lng_sr_message_column_title": [
-  "Title"
  ],
  "lng_sr_message_column_todo_items": [
   "Checklist items"
@@ -3678,62 +3253,6 @@
  ],
  "lng_sr_message_column_web_description": [
   "Link description"
- ],
- "lng_sr_message_column_web_site": [
-  "Website"
- ],
- "lng_sr_message_column_web_title": [
-  "Link title"
- ],
- "lng_sr_message_custom_emoji": [
-  "Custom emoji {emoji}"
- ],
- "lng_sr_message_downloading": [
-  "Downloading"
- ],
- "lng_sr_message_gift_credits": [
-  "Star gift, {count} star",
-  "Star gift, {count} stars"
- ],
- "lng_sr_message_gift_premium": [
-  "Premium gift, {count} day",
-  "Premium gift, {count} days"
- ],
- "lng_sr_message_invoice_paid": [
-  "Paid"
- ],
- "lng_sr_message_invoice_unpaid": [
-  "Unpaid"
- ],
- "lng_sr_message_list": [
-  "Messages"
- ],
- "lng_sr_message_not_downloaded": [
-  "Not downloaded"
- ],
- "lng_sr_message_not_played": [
-  "Not played"
- ],
- "lng_sr_message_not_seen": [
-  "Not seen"
- ],
- "lng_sr_message_played": [
-  "Played"
- ],
- "lng_sr_message_reply_to": [
-  "In reply to {name}: {text}"
- ],
- "lng_sr_message_seen": [
-  "Seen"
- ],
- "lng_sr_message_spoiler": [
-  "Hidden media"
- ],
- "lng_sr_message_todo_completed": [
-  "Completed"
- ],
- "lng_sr_message_todo_not_completed": [
-  "Not completed"
  ],
  "lng_sr_news_collapse": [
   "Collapse all posts"
@@ -3790,7 +3309,7 @@
   "Sets of attached stickers"
  ],
  "lng_stickers_copied_emoji": [
-  "Emoji pack link copied to clipboard."
+  "Emoji set link copied to clipboard."
  ],
  "lng_stickers_create_choose_emoji": [
   "Choose an emoji that corresponds to your sticker:"
@@ -4130,41 +3649,9 @@
  "lng_story_weather_failed": [
   "Could not load weather."
  ],
- "lng_suggest_accept_pay_now_ton": [
-  "You will pay **{count} Gram** for publishing right now.",
-  "You will pay **{count} Grams** for publishing right now."
- ],
  "lng_suggest_accept_pay_ton": [
   "You will pay **{count} Gram** for publishing {date}.",
   "You will pay **{count} Grams** for publishing {date}."
- ],
- "lng_suggest_accept_receive_now_ton": [
-  "{channel} will receive **{count} Gram** ({percent}) for publishing right now.",
-  "{channel} will receive **{count} Grams** ({percent}) for publishing right now."
- ],
- "lng_suggest_accept_receive_ton": [
-  "{channel} will receive **{count} Gram** ({percent}) for publishing {date}.",
-  "{channel} will receive **{count} Grams** ({percent}) for publishing {date}."
- ],
- "lng_suggest_action_agree_receive_ton": [
-  "{channel} will receive Grams once the post has been live for 24 hours."
- ],
- "lng_suggest_action_agree_removed_ton": [
-  "If {channel} removes the post before it has been live for 24 hours, Grams will be refunded."
- ],
- "lng_suggest_action_his_charged_ton": [
-  "{from} has been charged **{count} Gram**.",
-  "{from} has been charged **{count} Grams**."
- ],
- "lng_suggest_action_his_not_enough_ton": [
-  "**Transaction failed** because the user didn't have enough Grams."
- ],
- "lng_suggest_action_your_charged_ton": [
-  "You have been charged **{count} Gram**.",
-  "You have been charged **{count} Grams**."
- ],
- "lng_suggest_action_your_not_enough_ton": [
-  "**Transaction failed** because you didn't have enough Grams."
  ],
  "lng_suggest_hide_new_title": [
   "Hide new chats?"
@@ -4172,18 +3659,8 @@
  "lng_suggest_hide_new_to_settings": [
   "Go to Settings"
  ],
- "lng_suggest_ton_amount": [
-  "{count} Gram",
-  "{count} Grams"
- ],
  "lng_suggest_warn_text_ton": [
   "You won't receive **Grams** for the post if you delete it now. The post must remain visible for at least **24 hours** after it was published."
- ],
- "lng_suggest_warn_title_stars": [
-  "Stars will be lost"
- ],
- "lng_suggest_warn_title_ton": [
-  "Grams Will Be Lost"
  ],
  "lng_sure_delete_contacts": [
   "Are you sure you want to delete {count} contact from your contact list?",
@@ -4204,9 +3681,6 @@
  "lng_tag_info_add_my_tag": [
   "Add My Tag"
  ],
- "lng_tagged_view_saved": [
-  "View"
- ],
  "lng_tgw_copied": [
   "Copied: {text}"
  ],
@@ -4215,9 +3689,6 @@
  ],
  "lng_tgw_stopped": [
   "Widget stopped"
- ],
- "lng_toast_sent_rate_transcription": [
-  "Thank you for your feedback!"
  ],
  "lng_todo_create": [
   "Create Checklist"
@@ -4231,17 +3702,11 @@
  "lng_translate_bar_to": [
   "Translate to {name}"
  ],
- "lng_translate_bar_to_other": [
-  "Translate to {name}"
- ],
  "lng_translate_box_error_language_pack_not_installed": [
   "Translation requires a local language pack. Download it in System Settings."
  ],
  "lng_translate_dont_added": [
   "{name} added to the Do Not Translate list."
- ],
- "lng_translate_hidden_channel": [
-  "Translation bar is now hidden for this channel."
  ],
  "lng_translate_hidden_group": [
   "Translation bar is now hidden for this group."
@@ -4252,17 +3717,11 @@
  "lng_translate_menu_dont": [
   "Don't translate {name}"
  ],
- "lng_translate_menu_dont_other": [
-  "Don't translate {name}"
- ],
  "lng_translate_menu_hide": [
   "Hide"
  ],
  "lng_translate_menu_to": [
   "Translate To"
- ],
- "lng_translate_return_original": [
-  "View Original ({language})"
  ],
  "lng_translate_settings": [
   "Settings"
@@ -4322,14 +3781,6 @@
  "lng_unconfirmed_auth_denied_warning_bot": [
   "Only connect bots you trust. Connected bots can access your messages and act on your behalf!"
  ],
- "lng_unconfirmed_auth_multiple": [
-  "We detected new {count} login to your account. Is it you?",
-  "We detected new {count} logins to your account. Is it you?"
- ],
- "lng_unconfirmed_auth_multiple_from": [
-  "We detected new {count} login to your account from {country}. Is it you?",
-  "We detected new {count} logins to your account from {country}. Is it you?"
- ],
  "lng_unconfirmed_auth_review_failed": [
   "Couldn't complete the request. Please try again."
  ],
@@ -4338,9 +3789,6 @@
  ],
  "lng_unconfirmed_auth_title_bot": [
   "A bot just got access to your messages!"
- ],
- "lng_unlock_tags": [
-  "Unlock"
  ],
  "lng_unsupported_block_text": [
   "Update Telegram to view this part of the message"
@@ -4354,20 +3802,11 @@
  "lng_url_auth_match_code_info": [
   "Login request from {domain}"
  ],
- "lng_url_auth_phone_toast_bad_expired": [
-  "This link has expired."
- ],
  "lng_url_auth_unverified_app": [
   "Unverified App"
  ],
  "lng_url_auth_wallet_about": [
   "{bot} asks to connect your wallet to this site. The site will see your TON address, balance and activity, but can't move funds without your permission. Connecting signs a sign-in signature, not a transfer."
- ],
- "lng_url_auth_wallet_connect": [
-  "Connect Wallet"
- ],
- "lng_url_auth_wallet_label": [
-  "Wallet"
  ],
  "lng_url_auth_wallet_no_key": [
   "This device doesn't hold the current key of this wallet. {link} to connect it."

@@ -1,32 +1,174 @@
 {
- "lng_action_add_user": [
-  "{from} added {user}"
- ],
- "lng_action_changed_photo_channel": [
-  "Channel photo updated"
- ],
- "lng_action_changed_title": [
-  "{from} changed group name to «{title}»"
- ],
- "lng_action_created_channel": [
-  "Channel created"
- ],
  "lng_action_game_score": [
   "{from} scored {count} in {game}",
   "{from} scored {count} in {game}"
  ],
- "lng_action_game_you_scored": [
-  "You scored {count} in {game}",
-  "You scored {count} in {game}"
+ "lng_action_gift_for_stars": [
+  "{count} Star",
+  "{count} Stars"
+ ],
+ "lng_action_gift_got_stars_text": [
+  "Add this gift to your profile or convert it to **{count}** Star.",
+  "Add this gift to your profile or convert it to **{count}** Stars."
+ ],
+ "lng_action_gift_got_subtitle": [
+  "Gift from {user}"
+ ],
+ "lng_action_gift_got_upgradable_text": [
+  "Upgrade this gift to a unique collectible."
+ ],
+ "lng_action_gift_offer": [
+  "{user} offered you {cost} for {name}."
+ ],
+ "lng_action_gift_offer_accept": [
+  "Accept"
+ ],
+ "lng_action_gift_offer_decline": [
+  "Reject"
+ ],
+ "lng_action_gift_offer_declined": [
+  "{user} rejected your offer to buy {name} for {cost}."
+ ],
+ "lng_action_gift_offer_declined_you": [
+  "You rejected {user}'s offer to buy your {name} for {cost}."
+ ],
+ "lng_action_gift_offer_expired": [
+  "The offer from {user} to buy your {name} for {cost} has expired."
+ ],
+ "lng_action_gift_offer_expired_your": [
+  "Your offer to buy {name} for {cost} has expired."
+ ],
+ "lng_action_gift_offer_state_accepted": [
+  "This offer was accepted."
+ ],
+ "lng_action_gift_offer_state_expired": [
+  "This offer has expired."
+ ],
+ "lng_action_gift_offer_state_expires": [
+  "This offer expires in {time}."
+ ],
+ "lng_action_gift_offer_state_rejected": [
+  "This offer was rejected."
+ ],
+ "lng_action_gift_offer_you": [
+  "You offered {cost} for {name}."
+ ],
+ "lng_action_gift_premium_about": [
+  "Subscription for exclusive Telegram features."
+ ],
+ "lng_action_gift_premium_months": [
+  "{count} Month Premium",
+  "{count} Months Premium"
  ],
  "lng_action_gift_received": [
   "{user} sent you a gift for {cost}"
  ],
- "lng_action_group_migrate": [
-  "The group was upgraded to a supergroup"
+ "lng_action_gift_received_sold": [
+  "{user} sold you a gift for {cost}"
  ],
- "lng_action_kick_user": [
-  "{from} removed {user}"
+ "lng_action_gift_sent": [
+  "You sent a gift for {cost}"
+ ],
+ "lng_action_gift_sent_sold": [
+  "You sold a gift for {cost}"
+ ],
+ "lng_action_gift_sent_subtitle": [
+  "Gift for {user}"
+ ],
+ "lng_action_gift_sent_text": [
+  "{user} can add this gift to their profile or convert it to {count} Star.",
+  "{user} can add this gift to their profile or convert it to {count} Stars."
+ ],
+ "lng_action_gift_transferred": [
+  "{user} transferred you a gift"
+ ],
+ "lng_action_gift_transferred_mine": [
+  "You transferred a gift to {user}"
+ ],
+ "lng_action_gift_upgraded_mine": [
+  "You turned the gift from {user} into a unique collectible"
+ ],
+ "lng_action_gram_transfer_amount": [
+  "{amount} Gram",
+  "{amount} Grams"
+ ],
+ "lng_action_gram_transfer_amount_fiat": [
+  "{amount} ({fiat})"
+ ],
+ "lng_action_gram_transfer_received": [
+  "{user} sent you {amount}"
+ ],
+ "lng_action_gram_transfer_received_tag": [
+  "received"
+ ],
+ "lng_action_gram_transfer_sent": [
+  "You sent {amount} to {user}"
+ ],
+ "lng_action_gram_transfer_sent_tag": [
+  "sent"
+ ],
+ "lng_action_gram_transfer_ticker": [
+  "Gram",
+  "Grams"
+ ],
+ "lng_action_no_forwards_accept": [
+  "Accept"
+ ],
+ "lng_action_no_forwards_disabled": [
+  "{from} disabled sharing in this chat"
+ ],
+ "lng_action_no_forwards_enabled": [
+  "{from} enabled sharing in this chat"
+ ],
+ "lng_action_no_forwards_feature_copying": [
+  "Copying messages"
+ ],
+ "lng_action_no_forwards_feature_forwarding": [
+  "Forwarding messages"
+ ],
+ "lng_action_no_forwards_feature_saving": [
+  "Saving photos and videos"
+ ],
+ "lng_action_no_forwards_reject": [
+  "Reject"
+ ],
+ "lng_action_no_forwards_request": [
+  "{from} would like to enable sharing in this chat, which includes:"
+ ],
+ "lng_action_no_forwards_request_you": [
+  "You suggested to enable sharing in this chat, which includes:"
+ ],
+ "lng_action_no_forwards_still_disabled": [
+  "Sharing in this chat is still disabled"
+ ],
+ "lng_action_no_forwards_you_disabled": [
+  "You disabled sharing in this chat"
+ ],
+ "lng_action_no_forwards_you_enabled": [
+  "You enabled sharing in this chat"
+ ],
+ "lng_action_paid_message_got": [
+  "{name} paid {count} Star to send a message",
+  "{name} paid {count} Stars to send a message"
+ ],
+ "lng_action_paid_message_one": [
+  "send a message"
+ ],
+ "lng_action_paid_message_refund": [
+  "{from} refunded {count} Star to you",
+  "{from} refunded {count} Stars to you"
+ ],
+ "lng_action_paid_message_refund_self": [
+  "You refunded {count} Star to {name}",
+  "You refunded {count} Stars to {name}"
+ ],
+ "lng_action_paid_message_sent": [
+  "You paid {count} Star to {action}",
+  "You paid {count} Stars to {action}"
+ ],
+ "lng_action_paid_message_some": [
+  "send {count} message",
+  "send {count} messages"
  ],
  "lng_action_payment_init_recurring_for": [
   "You successfully transferred {amount} to {user} for {invoice} and allowed future recurring payments"
@@ -34,44 +176,11 @@
  "lng_action_payment_used_recurring": [
   "You were charged {amount} via recurring payment"
  ],
- "lng_action_pinned_media": [
-  "{from} pinned {media}"
- ],
- "lng_action_pinned_media_audio": [
-  "an audio file"
- ],
- "lng_action_pinned_media_contact": [
-  "a contact information"
- ],
- "lng_action_pinned_media_emoji_sticker": [
-  "a {emoji} sticker"
- ],
- "lng_action_pinned_media_file": [
-  "a file"
- ],
- "lng_action_pinned_media_game": [
-  "the game «{game}»"
- ],
  "lng_action_pinned_media_gif": [
   "a GIF"
  ],
- "lng_action_pinned_media_location": [
-  "a location mark"
- ],
- "lng_action_pinned_media_photo": [
-  "a photo"
- ],
- "lng_action_pinned_media_sticker": [
-  "a sticker"
- ],
  "lng_action_pinned_media_video": [
   "a video"
- ],
- "lng_action_pinned_media_video_message": [
-  "a video message"
- ],
- "lng_action_pinned_media_voice": [
-  "a voice message"
  ],
  "lng_action_pinned_message": [
   "{from} pinned \"{text}\""
@@ -86,9 +195,6 @@
  "lng_action_removed_photo": [
   "{from} removed group photo"
  ],
- "lng_action_removed_photo_channel": [
-  "Channel photo removed"
- ],
  "lng_action_set_chat_intro": [
   "{from} added the message below for all empty chats. How?"
  ],
@@ -101,6 +207,9 @@
  "lng_action_set_wallpaper": [
   "{user} set a new wallpaper for this chat"
  ],
+ "lng_action_set_wallpaper_both_me": [
+  "You set a new wallpaper for {user} and you"
+ ],
  "lng_action_set_wallpaper_button": [
   "View Wallpaper"
  ],
@@ -110,14 +219,20 @@
  "lng_action_set_wallpaper_remove": [
   "Remove"
  ],
+ "lng_action_suggested_birtday_button": [
+  "View"
+ ],
+ "lng_action_suggested_birthday": [
+  "{user} suggested you add your birthday"
+ ],
+ "lng_action_suggested_birthday_me": [
+  "You suggested {user} to add a birthday"
+ ],
  "lng_action_took_screenshot": [
   "{from} took a screenshot!"
  ],
  "lng_action_user_joined": [
   "{from} joined the group"
- ],
- "lng_action_user_joined_by_link": [
-  "{from} joined the group via invite link"
  ],
  "lng_action_user_left": [
   "{from} left the group"
@@ -146,59 +261,23 @@
  "lng_admin_log_about_text": [
   "This is a list of all notable actions by group members and admins in the last 48 hours."
  ],
- "lng_admin_log_admin_add_admins": [
-  "Add new admins"
- ],
- "lng_admin_log_admin_ban_users": [
-  "Ban users"
- ],
- "lng_admin_log_admin_change_info": [
-  "Change info"
- ],
- "lng_admin_log_admin_delete_messages": [
-  "Delete messages"
- ],
  "lng_admin_log_admin_edit_messages": [
   "Edit messages"
- ],
- "lng_admin_log_admin_invite_link": [
-  "Invite users via link"
- ],
- "lng_admin_log_admin_pin_messages": [
-  "Pin messages"
  ],
  "lng_admin_log_admin_post_messages": [
   "Post messages"
  ],
- "lng_admin_log_banned": [
-  "banned {user}"
- ],
  "lng_admin_log_changed_description_channel": [
   "{from} edited channel description:"
- ],
- "lng_admin_log_changed_description_group": [
-  "{from} edited group description:"
  ],
  "lng_admin_log_changed_link_channel": [
   "{from} changed channel link:"
  ],
- "lng_admin_log_changed_link_group": [
-  "{from} changed group link:"
- ],
  "lng_admin_log_changed_photo_channel": [
   "{from} changed channel photo"
  ],
- "lng_admin_log_changed_photo_group": [
-  "{from} changed group photo"
- ],
  "lng_admin_log_changed_title_channel": [
   "{from} changed channel name to «{title}»"
- ],
- "lng_admin_log_changed_title_group": [
-  "{from} changed group name to «{title}»"
- ],
- "lng_admin_log_deleted_message": [
-  "{from} deleted message:"
  ],
  "lng_admin_log_edited_caption": [
   "{from} edited caption:"
@@ -208,9 +287,6 @@
  ],
  "lng_admin_log_empty_text": [
   "Empty"
- ],
- "lng_admin_log_filter": [
-  "Filter"
  ],
  "lng_admin_log_filter_admins_new": [
   "Admin rights"
@@ -248,9 +324,6 @@
  "lng_admin_log_filter_title": [
   "Filter"
  ],
- "lng_admin_log_invited": [
-  "invited {user}"
- ],
  "lng_admin_log_invites_disabled": [
   "{from} disabled group invites"
  ],
@@ -275,23 +348,11 @@
  "lng_admin_log_participant_left_channel": [
   "{from} left the channel"
  ],
- "lng_admin_log_pinned_message": [
-  "{from} pinned message:"
- ],
  "lng_admin_log_previous_caption": [
   "Original caption"
  ],
- "lng_admin_log_previous_description": [
-  "Previous description"
- ],
- "lng_admin_log_previous_link": [
-  "Previous link"
- ],
  "lng_admin_log_previous_message": [
   "Original message"
- ],
- "lng_admin_log_promoted": [
-  "changed privileges for {user}"
  ],
  "lng_admin_log_removed_caption": [
   "{from} removed caption"
@@ -299,14 +360,8 @@
  "lng_admin_log_removed_description_channel": [
   "{from} removed channel description"
  ],
- "lng_admin_log_removed_description_group": [
-  "{from} removed group description"
- ],
  "lng_admin_log_removed_link_channel": [
   "{from} removed channel link"
- ],
- "lng_admin_log_removed_link_group": [
-  "{from} removed group link"
  ],
  "lng_admin_log_removed_photo_channel": [
   "{from} removed channel photo"
@@ -320,14 +375,8 @@
  "lng_admin_log_signatures_enabled": [
   "{from} enabled signatures"
  ],
- "lng_admin_log_title_all": [
-  "All actions"
- ],
  "lng_admin_log_title_selected": [
   "Selected actions"
- ],
- "lng_admin_log_unpinned_message": [
-  "{from} unpinned message"
  ],
  "lng_archived_added": [
   "Chat archived.Muted chats stay archived when new messages arrive."
@@ -368,8 +417,8 @@
  "lng_ban_user": [
   "Ban User"
  ],
- "lng_banned_list_title": [
-  "Banned users"
+ "lng_blocked_list_unknown_phone": [
+  "unknown phone number"
  ],
  "lng_bot_choose_group": [
   "Select a Group"
@@ -417,6 +466,18 @@
  "lng_call_fingerprint_tooltip": [
   "If the emoji on {user}'s screen are the same, this call is 100% secure"
  ],
+ "lng_call_group_declined": [
+  "Declined group call"
+ ],
+ "lng_call_group_incoming": [
+  "Incoming group call"
+ ],
+ "lng_call_group_missed": [
+  "Missed group call"
+ ],
+ "lng_call_group_outgoing": [
+  "Outgoing group call"
+ ],
  "lng_call_outgoing": [
   "Outgoing call"
  ],
@@ -447,9 +508,6 @@
  "lng_cant_send_to_not_contact": [
   "Sorry, you can only send messages tomutual contacts at the moment.{more_info}"
  ],
- "lng_channel_add_banned": [
-  "Ban user"
- ],
  "lng_channel_add_members": [
   "Add members"
  ],
@@ -459,13 +517,8 @@
  "lng_channel_admins": [
   "Administrators"
  ],
- "lng_channel_admins_link": [
-  "{count} administrator",
-  "{count} administrators"
- ],
- "lng_channel_members_link": [
-  "{count} member",
-  "{count} members"
+ "lng_channel_earn_history_out_button": [
+  "View in Explorer"
  ],
  "lng_channel_mute": [
   "Mute"
@@ -475,15 +528,6 @@
  ],
  "lng_channel_unmute": [
   "Unmute"
- ],
- "lng_chat_about_admins": [
-  "Group admins can add and remove members, edit name and photo of the group."
- ],
- "lng_chat_about_all_admins": [
-  "Group members can add new members, edit name and photo of the group."
- ],
- "lng_chat_all_members_admins": [
-  "All Members Are Admins"
  ],
  "lng_chat_theme_apply": [
   "Apply Theme"
@@ -526,6 +570,27 @@
  ],
  "lng_chatbot_status_views": [
   "bot has access to this chat"
+ ],
+ "lng_confcall_already_joined_two": [
+  "{user} and {other} already joined this call."
+ ],
+ "lng_confcall_inactive_about": [
+  "This call is no longer active.You can start a new one."
+ ],
+ "lng_confcall_inactive_title": [
+  "Start Group Call"
+ ],
+ "lng_confcall_join_button": [
+  "Join Group Call"
+ ],
+ "lng_confcall_join_text_inviter": [
+  "{user} is inviting you to join a Telegram Call."
+ ],
+ "lng_confcall_join_title": [
+  "Group Call"
+ ],
+ "lng_confcall_link_inactive": [
+  "This link is no longer active."
  ],
  "lng_contact_add": [
   "Add"
@@ -571,6 +636,12 @@
  ],
  "lng_contact_send_message": [
   "Message"
+ ],
+ "lng_context_bank_card_copied": [
+  "Card number copied to clipboard."
+ ],
+ "lng_context_bank_card_copy": [
+  "Copy Card Number"
  ],
  "lng_context_cancel_download": [
   "Cancel Download"
@@ -622,6 +693,12 @@
  ],
  "lng_context_forward_selected": [
   "Forward Selected"
+ ],
+ "lng_context_noforwards_info_his": [
+  "{user} disabled copying and forwarding in this chat."
+ ],
+ "lng_context_noforwards_info_mine": [
+  "You disabled copying and forwarding in this chat."
  ],
  "lng_context_pack_add": [
   "Add Stickers"
@@ -695,26 +772,11 @@
  "lng_create_channel_crop": [
   "Select an area for the profile photo"
  ],
- "lng_create_channel_link_available": [
-  "This link is available"
- ],
- "lng_create_channel_link_invalid": [
-  "This link is invalid"
- ],
  "lng_create_channel_link_occupied": [
   "Sorry, this link is already occupied"
  ],
- "lng_create_channel_link_too_short": [
-  "Sorry, this link is too short"
- ],
  "lng_create_group_create": [
   "Create"
- ],
- "lng_create_group_crop": [
-  "Select an area for group photo"
- ],
- "lng_create_group_description": [
-  "Description (optional)"
  ],
  "lng_create_group_invite_link": [
   "Invite link"
@@ -767,15 +829,8 @@
  "lng_credits_box_history_entry_gift_sent": [
   "Sent Gift"
  ],
- "lng_delete_all_from": [
-  "Delete all from this user"
- ],
  "lng_delete_for_everyone_check": [
   "Delete for everyone"
- ],
- "lng_delete_for_everyone_hint": [
-  "This will delete it for everyone in this chat.",
-  "This will delete them for everyone in this chat."
  ],
  "lng_delete_for_me_chat_hint": [
   "This will delete it just for you, not for other participants of the chat.",
@@ -788,47 +843,44 @@
  "lng_delete_for_other_check": [
   "Also delete for {user}"
  ],
- "lng_delete_photo_sure": [
-  "Do you want to delete this photo?"
- ],
  "lng_deleted_message": [
   "Deleted message"
- ],
- "lng_dialogs_hide_muted_chats": [
-  "Hide muted chats"
  ],
  "lng_disable_notifications_from_tray": [
   "Disable notifications"
  ],
+ "lng_disable_sharing": [
+  "Disable Sharing"
+ ],
+ "lng_disable_sharing_button": [
+  "Disable Sharing"
+ ],
+ "lng_disable_sharing_no_forwarding": [
+  "No Forwarding"
+ ],
+ "lng_disable_sharing_no_forwarding_about": [
+  "Disable message forwarding to other chats."
+ ],
+ "lng_disable_sharing_no_saving": [
+  "No Saving"
+ ],
+ "lng_disable_sharing_no_saving_about": [
+  "Disable copying text and saving photos or videos."
+ ],
+ "lng_disable_sharing_title": [
+  "Disable Sharing"
+ ],
+ "lng_disable_sharing_unlock": [
+  "Unlock with Telegram Premium"
+ ],
  "lng_dlg_filter": [
   "Search"
- ],
- "lng_dlg_new_channel_name": [
-  "Channel name"
- ],
- "lng_dlg_new_group_name": [
-  "Group name"
- ],
- "lng_dlg_search_for_messages": [
-  "Search for messages"
  ],
  "lng_drag_files_here": [
   "Drop files here"
  ],
- "lng_drag_images_here": [
-  "Drop images here"
- ],
- "lng_drag_photos_here": [
-  "Drop photos here"
- ],
  "lng_drag_to_send_files": [
   "to send them as documents"
- ],
- "lng_drag_to_send_no_compression": [
-  "to send them without compression"
- ],
- "lng_drag_to_send_quick": [
-  "to send them in a quick way"
  ],
  "lng_duration_and_size": [
   "{duration}, {size}"
@@ -917,14 +969,26 @@
  "lng_emoji_category7": [
   "Symbols & Flags"
  ],
- "lng_emoji_hide_panel": [
-  "Click here to hide the emoji sidebar"
- ],
  "lng_enable_auto_delete": [
   "Enable Auto-Delete"
  ],
  "lng_enable_notifications_from_tray": [
   "Enable notifications"
+ ],
+ "lng_enable_sharing_request_button": [
+  "Send Request"
+ ],
+ "lng_enable_sharing_request_text": [
+  "You need **{name}'s** approval to enable sharing. Send a request?"
+ ],
+ "lng_enable_sharing_request_title": [
+  "Enable Sharing"
+ ],
+ "lng_error_nocopy_user": [
+  "Sorry, copying from this chat is restricted."
+ ],
+ "lng_fast_share_tooltip": [
+  "Right-click to select a Recent Contact."
  ],
  "lng_filters_added_also": [
   "You also joined {count} chat.",
@@ -983,12 +1047,6 @@
   "{count} forwarded message",
   "{count} forwarded messages"
  ],
- "lng_forward_share_cant": [
-  "Sorry, no way to share contact here :("
- ],
- "lng_forward_share_contact": [
-  "Share contact to {recipient}?"
- ],
  "lng_forwarded": [
   "Forwarded from {user}"
  ],
@@ -1020,8 +1078,15 @@
  "lng_gifs_no_saved": [
   "You have no saved GIFs yet."
  ],
- "lng_gifs_search": [
-  "Search GIFs"
+ "lng_gift_anonymous_hint": [
+  "Only you can see the sender's name."
+ ],
+ "lng_gift_availability": [
+  "Availability"
+ ],
+ "lng_gift_availability_left": [
+  "{count} of {amount} left",
+  "{count} of {amount} left"
  ],
  "lng_gift_convert_sure": [
   "Convert"
@@ -1033,9 +1098,47 @@
  "lng_gift_convert_sure_title": [
   "Convert Gift to Stars"
  ],
+ "lng_gift_convert_to_stars": [
+  "Convert to {count} Star",
+  "Convert to {count} Stars"
+ ],
+ "lng_gift_display_on_page": [
+  "Add to my profile"
+ ],
  "lng_gift_got_stars": [
   "You got **{count} Star** for this gift.",
   "You got **{count} Stars** for this gift."
+ ],
+ "lng_gift_limited_of_count": [
+  "1 of {amount}"
+ ],
+ "lng_gift_limited_of_one": [
+  "unique"
+ ],
+ "lng_gift_offer_confirm_accept": [
+  "Do you want to sell {name} to {user} for {cost}?"
+ ],
+ "lng_gift_offer_confirm_reject": [
+  "Are you sure you want to reject the offer from {user}?"
+ ],
+ "lng_gift_offer_lower": [
+  "The price of this offer is {percent} lower than the average price for {name}."
+ ],
+ "lng_gift_offer_reject_title": [
+  "Reject Offer"
+ ],
+ "lng_gift_offer_sell_for": [
+  "Sell for {price}"
+ ],
+ "lng_gift_offer_you_get": [
+  "You will receive {cost} after fees."
+ ],
+ "lng_gift_sent_about": [
+  "You spent **{count}** Star from your balance.",
+  "You spent **{count}** Stars from your balance."
+ ],
+ "lng_gift_sent_title": [
+  "Gift Sent!"
  ],
  "lng_gift_stars_incoming": [
   "Use Stars to unlock content and services on Telegram."
@@ -1047,20 +1150,35 @@
   "{count} Star",
   "{count} Stars"
  ],
- "lng_group_invite_about": [
-  "Telegram users will be able to joinyour group by following this link."
+ "lng_gift_transfer_button_for": [
+  "Transfer for {price}"
  ],
- "lng_group_invite_about_new": [
-  "Your previous link will be deactivated and we'll generate a new invite link for you."
+ "lng_gift_transfer_sure_for": [
+  "Do you want to transfer ownership of {name} to {recipient} for {price}?"
+ ],
+ "lng_gift_transfer_title": [
+  "Transfer {name}"
+ ],
+ "lng_gift_unique_backdrop": [
+  "Backdrop"
+ ],
+ "lng_gift_unique_model": [
+  "Model"
+ ],
+ "lng_gift_unique_symbol": [
+  "Symbol"
+ ],
+ "lng_gift_view_unpack": [
+  "Unpack"
  ],
  "lng_group_invite_copied": [
   "Invite link copied to clipboard."
  ],
- "lng_group_invite_create_new": [
-  "Revoke invite link"
- ],
  "lng_group_invite_join": [
   "Join"
+ ],
+ "lng_group_request_declined": [
+  "Your request to join the group was declined."
  ],
  "lng_group_status": [
   "group"
@@ -1130,19 +1248,6 @@
  "lng_live_location_yesterday": [
   "updated yesterday at {time}"
  ],
- "lng_mac_all_apps": [
-  "All Applications"
- ],
- "lng_mac_not_known_app": [
-  "It's not known if this application can open \"{file}\"."
- ],
- "lng_mac_this_app_can_open": [
-  "This application can open \"{file}\"."
- ],
- "lng_many_typing": [
-  "{count} person is typing",
-  "{count} people are typing"
- ],
  "lng_maps_point": [
   "Location"
  ],
@@ -1167,9 +1272,6 @@
  "lng_mediaview_copy": [
   "Copy"
  ],
- "lng_mediaview_date_time": [
-  "{date} at {time}"
- ],
  "lng_mediaview_delete": [
   "Delete"
  ],
@@ -1188,17 +1290,11 @@
  "lng_mediaview_save_as": [
   "Save As..."
  ],
- "lng_mediaview_saved": [
-  "Image was saved to your [c]Downloads[/c] folder"
- ],
  "lng_mediaview_single_photo": [
   "Single Photo"
  ],
- "lng_menu_back": [
-  "Back"
- ],
- "lng_message_ph": [
-  "Write a message..."
+ "lng_message_paid_ph": [
+  "Message for {amount}"
  ],
  "lng_month10_small": [
   "Oct"
@@ -1242,6 +1338,12 @@
  "lng_my_notes": [
   "My Notes"
  ],
+ "lng_new_contact_about_status": [
+  "{emoji} is a mark for {link}"
+ ],
+ "lng_new_contact_about_status_link": [
+  "Premium subscribers »"
+ ],
  "lng_new_contact_add_done": [
   "{user} is now in your contacts"
  ],
@@ -1251,20 +1353,62 @@
  "lng_new_contact_block_done": [
   "{user} is now blocked"
  ],
+ "lng_new_contact_not_contact": [
+  "Not a contact"
+ ],
+ "lng_new_contact_not_official": [
+  "Not an official account"
+ ],
+ "lng_new_contact_phone_number": [
+  "Phone number"
+ ],
+ "lng_new_contact_registration": [
+  "Registration"
+ ],
  "lng_new_contact_share": [
   "Share my phone number"
+ ],
+ "lng_new_contact_updated_days": [
+  "{count} day ago",
+  "{count} days ago"
+ ],
+ "lng_new_contact_updated_hours": [
+  "{count} hour ago",
+  "{count} hours ago"
+ ],
+ "lng_new_contact_updated_name": [
+  "User updated name {when}"
+ ],
+ "lng_new_contact_updated_photo": [
+  "User updated photo {when}"
  ],
  "lng_no_saved_sublists": [
   "You can save messages from other chats here."
  ],
- "lng_participant_filter": [
-  "Search"
+ "lng_paid_about_link": [
+  "More about stars >"
+ ],
+ "lng_payment_bar_button": [
+  "Remove Fee"
+ ],
+ "lng_payment_bar_text": [
+  "{name} must pay {cost} for each message to you."
+ ],
+ "lng_payment_refund_also": [
+  "Refund the {count} Star already paid",
+  "Refund the {count} Stars already paid"
+ ],
+ "lng_payment_refund_confirm": [
+  "Confirm"
+ ],
+ "lng_payment_refund_text": [
+  "Are you sure you want to allow {name} to message you for free?"
+ ],
+ "lng_payment_refund_title": [
+  "Remove Fee"
  ],
  "lng_payments_invoice_label_test": [
   "Test invoice"
- ],
- "lng_payments_not_supported": [
-  "Sorry, Telegram Desktop doesn't support payments yet. Please use one of our mobile apps to do this."
  ],
  "lng_photo_caption": [
   "Caption"
@@ -1278,23 +1422,15 @@
  "lng_pinned_message": [
   "Pinned message"
  ],
- "lng_pinned_notify": [
-  "Notify all members"
- ],
  "lng_pinned_pin": [
   "Pin"
- ],
- "lng_pinned_pin_sure": [
-  "Would you like to pin this message?"
  ],
  "lng_pinned_unpin": [
   "Unpin"
  ],
- "lng_pinned_unpin_sure": [
-  "Would you like to unpin this message?"
- ],
- "lng_profile_actions_section": [
-  "Actions"
+ "lng_prize_credits_amount": [
+  "{count} Star",
+  "{count} Stars"
  ],
  "lng_profile_add_participant": [
   "Add Members"
@@ -1351,30 +1487,12 @@
  "lng_profile_delete_group": [
   "Delete group"
  ],
- "lng_profile_drop_area_subtitle": [
-  "to set it as a group photo"
- ],
- "lng_profile_drop_area_subtitle_channel": [
-  "to set it as a channel photo"
- ],
- "lng_profile_drop_area_title": [
-  "Drop your image here"
- ],
- "lng_profile_edit_public_link": [
-  "Edit public link"
- ],
- "lng_profile_enable_notifications": [
-  "Notifications"
- ],
  "lng_profile_export_chat": [
   "Export chat history"
  ],
  "lng_profile_files": [
   "{count} file",
   "{count} files"
- ],
- "lng_profile_invite_link_section": [
-  "Invite link"
  ],
  "lng_profile_invite_to_group": [
   "Add to Group"
@@ -1388,21 +1506,12 @@
  "lng_profile_leave_group": [
   "Leave group"
  ],
- "lng_profile_link": [
-  "Link:"
- ],
  "lng_profile_manage_admins": [
   "Manage admins"
- ],
- "lng_profile_manage_blocklist": [
-  "Manage banned users"
  ],
  "lng_profile_photos": [
   "{count} photo",
   "{count} photos"
- ],
- "lng_profile_recent_actions": [
-  "Recent actions"
  ],
  "lng_profile_report": [
   "Report"
@@ -1413,12 +1522,6 @@
  "lng_profile_send_message": [
   "Send Message"
  ],
- "lng_profile_set_group_photo": [
-  "Set Photo"
- ],
- "lng_profile_share_contact": [
-  "Share Contact"
- ],
  "lng_profile_shared_links": [
   "{count} shared link",
   "{count} shared links"
@@ -1427,17 +1530,8 @@
   "{count} audio file",
   "{count} audio files"
  ],
- "lng_profile_sure_kick": [
-  "Remove {user} from the group?"
- ],
- "lng_profile_sure_kick_channel": [
-  "Remove {user} from the channel?"
- ],
  "lng_profile_top_bar_share_contact": [
   "Share"
- ],
- "lng_profile_unblock_bot": [
-  "Unblock bot"
  ],
  "lng_profile_unblock_user": [
   "Unblock user"
@@ -1452,11 +1546,11 @@
  "lng_recent_stickers_remove": [
   "Remove from Recent"
  ],
- "lng_record_cancel": [
-  "Release outside this field to cancel"
- ],
  "lng_record_once_active_tooltip": [
   "The recipient will be able to listen only once."
+ ],
+ "lng_record_once_active_video": [
+  "The recipient will be able to watch only once."
  ],
  "lng_record_once_first_tooltip": [
   "Click to set this message to **Play Once**."
@@ -1469,9 +1563,6 @@
  ],
  "lng_report_profile_video_title": [
   "Report profile photo"
- ],
- "lng_report_reason_description": [
-  "Description"
  ],
  "lng_report_reason_other": [
   "Other"
@@ -1610,21 +1701,11 @@
  "lng_search_tab_this_chat": [
   "This Chat"
  ],
- "lng_selected_cancel_sure_this": [
-  "Cancel uploading?"
- ],
  "lng_selected_clear": [
   "Cancel"
  ],
  "lng_selected_delete": [
   "Delete"
- ],
- "lng_selected_delete_sure": [
-  "Do you want to delete {count} message?",
-  "Do you want to delete {count} messages?"
- ],
- "lng_selected_delete_sure_this": [
-  "Do you want to delete this message?"
  ],
  "lng_selected_forward": [
   "Forward"
@@ -1659,6 +1740,12 @@
  "lng_send_button": [
   "Send"
  ],
+ "lng_send_charges_stars_go": [
+  "Buy Stars"
+ ],
+ "lng_send_charges_stars_text": [
+  "{user} charges {amount} for each message."
+ ],
  "lng_send_files_selected": [
   "{count} file selected",
   "{count} files selected"
@@ -1680,11 +1767,8 @@
   "Send as {count} photo",
   "Send as {count} photos"
  ],
- "lng_settings_drop_area_subtitle": [
-  "to set it as your photo"
- ],
- "lng_settings_edit": [
-  "Edit"
+ "lng_settings_birthday_suggested": [
+  "Date of birth was suggested to {user}"
  ],
  "lng_settings_save": [
   "Save"
@@ -1753,6 +1837,9 @@
  "lng_switch_stickers": [
   "Stickers"
  ],
+ "lng_todo_title_user": [
+  "Checklist"
+ ],
  "lng_ttl_edit_about": [
   "Automatically delete new messages for you and {user} after a certain period of time."
  ],
@@ -1801,17 +1888,44 @@
  "lng_unblock_button": [
   "Unblock"
  ],
- "lng_user_action_record_audio": [
-  "{user} is recording a voice message"
- ],
  "lng_user_action_record_round": [
   "{user} is recording a video message"
  ],
  "lng_user_typing": [
   "{user} is typing"
  ],
+ "lng_view_button_call": [
+  "Join call"
+ ],
  "lng_view_button_user": [
   "Send message"
+ ],
+ "lng_wallet_details_address": [
+  "Address"
+ ],
+ "lng_wallet_details_date": [
+  "Date"
+ ],
+ "lng_wallet_details_fee": [
+  "Fee"
+ ],
+ "lng_wallet_details_fee_free": [
+  "Free (paid by Telegram)"
+ ],
+ "lng_wallet_details_open_wallet": [
+  "Open My Money"
+ ],
+ "lng_wallet_details_recipient": [
+  "Recipient"
+ ],
+ "lng_wallet_details_sender": [
+  "Sender"
+ ],
+ "lng_wallet_details_title": [
+  "Transaction"
+ ],
+ "lng_wallet_how_menu": [
+  "What is Money?"
  ],
  "lng_weekday1": [
   "Mon"

@@ -1,18 +1,16 @@
 {
- "lng_action_community_added": [
-  "{from} added this group to the {community} community."
+ "lng_action_add_you": [
+  "{from} added you to this channel"
  ],
- "lng_action_community_added_channel": [
-  "This channel was added to the {community} community."
+ "lng_action_giveaway_credits_started": [
+  "{from} just started a giveaway of {amount} to its followers."
  ],
- "lng_action_community_added_chat": [
-  "This chat was added to the {community} community."
+ "lng_action_giveaway_credits_started_amount": [
+  "{count} Star",
+  "{count} Stars"
  ],
- "lng_action_community_removed": [
-  "{from} removed this group from the community."
- ],
- "lng_action_community_removed_channel": [
-  "This channel was removed from the community."
+ "lng_action_giveaway_credits_started_group": [
+  "{from} just started a giveaway of {amount} to its members."
  ],
  "lng_action_group_call_finished_group": [
   "{from} ended the video chat ({duration})"
@@ -29,45 +27,74 @@
  "lng_action_group_call_started_group": [
   "{from} started a video chat"
  ],
+ "lng_action_proximity_reached": [
+  "{from} is now within {distance} from {user}"
+ ],
  "lng_action_ttl_changed_channel": [
   "Messages in this channel will be automatically deleted after {duration}"
+ ],
+ "lng_action_ttl_changed_you": [
+  "You set messages to auto-delete in {duration}"
  ],
  "lng_action_ttl_removed_channel": [
   "Messages in this channel will no longer be automatically deleted"
  ],
+ "lng_action_ttl_removed_you": [
+  "You disabled the auto-delete timer"
+ ],
  "lng_action_user_joined_by_request": [
   "{from} was accepted to the group"
- ],
- "lng_action_you_joined": [
-  "You joined this channel"
  ],
  "lng_action_you_joined_by_request_channel": [
   "Your request to join the channel was approved"
  ],
+ "lng_action_you_proximity_reached": [
+  "You are now within {distance} from {user}"
+ ],
+ "lng_admin_log_about": [
+  "What is this?"
+ ],
+ "lng_admin_log_about_text_channel": [
+  "This is a list of all service actions taken by the channel's admins in the last 48 hours."
+ ],
  "lng_admin_log_admin_manage_calls_channel": [
   "Manage live streams"
  ],
- "lng_admin_log_admin_manage_ranks": [
-  "Edit member tags"
+ "lng_admin_log_change_background_emoji": [
+  "{from} changed channel background emoji from {previous} to {emoji}"
  ],
- "lng_admin_log_admin_manage_welcome_messages": [
-  "Manage Welcome Messages"
+ "lng_admin_log_change_color": [
+  "{from} changed channel color from {previous} to {color}"
  ],
- "lng_admin_log_banned_send_reactions": [
-  "Send reactions"
+ "lng_admin_log_change_profile_background_emoji": [
+  "{from} changed channel profile background emoji from {previous} to {emoji}"
  ],
- "lng_admin_log_changed_own_rank_from": [
-  "{from} changed own tag from \"{previous}\" to \"{tag}\""
+ "lng_admin_log_change_profile_color": [
+  "{from} changed channel profile color from {previous} to {color}"
  ],
- "lng_admin_log_changed_rank_from": [
-  "{from} changed tag for {user} from \"{previous}\" to \"{tag}\""
+ "lng_admin_log_change_status": [
+  "{from} changed channel emoji status from {previous} to {emoji}"
+ ],
+ "lng_admin_log_change_status_until": [
+  "{from} changed channel emoji status from {previous} to {emoji} until {date}"
+ ],
+ "lng_admin_log_change_wallpaper": [
+  "{from} changed channel wallpaper"
+ ],
+ "lng_admin_log_changed_linked_channel": [
+  "{from} changed the linked channel to «{chat}»"
+ ],
+ "lng_admin_log_changed_linked_chat": [
+  "{from} changed the discussion group to «{chat}»"
+ ],
+ "lng_admin_log_changed_location_chat": [
+  "{from} changed the group location to {address}"
+ ],
+ "lng_admin_log_changed_slow_mode": [
+  "{from} changed slow mode to {duration}"
  ],
  "lng_admin_log_delete_invite_link": [
   "{from} deleted the invite link {link}"
- ],
- "lng_admin_log_deleted_messages_collapsed": [
-  "{from} deleted {count} message from {names} ({link}).",
-  "{from} deleted {count} messages from {names} ({link})."
  ],
  "lng_admin_log_discarded_group_call_channel": [
   "{from} ended the live stream"
@@ -75,18 +102,89 @@
  "lng_admin_log_edited_invite_link": [
   "edited invite link {link}"
  ],
- "lng_admin_log_expand_more": [
-  "Show {count} More Message",
-  "Show {count} More Messages"
+ "lng_admin_log_edited_media": [
+  "{from} edited media:"
+ ],
+ "lng_admin_log_edited_media_and_caption": [
+  "{from} edited media and caption:"
+ ],
+ "lng_admin_log_edited_media_and_removed_caption": [
+  "{from} edited media and removed caption:"
+ ],
+ "lng_admin_log_filter": [
+  "Filter"
  ],
  "lng_admin_log_filter_actions_admins_section": [
   "Show Actions by All Admins"
  ],
+ "lng_admin_log_filter_actions_admins_subtitle": [
+  "Filter actions by admins"
+ ],
+ "lng_admin_log_filter_actions_member_section": [
+  "Members And Admins"
+ ],
+ "lng_admin_log_filter_actions_messages_section": [
+  "Messages"
+ ],
+ "lng_admin_log_filter_actions_settings_section": [
+  "Group Settings"
+ ],
+ "lng_admin_log_filter_actions_type_subtitle": [
+  "Filter actions by type"
+ ],
+ "lng_admin_log_filter_admins_new": [
+  "Admin rights"
+ ],
+ "lng_admin_log_filter_all_actions": [
+  "All actions"
+ ],
+ "lng_admin_log_filter_info_group": [
+  "Group info"
+ ],
+ "lng_admin_log_filter_invite_links": [
+  "Invite links"
+ ],
+ "lng_admin_log_filter_members_new": [
+  "New members"
+ ],
+ "lng_admin_log_filter_members_removed": [
+  "Members leaving"
+ ],
+ "lng_admin_log_filter_messages_deleted": [
+  "Deleted messages"
+ ],
+ "lng_admin_log_filter_messages_edited": [
+  "Edited messages"
+ ],
+ "lng_admin_log_filter_messages_pinned": [
+  "Pinned messages"
+ ],
+ "lng_admin_log_filter_restrictions": [
+  "New restrictions"
+ ],
+ "lng_admin_log_filter_sub_extend": [
+  "Subscription Renewals"
+ ],
+ "lng_admin_log_filter_topics": [
+  "Topics"
+ ],
+ "lng_admin_log_filter_voice_chats": [
+  "Video chats"
+ ],
  "lng_admin_log_filter_voice_chats_channel": [
   "Live stream"
  ],
- "lng_admin_log_hide_all": [
-  "Hide all"
+ "lng_admin_log_forwards_disabled": [
+  "{from} restricted saving content"
+ ],
+ "lng_admin_log_forwards_enabled": [
+  "{from} allowed saving content"
+ ],
+ "lng_admin_log_history_made_hidden": [
+  "{from} made the group history hidden for new members"
+ ],
+ "lng_admin_log_history_made_visible": [
+  "{from} made group history visible for new members"
  ],
  "lng_admin_log_invite_link_expire_date": [
   "Expiry date: {previous} → {limit}"
@@ -118,11 +216,20 @@
  "lng_admin_log_no_events_text": [
   "No notable actions taken by the members and admins of this group in the last 48 hours."
  ],
+ "lng_admin_log_no_events_text_channel": [
+  "No notable actions takenby the admins of this channelin the last 48 hours."
+ ],
+ "lng_admin_log_no_events_title": [
+  "No actions yet"
+ ],
  "lng_admin_log_participant_approved_by_link": [
   "{from} was approved to join the group via {link} by {user}"
  ],
  "lng_admin_log_participant_approved_by_link_channel": [
   "{from} was approved to join the channel via {link} by {user}"
+ ],
+ "lng_admin_log_participant_joined": [
+  "{from} joined the group"
  ],
  "lng_admin_log_participant_volume": [
   "{from} changed video chat volume for {user} to {percent}"
@@ -130,23 +237,67 @@
  "lng_admin_log_participant_volume_channel": [
   "{from} changed live stream volume for {user} to {percent}"
  ],
- "lng_admin_log_removed_own_rank": [
-  "{from} removed own tag (was \"{previous}\")"
+ "lng_admin_log_promoted": [
+  "changed privileges for {user}"
  ],
- "lng_admin_log_removed_rank": [
-  "{from} removed tag for {user} (was \"{previous}\")"
+ "lng_admin_log_removed_background_emoji": [
+  "{from} removed channel background emoji {emoji}"
+ ],
+ "lng_admin_log_removed_linked_channel": [
+  "{from} removed the linked channel"
+ ],
+ "lng_admin_log_removed_linked_chat": [
+  "{from} removed the discussion group"
+ ],
+ "lng_admin_log_removed_photo_group": [
+  "{from} removed group photo"
+ ],
+ "lng_admin_log_removed_profile_background_emoji": [
+  "{from} removed channel profile background emoji {emoji}"
+ ],
+ "lng_admin_log_removed_slow_mode": [
+  "{from} disabled slow mode"
+ ],
+ "lng_admin_log_removed_status": [
+  "{from} removed channel emoji status {emoji}"
+ ],
+ "lng_admin_log_restricted_forever": [
+  "indefinitely"
  ],
  "lng_admin_log_revoke_invite_link": [
   "{from} revoked invite link {link}"
  ],
- "lng_admin_log_set_own_rank": [
-  "{from} set own tag to \"{tag}\""
+ "lng_admin_log_set_background_emoji": [
+  "{from} set channel background emoji to {emoji}"
  ],
- "lng_admin_log_set_rank": [
-  "{from} set tag for {user} to \"{tag}\""
+ "lng_admin_log_set_profile_background_emoji": [
+  "{from} set channel profile background emoji to {emoji}"
  ],
- "lng_admin_log_show_all": [
-  "Show all"
+ "lng_admin_log_set_status": [
+  "{from} set channel emoji status to {emoji}"
+ ],
+ "lng_admin_log_set_status_until": [
+  "{from} set channel emoji status to {emoji} until {date}"
+ ],
+ "lng_admin_log_signature_profiles_disabled": [
+  "{from} disabled showing authors' profiles"
+ ],
+ "lng_admin_log_signature_profiles_enabled": [
+  "{from} enabled showing authors' profiles"
+ ],
+ "lng_admin_log_signatures_disabled": [
+  "{from} disabled signatures"
+ ],
+ "lng_admin_log_signatures_enabled": [
+  "{from} enabled signatures"
+ ],
+ "lng_admin_log_slow_mode_minutes": [
+  "{count} minute",
+  "{count} minutes"
+ ],
+ "lng_admin_log_slow_mode_seconds": [
+  "{count} second",
+  "{count} seconds"
  ],
  "lng_admin_log_started_group_call_channel": [
   "{from} started a new live stream"
@@ -154,11 +305,235 @@
  "lng_admin_log_unmuted_participant_channel": [
   "{from} unmuted {user} in a live stream"
  ],
- "lng_boost_channel_title_autotranslate": [
-  "Autotranslation of Messages"
+ "lng_approximate": [
+  "appx."
  ],
- "lng_boost_error_already_title": [
-  "Already Boosted!"
+ "lng_background_apply1": [
+  "Apply the wallpaper in this chat."
+ ],
+ "lng_background_apply_channel": [
+  "Apply For Channel"
+ ],
+ "lng_background_apply_group": [
+  "Apply For Group"
+ ],
+ "lng_background_header": [
+  "Wallpaper preview"
+ ],
+ "lng_background_other_channel": [
+  "All subscribers will see this wallpaper"
+ ],
+ "lng_background_other_group": [
+  "All members will see this wallpaper"
+ ],
+ "lng_backgrounds_header": [
+  "Choose a Wallpaper"
+ ],
+ "lng_ban_user": [
+  "Ban User"
+ ],
+ "lng_ban_users": [
+  "Ban users"
+ ],
+ "lng_blocked_list_about": [
+  "Blocked users can't send you messages or add you to groups. They will not see your profile photos, stories, online and last seen status."
+ ],
+ "lng_blocked_list_add": [
+  "Block user"
+ ],
+ "lng_blocked_list_empty_description": [
+  "You haven't blocked anyone yet."
+ ],
+ "lng_blocked_list_empty_title": [
+  "No blocked users"
+ ],
+ "lng_blocked_list_subtitle": [
+  "{count} blocked user",
+  "{count} blocked users"
+ ],
+ "lng_blocked_list_title": [
+  "Blocked users"
+ ],
+ "lng_boost_again_button": [
+  "Boost Again"
+ ],
+ "lng_boost_available_in": [
+  "available in {duration}"
+ ],
+ "lng_boost_available_in_toast": [
+  "Wait until the boost is available or get **{count}** more boost by gifting a **Telegram Premium** subscription.",
+  "Wait until the boost is available or get **{count}** more boosts by gifting a **Telegram Premium** subscription."
+ ],
+ "lng_boost_channel_ask": [
+  "Ask your **Premium** subscribers to boost your channel with this link:"
+ ],
+ "lng_boost_channel_ask_button": [
+  "Copy Link"
+ ],
+ "lng_boost_channel_needs_level_color": [
+  "Your channel needs to reach **Level {count}** to change channel color.",
+  "Your channel needs to reach **Level {count}** to change channel color."
+ ],
+ "lng_boost_channel_needs_level_cpm": [
+  "Your channel needs to reach **Level {count}** to switch off ads.",
+  "Your channel needs to reach **Level {count}** to switch off ads."
+ ],
+ "lng_boost_channel_needs_level_reactions": [
+  "Your channel needs to reach **Level {count}** to add **{same_count}** custom emoji as a reaction.",
+  "Your channel needs to reach **Level {count}** to add **{same_count}** custom emoji as reactions."
+ ],
+ "lng_boost_channel_needs_level_status": [
+  "Your channel needs to reach **Level {count}** to set emoji status.",
+  "Your channel needs to reach **Level {count}** to set emoji status."
+ ],
+ "lng_boost_channel_needs_level_wallpaper": [
+  "Your channel needs to reach **Level {count}** to change channel wallpaper.",
+  "Your channel needs to reach **Level {count}** to change channel wallpaper."
+ ],
+ "lng_boost_channel_needs_unlock": [
+  "{channel} needs **{count}** more boost to unlock new features.",
+  "{channel} needs **{count}** more boosts to unlock new features."
+ ],
+ "lng_boost_channel_title_color": [
+  "Enable colors"
+ ],
+ "lng_boost_channel_title_cpm": [
+  "Boost Channel"
+ ],
+ "lng_boost_channel_title_max": [
+  "Maximum level reached"
+ ],
+ "lng_boost_channel_title_reactions": [
+  "Custom reactions"
+ ],
+ "lng_boost_channel_title_status": [
+  "Enable emoji status"
+ ],
+ "lng_boost_channel_title_wallpaper": [
+  "Enable wallpapers"
+ ],
+ "lng_boost_channel_you_title": [
+  "You boosted {channel}!"
+ ],
+ "lng_boost_group_needs_level_emoji": [
+  "Your group needs to reach **Level {count}** to add emoji set.",
+  "Your group needs to reach **Level {count}** to add emoji set."
+ ],
+ "lng_boost_group_needs_level_status": [
+  "Your group needs to reach **Level {count}** to set emoji status.",
+  "Your group needs to reach **Level {count}** to set emoji status."
+ ],
+ "lng_boost_group_needs_level_wallpaper": [
+  "Your group needs to reach **Level {count}** to change group wallpaper.",
+  "Your group needs to reach **Level {count}** to change group wallpaper."
+ ],
+ "lng_boost_group_title_emoji": [
+  "Enable emoji set"
+ ],
+ "lng_boost_level_unlocks": [
+  "Level {count} Unlocks:",
+  "Level {count} Unlocks:"
+ ],
+ "lng_boost_reassign_button": [
+  "Reassign"
+ ],
+ "lng_boost_reassign_channels": [
+  "{count} channel",
+  "{count} channels"
+ ],
+ "lng_boost_reassign_done": [
+  "{count} boost is reassigned from {channels}.",
+  "{count} boosts are reassigned from {channels}."
+ ],
+ "lng_boost_reassign_gift": [
+  "gift **Telegram Premium** to a friend to get **{count}** additional boost",
+  "gift **Telegram Premium** to a friend to get **{count}** additional boosts"
+ ],
+ "lng_boost_reassign_text": [
+  "To boost {channel}, reassign a previous boost or {gift}."
+ ],
+ "lng_boost_reassign_title": [
+  "Reassign boost"
+ ],
+ "lng_boosts_get_boosts_subtext_group": [
+  "Get more boosts for your group by gifting Telegram Premium to the members."
+ ],
+ "lng_boosts_link_subtext_group": [
+  "Share this link with the members of your group to get more boosts."
+ ],
+ "lng_boosts_list_tab_gifts": [
+  "{count} Gift",
+  "{count} Gifts"
+ ],
+ "lng_boosts_list_title": [
+  "{count} boost",
+  "{count} boosts"
+ ],
+ "lng_boosts_premium_members": [
+  "Premium members"
+ ],
+ "lng_boosts_prepaid_giveaway_credits_status": [
+  "{amount} among {count} winner.",
+  "{amount} among {count} winners."
+ ],
+ "lng_boosts_prepaid_giveaway_moths": [
+  "{count}-month subscriptions",
+  "{count}-month subscriptions"
+ ],
+ "lng_boosts_prepaid_giveaway_quantity": [
+  "{count} Telegram Premium",
+  "{count} Telegram Premium"
+ ],
+ "lng_boosts_prepaid_giveaway_single": [
+  "Prepaid giveaway"
+ ],
+ "lng_boosts_prepaid_giveaway_status": [
+  "{count} subscription {duration}",
+  "{count} subscriptions {duration}"
+ ],
+ "lng_boosts_prepaid_giveaway_title": [
+  "Prepaid giveaways"
+ ],
+ "lng_boosts_title": [
+  "Boosts"
+ ],
+ "lng_bot_earn_balance_button": [
+  "Withdraw {emoji} {count}",
+  "Withdraw {emoji} {count}"
+ ],
+ "lng_bot_earn_balance_button_all": [
+  "Withdraw all stars"
+ ],
+ "lng_bot_earn_balance_button_buy_ads": [
+  "Buy Ads"
+ ],
+ "lng_bot_earn_balance_password_description": [
+  "Please enter your password to collect."
+ ],
+ "lng_bot_earn_balance_password_title": [
+  "Two-step verification"
+ ],
+ "lng_bot_earn_balance_title": [
+  "Available balance"
+ ],
+ "lng_bot_earn_chart_revenue": [
+  "Revenue"
+ ],
+ "lng_bot_earn_credits_out_minimal": [
+  "You cannot withdraw less than {link}."
+ ],
+ "lng_bot_earn_credits_out_minimal_link": [
+  "{count} star",
+  "{count} stars"
+ ],
+ "lng_bot_earn_learn_credits_out_about": [
+  "You can withdraw Stars using Fragment, or use Stars to advertise your bot. {link}"
+ ],
+ "lng_bot_earn_out_ph": [
+  "Enter amount to withdraw"
+ ],
+ "lng_bot_username_description1_link": [
+  "Fragment"
  ],
  "lng_box_leave": [
   "Leave"
@@ -172,8 +547,32 @@
  "lng_cant_do_this": [
   "Sorry, this action is unavailable."
  ],
+ "lng_cant_invite_banned": [
+  "Sorry, only admins can add this user."
+ ],
  "lng_cant_invite_make_admin": [
   "Make admin"
+ ],
+ "lng_cant_invite_offer_admin": [
+  "Bots can only be added to channels as admins."
+ ],
+ "lng_cant_more_info": [
+  "Learn more »"
+ ],
+ "lng_caption_limit1": [
+  "Sorry, you can't use more than **{count}** character in media captions.",
+  "Sorry, you can't use more than **{count}** characters in media captions."
+ ],
+ "lng_caption_limit2": [
+  "Make the caption shorter or subscribe to **Telegram Premium** to double the limit to **{count}** character.",
+  "Make the caption shorter or subscribe to **Telegram Premium** to double the limit to **{count}** characters."
+ ],
+ "lng_caption_limit_reached": [
+  "You've reached the media caption limit. Please make the caption shorter by {count} character.",
+  "You've reached the media caption limit. Please make the caption shorter by {count} characters."
+ ],
+ "lng_caption_limit_title": [
+  "Limit Reached"
  ],
  "lng_channel_add_admin": [
   "Add Administrator"
@@ -190,8 +589,14 @@
  "lng_channel_add_users": [
   "Add users"
  ],
+ "lng_channel_admin_status_creator": [
+  "Owner"
+ ],
  "lng_channel_admin_status_not_admin": [
   "not admin"
+ ],
+ "lng_channel_admin_status_promoted_by": [
+  "Promoted by {user}"
  ],
  "lng_channel_admins": [
   "Administrators"
@@ -202,14 +607,78 @@
  "lng_channel_banned_status_restricted_by": [
   "Restricted by {user}"
  ],
- "lng_channel_earn_chart_overriden_detail_credits": [
-  "Rewards in Stars"
+ "lng_channel_discuss": [
+  "Discuss"
  ],
- "lng_channel_earn_currency_history": [
-  "Gram Transactions"
+ "lng_channel_earn_about": [
+  "Telegram shares 50% of the revenue from ads displayed in your channel as rewards. {link}"
  ],
- "lng_channel_invite_subscription_button": [
-  "Subscribe"
+ "lng_channel_earn_about_link": [
+  "Learn more {emoji}"
+ ],
+ "lng_channel_earn_available": [
+  "Rewards available for collection"
+ ],
+ "lng_channel_earn_balance_about_temp": [
+  "In the coming weeks you will be able to collect your reward using Fragment, a third-party platform used by advertisers to pay ads. {link}"
+ ],
+ "lng_channel_earn_balance_button": [
+  "Collect"
+ ],
+ "lng_channel_earn_balance_title": [
+  "Available reward"
+ ],
+ "lng_channel_earn_chart_overriden_detail_currency": [
+  "Rewards in Grams"
+ ],
+ "lng_channel_earn_chart_overriden_detail_usd": [
+  "Rewards in USD"
+ ],
+ "lng_channel_earn_chart_revenue": [
+  "Ad rewards"
+ ],
+ "lng_channel_earn_chart_top_hours": [
+  "Ad impressions"
+ ],
+ "lng_channel_earn_credits_history": [
+  "Stars Transactions"
+ ],
+ "lng_channel_earn_history_failed": [
+  "Failed"
+ ],
+ "lng_channel_earn_history_in": [
+  "Rewards from ads"
+ ],
+ "lng_channel_earn_history_pending": [
+  "Pending"
+ ],
+ "lng_channel_earn_history_return": [
+  "Refund"
+ ],
+ "lng_channel_earn_history_title": [
+  "Transaction history"
+ ],
+ "lng_channel_earn_off": [
+  "Switch Off Ads"
+ ],
+ "lng_channel_earn_off_about": [
+  "You will not be eligible for any rewards if you switch off ads."
+ ],
+ "lng_channel_earn_overview_title": [
+  "Rewards overview"
+ ],
+ "lng_channel_earn_reward": [
+  "Rewards since last collection"
+ ],
+ "lng_channel_earn_title": [
+  "Monetization"
+ ],
+ "lng_channel_earn_total": [
+  "Total lifetime rewards"
+ ],
+ "lng_channel_members_link": [
+  "{count} member",
+  "{count} members"
  ],
  "lng_channel_mute": [
   "Mute"
@@ -220,26 +689,68 @@
  "lng_channel_public_link_copied": [
   "Link copied to clipboard."
  ],
+ "lng_channel_removed_list_about": [
+  "Users removed from the channel by admins can't rejoin via invite links."
+ ],
  "lng_channel_status": [
   "channel"
  ],
  "lng_channel_unmute": [
   "Unmute"
  ],
- "lng_chart_title_instant_view_interaction": [
-  "IV Interactions"
+ "lng_chart_title_group_action": [
+  "Actions"
+ ],
+ "lng_chart_title_group_day": [
+  "Views by hours"
+ ],
+ "lng_chart_title_group_join": [
+  "Group members"
+ ],
+ "lng_chart_title_group_join_by_source": [
+  "New members by source"
+ ],
+ "lng_chart_title_group_language": [
+  "Members's primary language"
+ ],
+ "lng_chart_title_group_message_content": [
+  "Messages"
+ ],
+ "lng_chart_title_group_week": [
+  "Top days of week"
+ ],
+ "lng_chart_title_join": [
+  "Followers"
+ ],
+ "lng_chart_title_join_by_source": [
+  "New followers by source"
+ ],
+ "lng_chart_title_language": [
+  "Languages"
+ ],
+ "lng_chart_title_member_count": [
+  "Growth"
+ ],
+ "lng_chart_title_message_interaction": [
+  "Interactions"
  ],
  "lng_chart_title_mute": [
   "Notifications"
+ ],
+ "lng_chart_title_reactions_by_emotion": [
+  "Reactions"
+ ],
+ "lng_chart_title_story_interactions": [
+  "Story Interactions"
+ ],
+ "lng_chart_title_story_reactions_by_emotion": [
+  "Story reactions"
  ],
  "lng_chart_title_view_count_by_hour": [
   "Views by hours (UTC)"
  ],
  "lng_chart_title_view_count_by_source": [
   "Views by source"
- ],
- "lng_chat_status_direct": [
-  "Direct messages"
  ],
  "lng_chat_status_members": [
   "{count} member",
@@ -259,11 +770,11 @@
  "lng_chat_status_unaccessible": [
   "group is inaccessible"
  ],
- "lng_chatbots_remove_bot": [
-  "Remove Bot"
- ],
  "lng_close": [
   "Close"
+ ],
+ "lng_code_copied": [
+  "Code copied to clipboard."
  ],
  "lng_comments_open_count": [
   "{count} comment",
@@ -272,30 +783,8 @@
  "lng_comments_open_none": [
   "Leave a comment"
  ],
- "lng_community_hidden_chat_about": [
-  "Only invited members and community admins will see this chat."
- ],
- "lng_community_hidden_status": [
-  "Hidden"
- ],
- "lng_community_profile_status": [
-  "Community with {count} chat",
-  "Community with {count} chats"
- ],
- "lng_community_view": [
-  "View"
- ],
  "lng_context_about_private_link": [
   "This link will only work for members of this chat."
- ],
- "lng_context_add_member_tag": [
-  "Add member tag"
- ],
- "lng_context_add_my_tag": [
-  "Add tag"
- ],
- "lng_context_add_offer": [
-  "Add Offer"
  ],
  "lng_context_add_to_group": [
   "Add to group"
@@ -303,8 +792,8 @@
  "lng_context_auto_delete_in": [
   "auto-deletes in {duration}"
  ],
- "lng_context_charge_fee": [
-  "Charge Fee"
+ "lng_context_change_price": [
+  "Change Price"
  ],
  "lng_context_copy_message_link": [
   "Copy Message Link"
@@ -312,29 +801,17 @@
  "lng_context_delete_all_files": [
   "Delete all files"
  ],
- "lng_context_delete_and_ban": [
-  "Delete and ban"
- ],
  "lng_context_delete_from_disk": [
   "Delete from disk"
- ],
- "lng_context_edit_member_tag": [
-  "Edit member tag"
- ],
- "lng_context_edit_my_tag": [
-  "Edit tag"
  ],
  "lng_context_edit_permissions": [
   "Edit admin rights"
  ],
- "lng_context_fee_free": [
-  "{name} can send messages for free."
- ],
- "lng_context_fee_now": [
-  "{name} pays {amount} per message."
- ],
  "lng_context_forward_msg": [
   "Forward"
+ ],
+ "lng_context_make_paid": [
+  "Make This Content Paid"
  ],
  "lng_context_mark_read_mentions_all": [
   "Mark all mentions as read"
@@ -345,20 +822,17 @@
  "lng_context_mention": [
   "Mention"
  ],
- "lng_context_monoforum_ban": [
-  "Ban user from channel"
+ "lng_context_noforwards_info_channel": [
+  "Copying and forwarding is not allowed in this channel."
  ],
- "lng_context_monoforum_unban": [
-  "Unban user in channel"
+ "lng_context_noforwards_info_group": [
+  "Copying and forwarding is not allowed from this group."
  ],
  "lng_context_pin_msg": [
   "Pin"
  ],
  "lng_context_promote_admin": [
   "Promote to admin"
- ],
- "lng_context_remove_fee": [
-  "Remove Fee"
  ],
  "lng_context_remove_from_group": [
   "Remove from group"
@@ -381,20 +855,20 @@
  "lng_context_select_msg": [
   "Select"
  ],
- "lng_context_sent_by": [
-  "Sent by {user}"
- ],
- "lng_context_set_as_quick": [
-  "Set As Quick"
- ],
  "lng_context_view_channel": [
   "View channel info"
  ],
  "lng_context_view_profile": [
   "View profile"
  ],
+ "lng_create_channel_link_bad_symbols": [
+  "Only 0-9, a-z, and underscores allowed."
+ ],
  "lng_create_channel_link_copied": [
   "Link copied to clipboard."
+ ],
+ "lng_create_group_skip": [
+  "Skip"
  ],
  "lng_create_invite_link_title": [
   "Invite link"
@@ -402,23 +876,120 @@
  "lng_create_permanent_link_title": [
   "Primary link"
  ],
+ "lng_create_private_channel_about": [
+  "Only people with an invite link can join."
+ ],
  "lng_create_private_channel_title": [
   "Private Channel"
+ ],
+ "lng_create_private_group_about": [
+  "People can only join if they are added or have an invite link"
  ],
  "lng_create_private_group_title": [
   "Private Group"
  ],
+ "lng_create_public_channel_about": [
+  "Anyone can find the channel in search and join."
+ ],
  "lng_create_public_channel_title": [
   "Public Channel"
  ],
+ "lng_create_public_group_about": [
+  "Anyone can find the group in search and join, chat history is available to everybody"
+ ],
  "lng_create_public_group_title": [
   "Public Group"
+ ],
+ "lng_credits_box_history_entry_fragment": [
+  "Fragment"
  ],
  "lng_credits_box_history_entry_gift_examples": [
   "Examples"
  ],
  "lng_credits_box_history_entry_giveaway_name": [
   "Received Prize"
+ ],
+ "lng_credits_box_history_entry_media": [
+  "Media"
+ ],
+ "lng_credits_box_history_entry_subscription": [
+  "Monthly subscription fee"
+ ],
+ "lng_credits_box_history_entry_via": [
+  "Via"
+ ],
+ "lng_credits_box_out_about": [
+  "Review the {link} for Stars."
+ ],
+ "lng_credits_box_out_both": [
+  "{photo} and {video}"
+ ],
+ "lng_credits_box_out_confirm": [
+  "Confirm and Pay {emoji} {count} Star",
+  "Confirm and Pay {emoji} {count} Stars"
+ ],
+ "lng_credits_box_out_media": [
+  "Do you want to unlock {media} in {chat} for **{count} Star**?",
+  "Do you want to unlock {media} in {chat} for **{count} Stars**?"
+ ],
+ "lng_credits_box_out_photo": [
+  "a photo"
+ ],
+ "lng_credits_box_out_photos": [
+  "{count} photo",
+  "{count} photos"
+ ],
+ "lng_credits_box_out_title": [
+  "Confirm Your Purchase"
+ ],
+ "lng_credits_box_out_video": [
+  "a video"
+ ],
+ "lng_credits_box_out_videos": [
+  "{count} video",
+  "{count} videos"
+ ],
+ "lng_credits_box_subscription_title": [
+  "Subscription"
+ ],
+ "lng_credits_subscriber_subtitle": [
+  "appx. {total} per month"
+ ],
+ "lng_credits_subscription_off_about": [
+  "You have canceled your subscription."
+ ],
+ "lng_credits_subscription_off_button": [
+  "Renew Subscription"
+ ],
+ "lng_credits_subscription_on_about": [
+  "If you cancel now, you will still be able to access your subscription until {date}."
+ ],
+ "lng_credits_subscription_on_button": [
+  "Cancel Subscription"
+ ],
+ "lng_credits_subscription_row_next_off": [
+  "Expires"
+ ],
+ "lng_credits_subscription_row_next_on": [
+  "Renews"
+ ],
+ "lng_credits_subscription_row_to": [
+  "Subscription"
+ ],
+ "lng_credits_subscription_section": [
+  "My subscriptions"
+ ],
+ "lng_credits_subscription_status_off": [
+  "expires on {date}"
+ ],
+ "lng_credits_subscription_status_off_right": [
+  "canceled"
+ ],
+ "lng_credits_subscription_status_on": [
+  "renews on {date}"
+ ],
+ "lng_credits_subscription_subtitle": [
+  "{emoji} {cost} / month"
  ],
  "lng_credits_summary_options_credits": [
   "{count} Star",
@@ -435,8 +1006,15 @@
  "lng_delete_all_from_user": [
   "Delete all from {user}"
  ],
+ "lng_delete_all_from_users": [
+  "Delete all from users"
+ ],
  "lng_delete_clear_for_me": [
   "This will clear history just for you, not for other participants of the chat."
+ ],
+ "lng_delete_for_everyone_hint": [
+  "This will delete it for everyone in this chat.",
+  "This will delete them for everyone in this chat."
  ],
  "lng_dialogs_text_with_from": [
   "{from_part} {message}"
@@ -444,11 +1022,30 @@
  "lng_disable_notifications_from_tray": [
   "Disable notifications"
  ],
+ "lng_dlg_new_channel_name": [
+  "Channel name"
+ ],
  "lng_dlg_search_from": [
   "From: {user}"
  ],
  "lng_dlg_search_in": [
   "Search messages in"
+ ],
+ "lng_download_sure_stop": [
+  "Are you sure you want to stop downloading your files?If you do, you'll need to start over."
+ ],
+ "lng_downloads_delete_in_cloud": [
+  "They will be deleted from your disk, but will remain accessible in the cloud."
+ ],
+ "lng_downloads_delete_in_cloud_one": [
+  "It will be deleted from your disk, but will remain accessible in the cloud."
+ ],
+ "lng_downloads_delete_sure": [
+  "Do you want to delete {count} file?",
+  "Do you want to delete {count} files?"
+ ],
+ "lng_downloads_delete_sure_all": [
+  "Do you want to delete all files?"
  ],
  "lng_downloads_delete_sure_one": [
   "Do you want to delete this file?"
@@ -465,14 +1062,35 @@
  "lng_edit_auto_delete_settings": [
   "Edit Auto-Delete Settings"
  ],
- "lng_edit_autotranslate": [
-  "Auto-translate messages"
+ "lng_edit_channel_color": [
+  "Appearance"
  ],
- "lng_edit_channel_personal_channel": [
-  "Set as Personal Channel"
+ "lng_edit_channel_status": [
+  "Channel emoji status"
+ ],
+ "lng_edit_channel_status_about": [
+  "Choose a status that will be shown next to the channel's name."
+ ],
+ "lng_edit_channel_status_about_group": [
+  "Choose a status that will be shown next to the group's name."
+ ],
+ "lng_edit_channel_status_group": [
+  "Set Group Emoji Status"
  ],
  "lng_edit_channel_title": [
   "Edit channel"
+ ],
+ "lng_edit_channel_wallpaper": [
+  "Channel wallpaper"
+ ],
+ "lng_edit_channel_wallpaper_about": [
+  "Set a wallpaper that will be visible for everyone reading your channel."
+ ],
+ "lng_edit_channel_wallpaper_about_group": [
+  "Set a wallpaper that will be visible for everyone viewing your group."
+ ],
+ "lng_edit_channel_wallpaper_group": [
+  "Set Group Wallpaper"
  ],
  "lng_edit_group": [
   "Edit group"
@@ -480,26 +1098,68 @@
  "lng_edit_sign_messages": [
   "Sign messages"
  ],
- "lng_edit_topics_enable": [
-  "Enable Topics"
+ "lng_edit_sign_messages_about": [
+  "Add names of admins to the messages they post."
  ],
- "lng_edit_topics_list": [
-  "List"
+ "lng_edit_sign_profiles": [
+  "Show authors' profiles"
  ],
- "lng_edit_topics_tabs": [
-  "Tabs"
+ "lng_edit_sign_profiles_about": [
+  "Add names and photos of admins to the messages they post, linking to their profiles."
+ ],
+ "lng_emoji_color_all": [
+  "Choose color for all emoji"
+ ],
+ "lng_emoji_copy": [
+  "Copy emoji"
+ ],
+ "lng_emoji_group_from_your": [
+  "Choose from your emoji"
+ ],
+ "lng_emoji_group_set": [
+  "Group emoji set"
+ ],
+ "lng_emoji_nothing_found": [
+  "No emoji found"
+ ],
+ "lng_emoji_remove_recent": [
+  "Remove from Recent"
+ ],
+ "lng_emoji_reset_recent": [
+  "Reset recents"
+ ],
+ "lng_emoji_reset_recent_button": [
+  "Reset"
+ ],
+ "lng_emoji_reset_recent_sure": [
+  "Do you want to reset recent emoji?"
+ ],
+ "lng_emoji_view_pack": [
+  "View set"
  ],
  "lng_enable_auto_delete": [
   "Enable Auto-Delete"
  ],
+ "lng_error_cant_add_admin_invite": [
+  "You can't add this user as an admin because they are not a member of this group and you are not allowed to add them."
+ ],
+ "lng_error_cant_ban_admin": [
+  "You can't ban this user because they are an admin in this group and you are not allowed to demote them."
+ ],
  "lng_error_nocopy_channel": [
   "Sorry, copying from this channel is disabled by admins."
+ ],
+ "lng_error_public_groups_denied": [
+  "Unfortunately, you are banned from participating in public groups.{more_info}"
  ],
  "lng_exceptions_list_title": [
   "Exceptions"
  ],
  "lng_export_header_chats": [
   "Chat export settings"
+ ],
+ "lng_export_limits": [
+  "From: {from}, to: {till}"
  ],
  "lng_export_option_choose_format": [
   "Choose export format"
@@ -543,11 +1203,57 @@
  "lng_fast_reply": [
   "Reply"
  ],
- "lng_filters_all_short": [
-  "All"
+ "lng_fave_sticker_limit_link": [
+  "increase the limit"
  ],
- "lng_forum_topics_switch": [
-  "Topics"
+ "lng_fave_sticker_limit_more": [
+  "An older sticker was replaced with this one.You can {link} to {count} sticker.",
+  "An older sticker was replaced with this one.You can {link} to {count} stickers."
+ ],
+ "lng_fave_sticker_limit_title": [
+  "Limit of {count} Sticker Reached",
+  "Limit of {count} Stickers Reached"
+ ],
+ "lng_feature_backgrounds_channel": [
+  "**{count}** Channel Background",
+  "**{count}** Channel Backgrounds"
+ ],
+ "lng_feature_backgrounds_group": [
+  "**{count}** Group Background",
+  "**{count}** Group Backgrounds"
+ ],
+ "lng_feature_custom_background_channel": [
+  "Custom Channel Background"
+ ],
+ "lng_feature_custom_background_group": [
+  "Custom Group Background"
+ ],
+ "lng_feature_custom_emoji_pack": [
+  "Custom Emoji Set"
+ ],
+ "lng_feature_emoji_status": [
+  "**1000+** Emoji Statuses"
+ ],
+ "lng_feature_link_emoji": [
+  "Custom Logo for Links and Quotes"
+ ],
+ "lng_feature_link_style_channel": [
+  "**{count}** Style for Links and Quotes",
+  "**{count}** Styles for Links and Quotes"
+ ],
+ "lng_feature_reactions": [
+  "**{count}** Custom Reaction",
+  "**{count}** Custom Reactions"
+ ],
+ "lng_feature_stories": [
+  "**{count}** Story Per Day",
+  "**{count}** Stories Per Day"
+ ],
+ "lng_feature_transcribe": [
+  "Voice-to-Text Conversion"
+ ],
+ "lng_forum_view_as_topics": [
+  "View as Topics"
  ],
  "lng_forwarding_from_two": [
   "{user} and {second_user}"
@@ -564,27 +1270,106 @@
  "lng_from_request_understand": [
   "I understand"
  ],
- "lng_gift_channel_got": [
-  "Channel got **{count} Star** for this gift.",
-  "Channel got **{count} Stars** for this gift."
- ],
- "lng_gift_convert_sure_title": [
-  "Convert Gift to Stars"
- ],
  "lng_gift_stars_title": [
   "{count} Star",
   "{count} Stars"
+ ],
+ "lng_giveaway_additional_credits_about": [
+  "Turn this on if you want to give the winners your own prizes in addition to Stars."
+ ],
+ "lng_giveaway_additional_prizes": [
+  "Additional prizes"
+ ],
+ "lng_giveaway_additional_prizes_ph": [
+  "Enter your prize"
+ ],
+ "lng_giveaway_award": [
+  "Gift Premium"
+ ],
+ "lng_giveaway_credits_new_about": [
+  "Get more boosts and subscribers for your channel by giving away prizes."
+ ],
+ "lng_giveaway_credits_new_about_group": [
+  "Get more boosts and members for your group by giving away prizes."
  ],
  "lng_giveaway_credits_option_status": [
   "{count} per user",
   "{count} per user"
  ],
+ "lng_giveaway_credits_options_about": [
+  "Choose how many stars to give away and how many boosts to receive for 1 year."
+ ],
+ "lng_giveaway_credits_options_title": [
+  "Stars to distribute"
+ ],
+ "lng_giveaway_credits_quantity_about": [
+  "Choose how many winners you want to distribute stars among."
+ ],
+ "lng_giveaway_credits_quantity_title": [
+  "Number of winners"
+ ],
+ "lng_giveaway_date_about_group": [
+  "Choose when {count} members of your group will be randomly selected to receive Telegram Premium.",
+  "Choose when {count} members of your group will be randomly selected to receive Telegram Premium."
+ ],
+ "lng_giveaway_prizes_additional": [
+  "All prizes: **{count}** {prize} with Telegram Premium subscription {duration}.",
+  "All prizes: **{count}** {prize} with Telegram Premium subscriptions {duration}."
+ ],
+ "lng_giveaway_prizes_additional_credits": [
+  "All prizes: **{count}** {prize} with {amount}.",
+  "All prizes: **{count}** {prize} with {amount}."
+ ],
  "lng_giveaway_prizes_additional_credits_amount": [
   "{count} Star",
   "{count} Stars"
  ],
+ "lng_giveaway_prizes_just_credits": [
+  "All prizes: **{count}** Star.",
+  "All prizes: **{count}** Stars."
+ ],
+ "lng_giveaway_prizes_just_premium": [
+  "All prizes: **{count}** Telegram Premium subscription {duration}.",
+  "All prizes: **{count}** Telegram Premium subscriptions {duration}."
+ ],
  "lng_giveaway_random_button": [
   "Choose randomly"
+ ],
+ "lng_giveaway_show_winners": [
+  "Show winners"
+ ],
+ "lng_giveaway_show_winners_about": [
+  "Choose whether to make the list of winners public when the giveaway ends."
+ ],
+ "lng_giveaway_start_sure": [
+  "Are you sure you want to start this prepaid giveaway now? This action cannot be undone."
+ ],
+ "lng_giveaway_users_about_group": [
+  "Choose if you want to limit the giveaway only to those who joined the group after the giveaway started or to members from specific countries."
+ ],
+ "lng_giveaway_users_all_group": [
+  "All members"
+ ],
+ "lng_giveaway_users_new_group": [
+  "Only new members"
+ ],
+ "lng_group_about1": [
+  "Up to 200,000 members"
+ ],
+ "lng_group_about2": [
+  "Persistent chat history"
+ ],
+ "lng_group_about3": [
+  "Public links such as t.me/title"
+ ],
+ "lng_group_about4": [
+  "Admins with different rights"
+ ],
+ "lng_group_about_header": [
+  "You created a group"
+ ],
+ "lng_group_about_text": [
+  "Groups can have:"
  ],
  "lng_group_call_also_cancel": [
   "Abort video chat"
@@ -609,6 +1394,9 @@
  ],
  "lng_group_call_cancel_channel": [
   "Abort Live Stream"
+ ],
+ "lng_group_call_cancel_reminder": [
+  "Cancel Reminder"
  ],
  "lng_group_call_close": [
   "Close"
@@ -655,14 +1443,17 @@
  "lng_group_call_edit_title_channel": [
   "Edit live stream title"
  ],
- "lng_group_call_enable_messages": [
-  "Enable messages"
+ "lng_group_call_end_channel": [
+  "End Live Stream"
  ],
  "lng_group_call_is_recorded": [
   "The audio stream is being recorded."
  ],
  "lng_group_call_is_recorded_channel": [
   "Live stream is being recorded."
+ ],
+ "lng_group_call_join_as_about": [
+  "Choose whether you want to be displayed as your personal account or as your channel."
  ],
  "lng_group_call_join_as_changed": [
   "Participants of this video chat will now see you as {name}"
@@ -736,8 +1527,17 @@
  "lng_group_call_pinned_screen_me": [
   "Your screencast is pinned."
  ],
+ "lng_group_call_raise_hand_tip": [
+  "Click if you want to speak"
+ ],
+ "lng_group_call_raised_hand": [
+  "You asked to speak"
+ ],
  "lng_group_call_raised_hand_status": [
   "wants to speak"
+ ],
+ "lng_group_call_raised_hand_sub": [
+  "We let the speakers know"
  ],
  "lng_group_call_recording_saved": [
   "Recording of the audio stream saved to Saved Messages."
@@ -769,6 +1569,9 @@
  "lng_group_call_recording_start_video_subtitle": [
   "Choose video orientation"
  ],
+ "lng_group_call_recording_started": [
+  "Audio recording started."
+ ],
  "lng_group_call_recording_started_channel": [
   "Live stream recording started."
  ],
@@ -777,6 +1580,9 @@
  ],
  "lng_group_call_recording_stop": [
   "Stop Recording"
+ ],
+ "lng_group_call_recording_stop_sure": [
+  "Do you want to stop recording this video chat?"
  ],
  "lng_group_call_recording_stopped": [
   "Recording stopped."
@@ -790,17 +1596,26 @@
  "lng_group_call_remove_channel_from_channel": [
   "Remove {channel} from the live stream?"
  ],
+ "lng_group_call_rtmp_info": [
+  "To stream video with another app, enter this Server URL and Stream Key in your streaming app. Software encoding recommended (x264 in OBS).Once you start broadcasting in your streaming app, click Start Streaming below."
+ ],
  "lng_group_call_rtmp_key_copied": [
   "Stream Key copied to clipboard."
  ],
  "lng_group_call_rtmp_key_copy": [
   "Copy Stream Key"
  ],
+ "lng_group_call_rtmp_key_subtitle": [
+  "Stream Key"
+ ],
  "lng_group_call_rtmp_key_warning": [
   "**Never share your Stream Key with anyone or show it on stream!**"
  ],
  "lng_group_call_rtmp_revoke": [
   "Revoke Stream Key"
+ ],
+ "lng_group_call_rtmp_revoke_sure": [
+  "Are you sure you want to revoke your Stream Key?"
  ],
  "lng_group_call_rtmp_start": [
   "Start Streaming"
@@ -813,6 +1628,9 @@
  ],
  "lng_group_call_rtmp_url_copy": [
   "Copy Server URL"
+ ],
+ "lng_group_call_rtmp_url_subtitle": [
+  "Server URL"
  ],
  "lng_group_call_rtmp_viewers": [
   "{count} viewer",
@@ -856,6 +1674,9 @@
  ],
  "lng_group_call_settings": [
   "Settings"
+ ],
+ "lng_group_call_share_button": [
+  "Share"
  ],
  "lng_group_call_share_speaker": [
   "Users with this link can speak"
@@ -941,6 +1762,12 @@
  "lng_group_call_video": [
   "Video"
  ],
+ "lng_group_emoji": [
+  "Select Emoji Set"
+ ],
+ "lng_group_emoji_description": [
+  "Choose an emoji set that will be available to all members within the group."
+ ],
  "lng_group_full": [
   "Sorry, this group is full."
  ],
@@ -950,17 +1777,23 @@
  "lng_group_invite_about_approve_channel": [
   "Turn this on if you want users to join only after they are approved by an admin."
  ],
- "lng_group_invite_about_approve_managed": [
-  "Require admin approval for people joining through this link. Managed by {bot}."
+ "lng_group_invite_about_no_approve": [
+  "Turn this on if you want users to join only after they are approved by an admin."
  ],
  "lng_group_invite_about_no_approve_channel": [
   "Turn this on if you want users to join only after they are approved by an admin."
  ],
+ "lng_group_invite_about_permanent_channel": [
+  "Anyone who has Telegram installed will be able to join your channel by following this link."
+ ],
+ "lng_group_invite_about_permanent_group": [
+  "Anyone who has Telegram installed will be able to join your group by following this link."
+ ],
  "lng_group_invite_add": [
   "Create a New Link"
  ],
- "lng_group_invite_approval_required": [
-  "approval required"
+ "lng_group_invite_add_about": [
+  "You can generate invite links that expire after they are used."
  ],
  "lng_group_invite_bad_link": [
   "This invite link is invalid or has expired."
@@ -968,6 +1801,10 @@
  "lng_group_invite_can_join": [
   "{count} can join",
   "{count} can join"
+ ],
+ "lng_group_invite_can_join_via_link": [
+  "{count} person can join via this link.",
+  "{count} people can join via this link."
  ],
  "lng_group_invite_context_copy": [
   "Copy"
@@ -993,6 +1830,15 @@
  "lng_group_invite_copy": [
   "Copy Link"
  ],
+ "lng_group_invite_create_new": [
+  "Revoke invite link"
+ ],
+ "lng_group_invite_created_by": [
+  "Link created by"
+ ],
+ "lng_group_invite_custom_limit": [
+  "Enter custom limit"
+ ],
  "lng_group_invite_days_left": [
   "{count} day left",
   "{count} days left"
@@ -1000,8 +1846,17 @@
  "lng_group_invite_delete": [
   "Delete Link"
  ],
+ "lng_group_invite_delete_all_sure": [
+  "Are you sure you want to delete all revoked links? This action cannot be undone."
+ ],
+ "lng_group_invite_delete_sure": [
+  "Are you sure you want to delete this revoked link?"
+ ],
  "lng_group_invite_edit_title": [
   "Edit Link"
+ ],
+ "lng_group_invite_expire_about": [
+  "You can make the link expire after a certain time."
  ],
  "lng_group_invite_expire_after": [
   "Expire after"
@@ -1012,9 +1867,36 @@
  "lng_group_invite_expire_never": [
   "No limit"
  ],
+ "lng_group_invite_expire_title": [
+  "Limit by time period"
+ ],
+ "lng_group_invite_expired_about": [
+  "The time limit for this link has expired."
+ ],
+ "lng_group_invite_expires_at": [
+  "This link expires {when}."
+ ],
  "lng_group_invite_joined": [
   "{count} joined",
   "{count} joined"
+ ],
+ "lng_group_invite_joined_right": [
+  "per month"
+ ],
+ "lng_group_invite_joined_row_date": [
+  "Subscribed"
+ ],
+ "lng_group_invite_joined_row_subscriber": [
+  "Subscriber"
+ ],
+ "lng_group_invite_joined_status": [
+  "joined {date}"
+ ],
+ "lng_group_invite_label_about": [
+  "Only admins will see this name."
+ ],
+ "lng_group_invite_label_header": [
+  "Link Name (optional)"
  ],
  "lng_group_invite_link_expired": [
   "Expired"
@@ -1023,15 +1905,33 @@
   "{count} link",
   "{count} links"
  ],
+ "lng_group_invite_manage": [
+  "Manage Invite Links"
+ ],
+ "lng_group_invite_manage_about": [
+  "You can create additional invite links that have limited time or number of users."
+ ],
  "lng_group_invite_new_title": [
   "New Link"
  ],
  "lng_group_invite_no_joined": [
   "No one joined yet"
  ],
+ "lng_group_invite_no_room": [
+  "Unable to join this group because it has too many members."
+ ],
  "lng_group_invite_other_count": [
   "{count} invite link",
   "{count} invite links"
+ ],
+ "lng_group_invite_other_list": [
+  "Links created by this admin"
+ ],
+ "lng_group_invite_other_title": [
+  "Links created by other admins"
+ ],
+ "lng_group_invite_qr_about": [
+  "Everyone on Telegram can scan this code to join your group."
  ],
  "lng_group_invite_qr_copied": [
   "QR Code copied to clipboard."
@@ -1049,9 +1949,6 @@
  "lng_group_invite_request_approve": [
   "Request admin approval"
  ],
- "lng_group_invite_request_approve_channel": [
-  "Approve New Subscribers"
- ],
  "lng_group_invite_requested": [
   "{count} request",
   "{count} requests"
@@ -1060,11 +1957,50 @@
   "{count} join request",
   "{count} join requests"
  ],
+ "lng_group_invite_revoke_about": [
+  "Are you sure you want to revoke this invite link?"
+ ],
+ "lng_group_invite_revoked_title": [
+  "Revoked links"
+ ],
  "lng_group_invite_share": [
   "Share Link"
  ],
+ "lng_group_invite_subscription": [
+  "Require Monthly Fee"
+ ],
+ "lng_group_invite_subscription_about": [
+  "Charge a subscription fee from people who join your channel via this link. {link}"
+ ],
+ "lng_group_invite_subscription_about_link": [
+  "Learn more {emoji}"
+ ],
+ "lng_group_invite_subscription_about_url": [
+  "https://telegram.org/tos/stars"
+ ],
+ "lng_group_invite_subscription_info_about": [
+  "you get approximately {total} monthly"
+ ],
+ "lng_group_invite_subscription_info_subtitle": [
+  "Subscription fee"
+ ],
+ "lng_group_invite_subscription_info_title": [
+  "{emoji} {price} / month {multiplier} {total}"
+ ],
+ "lng_group_invite_subscription_ph": [
+  "Stars Amount per month"
+ ],
+ "lng_group_invite_subscription_price": [
+  "~{cost} / month"
+ ],
+ "lng_group_invite_subscription_toast": [
+  "To change the subscription fee, create a new invite link with a different price."
+ ],
  "lng_group_invite_title": [
   "Invite links"
+ ],
+ "lng_group_invite_usage_about": [
+  "You can make the link work only for a certain number of users."
  ],
  "lng_group_invite_usage_any": [
   "No limit"
@@ -1072,11 +2008,23 @@
  "lng_group_invite_usage_custom": [
   "Custom"
  ],
+ "lng_group_invite_usage_title": [
+  "Limit by number of users"
+ ],
+ "lng_group_invite_used_about": [
+  "This link reached its usage limit."
+ ],
  "lng_group_not_accessible": [
   "Sorry, this group is not accessible."
  ],
+ "lng_group_removed_list_about": [
+  "Users removed from the group by admins can't rejoin via invite links."
+ ],
  "lng_group_request_about": [
   "This group accepts new members only after they are approved by its admins."
+ ],
+ "lng_group_request_about_channel": [
+  "This channel accepts new subscribers only after they are approved by its admins."
  ],
  "lng_group_request_sent": [
   "You will be added to the group once an admin approves your request."
@@ -1095,6 +2043,12 @@
  ],
  "lng_group_requests_dismiss": [
   "Dismiss"
+ ],
+ "lng_group_requests_none": [
+  "There are no pending join requests."
+ ],
+ "lng_group_requests_none_channel": [
+  "There are no pending join requests."
  ],
  "lng_group_requests_pending": [
   "{count} join request",
@@ -1121,21 +2075,13 @@
  "lng_group_stickers_add": [
   "Choose sticker set"
  ],
- "lng_guard_bot_replace_cancel": [
-  "Keep {bot}"
- ],
- "lng_guard_bot_replace_confirm": [
-  "Use {bot}"
- ],
- "lng_guard_bot_replace_text": [
-  "{from} is currently processing join requests. Switch to {to} instead?"
- ],
- "lng_guard_bot_replace_title": [
-  "Replace Bot"
- ],
  "lng_hours": [
   "{count} hour",
   "{count} hours"
+ ],
+ "lng_hours_tiny": [
+  "{count}h",
+  "{count}h"
  ],
  "lng_info_channel_title": [
   "Channel Info"
@@ -1143,14 +2089,34 @@
  "lng_info_group_title": [
   "Group Info"
  ],
- "lng_leave_next_owner_box_about": [
-  "If you leave, **{user}** will become the new owner of **{chat}** in **1 week**."
+ "lng_info_location_label": [
+  "Location"
  ],
- "lng_leave_next_owner_box_about_admin": [
-  "If you leave, **{user}** will become the new admin of **{chat}** in **1 week**."
+ "lng_invite_upgrade_channel_invite": [
+  "{users} only accepts invitations to channels from Contacts and **Premium** users.",
+  "{users} only accept invitations to channels from Contacts and **Premium** users."
  ],
- "lng_leave_next_owner_box_title_group": [
-  "Leave Group?"
+ "lng_invite_upgrade_group_invite": [
+  "{users} only accepts invitations to groups from Contacts and **Premium** users.",
+  "{users} only accept invitations to groups from Contacts and **Premium** users."
+ ],
+ "lng_invite_upgrade_or": [
+  "or"
+ ],
+ "lng_invite_upgrade_title": [
+  "Upgrade to Premium"
+ ],
+ "lng_invite_upgrade_via_channel_about": [
+  "You can send an invite link to the channel in a private message instead."
+ ],
+ "lng_invite_upgrade_via_group_about": [
+  "You can send an invite link to the group in a private message instead."
+ ],
+ "lng_invite_upgrade_via_title": [
+  "Invite via Link"
+ ],
+ "lng_join_channel_error": [
+  "Sorry, you have joined too many channels and supergroups. Please leave some before joining this one."
  ],
  "lng_manage_channel_title": [
   "Manage Channel"
@@ -1167,17 +2133,32 @@
  "lng_manage_discussion_group_link": [
   "Link group"
  ],
+ "lng_manage_discussion_group_private": [
+  "Anyone from the channel will be able to see messages in this group."
+ ],
  "lng_manage_discussion_group_private_status": [
   "private group"
  ],
+ "lng_manage_discussion_group_sure": [
+  "Do you want to make {group} the discussion board for {channel}?"
+ ],
  "lng_manage_discussion_group_unlink": [
   "Unlink group"
+ ],
+ "lng_manage_discussion_group_visible": [
+  "Visible"
+ ],
+ "lng_manage_discussion_group_warning": [
+  "\"Chat history for new members\" will be switched to **Visible**."
  ],
  "lng_manage_group_title": [
   "Manage group"
  ],
  "lng_manage_history_visibility_hidden": [
   "Hidden"
+ ],
+ "lng_manage_history_visibility_hidden_legacy": [
+  "New members won't see more than 100 previous messages."
  ],
  "lng_manage_history_visibility_shown": [
   "Visible"
@@ -1187,6 +2168,15 @@
  ],
  "lng_manage_linked_channel": [
   "Linked channel"
+ ],
+ "lng_manage_linked_channel_about": [
+  "This group is linked as the discussion board for {channel}."
+ ],
+ "lng_manage_linked_channel_posted": [
+  "All new posts from this channel are forwarded to the group."
+ ],
+ "lng_manage_linked_channel_private": [
+  "Any member of this group will be able to see messages in the channel."
  ],
  "lng_manage_linked_channel_private_status": [
   "private channel"
@@ -1217,15 +2207,6 @@
  ],
  "lng_manage_messages_ttl_title": [
   "Auto-delete messages"
- ],
- "lng_manage_monoforum": [
-  "Direct Messages"
- ],
- "lng_manage_monoforum_allow": [
-  "Allow Direct Messages"
- ],
- "lng_manage_monoforum_off": [
-  "Off"
  ],
  "lng_manage_peer_administrators": [
   "Administrators"
@@ -1260,6 +2241,15 @@
  "lng_manage_peer_no_forwards": [
   "Restrict saving content"
  ],
+ "lng_manage_peer_no_forwards_about": [
+  "Members won't be able to copy, save or forward content from this group."
+ ],
+ "lng_manage_peer_no_forwards_about_channel": [
+  "Subscribers won't be able to copy, save or forward content from this channel."
+ ],
+ "lng_manage_peer_no_forwards_title": [
+  "Content protection"
+ ],
  "lng_manage_peer_permissions": [
   "Permissions"
  ],
@@ -1275,11 +2265,43 @@
  "lng_manage_peer_reactions_available": [
   "Available reactions"
  ],
+ "lng_manage_peer_reactions_available_ph": [
+  "Add reactions..."
+ ],
+ "lng_manage_peer_reactions_boost": [
+  "Boost your channel {link}."
+ ],
+ "lng_manage_peer_reactions_boost_link": [
+  "here"
+ ],
  "lng_manage_peer_reactions_enable": [
   "Enable Reactions"
  ],
+ "lng_manage_peer_reactions_level": [
+  "Your channel needs to reach level **{count}** to use **{same_count}** custom reaction.",
+  "Your channel needs to reach level **{count}** to use **{same_count}** custom reactions."
+ ],
+ "lng_manage_peer_reactions_limit": [
+  "Channels can't have more custom reactions."
+ ],
+ "lng_manage_peer_reactions_max_about": [
+  "Limit the number of different reactions that can be added to a post, including already published ones."
+ ],
+ "lng_manage_peer_reactions_max_slider": [
+  "{count} reaction per post",
+  "{count} reactions per post"
+ ],
+ "lng_manage_peer_reactions_max_title": [
+  "Maximum number of reactions"
+ ],
  "lng_manage_peer_reactions_off": [
   "Off"
+ ],
+ "lng_manage_peer_reactions_own": [
+  "You can also {link} emoji sets and use them as reactions."
+ ],
+ "lng_manage_peer_reactions_own_link": [
+  "create your own"
  ],
  "lng_manage_peer_reactions_paid": [
   "Enable Paid Reactions"
@@ -1287,36 +2309,14 @@
  "lng_manage_peer_reactions_paid_about": [
   "Switch this on to let your subscribers react to posts with Telegram Stars, which you will be able to withdraw as Grams. {link}"
  ],
+ "lng_manage_peer_reactions_paid_link": [
+  "Learn more >"
+ ],
  "lng_manage_peer_recent_actions": [
   "Recent actions"
  ],
  "lng_manage_peer_removed_users": [
   "Removed users"
- ],
- "lng_manage_peer_request_apply_confirm": [
-  "Apply"
- ],
- "lng_manage_peer_request_apply_disable_channel": [
-  "Also disable **Approve New Subscribers** for **{count} existing invite link** in this channel?",
-  "Also disable **Approve New Subscribers** for **{count} existing invite links** in this channel?"
- ],
- "lng_manage_peer_request_apply_disable_group": [
-  "Also disable **Approve New Members** for **{count} existing invite link** in this group?",
-  "Also disable **Approve New Members** for **{count} existing invite links** in this group?"
- ],
- "lng_manage_peer_request_apply_enable_channel": [
-  "Also enable **Approve New Subscribers** for **{count} existing invite link** in this channel?",
-  "Also enable **Approve New Subscribers** for **{count} existing invite links** in this channel?"
- ],
- "lng_manage_peer_request_apply_enable_group": [
-  "Also enable **Approve New Members** for **{count} existing invite link** in this group?",
-  "Also enable **Approve New Members** for **{count} existing invite links** in this group?"
- ],
- "lng_manage_peer_request_apply_skip": [
-  "Don't Apply"
- ],
- "lng_manage_peer_request_apply_title": [
-  "Apply to existing invite links"
  ],
  "lng_manage_peer_requests": [
   "Join Requests"
@@ -1324,29 +2324,17 @@
  "lng_manage_peer_requests_channel": [
   "Join Requests"
  ],
- "lng_manage_peer_send_approve_members": [
-  "Approve new members"
- ],
- "lng_manage_peer_send_approve_members_about": [
-  "Turn this on if you want users to join the group only after they are approved by an admin."
- ],
- "lng_manage_peer_send_approve_members_about_channel": [
-  "An admin must approve users who want to join the channel."
- ],
- "lng_manage_peer_send_approve_members_about_managed": [
-  "An admin must approve users who want to join the group. Managed by {bot}."
- ],
- "lng_manage_peer_send_approve_subscribers": [
-  "Approve new subscribers"
- ],
  "lng_manage_peer_subscribers": [
   "Subscribers"
  ],
- "lng_manage_peer_welcome_messages": [
-  "Welcome Message"
+ "lng_manage_private_group_noforwards_title": [
+  "Private restricted"
  ],
  "lng_manage_private_group_title": [
   "Private"
+ ],
+ "lng_manage_private_peer_noforwards_title": [
+  "Private restricted"
  ],
  "lng_manage_private_peer_title": [
   "Private"
@@ -1384,9 +2372,16 @@
  "lng_message_not_found": [
   "Message doesn't exist."
  ],
+ "lng_messages_privacy_premium_button": [
+  "Subscribe to Telegram Premium"
+ ],
  "lng_minutes": [
   "{count} minute",
   "{count} minutes"
+ ],
+ "lng_minutes_tiny": [
+  "{count}m",
+  "{count}m"
  ],
  "lng_months": [
   "{count} month",
@@ -1403,6 +2398,9 @@
  ],
  "lng_mute_menu_duration_forever": [
   "Mute forever"
+ ],
+ "lng_mute_menu_duration_unmute": [
+  "Unmute"
  ],
  "lng_mute_menu_mute": [
   "Mute"
@@ -1422,15 +2420,88 @@
  "lng_new_contact_from_request_group": [
   "{user} is an admin of {name}, a group you requested to join."
  ],
+ "lng_no_clear_history_channel": [
+  "In channels you can enable auto-delete for messages."
+ ],
+ "lng_no_clear_history_group": [
+  "In public groups you can enable auto-delete for messages."
+ ],
+ "lng_owner_badge": [
+  "owner"
+ ],
+ "lng_paid_about": [
+  "Users will have to transfer this amount of Stars to your channel in order to view this media. {link}"
+ ],
+ "lng_paid_about_link": [
+  "More about stars >"
+ ],
+ "lng_paid_about_link_url": [
+  "https://telegram.org/blog/telegram-stars"
+ ],
+ "lng_paid_cost_placeholder": [
+  "Stars to Unlock"
+ ],
+ "lng_paid_enter_cost": [
+  "Enter Unlock Cost"
+ ],
+ "lng_paid_react_about": [
+  "Choose how many **Stars** you want to send to {channel} to support this post."
+ ],
+ "lng_paid_react_already": [
+  "You sent **{count} Star** to support this post.",
+  "You sent **{count} Stars** to support this post."
+ ],
+ "lng_paid_react_anonymous": [
+  "Anonymous"
+ ],
+ "lng_paid_react_send": [
+  "Send {price}"
+ ],
+ "lng_paid_react_show_in_top": [
+  "Show me in Top Senders"
+ ],
+ "lng_paid_react_title": [
+  "Star Reaction"
+ ],
+ "lng_paid_react_toast": [
+  "Star Sent!",
+  "Stars Sent!"
+ ],
+ "lng_paid_react_toast_text": [
+  "You reacted with **{count} Star**.",
+  "You reacted with **{count} Stars**."
+ ],
+ "lng_paid_react_top_title": [
+  "Top Senders"
+ ],
+ "lng_paid_react_undo": [
+  "Undo"
+ ],
+ "lng_paid_title": [
+  "Paid Content"
+ ],
  "lng_participant_invite": [
   "Add"
+ ],
+ "lng_participant_invite_sorry": [
+  "Sorry, you can only add the first {count} subscriber to a channel personally.From now on, people will need to join via your invite link.",
+  "Sorry, you can only add the first {count} subscribers to a channel personally.From now on, people will need to join via your invite link."
  ],
  "lng_pinned_hide_all_hide": [
   "Hide"
  ],
+ "lng_pinned_hide_all_sure": [
+  "Do you want to hide the pinned message bar? It will stay hidden until a new message is pinned."
+ ],
  "lng_pinned_messages_title": [
   "{count} pinned message",
   "{count} pinned messages"
+ ],
+ "lng_pinned_pin_old_sure": [
+  "Do you want to pin an older message while leaving a more recent one pinned?"
+ ],
+ "lng_pinned_pin_sure_group": [
+  "Pin this message in the group?"
  ],
  "lng_pinned_previous": [
   "Previous message"
@@ -1439,34 +2510,14 @@
   "Unpin {count} message",
   "Unpin all {count} messages"
  ],
+ "lng_pinned_unpin_all_sure": [
+  "Do you want to unpin all messages?"
+ ],
  "lng_polls_closed": [
   "Final results"
  ],
- "lng_polls_create_allowed_countries": [
-  "Allowed Countries"
- ],
- "lng_polls_create_choose_country": [
-  "Please choose at least one country."
- ],
- "lng_polls_create_countries_count": [
-  "{count} country",
-  "{count} countries"
- ],
- "lng_polls_create_countries_limit": [
-  "You can choose up to {count} country.",
-  "You can choose up to {count} countries."
- ],
- "lng_polls_create_limit_by_country": [
-  "Limit by Country"
- ],
- "lng_polls_create_limit_by_country_about": [
-  "Only users from selected countries can vote."
- ],
- "lng_polls_create_restrict_to_subscribers": [
-  "Restrict to Subscribers"
- ],
- "lng_polls_create_restrict_to_subscribers_about": [
-  "Only subscribers who joined 24+ hours ago can vote."
+ "lng_polls_create_one_answer": [
+  "Quiz has only one right answer."
  ],
  "lng_polls_poll_results_title": [
   "Poll results"
@@ -1477,20 +2528,103 @@
  "lng_polls_submit_votes": [
   "Vote"
  ],
- "lng_polls_vote_restricted_countries_list": [
-  "Only users from {countries} can vote."
+ "lng_premium_stickers": [
+  "Premium stickers"
  ],
- "lng_polls_vote_restricted_subscribers_recent": [
-  "Only subscribers who joined more than 24 hours ago can vote."
+ "lng_prize_about": [
+  "You won a prize in a giveaway organized by {channel}."
  ],
- "lng_premium_summary_about_premium_stickers": [
-  "Exclusive enlarged stickers featuring additional effects, updated regularly."
+ "lng_prize_credits": [
+  "Your prize is {amount}."
  ],
- "lng_premium_unlock_stickers": [
-  "Unlock Premium Stickers"
+ "lng_prize_credits_amount": [
+  "{count} Star",
+  "{count} Stars"
  ],
- "lng_profile_action_short_video_chat": [
-  "Video chat"
+ "lng_prizes_additional": [
+  "**{count}** {prize}",
+  "**{count}** {prize}"
+ ],
+ "lng_prizes_additional_added": [
+  "{channel} also included **{count} {prize}** in the prize. Admins of the channel are responsible for delivering this prize.",
+  "{channel} also included **{count} {prize}** in the prizes. Admins of the channel are responsible for delivering these prizes."
+ ],
+ "lng_prizes_additional_with": [
+  "with"
+ ],
+ "lng_prizes_cancelled": [
+  "The channel canceled the prizes by refunding the payment for them."
+ ],
+ "lng_prizes_countries": [
+  "from {countries}"
+ ],
+ "lng_prizes_credits_about": [
+  "**{amount}** will be distributed among {count} winner.",
+  "**{amount}** will be distributed among {count} winners."
+ ],
+ "lng_prizes_credits_about_amount": [
+  "{count} Star",
+  "{count} Stars"
+ ],
+ "lng_prizes_credits_about_single": [
+  "**{amount}** will be distributed to the **1** winner."
+ ],
+ "lng_prizes_credits_admins": [
+  "the admins of {channel}, who aquired **{amount}** for its followers"
+ ],
+ "lng_prizes_credits_admins_amount": [
+  "{count} Star",
+  "{count} Stars"
+ ],
+ "lng_prizes_credits_admins_group": [
+  "the admins of {channel}, who aquired **{amount}** for its members"
+ ],
+ "lng_prizes_credits_results_all": [
+  "All winners received {count} Star in total.",
+  "All winners received {count} Stars in total."
+ ],
+ "lng_prizes_credits_results_one": [
+  "The winner received {count} Star.",
+  "The winner received {count} Stars."
+ ],
+ "lng_prizes_end_text": [
+  "This giveaway was sponsored by {admins}."
+ ],
+ "lng_prizes_how_no_country": [
+  "You are not eligible to participate in this giveaway because your country is not included in the terms of the giveaway."
+ ],
+ "lng_prizes_how_participate_many": [
+  "To take part in this giveaway please join channel {channel} and other listed groups and channels before {date}."
+ ],
+ "lng_prizes_how_when_finish": [
+  "On {date}, Telegram will automatically select {winners}."
+ ],
+ "lng_prizes_results_about": [
+  "**{count}** winner of the {link} was randomly selected by Telegram.",
+  "**{count}** winners of the {link} were randomly selected by Telegram."
+ ],
+ "lng_prizes_results_all": [
+  "All winners received gift links in private messages."
+ ],
+ "lng_prizes_results_link": [
+  "Giveaway"
+ ],
+ "lng_prizes_results_title": [
+  "Winners Selected!"
+ ],
+ "lng_prizes_results_winners": [
+  "Winners"
+ ],
+ "lng_prizes_winners_all_of_many": [
+  "{count} random subscriber of {channel} and other listed groups and channels",
+  "{count} random subscribers of {channel} and other listed groups and channels"
+ ],
+ "lng_prizes_you_won_credits": [
+  "You won {amount} in this giveaway {cup}"
+ ],
+ "lng_prizes_you_won_credits_amount": [
+  "{count} Star",
+  "{count} Stars"
  ],
  "lng_profile_add_participant": [
   "Add Members"
@@ -1501,6 +2635,9 @@
  "lng_profile_administrators": [
   "{count} administrator",
   "{count} administrators"
+ ],
+ "lng_profile_apply_to_join_group": [
+  "Apply to Join Group"
  ],
  "lng_profile_clear_and_exit": [
   "Delete and leave"
@@ -1517,14 +2654,11 @@
  "lng_profile_delete_removed": [
   "Delete"
  ],
- "lng_profile_direct_messages": [
-  "Direct messages"
- ],
  "lng_profile_export_chat": [
   "Export chat history"
  ],
- "lng_profile_export_topic": [
-  "Export topic history"
+ "lng_profile_invite_link_section": [
+  "Invite link"
  ],
  "lng_profile_join_channel": [
   "Join Channel"
@@ -1535,23 +2669,27 @@
  "lng_profile_leave_group": [
   "Leave group"
  ],
+ "lng_profile_manage": [
+  "Channel settings"
+ ],
+ "lng_profile_manage_admins": [
+  "Manage admins"
+ ],
+ "lng_profile_migrate_button": [
+  "Convert to supergroup"
+ ],
  "lng_profile_participants_section": [
   "Members"
  ],
  "lng_profile_report": [
   "Report"
  ],
- "lng_profile_set_photo_for_channel": [
-  "Set Channel Photo"
- ],
- "lng_profile_set_photo_for_group": [
-  "Set Group Photo"
+ "lng_profile_saved_messages": [
+  "{count} saved message",
+  "{count} saved messages"
  ],
  "lng_profile_subscribers_section": [
   "Subscribers"
- ],
- "lng_profile_tab_set_as_main": [
-  "Set as Main Tab"
  ],
  "lng_profile_view_channel": [
   "View Channel"
@@ -1568,26 +2706,11 @@
  "lng_public_post_private_hint_ctrl": [
   "Use Ctrl+Click to copy a non-public link."
  ],
- "lng_pull_next_channel": [
-  "Pull up to go to the next unread channel"
+ "lng_reaction_premium_no_channel": [
+  "Some reactions are restricted in this channel."
  ],
- "lng_pull_next_topic": [
-  "Pull up to go to the next unread topic"
- ],
- "lng_pull_no_unread_channels": [
-  "You have no unread channels"
- ],
- "lng_pull_no_unread_topics": [
-  "No more unread topics in {group}"
- ],
- "lng_release_next_channel": [
-  "Release to go to the next unread channel"
- ],
- "lng_release_next_topic": [
-  "Release to go to the next unread topic"
- ],
- "lng_remember": [
-  "Remember this choice"
+ "lng_reaction_premium_no_group": [
+  "Some reactions are restricted in this group."
  ],
  "lng_removed_list_title": [
   "Removed users"
@@ -1598,6 +2721,12 @@
  ],
  "lng_report_button": [
   "Report"
+ ],
+ "lng_report_details": [
+  "Additional Details"
+ ],
+ "lng_report_details_about": [
+  "Please enter any additional details relevant to your report."
  ],
  "lng_report_group_title": [
   "Report Group"
@@ -1638,20 +2767,68 @@
  "lng_report_reason_violence": [
   "Violence"
  ],
+ "lng_report_spam": [
+  "Report Spam"
+ ],
  "lng_report_spam_ok": [
   "Report"
  ],
- "lng_restrict_users_kick_from_common_group": [
-  "Also ban from:"
+ "lng_report_sponsored_reported_learn": [
+  "Learn more about our {link}."
+ ],
+ "lng_report_sponsored_reported_link": [
+  "Ad Policies and Guidelines"
+ ],
+ "lng_restrict_user_full": [
+  "Fully ban this user {emoji}"
+ ],
+ "lng_restrict_user_part": [
+  "Partially restrict this user {emoji}"
+ ],
+ "lng_restrict_users_full": [
+  "Fully ban users {emoji}"
+ ],
+ "lng_restrict_users_part_single_header": [
+  "What can this user do?"
+ ],
+ "lng_restricted_send_gifs_until": [
+  "The admins of this group have restricted your ability to send GIFs until {date}, {time}."
  ],
  "lng_restricted_send_inline_all": [
   "Sending inline content isn't allowed in this group."
  ],
- "lng_restricted_send_reactions_click": [
-  "You cannot send reactions in this chat."
+ "lng_restricted_send_inline_until": [
+  "The admins of this group have restricted your ability to send inline content until {date}, {time}."
  ],
- "lng_rights_about_process_join_requests": [
-  "Allow this bot to approve new members using its own interfaces, such as captchas."
+ "lng_restricted_send_media_all": [
+  "Sending media isn't allowed in this group."
+ ],
+ "lng_restricted_send_media_until": [
+  "The admins of this group have restricted your ability to send media until {date}, {time}."
+ ],
+ "lng_restricted_send_message_all": [
+  "Sending messages is not allowed in this group."
+ ],
+ "lng_restricted_send_message_until": [
+  "The admins of this group have restricted you from sending messages until {date}, {time}."
+ ],
+ "lng_restricted_send_polls_all": [
+  "Sorry, sending polls is not allowed in this group."
+ ],
+ "lng_restricted_send_public_polls": [
+  "Sorry, polls with visible votes can't be forwarded to channels."
+ ],
+ "lng_restricted_send_stickers_all": [
+  "Stickers aren’t allowed in this group."
+ ],
+ "lng_restricted_send_stickers_until": [
+  "The admins of this group have restricted your ability to send stickers until {date}, {time}."
+ ],
+ "lng_rights_about_add_admins_yes": [
+  "This admin will be able to add new admins with equal or fewer rights."
+ ],
+ "lng_rights_about_by": [
+  "Promoted by {user} on {date}."
  ],
  "lng_rights_about_restriction_cant_edit": [
   "You cannot change the restrictions for this user."
@@ -1659,26 +2836,41 @@
  "lng_rights_add_admins": [
   "Add new admins"
  ],
+ "lng_rights_boosts_about_on": [
+  "Choose how many boosts a user must give to the group to bypass restrictions on sending messages."
+ ],
+ "lng_rights_boosts_no_restrict": [
+  "Do not restrict boosters"
+ ],
  "lng_rights_channel_delete": [
   "Delete messages of others"
+ ],
+ "lng_rights_channel_delete_stories": [
+  "Delete stories of others"
  ],
  "lng_rights_channel_edit": [
   "Edit messages of others"
  ],
+ "lng_rights_channel_edit_stories": [
+  "Edit stories of others"
+ ],
  "lng_rights_channel_info": [
   "Change channel info"
+ ],
+ "lng_rights_channel_manage": [
+  "Manage messages"
  ],
  "lng_rights_channel_manage_calls": [
   "Manage live streams"
  ],
- "lng_rights_channel_manage_direct": [
-  "Manage direct messages"
+ "lng_rights_channel_manage_stories": [
+  "Manage stories"
  ],
  "lng_rights_channel_post": [
   "Post messages"
  ],
- "lng_rights_charge_stars": [
-  "Charge Stars for Messages"
+ "lng_rights_channel_post_stories": [
+  "Post stories"
  ],
  "lng_rights_chat_add_members": [
   "Add members"
@@ -1692,14 +2884,8 @@
  "lng_rights_chat_send_polls": [
   "Send polls"
  ],
- "lng_rights_chat_send_reactions": [
-  "Reactions"
- ],
  "lng_rights_chat_send_text": [
   "Send messages"
- ],
- "lng_rights_dismiss_admin": [
-  "Dismiss Admin"
  ],
  "lng_rights_edit_admin": [
   "Admin rights"
@@ -1707,11 +2893,11 @@
  "lng_rights_edit_admin_header": [
   "What can this admin do?"
  ],
+ "lng_rights_edit_admin_rank_about": [
+  "A title that members will see instead of '{title}'."
+ ],
  "lng_rights_edit_admin_rank_name": [
   "Member tag"
- ],
- "lng_rights_edit_tag_title": [
-  "Edit tag"
  ],
  "lng_rights_group_anonymous": [
   "Remain anonymous"
@@ -1722,12 +2908,6 @@
  "lng_rights_group_delete": [
   "Delete messages"
  ],
- "lng_rights_group_edit_rank": [
-  "Edit own tags"
- ],
- "lng_rights_group_edit_rank_single": [
-  "Edit own tag"
- ],
  "lng_rights_group_info": [
   "Change group info"
  ],
@@ -1737,20 +2917,8 @@
  "lng_rights_group_invite_link": [
   "Invite users via link"
  ],
- "lng_rights_group_manage_ranks": [
-  "Edit member tags"
- ],
  "lng_rights_group_pin": [
   "Pin messages"
- ],
- "lng_rights_group_process_join_requests": [
-  "Process join requests"
- ],
- "lng_rights_group_send_welcome_messages": [
-  "Send Welcome Messages"
- ],
- "lng_rights_manage_welcome_messages": [
-  "Manage Welcome Messages"
  ],
  "lng_rights_permission_cant_edit": [
   "You cannot change this permission."
@@ -1764,32 +2932,58 @@
  "lng_rights_permission_unavailable": [
   "This permission is not available in public groups."
  ],
- "lng_rights_promote_member": [
-  "Promote to Admin"
- ],
- "lng_rights_remove_member": [
-  "Remove from Group"
- ],
  "lng_rights_restriction_for_all": [
   "This option is disabled for all members in Group Permissions."
  ],
- "lng_rights_send_welcome_messages": [
-  "Send Welcome Messages"
+ "lng_rights_slowmode_about": [
+  "Members will be able to send only one message per this interval."
+ ],
+ "lng_rights_slowmode_about_interval": [
+  "Members will be able to send only one message {interval}."
+ ],
+ "lng_rights_slowmode_header": [
+  "Slow mode"
+ ],
+ "lng_rights_slowmode_hours": [
+  "{count}h",
+  "{count}h"
+ ],
+ "lng_rights_slowmode_interval_minutes": [
+  "every {count} minute",
+  "every {count} minutes"
+ ],
+ "lng_rights_slowmode_interval_seconds": [
+  "every {count} second",
+  "every {count} seconds"
+ ],
+ "lng_rights_slowmode_minutes": [
+  "{count}m",
+  "{count}m"
  ],
  "lng_rights_slowmode_off": [
   "Off"
  ],
- "lng_rights_tag_about": [
-  "Add short tag next to {name}'s name."
+ "lng_rights_slowmode_seconds": [
+  "{count}s",
+  "{count}s"
  ],
- "lng_rights_tag_about_self": [
-  "Share your role, title or how you're known in this group. Your tag is visible to all members."
+ "lng_rights_transfer_about": [
+  "This will transfer the full **owner rights** for {group} to {user}. The new owner will be free to remove any of your admin privileges or even ban you."
  ],
  "lng_rights_transfer_channel": [
   "Transfer channel ownership"
  ],
  "lng_rights_transfer_check": [
   "Security check"
+ ],
+ "lng_rights_transfer_check_about": [
+  "You can transfer this group to {user} only if you have:"
+ ],
+ "lng_rights_transfer_check_password": [
+  "• Enabled **Two-Step Verification** more than **7 days** ago."
+ ],
+ "lng_rights_transfer_check_session": [
+  "• Logged in on this device more than **24 hours** ago."
  ],
  "lng_rights_transfer_done_channel": [
   "{user} is now the owner of the channel."
@@ -1812,8 +3006,8 @@
  "lng_ringtones_toast_added": [
   "Sound added!"
  ],
- "lng_scheduled_video_published": [
-  "Video Published."
+ "lng_scheduled_video_tip": [
+  "Processing video may take a few minutes."
  ],
  "lng_scheduled_video_tip_text": [
   "The video will be published after it's optimized for the best viewing experience."
@@ -1821,35 +3015,18 @@
  "lng_scheduled_video_tip_title": [
   "Improving video..."
  ],
- "lng_scheduled_video_view": [
-  "View"
- ],
- "lng_select_next_owner_box": [
-  "Appoint Another Owner"
- ],
- "lng_select_next_owner_box_admin": [
-  "Appoint Another Admin"
- ],
- "lng_select_next_owner_box_confirm": [
-  "Appoint and Leave Group"
- ],
- "lng_select_next_owner_box_status_joined": [
-  "joined {date}"
- ],
- "lng_select_next_owner_box_status_promoted": [
-  "promoted {date}"
- ],
- "lng_select_next_owner_box_sub_admins_group": [
-  "Group admins"
- ],
- "lng_select_next_owner_box_title": [
-  "Appoint New Owner"
- ],
- "lng_select_next_owner_box_title_admin": [
-  "Appoint New Admin"
+ "lng_search_tab_this_topic": [
+  "This Topic"
  ],
  "lng_selected_clear": [
   "Cancel"
+ ],
+ "lng_selected_delete_sure": [
+  "Do you want to delete {count} message?",
+  "Do you want to delete {count} messages?"
+ ],
+ "lng_selected_delete_sure_this": [
+  "Do you want to delete this message?"
  ],
  "lng_selected_forward": [
   "Forward"
@@ -1857,8 +3034,17 @@
  "lng_send_action_upload_file": [
   "sending a file"
  ],
+ "lng_send_anonymous_ph": [
+  "Send anonymously..."
+ ],
  "lng_send_as_anonymous_admin": [
   "Anonymous admin"
+ ],
+ "lng_send_as_premium_required": [
+  "Subscribe to {link} to be able to comment on behalf of your channels in group chats."
+ ],
+ "lng_send_as_premium_required_link": [
+  "Telegram Premium"
  ],
  "lng_send_as_title": [
   "Send message as..."
@@ -1869,6 +3055,9 @@
  "lng_sensitive_tag": [
   "18+"
  ],
+ "lng_sensitive_text": [
+  "This media may contain sensitive content suitable only for adults. Do you still want to view it?"
+ ],
  "lng_sensitive_title": [
   "18+"
  ],
@@ -1878,8 +3067,44 @@
  "lng_sensitive_view": [
   "View Anyway"
  ],
- "lng_settings_color_profile_emoji_channel": [
-  "Profile Logo"
+ "lng_settings_bg_from_file": [
+  "Choose from file"
+ ],
+ "lng_settings_bg_remove": [
+  "Remove wallpaper"
+ ],
+ "lng_settings_color_about_channel": [
+  "This color will be used for your channel's name, the links it sends, and replies to its posts."
+ ],
+ "lng_settings_color_changed_channel": [
+  "Your channel color has been updated!"
+ ],
+ "lng_settings_color_emoji": [
+  "Add icons to replies"
+ ],
+ "lng_settings_color_emoji_about_channel": [
+  "Select an icon to create a custom pattern for replies to your messages."
+ ],
+ "lng_settings_color_emoji_off": [
+  "Off"
+ ],
+ "lng_settings_color_link_description": [
+  "Previews of links you send will also use this color."
+ ],
+ "lng_settings_color_link_name": [
+  "Telegram"
+ ],
+ "lng_settings_color_link_title": [
+  "Link Preview"
+ ],
+ "lng_settings_color_reply_channel": [
+  "Reply to your channel message"
+ ],
+ "lng_settings_color_text_channel": [
+  "The name of the channel and replies to its messages will be shown in the selected color."
+ ],
+ "lng_settings_color_title": [
+  "Color preview"
  ],
  "lng_settings_save": [
   "Save"
@@ -1887,44 +3112,189 @@
  "lng_signin_recover": [
   "Forgot password?"
  ],
+ "lng_similar_channels_premium_all": [
+  "Subscribe to {link} to unlock up to **{count}** similar channel.",
+  "Subscribe to {link} to unlock up to **{count}** similar channels."
+ ],
+ "lng_similar_channels_premium_all_link": [
+  "Telegram Premium"
+ ],
+ "lng_similar_channels_show_more": [
+  "Show more channels"
+ ],
+ "lng_similar_channels_title": [
+  "Similar channels"
+ ],
+ "lng_similar_channels_view_all": [
+  "View all"
+ ],
  "lng_slowmode_enabled": [
   "Slow Mode is active.You can send your next message in {left}."
  ],
  "lng_slowmode_no_many": [
   "Slow mode is enabled. You can't send more than one message at a time."
  ],
+ "lng_slowmode_seconds": [
+  "{count} second",
+  "{count} seconds"
+ ],
  "lng_slowmode_too_long": [
   "This text is too long to send as one message.Slow mode is active. You can't send more than one message at once."
  ],
- "lng_sponsored_revenued_footer_description": [
-  "Anyone can post ads on Telegram — with minimal budgets. Check out the **Telegram Ad Platform** for details. {link}"
+ "lng_sponsored_hide_ads": [
+  "Hide"
  ],
- "lng_sponsored_revenued_footer_title": [
-  "Can I Launch an Ad?"
+ "lng_sponsored_menu_revenued_about": [
+  "About These Ads"
  ],
- "lng_sponsored_revenued_info1_description": [
-  "We don't use the contents of your private chats or contacts lists for ad targeting or other commercial purposes. "
+ "lng_sponsored_menu_revenued_report": [
+  "Report Ad"
  ],
- "lng_sponsored_revenued_info1_title": [
-  "Respect Your Privacy"
+ "lng_sponsored_message_revenue_button": [
+  "what's this?"
  ],
- "lng_sponsored_revenued_info2_title": [
-  "Help the Channel Creator"
+ "lng_sponsored_message_title": [
+  "Ad"
  ],
- "lng_sponsored_revenued_info3_title": [
-  "Can Be Removed"
+ "lng_stats_admins_title": [
+  "Top admins"
  ],
- "lng_stats_export": [
-  "Export to File"
+ "lng_stats_boosts_loading": [
+  "Loading boosts list..."
  ],
- "lng_stats_export_done": [
-  "Statistics saved to {file}."
+ "lng_stats_boosts_loading_subtext": [
+  "Please wait a few moments while we generate your stats."
+ ],
+ "lng_stats_day_month": [
+  "{days_count} {month}"
+ ],
+ "lng_stats_day_month_year": [
+  "{days_count} {month} {year}"
+ ],
+ "lng_stats_earn_loading": [
+  "Loading rewards info..."
+ ],
+ "lng_stats_earn_loading_subtext": [
+  "Please wait a few moments while we generate your stats."
+ ],
+ "lng_stats_inviters_title": [
+  "Top inviters"
+ ],
+ "lng_stats_loading": [
+  "Loading stats..."
+ ],
+ "lng_stats_loading_subtext": [
+  "Please wait a few moments while we generate your stats."
+ ],
+ "lng_stats_member_bans": [
+  "{count} ban",
+  "{count} bans"
+ ],
+ "lng_stats_member_characters": [
+  "{count} symbol per message",
+  "{count} symbols per message"
+ ],
+ "lng_stats_member_deletions": [
+  "{count} deletion",
+  "{count} deletions"
+ ],
+ "lng_stats_member_invitations": [
+  "{count} invitation",
+  "{count} invitations"
+ ],
+ "lng_stats_member_messages": [
+  "{count} message",
+  "{count} messages"
+ ],
+ "lng_stats_members_title": [
+  "Top members"
+ ],
+ "lng_stats_message_title": [
+  "Message Statistic"
+ ],
+ "lng_stats_overview_enabled_notifications": [
+  "Enabled Notifications"
+ ],
+ "lng_stats_overview_group_mean_post_count": [
+  "Posting Members"
+ ],
+ "lng_stats_overview_group_mean_view_count": [
+  "Viewing Members"
+ ],
+ "lng_stats_overview_mean_share_count": [
+  "Shares Per Post"
+ ],
+ "lng_stats_overview_mean_story_reactions_count": [
+  "Reactions Per Story"
+ ],
+ "lng_stats_overview_mean_story_share_count": [
+  "Shares Per Story"
+ ],
+ "lng_stats_overview_mean_story_view_count": [
+  "Views Per Story"
+ ],
+ "lng_stats_overview_mean_view_count": [
+  "Views Per Post"
+ ],
+ "lng_stats_overview_member_count": [
+  "Followers"
+ ],
+ "lng_stats_overview_message_private_shares": [
+  "Private Shares"
+ ],
+ "lng_stats_overview_message_public_share": [
+  "{count} public share",
+  "{count} public shares"
+ ],
+ "lng_stats_overview_message_public_shares": [
+  "Public Shares"
+ ],
+ "lng_stats_overview_message_views": [
+  "Views"
+ ],
+ "lng_stats_overview_messages": [
+  "Messages"
+ ],
+ "lng_stats_overview_title": [
+  "Overview"
+ ],
+ "lng_stats_recent_messages_shares": [
+  "{count} share",
+  "{count} shares"
+ ],
+ "lng_stats_recent_messages_title": [
+  "Recent posts"
+ ],
+ "lng_stats_recent_messages_views": [
+  "{count} view",
+  "{count} views"
+ ],
+ "lng_stats_story_title": [
+  "Story Statistic"
+ ],
+ "lng_stats_title": [
+  "Statistics"
+ ],
+ "lng_stats_weekday_day_month_time": [
+  "{day}, {days_count} {month} {time}"
+ ],
+ "lng_stats_weekday_day_month_year": [
+  "{day}, {days_count} {month} {year}"
+ ],
+ "lng_stats_zoom_out": [
+  "Zoom Out"
  ],
  "lng_status_lastseen_date": [
   "last seen {date}"
  ],
- "lng_stickers_group_from_featured": [
-  "Choose from trending stickers"
+ "lng_sticker_premium_text": [
+  "This set contains premium stickers like this one."
+ ],
+ "lng_sticker_premium_title": [
+  "With Effects"
+ ],
+ "lng_sticker_premium_view": [
+  "View"
  ],
  "lng_stickers_group_from_your": [
   "Choose from your stickers"
@@ -1932,160 +3302,14 @@
  "lng_stickers_group_set": [
   "Group sticker set"
  ],
- "lng_suggest_accept_send": [
-  "Publish"
+ "lng_sure_delete_channel": [
+  "Are you sure you want to delete this channel? All subscribers will be removed and all messages will be lost."
  ],
- "lng_suggest_accept_title": [
-  "Accept Terms"
- ],
- "lng_suggest_action_accept": [
-  "Accept"
- ],
- "lng_suggest_action_change": [
-  "Suggest Changes"
- ],
- "lng_suggest_action_decline": [
-  "Decline"
- ],
- "lng_suggest_action_price_free": [
-  "Free"
- ],
- "lng_suggest_action_price_label": [
-  "Price"
- ],
- "lng_suggest_action_time_any": [
-  "Anytime"
- ],
- "lng_suggest_action_time_label": [
-  "Time"
- ],
- "lng_suggest_bar_dated": [
-  "Publish on {date}"
- ],
- "lng_suggest_bar_priced": [
-  "{amount} for publishing anytime."
- ],
- "lng_suggest_bar_text": [
-  "Click to offer a price for publishing."
- ],
- "lng_suggest_bar_title": [
-  "Suggest a Post Below"
- ],
- "lng_suggest_change_price_label": [
-  "New Price"
- ],
- "lng_suggest_change_time_label": [
-  "New Time"
- ],
- "lng_suggest_decline_title": [
-  "Decline"
- ],
- "lng_suggest_low_ton_fragment": [
-  "Add Funds via Fragment"
- ],
- "lng_suggest_low_ton_title": [
-  "{amount} Grams Needed"
- ],
- "lng_suggest_menu_edit_message": [
-  "Edit Message"
- ],
- "lng_suggest_menu_edit_price": [
-  "Edit Price"
- ],
- "lng_suggest_menu_edit_time": [
-  "Edit Time"
- ],
- "lng_suggest_options_change": [
-  "Suggest Changes"
- ],
- "lng_suggest_options_date": [
-  "Time"
- ],
- "lng_suggest_options_date_any": [
-  "Anytime"
- ],
- "lng_suggest_options_date_now": [
-  "Publish Now"
- ],
- "lng_suggest_options_date_publish": [
-  "Publish"
- ],
- "lng_suggest_options_offer": [
-  "Offer {amount}"
- ],
- "lng_suggest_options_offer_free": [
-  "Offer for Free"
- ],
- "lng_suggest_options_stars_offer": [
-  "Offer Stars"
- ],
- "lng_suggest_options_stars_request": [
-  "Request Stars"
- ],
- "lng_suggest_options_title": [
-  "Suggest a Message"
- ],
- "lng_suggest_options_ton_offer": [
-  "Offer Grams"
- ],
- "lng_suggest_options_ton_price": [
-  "Enter Price in Grams"
- ],
- "lng_suggest_options_ton_price_about": [
-  "Choose how many Grams to pay to publish this message."
- ],
- "lng_suggest_options_ton_request": [
-  "Request Grams"
- ],
- "lng_suggest_options_update": [
-  "Update Terms"
- ],
- "lng_suggest_options_update_date": [
-  "Update Time"
- ],
- "lng_suggest_options_you_get_ton": [
-  "You will receive {count} Gram ({percent}) for publishing this post.",
-  "You will receive {count} Grams ({percent}) for publishing this post."
- ],
- "lng_suggest_stars_amount": [
-  "{count} Star",
-  "{count} Stars"
- ],
- "lng_tag_info_admins_only": [
-  "Only admins can assign member tags in this group."
- ],
- "lng_tag_info_edit_my_tag": [
-  "Edit My Tag"
- ],
- "lng_tag_info_preview_admin": [
-  "Admin Tag"
- ],
- "lng_tag_info_preview_member": [
-  "Member Tag"
- ],
- "lng_tag_info_preview_owner": [
-  "Owner Tag"
- ],
- "lng_tag_info_text_admin": [
-  "This green tag {emoji} is {author}'s admin tag in {group}."
- ],
- "lng_tag_info_text_owner": [
-  "This purple tag {emoji} is {author}'s owner tag in {group}."
- ],
- "lng_tag_info_title_admin": [
-  "Admin Tags"
- ],
- "lng_tag_info_title_owner": [
-  "Owner Tags"
+ "lng_sure_delete_group_history": [
+  "Are you sure you want to delete all messages in \"{group}\"?This action cannot be undone."
  ],
  "lng_text_copied": [
   "Text copied to clipboard."
- ],
- "lng_translate_cocoon_link": [
-  "How does it work?"
- ],
- "lng_translate_cocoon_menu": [
-  "Translations are powered by**{emoji} Cocoon**. {link}"
  ],
  "lng_ttl_about_duration1": [
   "1 day"
@@ -2105,6 +3329,12 @@
  "lng_ttl_edit_about_channel": [
   "Automatically delete new messages sent in this channel after a certain period of time."
  ],
+ "lng_ttl_edit_about_group": [
+  "Automatically delete new messages sent in this chat after a certain period of time."
+ ],
+ "lng_unread_bar_some": [
+  "Unread messages"
+ ],
  "lng_upload_show_file": [
   "Show file"
  ],
@@ -2114,14 +3344,26 @@
  "lng_user_action_upload_file": [
   "{user} is sending a file"
  ],
+ "lng_username_by_phone_not_found": [
+  "User {phone} not found."
+ ],
+ "lng_via_link_send": [
+  "Send Invite Link"
+ ],
  "lng_view_button_channel": [
   "View channel"
+ ],
+ "lng_view_button_emojipack": [
+  "View emoji"
  ],
  "lng_view_button_group": [
   "View group"
  ],
  "lng_view_button_message": [
   "View message"
+ ],
+ "lng_view_button_stickerset": [
+  "View stickers"
  ],
  "lng_voice_speed_fast": [
   "Fast"
@@ -2143,26 +3385,8 @@
   "{count}w",
   "{count}w"
  ],
- "lng_welcome_messages_delete_all": [
-  "Delete All"
- ],
- "lng_welcome_messages_delete_all_sure": [
-  "Are you sure you want to delete all welcome messages?"
- ],
- "lng_welcome_messages_empty_about": [
-  "Automatically greet new members when they join."
- ],
- "lng_welcome_messages_empty_title": [
-  "Create a Welcome Message"
- ],
- "lng_welcome_messages_placeholder": [
-  "Add a Welcome Message"
- ],
- "lng_welcome_messages_preview_about": [
-  "New members will see these messages when they join"
- ],
- "lng_welcome_messages_title": [
-  "Welcome Message"
+ "lng_wont_be_notified": [
+  "Subscribers will receive a silent notification."
  ],
  "lng_years": [
   "{count} year",

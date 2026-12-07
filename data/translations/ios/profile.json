@@ -12,9 +12,6 @@
  "Attachment.ProfileMusic": [
   "PROFILE MUSIC"
  ],
- "Attachment.SelectFromFiles": [
-  "Select from Files"
- ],
  "AvatarEditor.Emoji": [
   "Emoji"
  ],
@@ -50,6 +47,9 @@
  ],
  "AvatarEditor.SwitchToStickers": [
   "SWITCH TO STICKERS"
+ ],
+ "Birthday.FloodError": [
+  "Sorry, you can’t change your birthday so often."
  ],
  "Bot.GenericBotStatus": [
   "bot"
@@ -118,9 +118,6 @@
  "Common.Delete": [
   "Delete"
  ],
- "Common.Done": [
-  "Done"
- ],
  "Common.Edit": [
   "Edit"
  ],
@@ -129,9 +126,6 @@
  ],
  "Common.OK": [
   "OK"
- ],
- "Common.Search": [
-  "Search"
  ],
  "ContactInfo.BirthdayLabel": [
   "birthday"
@@ -173,9 +167,6 @@
  ],
  "Conversation.UsernameCopied": [
   "Username copied to clipboard."
- ],
- "DialogList.SavedMessages": [
-  "Saved Messages"
  ],
  "DialogList.Title": [
   "Chats"
@@ -460,12 +451,6 @@
  "GroupInfo.ScamGroupWarning": [
   "⚠️ Warning: Many users reported this group as a scam or a fake account. Please be careful, especially if it asks you for money."
  ],
- "GroupInfo.SetGroupPhotoDelete": [
-  "Remove Photo"
- ],
- "InviteLink.QRCode.Share": [
-  "Share QR Code"
- ],
  "LastSeen.Lately": [
   "last seen recently"
  ],
@@ -474,9 +459,6 @@
  ],
  "LastSeen.WithinAWeek": [
   "last seen within a week"
- ],
- "MediaEditor.Audio.Title": [
-  "Audio"
  ],
  "MediaPicker.RemovePhoto": [
   "Remove Photo"
@@ -568,6 +550,9 @@
  "MyProfile.HoursRemoveConfirmation.Action": [
   "Remove"
  ],
+ "MyProfile.HoursRemoveConfirmation.Title": [
+  "Are you sure you want to remove business hours?"
+ ],
  "MyProfile.LocationActionCopy": [
   "Copy Address"
  ],
@@ -582,6 +567,9 @@
  ],
  "MyProfile.LocationRemoveConfirmation.Action": [
   "Remove"
+ ],
+ "MyProfile.LocationRemoveConfirmation.Title": [
+  "Are you sure you want to remove location?"
  ],
  "MyProfile.PhoneActionCopy": [
   "Copy Number"
@@ -607,6 +595,9 @@
  "MyProfile.UsernameActionEdit": [
   "Edit Username"
  ],
+ "NameColor.AddProfileIcons": [
+  "Add Icons To Profile"
+ ],
  "NameColor.ChatPreview.LinkSite": [
   "Telegram"
  ],
@@ -621,6 +612,9 @@
  ],
  "NameColor.ChatPreview.ReplyText.Account": [
   "Reply to your message"
+ ],
+ "NameColor.GiftTitle": [
+  "USE A GIFT"
  ],
  "NameColor.TooltipPremium.Account": [
   "Subscribe to [Telegram Premium]() to choose a custom color for your name."
@@ -693,6 +687,10 @@
   "Opens in one hour",
   "Opens in %d hours"
  ],
+ "PeerInfo.BusinessHours.StatusOpensInMinutes": [
+  "Opens in one minute",
+  "Opens in %d minutes"
+ ],
  "PeerInfo.BusinessHours.TimezoneSwitchBusiness": [
   "local time"
  ],
@@ -740,6 +738,12 @@
  ],
  "PeerInfo.Gifts.ChannelNotify": [
   "Notify About New Gifts"
+ ],
+ "PeerInfo.Gifts.CollectionLimitReached.Text": [
+  "Please remove one of the existing collections to add a new one."
+ ],
+ "PeerInfo.Gifts.CollectionLimitReached.Title": [
+  "Limit Reached"
  ],
  "PeerInfo.Gifts.Collections.Add": [
   "Add Collection"
@@ -804,6 +808,9 @@
  "PeerInfo.Gifts.RemoveCollectionAction": [
   "Remove"
  ],
+ "PeerInfo.Gifts.RemoveCollectionConfirmation": [
+  "This will remove the collection."
+ ],
  "PeerInfo.Gifts.RemovedFromCollection": [
   "The gift has been removed from **%@**."
  ],
@@ -837,6 +844,9 @@
  ],
  "PeerInfo.Gifts.ToastPinned.Text": [
   "Now it will always be shown on the top."
+ ],
+ "PeerInfo.Gifts.ToastPinned.TitleNew": [
+  "%@ Pinned"
  ],
  "PeerInfo.Gifts.ToastUnpinned.Text": [
   "Gift Unpinned."
@@ -921,9 +931,6 @@
  "PeerInfo.QRCode.Scan": [
   "Scan QR Code"
  ],
- "PeerInfo.QRCode.Title": [
-  "QR Code"
- ],
  "PeerInfo.SetEmojiStatus": [
   "Set Emoji Status"
  ],
@@ -935,6 +942,9 @@
  ],
  "PeerInfo.Tabs.SetMainTab": [
   "Set as Main Tab"
+ ],
+ "PeerInfo.Tabs.SetMainTab.Succeed": [
+  "Tab order changed."
  ],
  "PeerInfo.ToastNoteCopied": [
   "Note copied to clipboard."
@@ -1082,17 +1092,8 @@
  "ProfilePhoto.PublicPhoto": [
   "public photo"
  ],
- "ProfilePhoto.PublicVideo": [
-  "public photo"
- ],
  "ProfilePhoto.SetEmoji": [
   "Set Emoji"
- ],
- "ProfilePhoto.SetMainPhoto": [
-  "Set as Main Photo"
- ],
- "ProfilePhoto.SetMainVideo": [
-  "Set as Main Photo"
  ],
  "QrStudio.Colors.Profile": [
   "Colors"
@@ -1184,6 +1185,9 @@
  "ReportPeer.ReportReaction.Report": [
   "Report Reaction"
  ],
+ "ReportPeer.ReportReaction.Text": [
+  "Are you sure you want to report reactions from this user?"
+ ],
  "Settings.About.PrivacyHelpContacts": [
   "Only your contacts can see your bio. [Change >]()"
  ],
@@ -1238,14 +1242,14 @@
  "Settings.EditPhoto": [
   "Edit"
  ],
- "Settings.EditVideo": [
-  "Edit"
- ],
  "Settings.Logout": [
   "Log Out"
  ],
  "Settings.MyProfile": [
   "My Profile"
+ ],
+ "Settings.PersonalChannelAddedToast": [
+  "Personal channel added."
  ],
  "Settings.PersonalChannelEmptyValue": [
   "Add"
@@ -1256,23 +1260,23 @@
  "Settings.PersonalChannelRemove": [
   "Hide Channel"
  ],
+ "Settings.PersonalChannelRemovedToast": [
+  "Personal channel removed."
+ ],
  "Settings.PersonalChannelSelectSubtitle": [
   "select your channel"
  ],
  "Settings.PersonalChannelSelectTitle": [
   "Channel"
  ],
+ "Settings.PersonalChannelUpdatedToast": [
+  "Personal channel updated."
+ ],
  "Settings.PhoneNumber": [
   "Number"
  ],
- "Settings.RemoveVideo": [
-  "Remove Photo"
- ],
  "Settings.SavedMessages": [
   "Saved Messages"
- ],
- "Settings.SetNewProfilePhotoOrVideo": [
-  "Set New Photo"
  ],
  "Settings.SetPhoto": [
   "Set Photo"
@@ -1289,14 +1293,8 @@
  "Settings.YourColor": [
   "Your Color"
  ],
- "ShareMenu.CopyShareLink": [
-  "Copy Link"
- ],
- "ShareMenu.SelectChats": [
-  "Select chats"
- ],
- "ShareScreen.Title": [
-  "Share with"
+ "SharedMedia.CalendarTooltip": [
+  "Tap on this icon for calendar view"
  ],
  "SharedMedia.CommonGroupCount": [
   "%@ group in common",
@@ -1382,8 +1380,8 @@
  "Stories.AlbumEmptyButton": [
   "Add to Album"
  ],
- "Stories.CreateAlbum.Placeholder": [
-  "Title"
+ "Stories.DeleteAlbum.Confirmation": [
+  "Delete %@?"
  ],
  "Stories.MenuDeleteAlbum": [
   "Delete Album"
@@ -1397,11 +1395,12 @@
  "Stories.StatusEmpty": [
   "no stories"
  ],
- "Story.Footer.NoViews": [
-  "No views yet"
+ "Stories.ToastAddedToFolder": [
+  "Story added to album.",
+  "%@ stories added to album."
  ],
- "Story.HeaderYourStory": [
-  "Your story"
+ "Stories.ToastAlbumNotAvailable": [
+  "This album is no longer available."
  ],
  "StoryList.ArchiveDescription": [
   "Only you can see archived stories unless you choose to post them to your profile."
@@ -1417,10 +1416,6 @@
  ],
  "SuggestBirthdate.Suggest.Title": [
   "%@'s Birthday"
- ],
- "Time.HoursAgo": [
-  "%@ hour ago",
-  "%@ hours ago"
  ],
  "Time.PreciseDate_m9": [
   "Sep %1$@, %2$@ at %3$@"
@@ -1501,6 +1496,9 @@
  "UserInfo.ResetToOriginalAlertReset": [
   "Reset"
  ],
+ "UserInfo.ResetToOriginalAlertText": [
+  "Are you sure you want to reset to %@'s original photo?"
+ ],
  "UserInfo.ScamBotWarning": [
   "⚠️ Warning: Many users reported this account as a scam or a fake account. Please be careful, especially if it asks you for money."
  ],
@@ -1518,6 +1516,9 @@
  ],
  "UserInfo.StartSecretChat": [
   "Start Secret Chat"
+ ],
+ "UserInfo.StartSecretChatConfirmation": [
+  "Are you sure you want to start a secret chat with%@?"
  ],
  "UserInfo.StartSecretChatStart": [
   "Start"

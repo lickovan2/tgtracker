@@ -1,134 +1,66 @@
 {
- "ActionAddedPollOption": [
-  "%1$s added \"%2$s\" to the poll"
+ "ActionChatOwnerLeft": [
+  "The chat owner left"
  ],
- "ActionAddedPollOptionMsg": [
-  "%1$s added \"%2$s\" to the poll \"%3$s\""
+ "ActionChatOwnerLeftTo": [
+  "The chat owner left. Unless they return, %1$s will become the new owner"
  ],
- "ActionAddedPollOutOption": [
-  "You added \"%1$s\" to the poll"
+ "ActionChecklistAddOutMsg": [
+  "You added %1$s to \"%2$s\" checklist"
  ],
- "ActionAddedPollOutOptionMsg": [
-  "You added \"%1$s\" to the poll \"%2$s\""
+ "ActionGeneralTopicClosed": [
+  "%1$s closed general topic"
  ],
- "ActionChatAddedToCommunity": [
-  "This chat was added to community \"%1$s\""
+ "ActionGeneralTopicClosedOut": [
+  "You closed general topic"
  ],
- "ActionChatAddedToCommunityUnknown": [
-  "This chat was added to community"
+ "ActionGeneralTopicReopened": [
+  "%1$s reopened general topic"
  ],
- "ActionChatOwnerChanged": [
-  "%1$s is a new owner of this chat"
- ],
- "ActionChatRemovedFromCommunity": [
-  "This chat was removed from community"
- ],
- "ActionChecklistAdd": [
-  "%1$s added %2$s to checklist"
- ],
- "ActionChecklistAddMsg": [
-  "%1$s added %2$s to \"%3$s\" checklist"
- ],
- "ActionChecklistAddOut": [
-  "You added %1$s to checklist"
- ],
- "ActionChecklistMark": [
-  "%1$s marked %2$s as done, and %3$s as not done"
- ],
- "ActionChecklistMarkDone": [
-  "%1$s marked %2$s as done"
- ],
- "ActionChecklistMarkDoneOut": [
-  "You marked %1$s as done"
- ],
- "ActionChecklistMarkDoneTasks": [
-  "%2$s marked %1$s task as done",
-  "%2$s marked %1$s tasks as done"
- ],
- "ActionChecklistMarkDoneTasksOut": [
-  "You marked %1$s task as done",
-  "You marked %1$s tasks as done"
- ],
- "ActionChecklistMarkNotDone": [
-  "%1$s marked %2$s as not done"
- ],
- "ActionChecklistMarkNotDoneOut": [
-  "You marked %1$s as not done"
- ],
- "ActionChecklistMarkNotDoneTasks": [
-  "%2$s marked %1$s task as not done",
-  "%2$s marked %1$s tasks as not done"
- ],
- "ActionChecklistMarkNotDoneTasksOut": [
-  "You marked %1$s task as not done",
-  "You marked %1$s tasks as not done"
- ],
- "ActionChecklistMarkOut": [
-  "You marked %1$s as done, and %2$s as not done"
- ],
- "ActionCreatedManagedBot": [
-  "You created %1$s bot for %2$s to manage"
- ],
- "ActionDeletedPollOption": [
-  "%1$s removed \"%2$s\" from the poll"
- ],
- "ActionDeletedPollOptionMsg": [
-  "%1$s removed \"%2$s\" from the poll \"%3$s\""
- ],
- "ActionDeletedPollOutOption": [
-  "You removed \"%1$s\" from the poll"
- ],
- "ActionDeletedPollOutOptionMsg": [
-  "You removed \"%1$s\" from the poll \"%2$s\""
- ],
- "ActionPaidMessagesRefunded": [
-  "%2$s has refunded %3$s for %1$s message",
-  "%2$s has refunded %3$s for %1$s messages"
- ],
- "ActionPaidMessagesRefundedOut": [
-  "You have refunded %2$s for %1$s message",
-  "You have refunded %2$s for %1$s messages"
+ "ActionGeneralTopicReopenedOut": [
+  "You reopened general topic"
  ],
  "ActionPinnedStory": [
   "%1$s pinned a **story**"
  ],
- "ActionPriceChanged": [
-  "%2$s changed price to %1$s Star per message",
-  "%2$s changed price to %1$s Stars per message"
+ "ActionTopicChangedIcon": [
+  "%2$s changed the topic icon to %1$s"
  ],
- "ActionPriceChangedOut": [
-  "You changed price to %1$s Star per message",
-  "You changed price to %1$s Stars per message"
+ "ActionTopicChangedIconName": [
+  "%3$s changed the topic name and icon to %1$s %2$s"
  ],
- "ActionSharingDisabled": [
-  "%1$s disabled sharing in this chat"
+ "ActionTopicChangedIconNameOut": [
+  "You changed the topic name and icon to %1$s %2$s"
  ],
- "ActionSharingDisabledOut": [
-  "You disabled sharing in this chat"
+ "ActionTopicChangedIconOut": [
+  "You changed the topic icon to %1$s"
  ],
- "ActionSharingEnabled": [
-  "%1$s enabled sharing in this chat"
+ "ActionTopicClosed": [
+  "%3$s closed %1$s %2$s"
  ],
- "ActionSharingEnabledOut": [
-  "You enabled sharing in this chat"
+ "ActionTopicClosedOut": [
+  "You closed %1$s %2$s"
  ],
- "ActionSharingRequest": [
-  "%1$s would like to enable sharing in this chat"
+ "ActionTopicRenamedOut": [
+  "You renamed the topic to %1$s"
  ],
- "ActionSharingRequestExpired": [
-  "Sharing request has expired"
+ "ActionTopicReopened": [
+  "%3$s reopened %1$s %2$s"
  ],
- "ActionSharingRequestOut": [
-  "You suggested to enable sharing in this chat"
+ "ActionTopicReopenedOut": [
+  "You reopened %1$s %2$s"
  ],
- "ActionSharingStillDisabled": [
-  "Sharing in this chat is still disabled"
+ "ActionUnknownTopicClosed": [
+  "%1$s closed topic"
  ],
- "ActionSharingStillEnabled": [
-  "Sharing in this chat is still enabled"
+ "ActionUnknownTopicClosedOut": [
+  "You closed topic"
  ],
- "ActionTopicCreatedIcon": [
-  "The topic %1$s %2$s was created"
+ "ActionUnknownTopicReopened": [
+  "%1$s reopened topic"
+ ],
+ "ActionUnknownTopicReopenedOut": [
+  "You reopened topic"
  ],
  "AdOpenBot": [
   "Open Bot"
@@ -145,30 +77,8 @@
  "AllFaves": [
   "Favorites"
  ],
- "AndroidVersionWarningTitle": [
-  "Unsupported Android version"
- ],
  "AnonymousAdmin": [
   "Anonymous Admin"
- ],
- "AnonymousGiftedPremium": [
-  "Someone gifted you %1$s month of Telegram Premium for %2$s",
-  "Someone gifted you %1$s months of Telegram Premium for %2$s"
- ],
- "AnonymousGiftedPremiumCode": [
-  "Someone sent you a Gift Code for %1$s month of Telegram Premium",
-  "Someone sent you a Gift Code for %1$s months of Telegram Premium"
- ],
- "AnonymousGiftedPremiumCodeDays": [
-  "Someone sent you a Gift Code for %1$s day of Telegram Premium",
-  "Someone sent you a Gift Code for %1$s days of Telegram Premium"
- ],
- "AnonymousGiftedPremiumDays": [
-  "Someone gifted you %1$s day of Telegram Premium for %2$s",
-  "Someone gifted you %1$s days of Telegram Premium for %2$s"
- ],
- "AnonymousNumbers": [
-  "💎 Collectible Numbers"
  ],
  "AnyAsX": [
   "as %1$s"
@@ -179,9 +89,6 @@
  "AppUpdateOk": [
   "Update"
  ],
- "ArchivedEmojiInfo": [
-  "You can add up to %1$s emoji packs. Unused packs are archived when you add more."
- ],
  "AvatarsInReactionsAlways": [
   "Always"
  ],
@@ -191,100 +98,11 @@
  "AvatarsInReactionsSmartFilter": [
   "Limited"
  ],
- "BotAboutTextHint": [
-  "**Warning**: this will update the default bot information shown on the profile page for **all users**."
- ],
  "BotAppAllowed": [
   "You allowed this bot to message you when launched its \"%1$s\" app."
  ],
- "CallOngoingIncoming": [
-  "Ongoing Call"
- ],
- "CallOngoingOutgoing": [
-  "Outgoing Call"
- ],
- "CallProblemAppChannel": [
-  "Incoming calls don't pop up"
- ],
- "CallProblemAppChannelGuide": [
-  "Notifications of **Incoming Call Screen** are turned off, kept off the screen or hidden on the lock screen in the system settings, so incoming calls can't show over other apps and over the lock screen.Tap **Open settings of incoming calls**, let them pop on screen and show them on the lock screen."
- ],
- "CallProblemBackground": [
-  "Calls may not come while the app is closed"
- ],
- "CallProblemBackgroundAction": [
-  "Open battery settings"
- ],
- "CallProblemBackgroundGuide": [
-  "Background activity of **Telegram X** is restricted in the battery settings of your phone, so incoming calls may not come while the app is closed.Tap **Open battery settings**, then **Battery**, and lift the background restriction of Telegram X."
- ],
- "CallProblemChannel": [
-  "Incoming calls are silenced"
- ],
- "CallProblemChannelAction": [
-  "Open settings of incoming calls"
- ],
- "CallProblemChannelGuide": [
-  "Notifications of **Incoming Calls** of this account are silenced or turned off in the system settings, so incoming calls don't ring and don't show over the lock screen.Tap **Open settings of incoming calls** and let them make sound and pop on screen."
- ],
- "CallProblemFullScreen": [
-  "Calls can't show on the lock screen"
- ],
- "CallProblemFullScreenAction": [
-  "Allow calls on the lock screen"
- ],
- "CallProblemFullScreenGuide": [
-  "While the phone is locked, incoming calls come only as a notification: **Telegram X** isn't allowed to turn on the screen and show them."
- ],
- "CallProblemFullScreenSteps": [
-  "Open **Full-screen notifications** and turn on **Allow full-screen notifications from this app** so that you don't miss calls while the app is closed."
- ],
- "CallProblemFullScreenStepsSamsung": [
-  "Open **Full screen alerts** and turn on **Allow permission** so that you don't miss calls while the app is closed."
- ],
- "CallProblemOngoingChannel": [
-  "Calls in progress have no notification"
- ],
- "CallProblemOngoingChannelAction": [
-  "Open settings of ongoing calls"
- ],
- "CallProblemOngoingChannelGuide": [
-  "Notifications of **Ongoing Calls** are turned off in the system settings, so a call in progress has no notification to go back to it or hang up.Tap **Open settings of ongoing calls** and turn them on."
- ],
- "CallRingtoneUserHint": [
-  "You can set custom ringtone for specific users on their profile page."
- ],
- "CallSettingsReset": [
-  "Reset to Default"
- ],
- "CallSettingsResetConfirm": [
-  "Would you like to reset call settings to default?"
- ],
- "CallSettingsResetConfirmCustom": [
-  "Would you like to reset call settings to default including %1$s custom one?",
-  "Would you like to reset call settings to default including %1$s custom ones?"
- ],
- "CallSettingsResetOthers": [
-  "Reset for %1$s other account",
-  "Reset for %1$s other accounts"
- ],
- "CallTapToSeeCaller": [
-  "Tap to see who is calling"
- ],
- "CallUnlock": [
-  "Unlock"
- ],
- "CallUnlockToAnswer": [
-  "Unlock the app to answer the call"
- ],
  "ChannelReactionsAnonymous": [
   "Reactions in channels are anonymous"
- ],
- "ChatContentGroupJoinCommunity": [
-  "Joined the group from the community"
- ],
- "ChatContentGroupJoinCommunity_outgoing": [
-  "Joined the group from the community"
  ],
  "ChatContentProximityFromYouKm": [
   "%2$s is now within %1$s kilometer from you",
@@ -309,9 +127,6 @@
  "ChatContentProximityYouM": [
   "You are now within %1$s meter from %2$s",
   "You are now within %1$s meters from %2$s"
- ],
- "ChatContentWidget": [
-  "Widget"
  ],
  "ChatDisabledAudio": [
   "Only admins can send music in this group"
@@ -361,12 +176,6 @@
  "ClearRecentReactionsAction": [
   "Clear Recent Reactions"
  ],
- "ClearSavedMessages": [
-  "Delete all Saved Messages"
- ],
- "ClearSavedMessagesSecondaryConfirm": [
-  "**No, seriously.**This will delete **all Saved Messages**. There will be no way to restore them."
- ],
  "Comment": [
   "Comment"
  ],
@@ -379,21 +188,8 @@
  "CopyReportDataInfo": [
   "Use when submitting a bug report"
  ],
- "CountryCode": [
-  "Country code"
- ],
- "CountryLimit": [
-  "You can select only up to %1$s country",
-  "You can select only up to %1$s countries"
- ],
- "DeleteCallHistory": [
-  "Delete call history"
- ],
- "DeleteCallHistoryConfirm": [
-  "**Warning!**Do you want to delete **entire** call history? This will delete all associated call messages in corresponding chats.This action cannot be undone."
- ],
- "DeleteCallHistoryForEveryone": [
-  "Delete for everyone"
+ "CustomTitleEmoji": [
+  "Member tag must not include emoji"
  ],
  "DeleteChatHistoryForAllUsers": [
   "Clear for all members"
@@ -404,14 +200,23 @@
  "DownloadUpdateSize": [
   "Download update (%1$s)"
  ],
+ "EditAdminTag": [
+  "Edit Admin Tag"
+ ],
+ "EditMemberTag": [
+  "Edit Member Tag"
+ ],
+ "EditOwnerTag": [
+  "Edit Owner Tag"
+ ],
+ "EditPrivacyAudio": [
+  "Saved Music"
+ ],
  "EditPrivacyBio": [
   "Bio"
  ],
  "EditPrivacyVoice": [
   "Send Me Voice Messages"
- ],
- "EndsInDuration": [
-  "ends in %1$s"
  ],
  "EventLogForumTopicClosed": [
   "%1$s closed topic %2$s"
@@ -455,8 +260,8 @@
  "EventLogForumTopicUnhiddenYou": [
   "You made topic %1$s visible"
  ],
- "EventLogPermissionEditTag": [
-  "Edit own tag"
+ "EventLogPermissionReactToMessages": [
+  "React to messages"
  ],
  "EventLogPermissionSendAudio": [
   "Send music"
@@ -482,12 +287,6 @@
  "EventLogPromotedEditStories": [
   "Edit stories of others"
  ],
- "EventLogPromotedManageTags": [
-  "Edit member tags"
- ],
- "EventLogPromotedManageWelcomeMessages": [
-  "Manage welcome messages"
- ],
  "EventLogPromotedPostStories": [
   "Post stories"
  ],
@@ -512,8 +311,8 @@
  "EventLogReactionsRemoved2": [
   "– Removed:"
  ],
- "EventLogRestrictedEditTag": [
-  "Edit own tag"
+ "EventLogRestrictedReactToMessages": [
+  "React to messages"
  ],
  "EventLogRestrictedSendAudio": [
   "Send music"
@@ -533,60 +332,8 @@
  "EventLogRestrictedSendVoiceNotes": [
   "Send voice messages"
  ],
- "EventLogTagRemoved": [
-  "%2$s removed tag for %3$s \"%1$s\""
- ],
- "EventLogTagRemovedYour": [
-  "%2$s removed your tag \"%1$s\""
- ],
- "EventLogTagSet": [
-  "%2$s set tag for %3$s \"%1$s\""
- ],
- "EventLogTagSetYour": [
-  "%2$s set your tag \"%1$s\""
- ],
- "EventLogTagYouRemoved": [
-  "You removed tag for %2$s \"%1$s\""
- ],
- "EventLogTagYouSet": [
-  "You set tag for %2$s \"%1$s\""
- ],
- "EventLogTranslationOff": [
-  "%1$s disabled auto-translation"
- ],
- "EventLogTranslationOffYou": [
-  "You disabled auto-translation"
- ],
- "EventLogTranslationOn": [
-  "%1$s enabled auto-translation"
- ],
- "EventLogTranslationOnYou": [
-  "You enabled auto-translation"
- ],
  "Fake": [
   "Fake"
- ],
- "FullScreenAlerts": [
-  "Full screen alerts"
- ],
- "FullScreenNotifications": [
-  "Full-screen notifications"
- ],
- "GiftedPremium": [
-  "%2$s gifted you %1$s month of Telegram Premium for %3$s",
-  "%2$s gifted you %1$s months of Telegram Premium for %3$s"
- ],
- "GiftedPremiumCode": [
-  "%2$s sent you a Gift Code for %1$s month of Telegram Premium",
-  "%2$s sent you a Gift Code for %1$s months of Telegram Premium"
- ],
- "GiftedPremiumCodeDays": [
-  "%2$s sent you a Gift Code for %1$s day of Telegram Premium",
-  "%2$s sent you a Gift Code for %1$s days of Telegram Premium"
- ],
- "GiftedPremiumDays": [
-  "%2$s gifted you %1$s day of Telegram Premium for %3$s",
-  "%2$s gifted you %1$s days of Telegram Premium for %3$s"
  ],
  "HideMedia": [
   "Hide media"
@@ -664,143 +411,41 @@
  "NoResultsToShowDesc": [
   "Try changing your search query."
  ],
- "NotificationChannelCommonCalls": [
-  "Default ringtone settings for all incoming calls."
- ],
- "NotificationChannelCustomCalls": [
-  "Calls: %1$s"
- ],
- "NotificationChannelIncomingCallScreen": [
-  "Incoming Call Screen"
- ],
- "NotificationChannelIncomingCalls": [
-  "Incoming Calls"
- ],
- "NotificationChannelOngoingCalls": [
-  "Ongoing Calls"
- ],
- "NotificationChannelUserCalls": [
-  "Custom ringtone settings for calls from %1$s."
- ],
- "NotificationsGuideBlockedAll2": [
-  "Notifications from Telegram are blocked in your device settings. Incoming calls don't show either: they can only ring, and you answer them in the app.To enable notifications:• Tap System Notification Settings.• Turn on Show Notifications."
- ],
- "NotificationsGuideBlockedApp2": [
-  "Notifications from Telegram are blocked in system settings. Incoming calls don't show either: they can only ring, and you answer them in the app. Tap System Notification Settings to unblock notifications."
- ],
- "NotificationsGuideBlockedCategory2": [
-  "Notifications for the current account are disabled in system settings. Incoming calls of this account still ring and show: Telegram X rings them by itself.To enable notifications:• Tap System Notification Settings• Find the \"%1$s\" notification category• Turn the toggle on to unblock notifications."
- ],
- "NotificationsGuidePermission2": [
-  "Notifications from Telegram are blocked in your system settings. Incoming calls don't show either: they can only ring, and you answer them in the app.To enable notifications:• Go to system settings – Applications – Telegram X.• Tap Notifications – Allow notifications."
- ],
  "PR": [
   "PR #%1$d"
- ],
- "PasscodeRequireForCalls": [
-  "Require for Incoming Calls"
- ],
- "PasscodeRequireForCallsInfo": [
-  "If enabled, you will not be able to answer incoming calls without unlocking the app with Passcode Lock first."
  ],
  "PersonalDetails": [
   "Personal Details"
  ],
- "PollDescription": [
-  "Description (optional)"
+ "PrivacyAudioContacts": [
+  "Only contacts can see your saved music"
  ],
- "PollDescriptionEmpty": [
-  "Add a description"
+ "PrivacyAudioContactsExcept": [
+  "Only contacts (%1$s) can see your saved music"
  ],
- "PollDescriptionInfo": [
-  "Description will be displayed above the poll title."
+ "PrivacyAudioEverybody": [
+  "Everybody can see your saved music"
  ],
- "PollSettingAdding": [
-  "Allow Adding Options"
+ "PrivacyAudioEverybodyExcept": [
+  "Everybody (%1$s) can see your saved music"
  ],
- "PollSettingAddingOff": [
-  "Participants can't suggest new options"
+ "PrivacyAudioExceptionContacts": [
+  "Visible only for contacts"
  ],
- "PollSettingAddingOn": [
-  "Participants can suggest new options"
+ "PrivacyAudioExceptionOff": [
+  "Hidden"
  ],
- "PollSettingCountries": [
-  "Limit by Country"
+ "PrivacyAudioExceptionOn": [
+  "Visible"
  ],
- "PollSettingCountriesOff": [
-  "Users from all countries can vote"
+ "PrivacyAudioNobody": [
+  "Nobody can see your saved music"
  ],
- "PollSettingCountriesOn": [
-  "Only users from selected countries can vote"
+ "PrivacyAudioNobodyExcept": [
+  "Nobody (%1$s) can see your saved music"
  ],
- "PollSettingCountriesOnSpecific": [
-  "Only users from %1$s"
- ],
- "PollSettingDuration": [
-  "Limit Duration"
- ],
- "PollSettingDurationOff": [
-  "Automatically close voting at the set time"
- ],
- "PollSettingDurationOn": [
-  "Voting closes at %1$s"
- ],
- "PollSettingHideResults": [
-  "Hide Results"
- ],
- "PollSettingHideResultsOff": [
-  "Results are shown upon voting"
- ],
- "PollSettingHideResultsOn": [
-  "Results are shown once voting is closed"
- ],
- "PollSettingMembers": [
-  "Restrict to Subscribers"
- ],
- "PollSettingMembersOff": [
-  "Non-subscribed users can vote"
- ],
- "PollSettingMembersOn": [
-  "Only subscribers joined 24+ hours ago can vote"
- ],
- "PollSettingMultipleOff": [
-  "Only one option can be selected"
- ],
- "PollSettingMultipleOn": [
-  "More than one option can be selected"
- ],
- "PollSettingQuizOff": [
-  "Enable to set the right answer"
- ],
- "PollSettingQuizOn": [
-  "Choose the only right answer"
- ],
- "PollSettingRevoting": [
-  "Allow Revoting"
- ],
- "PollSettingRevotingOff": [
-  "Voters can vote only once"
- ],
- "PollSettingRevotingOn": [
-  "Voters can change their vote"
- ],
- "PollSettingShowVoters": [
-  "Show Who Voted"
- ],
- "PollSettingShowVotersOff": [
-  "Voters are anonymous"
- ],
- "PollSettingShowVotersOn": [
-  "Display voter on each option"
- ],
- "PollSettingShuffle": [
-  "Shuffle Options"
- ],
- "PollSettingShuffleOff": [
-  "Voters see options in the same order"
- ],
- "PollSettingShuffleOn": [
-  "Options are shuffled for each voter"
+ "PrivacyAudioTitle": [
+  "Saved Music"
  ],
  "PrivacyShowBioContacts": [
   "Only contacts can see your bio"
@@ -856,12 +501,6 @@
   "You are now within %1$s meter from %2$s",
   "You are now within %1$s meters from %2$s"
  ],
- "ProxyLinkUnsupported": [
-  "Proxy link is invalid."
- ],
- "QuizDescriptionInfo": [
-  "Description will be displayed above the quiz title."
- ],
  "ReactionAvatarsInfo": [
   "When limited, avatars display only in scenarios when you are likely to recognise the user."
  ],
@@ -881,39 +520,33 @@
  "RecentAdmins": [
   "Admins"
  ],
- "ReminderSetBirthdate": [
-  "Let people know when you're celebrating"
+ "ReminderSetLoginEmail": [
+  "Set login email"
  ],
- "ReminderSetBirthdateText": [
-  "Add your birthday"
+ "ReminderSetLoginEmailHide": [
+  "Hide Suggestion"
+ ],
+ "ReminderSetLoginEmailText": [
+  "Ensure you can receive login codes"
  ],
  "RequestJoinGroup": [
   "Request to Join Group"
  ],
- "RequirePasscodeToAnswerDisabled": [
-  "Enable Passcode to activate this feature"
- ],
  "Resend": [
   "Resend"
  ],
- "RightWelcomeMessages": [
-  "Manage welcome messages"
+ "RightTags": [
+  "Edit Member Tags"
  ],
- "RingtoneSilent": [
-  "Silent"
+ "RightTagsOwn": [
+  "Edit Own Tags"
  ],
- "RingtoneSystemDefault": [
-  "System Default"
- ],
- "RingtoneTelegramCall": [
-  "Telegram Call"
+ "ScanQRLinkHint": [
+  "Go to Settings > Devices > Add Device to sign in with QR code."
  ],
  "SearchApproximateResults": [
   "~%1$s result",
   "~%1$s results"
- ],
- "SearchCountry": [
-  "Search…"
  ],
  "SearchExactlyResults": [
   "%1$s result",
@@ -928,24 +561,6 @@
  "SessionAttemptDetails": [
   "Login Attempt Details"
  ],
- "SessionSnapshot": [
-  "Session Snapshot"
- ],
- "SessionSnapshotDesc": [
-  "Send private authorization data"
- ],
- "SessionSnapshotInfo": [
-  "Session snapshots are archives that include all your authorization data that you must never share with anyone. Would you like to delete them?"
- ],
- "SessionSnapshotWarning": [
-  "**Warning!**The snapshot you are about to send contains access to your Telegram account.Don't send or forward it to anyone, unless you know what you are doing."
- ],
- "SessionSnapshots": [
-  "Session Snapshots"
- ],
- "SetBotPhoto": [
-  "Set Bot Photo"
- ],
  "ShowInDiscussionGroup": [
   "Show in discussion group"
  ],
@@ -959,20 +574,17 @@
  "StatsMessageSharesPublic": [
   "Public Shares"
  ],
- "SyncContactsProgress": [
-  "Uploading contacts…"
+ "SyncHintUnavailable2": [
+  "Tap Settings > Permissions, and turn Contacts on to allow **%1$s** access to your contacts to find them on Telegram."
  ],
  "TextFormatClear": [
   "Clear formatting"
  ],
- "UserBirthdate": [
-  "Birthday"
+ "UserRestrictionsReactToMessages": [
+  "React to Messages"
  ],
  "UsernamePurchasable": [
   "This username is unavailable. However, it is available for purchase. [Learn more…](%1$s)"
- ],
- "VibrateEnabled": [
-  "Enabled"
  ],
  "ViewSourceCodeChanges": [
   "Changes in Source Code"
@@ -995,14 +607,11 @@
   "View %1$s reply",
   "View %1$s replies"
  ],
- "VoipMicrophoneOff": [
-  "Microphone is off. Open the call to turn it on"
+ "WhoCanSeeAudio": [
+  "Who can see your saved music?"
  ],
- "WaitingResultsPoll": [
-  "Results will be revealed once voting is closed"
- ],
- "WaitingResultsQuiz": [
-  "Results will be revealed once quiz is stopped"
+ "WhoCanSeeAudioInfo": [
+  "You can restrict who can see your saved music with granular precision."
  ],
  "WhoCanSeeBio": [
   "Who can see your bio?"
@@ -1010,43 +619,14 @@
  "WhoCanSeeBioInfo": [
   "You can restrict who can see the bio on your profile with granular precision."
  ],
- "WhoCanSeeBirthdate": [
-  "Who can see your birthday?"
- ],
- "WhoCanSeeBirthdateInfo": [
-  "You can restrict who can see the birthday on your profile with granular precision."
- ],
  "XofApproximateY": [
   "%1$s of ~%2$s"
- ],
- "YouGiftedPremium": [
-  "You gifted %1$s month of Telegram Premium for %2$s",
-  "You gifted %1$s months of Telegram Premium for %2$s"
- ],
- "YouGiftedPremiumCodeDays": [
-  "You sent Gift Code for %1$s day of Telegram Premium",
-  "You sent Gift Code for %1$s days of Telegram Premium"
- ],
- "YouGiftedPremiumDays": [
-  "You gifted %1$s day of Telegram Premium for %2$s",
-  "You gifted %1$s days of Telegram Premium for %2$s"
- ],
- "YouGiftedPremiumDaysTo": [
-  "You gifted %3$s %1$s day of Telegram Premium for %2$s",
-  "You gifted %3$s %1$s days of Telegram Premium for %2$s"
- ],
- "YouGiftedPremiumTo": [
-  "You gifted %3$s %1$s month of Telegram Premium for %2$s",
-  "You gifted %3$s %1$s months of Telegram Premium for %2$s"
  ],
  "YourAccount": [
   "Your account"
  ],
  "error_ANONYMOUS_REACTIONS_DISABLED": [
   "Sorry, anonymous administrators cannot leave reactions or participate in polls."
- ],
- "error_BIRTHDAY_INVALID": [
-  "The date you specified is invalid."
  ],
  "error_CHAT_ADMIN_REQUIRED": [
   "You do not have enough privileges to perform this action."
@@ -1057,9 +637,6 @@
  "error_PREMIUM_ACCOUNT_REQUIRED": [
   "This feature requires Telegram Premium subscription."
  ],
- "error_PremiumActive": [
-  "You already have Telegram Premium subscription active until %1$s."
- ],
  "fileSize_GiB": [
   "%1$s GiB"
  ],
@@ -1069,52 +646,8 @@
  "fileSize_MiB": [
   "%1$s MiB"
  ],
- "format_ActionChecklistItem": [
-  "\"%1$s\""
- ],
- "format_ActionChecklistItemSeparator": [
-  ", "
- ],
- "format_ActionChecklistItemSeparatorLast": [
-  " and "
- ],
- "format_ActionChecklistMarkTasks": [
-  "%1$s marked %2$s and %3$s"
- ],
- "format_ActionChecklistMarkTasksDone": [
-  "%1$s task as done",
-  "%1$s tasks as done"
- ],
- "format_ActionChecklistMarkTasksNotDone": [
-  "%1$s as not done",
-  "%1$s as not done"
- ],
- "format_ActionChecklistMarkTasksOut": [
-  "You marked %1$s and %2$s"
- ],
- "format_ActionChecklistMarkTasksOutDone": [
-  "%1$s task as done",
-  "%1$s tasks as done"
- ],
- "format_ActionChecklistMarkTasksOutNotDone": [
-  "%1$s as not done",
-  "%1$s as not done"
- ],
- "format_refundedStars": [
-  "%1$s Star",
-  "%1$s Stars"
- ],
- "group_user_join_from_community": [
-  "%1$s joined the group from the community"
- ],
- "group_user_join_from_community_name": [
-  "%1$s joined the group from the community \"%2$s\""
- ],
- "group_user_join_from_community_name_self": [
-  "You joined the group from the community \"%2$s\""
- ],
- "group_user_join_from_community_self": [
-  "You joined the group from the community"
+ "format_notificationTitleSecret": [
+  "🔒️ %1$s"
  ],
  "locationUpdated_seconds": [
   "updated %1$s second ago",
@@ -1233,22 +766,6 @@
   "%1$s comment",
   "%1$s comments"
  ],
- "xEmoji": [
-  "%1$s emoji",
-  "%1$s emoji"
- ],
- "xGiveawayPrizeReceivedInfoDays": [
-  "Your prize is a **Telegram Premium** subscription for **%1$s** day.",
-  "Your prize is a **Telegram Premium** subscription for **%1$s** days."
- ],
- "xGiveawayUnclaimedPrizeReceivedInfoDays": [
-  "This prize is a **Telegram Premium** subscription for **%1$s** day.",
-  "This prize is a **Telegram Premium** subscription for **%1$s** days."
- ],
- "xOfYChatsSelected3": [
-  "%1$s/%2$s chats selected",
-  "%1$s/%2$s chats selected"
- ],
  "xReacted": [
   "%1$s reaction",
   "%1$s reactions"
@@ -1256,13 +773,5 @@
  "xRepliesToUser": [
   "%1$s reply to %2$s",
   "%1$s replies to %2$s"
- ],
- "xStickerPacks": [
-  "%1$s sticker set",
-  "%1$s sticker sets"
- ],
- "xTelegramPremiumForDays": [
-  "Telegram Premium for %1$s day",
-  "Telegram Premium for %1$s days"
  ]
 }
