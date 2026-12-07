@@ -5168,6 +5168,15 @@
  "Chat.Service.Offer.Accept": [
   "Accept"
  ],
+ "Chat.Service.Offer.Accepted": [
+  "This offer was accepted."
+ ],
+ "Chat.Service.Offer.BoughtGift": [
+  "You bought **%1$@** from %2$@ for %3$@"
+ ],
+ "Chat.Service.Offer.ConfirmSale": [
+  "Do you want to sell **%1$@** to **%2$@** for **%3$@**? You'll receive **%4$@** after fees."
+ ],
  "Chat.Service.Offer.ConfirmSaleOk": [
   "Confirm Sale"
  ],
@@ -5177,14 +5186,32 @@
  "Chat.Service.Offer.ExpiredYou": [
   "The offer from **%1$@** to buy your **%2$@** for %3$@ has expired."
  ],
+ "Chat.Service.Offer.ExpiresIn": [
+  "This offer expires in %@."
+ ],
+ "Chat.Service.Offer.ReceivedOffer": [
+  "%1$@ offered you **%2$@** for your gift **%3$@**."
+ ],
  "Chat.Service.Offer.Reject": [
   "Reject"
+ ],
+ "Chat.Service.Offer.RejectConfirm": [
+  "Are you sure you want to reject this offer?"
+ ],
+ "Chat.Service.Offer.Rejected": [
+  "This offer was rejected."
  ],
  "Chat.Service.Offer.RejectedOther": [
   "**%1$@** rejected your offer for **%2$@** — your %3$@ have been refunded."
  ],
  "Chat.Service.Offer.RejectedYou": [
   "The offer from **%1$@** to buy your **%2$@** for %3$@ has been rejected."
+ ],
+ "Chat.Service.Offer.SentOffer": [
+  "You offered **%1$@** for **%2$@'s** gift **%3$@**."
+ ],
+ "Chat.Service.Offer.SoldGift": [
+  "You sold **%1$@** to %2$@ for %3$@"
  ],
  "Chat.Service.RefundedBack": [
   "%@ refunded back %@%d",
@@ -5415,6 +5442,9 @@
  ],
  "Chat.ViewCollectible": [
   "VIEW COLLECTIBLE"
+ ],
+ "Chat.WP.Auction.Upcoming": [
+  "Upcoming Auction"
  ],
  "ChatAudio.FileTranscription.Failed": [
   "Audio transcription failed. Please try again."
@@ -8974,6 +9004,9 @@
  "Gift.Upgrade.Confirm": [
   "Confirm"
  ],
+ "Gift.Upgrade.Unique.Description": [
+  "Get a unique number, model, backdrop and symbol for your gift."
+ ],
  "Gift.Upgrade.Upgrade": [
   "Upgrade"
  ],
@@ -10200,6 +10233,9 @@
  ],
  "LiveLocationActions.SharingNote": [
   "Positions update while they share. share_live_location shares one from coordinates you give; Telegram for macOS can't read the Mac's position."
+ ],
+ "LiveStream.PostToChannelInfo": [
+  "Keep this stream on your channel profile."
  ],
  "LocalAgent.ActionDispatcher.Params.": [
   "The agent wants to %1$@."
@@ -12684,6 +12720,12 @@
   "Show More (%d)",
   "Show More (%d)"
  ],
+ "Premium.Boarding.Peer.Gift.Title.Updated": [
+  "[%1$@](profile) has gifted you a %2$@ subscription for Telegram Premium"
+ ],
+ "Premium.Boarding.Peer.Gift.You.Title.Updated": [
+  "You gifted [%1$@](profile) a %2$@ subscription for Telegram Premium"
+ ],
  "Premium.Boarding.Renew.Month": [
   "Renew for %@ / month"
  ],
@@ -14311,6 +14353,9 @@
  "SoundsActions.ViewSounds": [
   "see your notification sounds"
  ],
+ "Star.Auction.Acquired.GiftNumber": [
+  "%1$@ #%2$@ in round %3$@"
+ ],
  "Star.Auction.Acquired.ItemsBought": [
   "%d Item Bought",
   "%d Items Bought"
@@ -14380,8 +14425,22 @@
  "Star.Auction.Preview.AuctionStartsIn": [
   "Auction starts in %@"
  ],
+ "Star.Auction.Preview.Bidders": [
+  "%d bidder",
+  "%d bidders"
+ ],
+ "Star.Auction.Preview.GiftsDroppedInfo": [
+  "%1$d gift is dropped at varying intervals to the %2$@ by bid amount.",
+  "%1$d gifts are dropped at varying intervals to the %2$@ by bid amount."
+ ],
+ "Star.Auction.Preview.GiftsDroppedInfo_countable": [
+  "%1$d gifts are dropped at varying intervals to the %2$@ by bid amount."
+ ],
  "Star.Auction.Preview.Join": [
   "Join Auction"
+ ],
+ "Star.Auction.Preview.LearnMore": [
+  "Top %1$@ will get %2$@ gifts this round.[Learn more >]()"
  ],
  "Star.Auction.Preview.Left": [
   "%@ left"
@@ -14567,6 +14626,10 @@
  "Star.Nft.Wear": [
   "Wear"
  ],
+ "Star.Purchase.Text.In": [
+  "for %d Star",
+  "for %d Stars"
+ ],
  "Star.Sell.Ton.Description": [
   "If the buyer pays you in Grams there's no risk of refunds, unlike Star payments."
  ],
@@ -14612,6 +14675,9 @@
  "Star.Transaction.ConvertAlert.OK": [
   "Convert"
  ],
+ "Star.Transaction.MessageFee.Info": [
+  "You receive **%@** of the price that you charge for each incoming message. [Change Fee >](changeFee)"
+ ],
  "Star.Transaction.Released.By": [
   "released by @%@"
  ],
@@ -14656,6 +14722,9 @@
  ],
  "StarGift.AddMessage.YourMessage": [
   "Your message..."
+ ],
+ "StarGift.Auction.StartsIn": [
+  "starts in %@"
  ],
  "StarGift.Badge.Auction": [
   "auction"
@@ -14742,6 +14811,9 @@
  "StarGift.Craft.ViewAllModels": [
   "%1$@View all craftable models"
  ],
+ "StarGift.LearnAbout.Title": [
+  "Telegram Gifts"
+ ],
  "StarGift.Marketplace.NoOtherGifts": [
   "You don't have other gifts from this collection."
  ],
@@ -14777,6 +14849,9 @@
  ],
  "StarGift.ModelBuilder.Primary": [
   "primary"
+ ],
+ "StarGift.ModelBuilder.SelectedTraits": [
+  "Selected Traits"
  ],
  "StarGift.ModelBuilder.SubtextBackdrop": [
   "backdrop"
@@ -14838,6 +14913,9 @@
  "StarGift.Nft.OfferToBuy": [
   "Offer to Buy"
  ],
+ "StarGift.Offer.ConfirmInfo": [
+  "Do you want to offer **%1$@** to %2$@ for **%3$@**?"
+ ],
  "StarGift.Offer.ConfirmTitle": [
   "Confirm Offer"
  ],
@@ -14846,6 +14924,9 @@
  ],
  "StarGift.Offer.Duration": [
   "Offer Duration"
+ ],
+ "StarGift.Offer.DurationDescription": [
+  "Choose how long **%1$@** has to accept your offer. When it expires, your %2$@ will be automatically refunded."
  ],
  "StarGift.Offer.PayButton": [
   "Pay %@"

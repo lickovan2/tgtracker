@@ -17,6 +17,9 @@
  "Alert.Confirm.Stop": [
   "Stop"
  ],
+ "Alert.PrivateChannel.AccessError": [
+  "Unfortunately, you can't access this message. You aren't a member of the chat where it was posted."
+ ],
  "Boost.Badge.Level": [
   "Level %d"
  ],
@@ -29,11 +32,26 @@
  "Call.Confirm.Discard.Call.Header": [
   "Call in Progress"
  ],
+ "Call.Confirm.Discard.Call.ToCall.Text": [
+  "End call with \"%1$@\" and start a video chat in \"%2$@\"?"
+ ],
  "Call.Confirm.Discard.Voice.Header": [
   "Video Chat in Progress"
  ],
+ "Call.Confirm.Discard.Voice.ToVoice.Text": [
+  "Leave video chat in \"%1$@\" and start a new one in \"%2$@\"?"
+ ],
+ "Channel.Admin.AdminAccess": [
+  "This admin will be able to add new admins with equal or fewer rights."
+ ],
+ "Channel.Admin.CantEditRights": [
+  "You can't edit the rights of this admin."
+ ],
  "Channel.Admin.Dismiss": [
   "Dismiss Admin"
+ ],
+ "Channel.Admin.Role.Admin.Desc": [
+  "A title that members will see instead of 'admin'."
  ],
  "Channel.Admin.Role.Header": [
   "MEMBER TAG"
@@ -62,8 +80,29 @@
  "Channel.Admin.TransferOwnership.Password.Title": [
   "Two-Step Verification"
  ],
+ "Channel.AdminLog.AllowedReactionsUpdated": [
+  "%1$@ updated the list of allowed reactions to: %2$@"
+ ],
+ "Channel.AdminLog.DeletedInviteLink": [
+  "%1$@ deleted the invite link %2$@"
+ ],
  "Channel.AdminLog.JoinedViaRequest": [
   "%1$@ joined via invite link %2$@, approved by %3$@"
+ ],
+ "Channel.AdminLog.MessageChangedAutoremoveTimeoutRemove": [
+  "%1$@ disabled auto-delete timer"
+ ],
+ "Channel.AdminLog.MessageChangedAutoremoveTimeoutSet": [
+  "%1$@ set auto-delete timer to %2$@"
+ ],
+ "Channel.AdminLog.ReactionsDisabled": [
+  "%1$@ disabled reactions"
+ ],
+ "Channel.AdminLog.ReactionsEnabled": [
+  "%1$@ enabled all reactions"
+ ],
+ "Channel.Admins.Promote.UnmemberAdminError": [
+  "You can't add this user as an admin because they are not a member of this group and you are not allowed to add them."
  ],
  "Channel.Admins.PromotedBy": [
   "promoted by %@"
@@ -101,6 +140,15 @@
  "Channel.Blacklist.Context.Remove": [
   "Remove"
  ],
+ "Channel.Blacklist.DemoteAdminError": [
+  "You can't ban this user because they are an admin of this group and you are not allowed to demote them."
+ ],
+ "Channel.Blacklist.DescChannel": [
+  "Users removed from the channel by admins can't rejoin via invite links."
+ ],
+ "Channel.Blacklist.DescGroup": [
+  "Users removed from the group by admins can't rejoin via invite links."
+ ],
  "Channel.Blacklist.RemoveUser": [
   "Remove User"
  ],
@@ -112,6 +160,9 @@
  ],
  "Channel.BoostsStats.GetBoostsViaGifts": [
   "Get Boosts Via Gifts"
+ ],
+ "Channel.BoostsStats.GetBoostsViaGifts.Info": [
+  "Get more boosts for your channel by gifting Premium to your subscribers."
  ],
  "Channel.ChannelNameHolder": [
   "Channel Name"
@@ -201,8 +252,38 @@
  "Channel.EventLog.Alert.Header": [
   "What is the event log?"
  ],
+ "Channel.EventLog.Alert.Info": [
+  "This is a list of all notable actions by group members and admins in the last 48 hours."
+ ],
+ "Channel.EventLog.EmptySearch": [
+  "**No actions found**No recent actions that match your query were found."
+ ],
+ "Channel.EventLog.EmptyText": [
+  "**No recent actions**No notable actions takenby the admins of this channelin the last 48 hours."
+ ],
+ "Channel.EventLog.MessageChangedBackgroundEmojiSet": [
+  "%1$@ set background emoji to %2$@"
+ ],
+ "Channel.EventLog.MessageChangedNameColorSet": [
+  "%1$@ set name color to %2$@"
+ ],
+ "Channel.EventLog.Service.AntispamDisabled": [
+  "%@ disabled anti-spam"
+ ],
+ "Channel.EventLog.Service.AntispamEnabled": [
+  "%@ enabled anti-spam"
+ ],
+ "Channel.EventLog.Service.TitleUpdated": [
+  "%@ changed the channel name:"
+ ],
+ "Channel.EventLogs.Filter.Title": [
+  "Chat Admins"
+ ],
  "Channel.Intro.CreateChannel": [
   "Create Channel"
+ ],
+ "Channel.IntroDescription": [
+  "Channels are a one-to-many tool for broadcasting your messages to unlimited audiences."
  ],
  "Channel.NewChannel": [
   "New Channel"
@@ -228,11 +309,62 @@
  "Channel.Permissions.SlowMode.Timeout.Off": [
   "Off"
  ],
+ "Channel.Persmission.Denied.SendGifs.Forever": [
+  "The admins of this group have restricted your ability to send GIFs."
+ ],
+ "Channel.Persmission.Denied.SendGifs.Until": [
+  "The admins of this group have restricted your ability to send GIFs until %@."
+ ],
+ "Channel.Persmission.Denied.SendInline.DefaultRestrictedText": [
+  "Sending inline content isn't allowed in this group."
+ ],
+ "Channel.Persmission.Denied.SendInline.Forever": [
+  "The admins of this group have restricted your ability to send inline content."
+ ],
+ "Channel.Persmission.Denied.SendInline.Until": [
+  "The admins of this group have restricted your ability to send inline content until %@."
+ ],
+ "Channel.Persmission.Denied.SendInstantVideo.DefaultRestrictedText": [
+  "Sending video messages isn't allowed in this group."
+ ],
+ "Channel.Persmission.Denied.SendMedia.Forever": [
+  "The admins of this group have restricted your ability to send media."
+ ],
+ "Channel.Persmission.Denied.SendMedia.Until": [
+  "The admins of this group have restricted your ability to send media until %@."
+ ],
+ "Channel.Persmission.Denied.SendMessages.DefaultRestrictedText": [
+  "Sending messages is not allowed in this group."
+ ],
+ "Channel.Persmission.Denied.SendMessages.Forever": [
+  "The admins of this group have restricted your ability to send messages."
+ ],
+ "Channel.Persmission.Denied.SendMessages.Until": [
+  "The admins of this group have restricted you from messaging until %@."
+ ],
+ "Channel.Persmission.Denied.SendPoll.Forever": [
+  "The admins of this group have restricted your ability to send polls."
+ ],
+ "Channel.Persmission.Denied.SendPoll.Until": [
+  "The admins of this group have restricted your ability to send polls until %@."
+ ],
+ "Channel.Persmission.Denied.SendStickers.Forever": [
+  "The admins of this group have restricted your ability to send stickers."
+ ],
+ "Channel.Persmission.Denied.SendStickers.Until": [
+  "The admins of this group have restricted your ability to send stickers until %@."
+ ],
+ "Channel.Persmission.Denied.SendVoice.DefaultRestrictedText": [
+  "Sending voice messages isn't allowed in this group."
+ ],
  "Channel.Persmission.MessageBlock": [
   "Text is not Allowed"
  ],
  "Channel.Private": [
   "Private"
+ ],
+ "Channel.PrivateAboutChannel": [
+  "Private channels can only be joined via invite link."
  ],
  "Channel.Public": [
   "Public"
@@ -252,14 +384,46 @@
  "Channel.SelectPeers.Global": [
   "global"
  ],
+ "Channel.Stats.Loading": [
+  "**Preparing stats**Please wait a few moments whilewe generate your stats."
+ ],
+ "Channel.TransferOwner.Error.Text": [
+  "You can only confirm this action if:• 2-Step verification is active and has been enabled for your account for more than **7 days**.• Your 2-Step Verification password has not been changed the last **7 days**.• You have been logged in on this device for more than **24 hours**."
+ ],
  "Channel.TransferOwner.Error.Title": [
   "Security Check"
+ ],
+ "Channel.Username.UsernamePurchaseAvailable": [
+  "This link is already taken."
+ ],
+ "Channel.UsernameAboutChannel": [
+  "If you set a public link, other people will be able to find and join your channel.You can use a–z, 0–9 and underscores.Minimum length is 5 characters."
  ],
  "ChannelAdmins.RecentActions": [
   "Recent Actions"
  ],
+ "ChannelBlacklist.AddMember": [
+  "Restrict Member"
+ ],
  "ChannelBoost.BoostChannel": [
   "Boost Channel"
+ ],
+ "ChannelBoost.BoostedChannelMoreRequired": [
+  "%1$@ needed to be able to post %2$@."
+ ],
+ "ChannelBoost.EnableStoriesForChannel": [
+  "Enable Stories for This Channel"
+ ],
+ "ChannelBoost.Level": [
+  "Level %@"
+ ],
+ "ChannelBoost.MoreBoosts": [
+  "**%d** more boost",
+  "**%d** more boosts"
+ ],
+ "ChannelBoost.StoriesPerDay": [
+  "**%d** story per day",
+  "**%d** stories per day"
  ],
  "ChannelBoost.Table.CustomReactions": [
   "%d Custom Reaction",
@@ -343,11 +507,26 @@
  "ChannelMembers.AddSubscribers": [
   "Add Subscribers"
  ],
+ "ChannelMembers.Contacts": [
+  "CONTACTS IN THIS CHANNEL"
+ ],
+ "ChannelMembers.Group.Contacts": [
+  "CONTACTS IN THIS GROUP"
+ ],
  "ChannelMembers.Group.HideMembers": [
   "Hide Members"
  ],
+ "ChannelMembers.Group.HideMembers.Info": [
+  "Switch this on to hide the list of members in this group. Admins will remain visible."
+ ],
+ "ChannelMembers.Group.OtherMembers": [
+  "OTHER MEMBERS"
+ ],
  "ChannelMembers.InviteLink": [
   "Invite via Link"
+ ],
+ "ChannelMembers.OtherMembers": [
+  "OTHER SUBSCRIBERS"
  ],
  "ChannelMembers.Select.Title": [
   "Add Members"
@@ -386,6 +565,27 @@
   "%d view",
   "%d views"
  ],
+ "ChannelVisibility.Forwarding.ChannelInfo": [
+  "Subscribers will be able to copy, save and forward content from this channel."
+ ],
+ "ChannelVisibility.Forwarding.ChannelInfo1": [
+  "Subscribers will be able to copy, save or forward content from this channel."
+ ],
+ "ChannelVisibility.Forwarding.ChannelTitle": [
+  "Forwarding From This Channel"
+ ],
+ "ChannelVisibility.Forwarding.Disabled": [
+  "Restrict Saving Content"
+ ],
+ "ChannelVisibility.Forwarding.Enabled": [
+  "Allow Saving Content"
+ ],
+ "ChannelVisibility.Forwarding.GroupInfo": [
+  "Members will be able to copy, save and forward content from this group."
+ ],
+ "ChannelVisibility.Forwarding.GroupTitle": [
+  "Forwarding From This Group"
+ ],
  "ChannelVisibiltiy.Context.Copy": [
   "Copy"
  ],
@@ -394,6 +594,9 @@
  ],
  "ChannelVisibiltiy.ManageLinks": [
   "Manage Links"
+ ],
+ "ChannelVisibiltiy.PermanentLink": [
+  "PERMANENT LINK"
  ],
  "ChannelWallpaper.ChooseFromFile": [
   "Choose from File"
@@ -416,14 +619,26 @@
  "Chat.CommentsHeader.Full": [
   "Discussion started"
  ],
+ "Chat.Context.FavoriteGifs.Limit.Info": [
+  "An older GIF was replaced with this one. You can [increase the limit](premium) to %@ GIFs."
+ ],
  "Chat.Context.FavoriteGifs.Limit.Title": [
   "The Limit of Saved GIFs Reached"
+ ],
+ "Chat.Context.FavoriteStickers.Limit.Info": [
+  "An older sticker was replaced with this one. You can [increase the limit](premium) to %@ stickers."
  ],
  "Chat.Context.FavoriteStickers.Limit.Title": [
   "Limit of Favorite Stickers Reached"
  ],
  "Chat.Context.Folders": [
   "Folders"
+ ],
+ "Chat.Context.Gif.Added": [
+  "GIF Saved"
+ ],
+ "Chat.Context.Gif.Removed": [
+  "GIF Removed"
  ],
  "Chat.Context.HideAd": [
   "Hide Ad"
@@ -441,17 +656,58 @@
  "Chat.Context.Restrict": [
   "Restrict"
  ],
+ "Chat.Context.Sticker.RemovedFromFavorites": [
+  "Sticker Removed from Favorites"
+ ],
  "Chat.Context.Translate": [
   "Translate"
+ ],
+ "Chat.Giveaway.Info.Ended": [
+  "On **%1$@**, Telegram automatically selected %2$@ of **%3$@**."
+ ],
+ "Chat.Giveaway.Info.EndedIntro": [
+  "The giveaway was sponsored by the admins of **%1$@**, who acquired %2$@ for %3$@ for its followers."
  ],
  "Chat.Giveaway.Info.EndedTitle": [
   "Giveaway Ended"
  ],
+ "Chat.Giveaway.Info.NotAllowedAdmin": [
+  "You are not eligible to participate in this giveaway because you are an admin of participating channel (**%@**)."
+ ],
+ "Chat.Giveaway.Info.Ongoing": [
+  "On **%1$@**, Telegram will automatically select %2$@ of **%3$@**."
+ ],
+ "Chat.Giveaway.Info.OngoingIntro": [
+  "The giveaway is sponsored by the admins of **%1$@**, who acquired %2$@ for %3$@ for its followers."
+ ],
+ "Chat.Giveaway.Info.Refunded": [
+  "The channel canceled the prizes by refunding the payment for them."
+ ],
  "Chat.Giveaway.Info.Title": [
   "About This Giveaway"
  ],
+ "Chat.Giveaway.Message.DateTitle": [
+  "Winners Selection Date"
+ ],
+ "Chat.Giveaway.Message.Months": [
+  "**%d** month",
+  "**%d** months"
+ ],
+ "Chat.Giveaway.Message.Participants": [
+  "All subscribers of this channel:"
+ ],
+ "Chat.Giveaway.Message.PrizeTitle": [
+  "Giveaway Prizes"
+ ],
+ "Chat.Giveaway.Message.Subscriptions": [
+  "**%d** Telegram Premium Subscription",
+  "**%d** Telegram Premium Subscriptions"
+ ],
  "Chat.GroupCall.Join": [
   "JOIN"
+ ],
+ "Chat.GroupCall.Live.Title": [
+  "Live Stream"
  ],
  "Chat.GroupCall.Members": [
   "%d participant",
@@ -479,11 +735,18 @@
   "%d Join Request",
   "%d Join Requests"
  ],
+ "Chat.Input.Error.MessageTooLong": [
+  "Your message is too long to be saved. Please remove %d character.",
+  "Your message is too long to be saved. Please remove %d characters."
+ ],
  "Chat.Input.Join": [
   "Join"
  ],
  "Chat.Input.Mute": [
   "Mute"
+ ],
+ "Chat.Input.ReplyToAnswer": [
+  "Reply to message in topics"
  ],
  "Chat.Input.Return": [
   "Return to the group"
@@ -502,6 +765,9 @@
  ],
  "Chat.Message.ReadStats.EmptyViews": [
   "Nobody Viewed"
+ ],
+ "Chat.Open.MessageNotExist": [
+  "Message doesn't exist"
  ],
  "Chat.Pinned.UnpinAll": [
   "Unpin %d Message",
@@ -532,6 +798,9 @@
  "Chat.ProxySponsored.AlertSettings": [
   "Settings"
  ],
+ "Chat.ProxySponsored.AlertText": [
+  "This channel is shown by your proxy server. To remove this channel from your chat list, disable the proxy in Telegram Settings > Data and Storage."
+ ],
  "Chat.Quiz.Stop": [
   "Stop Quiz"
  ],
@@ -544,17 +813,108 @@
  "Chat.SearchFrom": [
   "from:"
  ],
+ "Chat.SendAs.Channel": [
+  "%d subscriber",
+  "%d subscribers"
+ ],
+ "Chat.SendAs.Channel_countable": [
+  "%d"
+ ],
  "Chat.SendAs.Header": [
   "SEND MESSAGE AS..."
+ ],
+ "Chat.SendAs.PersonalAccount": [
+  "personal account"
+ ],
+ "Chat.SendMessageErrorGroupRestricted": [
+  "Sorry, you are currently restricted from posting in this group."
  ],
  "Chat.SensitiveContent": [
   "18+"
  ],
+ "Chat.SensitiveContent.Confirm": [
+  "This media may contain sensitive content suitable only for adults. Do you still want to view it?"
+ ],
  "Chat.SensitiveContent.Confirm.Ok": [
   "View Anyway"
  ],
+ "Chat.SensitiveContent.Confirm.Third": [
+  "Always show 18+ media"
+ ],
+ "Chat.Service.Channel.UpdatedVideo": [
+  "Channel photo updated"
+ ],
+ "Chat.Service.DisabledTheme": [
+  "%1$@ disabled the chat theme"
+ ],
+ "Chat.Service.DisabledTheme.You": [
+  "You disabled the chat theme"
+ ],
+ "Chat.Service.GiveawayStarted": [
+  "%1$@ just started a giveaway of Telegram Premium subscriptions for its followers."
+ ],
  "Chat.Service.Group.JoinedByLink": [
   "%@ joined the group via invite link"
+ ],
+ "Chat.Service.Group.TopicCreated": [
+  "The topic \"%2$@\" was created"
+ ],
+ "Chat.Service.Group.TopicEdited.Resumed": [
+  "%1$@ reopened the topic"
+ ],
+ "Chat.Service.Group.TopicEdited.You.Hided": [
+  "You hid the general topic"
+ ],
+ "Chat.Service.Group.TopicEdited.You.Icon": [
+  "You changed topic icon to %1$@"
+ ],
+ "Chat.Service.Group.TopicEdited.You.Icon.Removed": [
+  "You removed the icon"
+ ],
+ "Chat.Service.Group.TopicEdited.You.Mixed": [
+  "You changed topic icon to %1$@ and name to \"%2$@\""
+ ],
+ "Chat.Service.Group.TopicEdited.You.Paused": [
+  "You closed the topic"
+ ],
+ "Chat.Service.Group.TopicEdited.You.Resumed": [
+  "You reopened the topic"
+ ],
+ "Chat.Service.Group.TopicEdited.You.Title": [
+  "You changed topic name to \"%1$@\""
+ ],
+ "Chat.Service.Group.TopicEdited.You.Unhided": [
+  "You unhid the general topic"
+ ],
+ "Chat.Service.UpdateTheme": [
+  "%1$@ changed the chat theme to %2$@"
+ ],
+ "Chat.Service.UpdateTheme.You": [
+  "You changed the chat theme to %@"
+ ],
+ "Chat.Service.VoiceChatFinished.Channel": [
+  "Live Stream ended (%1$@)"
+ ],
+ "Chat.Service.VoiceChatFinished.Channel1": [
+  "Live stream ended (%1$@)"
+ ],
+ "Chat.Service.VoiceChatScheduled": [
+  "%1$@ scheduled a [video chat](open) for %2$@"
+ ],
+ "Chat.Service.VoiceChatScheduled.Channel": [
+  "[Video Chat](open) scheduled for %@"
+ ],
+ "Chat.Service.VoiceChatScheduled.Channel1": [
+  "[Live Stream](open) scheduled for %@"
+ ],
+ "Chat.Service.VoiceChatScheduledYou": [
+  "You scheduled a [video chat](open) for %1$@"
+ ],
+ "Chat.Service.VoiceChatStarted.Channel": [
+  "[Live Stream](open) started"
+ ],
+ "Chat.Service.VoiceChatStarted.Channel1": [
+  "[Live stream](open) started"
  ],
  "Chat.Title.Comments": [
   "%d Comment",
@@ -575,14 +935,32 @@
   "%d Message",
   "%d Messages"
  ],
+ "Chat.Title.Topic_countable": [
+  "%d"
+ ],
+ "Chat.Translate.Menu.Hide.Channel.Tooltip": [
+  "Translation bar is now hidden for this channel. You can enable it in profile."
+ ],
+ "Chat.Translate.Menu.Hide.Group.Tooltip": [
+  "Translation bar hidden.You can re-enable it in group info."
+ ],
  "Chat.VoiceChat.JoinLink.OK": [
   "Join"
  ],
  "Chat.VoiceChat.JoinLink.Title": [
   "Video Chat"
  ],
+ "Chat.VoiceChat.JoinLink.Unavailable": [
+  "Video Chat no longer available"
+ ],
  "ChatEmpty.Topic": [
   "Send a message to start the topic."
+ ],
+ "ChatGift.Info.Normal": [
+  "You've received a gift from **%1$@**.Your gift is a **Telegram Premium** subscription for **%2$@** months."
+ ],
+ "ChatGift.Title.Claimed": [
+  "**Congratulations!**"
  ],
  "ChatHeader.RestartTopic": [
   "Reopen Topic"
@@ -590,14 +968,24 @@
  "ChatList.Context.HideGeneral": [
   "Hide"
  ],
+ "ChatList.Context.PinError.Topics": [
+  "Sorry, you can only pin %d topics to the top. Unpin some that are currently pinned.",
+  "Sorry, you can only pin %d topics to the top. Unpin some that are currently pinned."
+ ],
  "ChatList.Context.Start": [
   "Reopen"
  ],
  "ChatList.Service.VoiceChatScheduled": [
   "%1$@ scheduled a video chat for %2$@"
  ],
+ "ChatList.Service.VoiceChatScheduled.Channel": [
+  "Video chat scheduled for %@"
+ ],
  "ChatList.Service.VoiceChatScheduledYou": [
   "You scheduled a video chat for %2$@"
+ ],
+ "ChatList.Service.VoiceChatStarted.Channel": [
+  "Video chat started"
  ],
  "ChatList.Service.VoiceChatStartedYou": [
   "You started a video chat"
@@ -608,6 +996,12 @@
  "ChatMessage.Sponsored.Report": [
   "Report Ad"
  ],
+ "ChatMessage.Sponsored.Report.LearnMore": [
+  "Learn more about [Telegram Ad Policies and Guidelines](https://ads.telegram.org/guidelines)."
+ ],
+ "ChatMessage.Sponsored.Title": [
+  "Ad"
+ ],
  "ChatReaction.Undo": [
   "Undo"
  ],
@@ -617,6 +1011,12 @@
  ],
  "ChatReaction.Undo.StarsSent": [
   "Stars Sent!"
+ ],
+ "ChatService.ChannelCreated": [
+  "Channel created"
+ ],
+ "ChatService.JoinedGroupByRequest": [
+  "Your request to join the group was approved"
  ],
  "Compose.Create": [
   "Create"
@@ -630,14 +1030,32 @@
  "Confirm.Delete": [
   "Delete"
  ],
+ "Confirm.DeleteAdminedChannel": [
+  "Deleting this channel will remove all subscribers and all posts will be lost. Delete the channel anyway?"
+ ],
+ "Context.Alert.Copied": [
+  "Copied to Clipboard"
+ ],
+ "CreateGroup.AddMember.Error": [
+  "You can't create a group without members."
+ ],
  "CreateGroup.NameHolder": [
   "Group Name"
+ ],
+ "CustomReaction.PremiumAlert": [
+  "Subscribe to Telegram Premium to unlock this reaction. [Read More]()"
  ],
  "Discussion.Set.Modal.OK": [
   "Link Group"
  ],
+ "Discussion.Set.Modal.Text.Public": [
+  "Make **%@** the discussion board for **%@**?"
+ ],
  "DiscussionController.Channel.Empty.CreateGroup": [
   "Create a New Group"
+ ],
+ "DiscussionController.Channel.Set.Header1": [
+  "**%@** is selected as the group that hosts comments for your channel."
  ],
  "DiscussionController.Channel.Set.UnlinkGroup": [
   "Unlink Group"
@@ -660,14 +1078,23 @@
  "DiscussionController.PrivateGroup": [
   "private group"
  ],
+ "DisplayMeAs.Alone.Desc": [
+  "You can also create a public channel to participate in video chats as a channel."
+ ],
  "DisplayMeAs.Modern.Schedule": [
   "Schedule Video Chat"
  ],
  "DisplayMeAs.Modern.Start": [
   "Start Video Chat"
  ],
+ "DisplayMeAs.New.ScheduleAs": [
+  "Schedule Video Chat as %@"
+ ],
  "DisplayMeAs.PersonalAccount": [
   "personal account"
+ ],
+ "DisplayMeAs.Scheduled.Desc": [
+  "Subscribers of the channel will be notified that the live stream starts in %@."
  ],
  "DisplayMeAs.StartWith": [
   "Start With..."
@@ -683,6 +1110,15 @@
  ],
  "EditInvitation.ExpiryDate": [
   "Expiry Date"
+ ],
+ "EditInvitation.LimitDesc": [
+  "You can make the link work only for a certain number of users."
+ ],
+ "EditInvitation.LimitedByCount": [
+  "LIMIT BY NUMBER OF USERS"
+ ],
+ "EditInvitation.LimitedByPeriod": [
+  "LIMIT BY TIME PERIOD"
  ],
  "EditInvitation.Never": [
   "Never"
@@ -702,11 +1138,20 @@
  "EditInvitation.RequestApproval": [
   "Request Admin Approval"
  ],
+ "EditInvitation.RequestApproval.Channel.Off": [
+  "Turn this on if you want users to join only after they are approved by an admin."
+ ],
+ "EditInvitation.TitleDesc": [
+  "Only admins will see this name."
+ ],
  "EditInvitation.TitlePlaceholder": [
   "Link Name (Optional)"
  ],
  "EditInvitation.Unlimited": [
   "Unlimited"
+ ],
+ "Emoji.Context.SetStatus.Success": [
+  "Your emoji status has been updated."
  ],
  "EmojiPack.Added": [
   "ADDED"
@@ -714,6 +1159,9 @@
  "EmojiPack.Sets.Add": [
   "Add %d Emoji Set",
   "Add %d Emoji Sets"
+ ],
+ "EmptyGroupInfo.Title": [
+  "You created a group"
  ],
  "EventLog.Service.PreviousDesc": [
   "Previous Description"
@@ -730,6 +1178,14 @@
  "ExportedInvitation.Done": [
   "Done"
  ],
+ "ExportedInvitation.PeopleJoined": [
+  "%d PERSON JOINED",
+  "%d PEOPLE JOINED"
+ ],
+ "ExportedInvitation.PeopleRequested": [
+  "%d JOIN REQUEST",
+  "%d JOIN REQUESTS"
+ ],
  "ExportedInvitation.Status.Expired": [
   "expired"
  ],
@@ -745,8 +1201,17 @@
  "ForumTopic.Context.ShowAsMessages": [
   "View as Messages"
  ],
+ "ForumTopic.Edit.General.Info": [
+  "If the 'General' topic is hidden, group members can pull down in the topic list to view it."
+ ],
  "ForumTopic.Edit.General.Show": [
   "Show in Topics"
+ ],
+ "ForumTopic.Edit.TopicIcon": [
+  "TOPIC ICON"
+ ],
+ "ForumTopic.Edit.TopicName": [
+  "TOPIC NAME"
  ],
  "ForumTopic.Name.Placeholder": [
   "Topic Name"
@@ -760,11 +1225,35 @@
  "Fragment.AdsInfo.Block.Text": [
   "Anyone can post ads on Telegram — with minimal budgets. Check out the Telegram Ad Platform for details. [Learn More >](https://ads.telegram.org)"
  ],
+ "Fragment.AdsInfo.Block.Title": [
+  "Can I Launch an Ad?"
+ ],
  "Fragment.AdsInfo.OK": [
   "Understood"
  ],
  "Fragment.AdsInfo.Option1.Info": [
   "We don't use the contents of your private chats or contacts lists for ad targeting or other commercial purposes. "
+ ],
+ "Fragment.AdsInfo.Option2.Info": [
+  "50% of the revenue from Telegram Ads goes to the owner of the channel where they are displayed."
+ ],
+ "Fragment.AdsInfo.Option2.Title": [
+  "Help the Channel Creator"
+ ],
+ "Fragment.AdsInfo.Option3.Info": [
+  "You can turn off ads by subscribing to Telegram Premium, and Level 50 channels can remove them for their subscribers."
+ ],
+ "Fragment.AdsInfo.Option3.Title": [
+  "Can Be Removed"
+ ],
+ "Fragment.AdsInfo.Text": [
+  "Telegram Ads are very different from ads on other platforms. Ads such as this one:"
+ ],
+ "Fragment.AdsInfo.Title": [
+  "About These Ads"
+ ],
+ "Giveaway.AdditionalPrize": [
+  "**%1$@** also included **%2$@** in the prizes. Admins of the channel are responsible for delivering these prizes."
  ],
  "Giveaway.Booster.Reason.Gift": [
   "🎁 Gift"
@@ -778,8 +1267,32 @@
  "Group.EditAdmin.Permission.ChangeInfo": [
   "Change Group Info"
  ],
+ "Group.EventLog.EmptyText": [
+  "**No events here yet**No notable actions taken by the members and admins of this group in the last 48 hours."
+ ],
+ "Group.EventLog.Service.AboutRemoved": [
+  "%@ removed the group description:"
+ ],
+ "Group.EventLog.Service.AboutUpdated": [
+  "%@ edited the group description:"
+ ],
+ "Group.EventLog.Service.LinkRemoved": [
+  "%@ removed the group link:"
+ ],
+ "Group.EventLog.Service.LinkUpdated": [
+  "%@ changed the group link:"
+ ],
+ "Group.EventLog.Service.PhotoUpdated": [
+  "%@ updated the group photo"
+ ],
+ "Group.EventLog.Service.TitleUpdated": [
+  "%@ changed the group name"
+ ],
  "Group.NewGroup": [
   "New Group"
+ ],
+ "GroupAdmins.Desc.AdminInvites": [
+  "Only admins can add and remove members, pin messages or edit group details."
  ],
  "GroupInfo.Permissions.AddException": [
   "Add Exception"
@@ -878,12 +1391,35 @@
  "InviteFailed.OK": [
   "Send Invite Link"
  ],
+ "InviteFailed.Text.Cant.Multiple": [
+  "%d user can only be invited via link, but you don't have permission to share invite links to this group.",
+  "%d users can only be invited via link, but you don't have permission to share invite links to this group."
+ ],
+ "InviteFailed.Text.Cant.Multiple_countable": [
+  "%d"
+ ],
+ "InviteFailed.Text.Cant.Single": [
+  "%@ can only be invited via link, but you don't have permission to share invite links to this group."
+ ],
+ "InviteFailed.Text.Multiple": [
+  "%d user restricts adding them to groups. You can send them an invite link as message instead.",
+  "%d users restrict adding them to groups. You can send them an invite link as message instead."
+ ],
+ "InviteFailed.Text.Multiple_countable": [
+  "%d"
+ ],
+ "InviteFailed.Text.Single": [
+  "%@ restricts adding them to groups. You can send them an invite link as message instead."
+ ],
  "InviteFailed.Title": [
   "Invite Via Link"
  ],
  "InviteLink.CanJoin": [
   "%d can join",
   "%d can join"
+ ],
+ "InviteLink.JoinedNew_ZeroValueHolder": [
+  "nobody joined yet"
  ],
  "InviteLink.JoinedRevoked": [
   "no one joined"
@@ -910,6 +1446,9 @@
  ],
  "LinkInvation.Confirm.Ok": [
   "Revoke"
+ ],
+ "LinkInvation.Group.Confirm.Revoke": [
+  "Are you sure you want to revoke this link? Once the link is revoked, no one will be able to join using it."
  ],
  "ManageLinks.Admin.Permanent.Desc": [
   "**%1$@** can see this link and use it to invite new members to **%2$@**."
@@ -1124,8 +1663,14 @@
  "PeerInfo.ChannelAppearance": [
   "Appearance"
  ],
+ "PeerInfo.ChannelColor": [
+  "Channel Color"
+ ],
  "PeerInfo.ChannelType": [
   "Channel Type"
+ ],
+ "PeerInfo.Confirm.DeleteGroupConfirmation": [
+  "Deleting this group will remove all members and all messages will be lost. Do you want to delete the group?"
  ],
  "PeerInfo.DeleteChannel": [
   "Delete Channel"
@@ -1193,6 +1738,9 @@
  "PeerInfo.Reactions.Disabled": [
   "Disabled"
  ],
+ "PeerInfo.Reactions.Part": [
+  "%1$@/%2$@"
+ ],
  "PeerInfo.RemovedUsers": [
   "Removed Users"
  ],
@@ -1210,6 +1758,13 @@
  ],
  "PeerInfo.Subscribers": [
   "Subscribers"
+ ],
+ "PeerInfo.TopicsLimitedDiscussionGroups": [
+  "Topics are not yet available in the discussion groups of channels."
+ ],
+ "PeerInfo.TopicsLimitedParticipantCountText": [
+  "Only groups with more than %d member can have topics enabled.",
+  "Only groups with more than %d members can have topics enabled."
  ],
  "PeerInfo.fake": [
   "fake"
@@ -1241,6 +1796,9 @@
  "PrivacySettings.GlobalTimer.Disable": [
   "Disable"
  ],
+ "PrivacySettings.GlobalTimer.Group": [
+  "Automatically delete messages in this group for everyone after a period of time."
+ ],
  "PrivacySettings.PhoneNumber": [
   "Phone Number"
  ],
@@ -1252,6 +1810,12 @@
  ],
  "Reaction.Settings.Allow": [
   "Enable Reactions"
+ ],
+ "Reaction.Settings.Allow.Channel.Info": [
+  "Allow subscribers to react to channel posts."
+ ],
+ "Reaction.Settings.Allow.Group.Info": [
+  "Allow members to react to group messages."
  ],
  "Reaction.Settings.Group.All": [
   "All Reactions"
@@ -1268,11 +1832,20 @@
  "Reactions.Popular": [
   "Popular"
  ],
+ "Reactions.Preview.Premium": [
+  "Unlock additional reactions by subscribing to Telegram Premium"
+ ],
+ "Reactions.Preview.Unlock": [
+  "Unlock Premium Reactions"
+ ],
  "Reactions.RecentlyUsed": [
   "Recently Used"
  ],
  "RequestJoin.Button": [
   "Request to Join"
+ ],
+ "RequestJoin.Desc.Channel": [
+  "This channel accepts new subscribers only after they are approved by its admins."
  ],
  "RequestJoin.List.Approve.Channel": [
   "Add to Channel"
@@ -1280,11 +1853,39 @@
  "RequestJoin.List.Approve.Dismiss": [
   "Dismiss"
  ],
+ "RequestJoin.List.Description": [
+  "Some [addition links]() are set up to accept requests to join the channel."
+ ],
+ "RequestJoin.List.Empty1": [
+  "No Join Requests"
+ ],
+ "RequestJoin.List.Empty2.Channel": [
+  "There are no pending join requests."
+ ],
+ "RequestJoin.List.Empty2.Group": [
+  "There are no pending join requests."
+ ],
+ "RequestJoin.List.ListHeader": [
+  "%d JOIN REQUEST",
+  "%d JOIN REQUESTS"
+ ],
+ "RequestJoin.List.SearchEmpty": [
+  "There were no results for \"%@\".Try a new search."
+ ],
  "RequestJoin.List.SearchEmpty.Header": [
   "No Results Found"
  ],
  "RequestJoin.List.Title": [
   "Join Requests"
+ ],
+ "RequestJoin.List.Tooltip.Approved.Channel": [
+  "**%@** has been added to the channel."
+ ],
+ "RequestJoin.List.Tooltip.Approved.Group": [
+  "**%@** has been added to the group."
+ ],
+ "RequestJoin.Sent": [
+  "Join request sent"
  ],
  "Search.Global.Channel1": [
   "%@, %d subscriber",
@@ -1296,6 +1897,21 @@
  "SelectColor.ChannelWallpaper": [
   "Channel Wallpaper"
  ],
+ "SelectColor.ChannelWallpaper.Info": [
+  "Set a wallpaper that will be visible to everyone reading your channel."
+ ],
+ "SelectColor.EmojiStatus.Channel": [
+  "Channel Emoji Status"
+ ],
+ "SelectColor.EmojiStatus.Info.Channel": [
+  "Choose status that will be shown next to the channel's name."
+ ],
+ "SelectColor.Icon.Info.Channel": [
+  "Make replies to your messages stand out by adding custom icons to them."
+ ],
+ "SelectColor.Icon.Info.Channel.Profile": [
+  "Make your channel profile stand out by adding custom icons to background."
+ ],
  "SelectColor.Icon.Select.Off": [
   "Not Selected"
  ],
@@ -1305,11 +1921,35 @@
  "SelectColor.Icon.Select.Replies": [
   "Replies Logo"
  ],
+ "SelectColor.Info.Channel": [
+  "This color will be used for your channel's name, the links it sends, and replies to its posts."
+ ],
+ "SelectColor.Message1": [
+  "Reply to your message"
+ ],
+ "SelectColor.Message2": [
+  "Your name and replies to your messages will be shown in the selected color."
+ ],
+ "SelectColor.Message2.Preview.Text": [
+  "Previews of links you send will also use this color."
+ ],
+ "SelectColor.Message2.Preview.Title": [
+  "Link Preview"
+ ],
+ "SelectColor.ProfilePage.Title": [
+  "PROFILE PAGE COLOR"
+ ],
  "SelectColor.ResetColor.Name": [
   "Reset Name Color"
  ],
  "SelectColor.ResetColor.Profile": [
   "Reset Profile Color"
+ ],
+ "SelectColor.Success.Channel": [
+  "Your channel name color has been updated!"
+ ],
+ "SelectColor.Title.Channel": [
+  "Channel Color"
  ],
  "SelectPeers.Contacts": [
   "CONTACTS"
@@ -1320,11 +1960,41 @@
  "Star.Purchase.Balance": [
   "Balance%@"
  ],
+ "Star.Purchase.Confirm": [
+  "Confirm Your Purchase"
+ ],
+ "Star.Purchase.PaidMedia.Text": [
+  "Do you want to unlock %1$@ in **%2$@** **%3$@**?"
+ ],
  "Star.Purchase.Pay": [
   "Confirm And Pay %@"
  ],
+ "Stars.Transfer.MediaAnd": [
+  "%1$@ and %2$@"
+ ],
+ "Stars.Transfer.Photos": [
+  "%d photo",
+  "%d photos"
+ ],
+ "Stars.Transfer.SinglePhoto": [
+  "photo"
+ ],
+ "Stars.Transfer.Videos": [
+  "%d video",
+  "%d videos"
+ ],
  "Stats.Boosts": [
   "Boosts"
+ ],
+ "Stats.Boosts.Boosters": [
+  "%d BOOSTER",
+  "%d BOOSTERS"
+ ],
+ "Stats.Boosts.BoostersInfo": [
+  "Your channel is currently boosted by these users."
+ ],
+ "Stats.Boosts.Boosters_ZeroValueHolder": [
+  "NO BOOSTERS"
  ],
  "Stats.Boosts.BoostsToLevelUp": [
   "Boosts to Level Up"
@@ -1337,6 +2007,18 @@
  ],
  "Stats.Boosts.Level": [
   "Level"
+ ],
+ "Stats.Boosts.LinkHeader": [
+  "LINK FOR BOOSTING"
+ ],
+ "Stats.Boosts.LinkInfo": [
+  "Share this link with your subscribers to get more boosts."
+ ],
+ "Stats.Boosts.NoBoostersYet": [
+  "No users currently boost your channel"
+ ],
+ "Stats.Boosts.OverviewHeader": [
+  "OVERVIEW"
  ],
  "Stats.Boosts.PremiumSubscribers": [
   "Premium Subscribers"
@@ -1384,6 +2066,15 @@
  "Stickers.Premium": [
   "Premium"
  ],
+ "Stickers.Premium.Unlock": [
+  "Unlock Premium Stickers"
+ ],
+ "Stickers.Preview.Premium": [
+  "Unlock this sticker and many more by subscribing to Telegram Premium."
+ ],
+ "Supergroup.Convert.Description": [
+  "**In supergroups:**• New members can see the full message history• Deleted messages will disappear for all members• Admins can add a description to the group• Creator can set a public link for the group"
+ ],
  "Supergroup.DeleteRestriction.BanUser": [
   "Ban User"
  ],
@@ -1429,6 +2120,9 @@
  "TextView.Transform.Strikethrough": [
   "Strikethrough"
  ],
+ "TextView.Transform.URL1": [
+  "Make Link"
+ ],
  "TextView.Transform.Underline": [
   "Underline"
  ],
@@ -1444,14 +2138,38 @@
   "%d week",
   "%d weeks"
  ],
+ "Translate.From": [
+  "FROM: %@"
+ ],
+ "Translate.Language.en": [
+  "English"
+ ],
+ "Translate.Language.ru": [
+  "Russian"
+ ],
+ "Translate.ShowMore": [
+  "more"
+ ],
  "Translate.Title": [
   "Translate"
+ ],
+ "Translate.To": [
+  "TO: %@"
  ],
  "VideoAvatar.ChooseDesc.Channel": [
   "Choose a cover for channel photo"
  ],
  "VideoAvatar.ChooseDesc.Group": [
   "Choose a cover for group photo"
+ ],
+ "VoiceChat.Alert.Recording": [
+  "The audio stream is being recorded."
+ ],
+ "VoiceChat.AnonymousDisabledAlertText": [
+  "Sorry, you can't join video chats as an anonymous admin."
+ ],
+ "VoiceChat.Chat.StartNew": [
+  "Video chat ended. Start a new one?"
  ],
  "VoiceChat.Chat.StartNew.OK": [
   "Start"
@@ -1517,11 +2235,23 @@
  "VoiceChat.PinVideo": [
   "Pin Video"
  ],
+ "VoiceChat.RTMP.Desc": [
+  "Software encoding recommended (x264 in OBS)."
+ ],
+ "VoiceChat.RTMP.Error": [
+  "Oops! Telegram doesn't see any stream coming from your streaming app. Please make sure you entered the right Server URL and Stream Key in your app."
+ ],
+ "VoiceChat.RTMP.Info": [
+  "To stream video with another app, enter this Server URL and Stream Key in your streaming app."
+ ],
  "VoiceChat.RTMP.OK": [
   "Start Streaming"
  ],
  "VoiceChat.RTMP.Revoke": [
   "Revoke Stream Key"
+ ],
+ "VoiceChat.RTMP.Revoke.Info": [
+  "A new key will be generated. You will need to update it in your streaming app."
  ],
  "VoiceChat.RTMP.ServerURL": [
   "server URL"
@@ -1532,11 +2262,20 @@
  "VoiceChat.RTMP.Title": [
   "Stream With..."
  ],
+ "VoiceChat.RTMP.ViewerError": [
+  "Telegram couldn’t detect any live stream from %@"
+ ],
+ "VoiceChat.Recording.Start.Text1": [
+  "Do you want to start recording this chat and save the result as a file?Other participants will see that the chat is being recorded."
+ ],
  "VoiceChat.Recording.Start.Title": [
   "Start Recording"
  ],
  "VoiceChat.Recording.Stop.OK": [
   "Stop"
+ ],
+ "VoiceChat.Recording.Stop.Text": [
+  "Stop recording the audio stream?"
  ],
  "VoiceChat.Recording.Stop.Title": [
   "Stop Recording"
@@ -1580,14 +2319,35 @@
  "VoiceChat.Settings.Output.Device": [
   "Output Device"
  ],
+ "VoiceChat.Settings.Performance.Desc": [
+  "Disabling noise suppression can increase performance."
+ ],
+ "VoiceChat.Settings.Performance.Header": [
+  "PERFORMANCE"
+ ],
+ "VoiceChat.Settings.PushToTalk.Desc": [
+  "When the Video Chat window is in focus, you can also use ⎵ regardless of this setting."
+ ],
  "VoiceChat.Settings.PushToTalk.Enabled": [
   "Push to Talk"
+ ],
+ "VoiceChat.Settings.RTMP": [
+  "STREAM DATA"
  ],
  "VoiceChat.Settings.Record.IncludeVideo": [
   "Include Video"
  ],
+ "VoiceChat.Settings.Record.Orientation.Landscape": [
+  "Landscape"
+ ],
+ "VoiceChat.Settings.Record.Orientation.Portrait": [
+  "Portrait"
+ ],
  "VoiceChat.Settings.ResetLink": [
   "Revoke Speaker Link"
+ ],
+ "VoiceChat.Settings.Title": [
+  "Video Chat Settings"
  ],
  "VoiceChat.Settings.Title.Placeholder": [
   "Title..."
@@ -1611,6 +2371,9 @@
   "%d participant",
   "%d participants"
  ],
+ "VoiceChat.Status.Members_ZeroValueHolder": [
+  "no participants"
+ ],
  "VoiceChat.Status.MutedForYou": [
   "muted for you"
  ],
@@ -1631,6 +2394,9 @@
  ],
  "VoiceChat.Title.Scheduled.Soon": [
   "scheduled"
+ ],
+ "VoiceChat.Toast.Stop": [
+  "Recording of the audio stream added to your Saved Messages."
  ],
  "VoiceChat.Toast.YouCanSpeak": [
   "You can now speak."
@@ -1656,8 +2422,17 @@
  "VoiceChat.Video.VideoSource.Share": [
   "Share"
  ],
+ "VoiecChat.Settings.Record.Live.Title": [
+  "RECORD LIVE STREAM"
+ ],
  "VoiecChat.Settings.Record.Placeholder1": [
   "Title (Optional)"
+ ],
+ "VoiecChat.Settings.Record.Title": [
+  "RECORD VIDEO CHAT"
+ ],
+ "VoiecChat.Settings.Record.Video.Title": [
+  "RECORD VIDEO CHAT"
  ],
  "peerInfo.Confirm.Leave": [
   "Leave"

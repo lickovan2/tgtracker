@@ -1,44 +1,1231 @@
 {
- "BiometricsStrong": [
-  "Strong (**Class 3** sensor)"
+ "AbortPassword": [
+  "Abort Two-Step Verification Setup"
  ],
- "DisableHlsVideo": [
-  "Disable HLS video playback"
+ "Add": [
+  "Add"
  ],
- "DynamicEmojiPackOrderHint": [
-  "Automatically place recently used emoji sets above others."
+ "AddExceptions": [
+  "Add exceptions"
  ],
- "EmojiPacks": [
-  "Emoji Sets"
+ "AddHttpProxy": [
+  "Add HTTP Proxy"
  ],
- "PasscodeBiometrics": [
-  "Biometrics"
+ "AddMtprotoProxy": [
+  "Add MTPROTO Proxy"
  ],
- "PasscodeBiometricsStrong": [
-  "Biometrics (strong)"
+ "AddSocks5Proxy": [
+  "Add SOCKS5 Proxy"
  ],
- "Settings": [
-  "Settings"
+ "AddXMasks": [
+  "Add %1$s mask",
+  "Add %1$s masks"
  ],
- "SyncBtn": [
-  "Sync"
+ "AddXStickers": [
+  "Add %1$s sticker",
+  "Add %1$s stickers"
  ],
- "SyncHint3": [
-  "Contacts on your device (phone numbers, first and last names) will be continuously uploaded to **Telegram** servers so you could find them in **Contacts** section, or receive a notification once they join.Data is transmitted only to **Telegram**, and never shared with third-parties. When you delete a contact on your device while sync is on, it will also be deleted from **Telegram** servers.You can always turn sync off or clear data on **Telegram** servers via **Settings > Privacy and Security > Delete Synced Contacts**.To turn sync on, you also have to allow **%1$s** to access contacts on your device."
+ "Advanced": [
+  "Advanced"
  ],
- "SyncHintRetry2": [
-  "To turn contacts sync on and seamlessly upload them to Telegram, allow access to your contacts.Tap **Settings** > **Permissions**, and turn **Contacts** on."
+ "AlwaysAllow": [
+  "Always Allow"
  ],
- "SyncHintTitle2": [
-  "Sync contacts with Telegram?"
+ "AnyMedia": [
+  "Any media"
  ],
- "SyncLearnMore": [
-  "Privacy Policy"
+ "AppNameAndVersion": [
+  "Telegram X %1$s"
  ],
- "passcode_biometrics": [
-  "Unlock with Biometrics"
+ "ApplicationFolder": [
+  "Application Files"
  ],
- "url_contactsPrivacy": [
-  "https://telegram.org/privacy#3-4-phone-number-and-contacts"
+ "ApplicationFolderExternal": [
+  "Application Media"
+ ],
+ "ApplicationFolderWarning": [
+  "**Warning!**The folder you are about to access contains your private Telegram data.Don't send files from this folder to anyone, unless you know what you are doing."
+ ],
+ "ApplicationFolderWarningConfirm": [
+  "Proceed"
+ ],
+ "ArchiveStickerSetAction": [
+  "Archive"
+ ],
+ "Archived": [
+  "Archived"
+ ],
+ "ArchivedStickersInfo": [
+  "You can have up to %1$s sticker sets installed. Unused stickers are archived when you install new sets."
+ ],
+ "AreYouSureClearDrafts": [
+  "Are you sure you want to delete all cloud drafts?"
+ ],
+ "AreYouSureSessions": [
+  "Are you sure you want to terminate all other sessions?"
+ ],
+ "AskAQuestion": [
+  "Ask a Question"
+ ],
+ "AskAQuestionInfo": [
+  "Please note that Telegram Support is done by volunteers. We try to respond as quickly as possible, but it may take a while.Please take a look at the [Telegram FAQ](https://telegram.org/faq#general-questions): it has answers to most questions and important tips for [troubleshooting](https://telegram.org/faq#troubleshooting)."
+ ],
+ "AskButton": [
+  "Ask a volunteer"
+ ],
+ "AutoInstantView": [
+  "Open in Instant View"
+ ],
+ "AutoInstantViewAll": [
+  "All links"
+ ],
+ "AutoInstantViewDesc": [
+  "Whenever you open a link, Telegram will try to generate an Instant View page for it."
+ ],
+ "AutoInstantViewNone": [
+  "No links"
+ ],
+ "AutoInstantViewTelegram": [
+  "telegram.org + telegra.ph"
+ ],
+ "AutoNightAutomatic": [
+  "Automatic"
+ ],
+ "AutoNightDisabled": [
+  "Disabled"
+ ],
+ "AutoNightMode": [
+  "Auto Night Mode"
+ ],
+ "AutoNightModeDescription": [
+  "Switch to night theme based on ambient lighting or your time preference."
+ ],
+ "AutoNightModeDescriptionAuto": [
+  "Switch to night theme when ambient lighting falls below %1$d%%.Small dot indicates current level of ambient lighting measured by your device."
+ ],
+ "AutoNightModeDescriptionScheduled": [
+  "Switch to night theme based on your time preference."
+ ],
+ "AutoNightModeScheduledByLocation": [
+  "Detect current sunset & sunrise time"
+ ],
+ "AutoNightModeScheduledByLocationProgress": [
+  "Determining location…"
+ ],
+ "AutoNightModeScheduledTurnOff": [
+  "To"
+ ],
+ "AutoNightModeScheduledTurnOn": [
+  "From"
+ ],
+ "AutoNightScheduled": [
+  "Scheduled"
+ ],
+ "AutomaticMediaDownload": [
+  "Automatic media download"
+ ],
+ "AwaitingEmailConfirmation": [
+  "Awaiting email confirmation"
+ ],
+ "BioDescription": [
+  "Any details such as age, occupation or city.Example: 23 y.o. designer from San Francisco."
+ ],
+ "BioNone": [
+  "None"
+ ],
+ "BlockListEmpty": [
+  "You haven't blocked anyone yet"
+ ],
+ "BlockedNone": [
+  "None"
+ ],
+ "Calculating": [
+  "Calculating…"
+ ],
+ "Call": [
+  "Call"
+ ],
+ "Calls": [
+  "Calls"
+ ],
+ "Cancel": [
+  "Cancel"
+ ],
+ "ChangePassword": [
+  "Change Password"
+ ],
+ "ChangeRecoveryEmail": [
+  "Change Recovery Email"
+ ],
+ "ChatCamera": [
+  "Camera"
+ ],
+ "ChatPreview": [
+  "Chat preview"
+ ],
+ "Chats": [
+  "Chats"
+ ],
+ "CheckYourVerificationEmail": [
+  "Please check your email and click on the validation link to complete Two-Step Verification setup. Be sure to check the spam folder as well."
+ ],
+ "ChooseYourGesture": [
+  "Draw your gesture"
+ ],
+ "ChooseYourPIN": [
+  "Choose your PIN"
+ ],
+ "ChooseYourPassword": [
+  "Choose your password"
+ ],
+ "ChooseYourPattern": [
+  "Choose your pattern"
+ ],
+ "ClearCacheHint": [
+  "This operation may take a few minutes to complete"
+ ],
+ "ClearOtherSessionsHelp": [
+  "Logs out all devices except for this one."
+ ],
+ "ClearOtherWebSessionsHelp": [
+  "You can log in on websites that support signing in with Telegram."
+ ],
+ "ClearX": [
+  "Clear %1$s"
+ ],
+ "ConfirmCalls": [
+  "Prompt before calling"
+ ],
+ "ConfirmCallsDesc": [
+  "Show confirmation dialog each time you call anyone."
+ ],
+ "ConfirmYourFingerprint": [
+  "Confirm your fingerprint"
+ ],
+ "ConfirmYourGesture": [
+  "Confirm your gesture"
+ ],
+ "ConfirmYourPIN": [
+  "Confirm your PIN"
+ ],
+ "ConfirmYourPassword": [
+  "Confirm your password"
+ ],
+ "ConfirmYourPattern": [
+  "Confirm your pattern"
+ ],
+ "ConnectedWebsitesDesc": [
+  "Tap to disconnect from your Telegram account."
+ ],
+ "ConnectingToProxy": [
+  "Connecting to proxy…"
+ ],
+ "Connection": [
+  "Connection"
+ ],
+ "CopiedLink": [
+  "Link has been copied to the clipboard"
+ ],
+ "Copy": [
+  "Copy"
+ ],
+ "CopyLink": [
+  "Copy link"
+ ],
+ "CountReceived": [
+  "Received"
+ ],
+ "CreateAHintForYourPassword": [
+  "Create a hint for your password"
+ ],
+ "DataSettings": [
+  "Data and Storage"
+ ],
+ "Default": [
+  "Default"
+ ],
+ "Delete": [
+  "Delete"
+ ],
+ "DeleteAccountHelp": [
+  "If you do not come online at least once within this period, your account will be deleted along with all messages and contacts."
+ ],
+ "DeleteAccountIfAwayFor2": [
+  "Delete my account if away for"
+ ],
+ "DeleteAccountIfAwayForMonths": [
+  "%1$s month",
+  "%1$s months"
+ ],
+ "DeleteAccountIfAwayForYears": [
+  "%1$s year",
+  "%1$s years"
+ ],
+ "DeleteArchivedPack": [
+  "Delete from archive"
+ ],
+ "DisablePassword": [
+  "Disable Password"
+ ],
+ "DisconnectAllWebsitesHint": [
+  "Are you sure you want to disconnect all websites?"
+ ],
+ "DisconnectWebsite": [
+  "Disconnect"
+ ],
+ "DisconnectWebsiteBan": [
+  "Block %1$s"
+ ],
+ "DoubleShort": [
+  "Double Short"
+ ],
+ "Duration": [
+  "Duration"
+ ],
+ "EarpieceMode": [
+  "Playback through earpiece"
+ ],
+ "EarpieceModeAlways": [
+  "Always"
+ ],
+ "EarpieceModeNever": [
+  "Never"
+ ],
+ "EarpieceModeProximity": [
+  "When close to an ear"
+ ],
+ "EditName": [
+  "Edit name"
+ ],
+ "EditUsername": [
+  "Edit Username"
+ ],
+ "EmailMatchesOldOne": [
+  "Email address hasn't changed."
+ ],
+ "EnabledPasswordText": [
+  "You have enabled Two-Step verification.You'll need the password you set up here to log in to your Telegram account."
+ ],
+ "EnterANewEmail": [
+  "Enter a new email address"
+ ],
+ "EnterANewPassword": [
+  "Enter a new password"
+ ],
+ "EnterAPassword": [
+  "Enter a password"
+ ],
+ "Everybody": [
+  "Everybody"
+ ],
+ "Files": [
+  "Files"
+ ],
+ "GIFs": [
+  "GIFs"
+ ],
+ "Gallery": [
+  "Gallery"
+ ],
+ "GroupsAndChannels": [
+  "Groups and Channels"
+ ],
+ "HttpProxy": [
+  "HTTP Proxy"
+ ],
+ "HttpProxyTransparent": [
+  "Transparent TCP connection"
+ ],
+ "HttpProxyTransparentHint": [
+  "Enable if server supports transparent TCP connections via HTTP CONNECT method.When supported, it may improve connection speed dramatically. Try changing this option if this proxy doesn't work."
+ ],
+ "InChannels": [
+  "In Channels"
+ ],
+ "InGroups": [
+  "In Groups"
+ ],
+ "InPrivateChats": [
+  "In Private Chats"
+ ],
+ "Installed": [
+  "Installed"
+ ],
+ "KeepMedia": [
+  "Keep Media"
+ ],
+ "KeepMediaForever": [
+  "Forever"
+ ],
+ "KeepMediaInfo": [
+  "Photos, videos and other files from cloud chats that you have **not accessed** during this period will be removed from this device to save disk space.All media will stay in the Telegram cloud and can be re-downloaded if you need it again."
+ ],
+ "Language": [
+  "Language"
+ ],
+ "LastName": [
+  "Last name"
+ ],
+ "LedBlue": [
+  "Blue"
+ ],
+ "LedCyan": [
+  "Cyan"
+ ],
+ "LedDisabled": [
+  "Disabled"
+ ],
+ "LedGreen": [
+  "Green"
+ ],
+ "LedOrange": [
+  "Orange"
+ ],
+ "LedPink": [
+  "Pink"
+ ],
+ "LedPurple": [
+  "Purple"
+ ],
+ "LedRed": [
+  "Red"
+ ],
+ "LedWhite": [
+  "White"
+ ],
+ "LedYellow": [
+  "Yellow"
+ ],
+ "LoadingInformation": [
+  "Loading information…"
+ ],
+ "LocalDatabase": [
+  "Local Database"
+ ],
+ "LogOut": [
+  "Log out"
+ ],
+ "Long": [
+  "Long"
+ ],
+ "MapPreviewProvider": [
+  "Map Preview Provider"
+ ],
+ "MapPreviewProviderGoogle": [
+  "Google Maps"
+ ],
+ "MapPreviewProviderInfo": [
+  "When you receive a map or live location, in order to display a map preview, it has to be generated by the selected provider.This requires sending an anonymous request with the received location coordinates."
+ ],
+ "MapPreviewProviderUnset": [
+  "Unset"
+ ],
+ "Masks": [
+  "Masks"
+ ],
+ "MaxSize": [
+  "Max size"
+ ],
+ "MediaAndFiles": [
+  "Media and Files"
+ ],
+ "MediaExceedingX": [
+  "Any media exceeding %1$s"
+ ],
+ "MessagesAndData": [
+  "Messages and service data"
+ ],
+ "MobileUsage": [
+  "Mobile Data Usage"
+ ],
+ "MtprotoProxy": [
+  "MTPROTO Proxy"
+ ],
+ "Music": [
+  "Music"
+ ],
+ "Mute": [
+  "Mute"
+ ],
+ "MuteForXDays": [
+  "Mute for %1$s day",
+  "Mute for %1$s days"
+ ],
+ "MuteForXHours": [
+  "Mute for %1$s hour",
+  "Mute for %1$s hours"
+ ],
+ "MuteForever": [
+  "Mute forever"
+ ],
+ "MyContacts": [
+  "My Contacts"
+ ],
+ "NetworkUsageSince": [
+  "Network usage since %1$s"
+ ],
+ "Never": [
+  "Never"
+ ],
+ "NeverAllow": [
+  "Never Allow"
+ ],
+ "NoContacts": [
+  "No contacts to display"
+ ],
+ "NoFiles": [
+  "No Files"
+ ],
+ "NoGIFs": [
+  "No GIFs"
+ ],
+ "NoMasks": [
+  "No masks installed"
+ ],
+ "NoMusic": [
+  "No Music"
+ ],
+ "NoOtherSessions": [
+  "No Other Active Sessions"
+ ],
+ "NoOtherSessionsInfo": [
+  "You can log in to Telegram from other mobile, tablet and desktop devices, using the same phone number. All your data will be instantly synchronized."
+ ],
+ "NoPhotos": [
+  "No Photos"
+ ],
+ "NoRestrictions": [
+  "No restrictions"
+ ],
+ "NoStickerSets": [
+  "No sticker sets installed"
+ ],
+ "NoVideoMessages": [
+  "No Video messages"
+ ],
+ "NoVideos": [
+  "No Videos"
+ ],
+ "NoVoiceMessages": [
+  "No Voice messages"
+ ],
+ "NotificationChannelCustom": [
+  "Custom: %1$s"
+ ],
+ "NotificationChannelPlayback": [
+  "Music Player"
+ ],
+ "NotificationChannelSecretChat": [
+  "Custom notification settings for the Secret Chat with %1$s."
+ ],
+ "Notifications": [
+  "Notifications"
+ ],
+ "NotificationsDefaultDisabled": [
+  "Disabled"
+ ],
+ "NotificationsDisabled": [
+  "Disabled"
+ ],
+ "NotificationsEnabled": [
+  "Enabled"
+ ],
+ "OnMobileNetwork": [
+  "On Mobile Network"
+ ],
+ "Open": [
+  "Open"
+ ],
+ "OtherChats": [
+  "Other Chats"
+ ],
+ "OtherMedia": [
+  "Other media"
+ ],
+ "OtherWebSessions": [
+  "Connected Websites"
+ ],
+ "PasscodeFingerprint": [
+  "Fingerprint"
+ ],
+ "PasscodeGesture": [
+  "Gesture"
+ ],
+ "PasscodePIN": [
+  "PIN"
+ ],
+ "PasscodePattern": [
+  "Pattern"
+ ],
+ "PasscodeSettingDisabled": [
+  "Disabled"
+ ],
+ "PasscodeTitle": [
+  "Passcode Lock"
+ ],
+ "PasswordDoNotMatch": [
+  "Passwords do not match"
+ ],
+ "PasswordEnabled": [
+  "Enabled"
+ ],
+ "PendingEmailText": [
+  "Your recovery email %1$s is not yet active and pending confirmation."
+ ],
+ "Phone": [
+  "Phone"
+ ],
+ "PhoneNumberChange": [
+  "Change Number"
+ ],
+ "PhoneNumberInUse": [
+  "Sorry, this number is already in use."
+ ],
+ "Photos": [
+  "Photos"
+ ],
+ "PriorityLow": [
+  "Low"
+ ],
+ "PriorityRegular": [
+  "Regular"
+ ],
+ "PrivacyAddUsers": [
+  "Add users"
+ ],
+ "PrivacyAdvanced": [
+  "Advanced"
+ ],
+ "PrivacyCallsContacts": [
+  "Only contacts can call you"
+ ],
+ "PrivacyCallsContactsExcept": [
+  "Only contacts (%1$s) can call you"
+ ],
+ "PrivacyCallsNobodyExcept": [
+  "Nobody (%1$s) can call you"
+ ],
+ "PrivacyClearPayment": [
+  "Payment info"
+ ],
+ "PrivacyClearShipping": [
+  "Shipping info"
+ ],
+ "PrivacyDeleteCloudDrafts": [
+  "Delete All Cloud Drafts"
+ ],
+ "PrivacyLastSeenContacts": [
+  "Only contacts can see your Last Seen"
+ ],
+ "PrivacyLastSeenContactsExcept": [
+  "Only contacts (%1$s) can see your Last Seen"
+ ],
+ "PrivacyLastSeenNobody": [
+  "Nobody can see your Last Seen"
+ ],
+ "PrivacyLastSeenNobodyExcept": [
+  "Nobody (%1$s) can see your Last Seen"
+ ],
+ "PrivacyPaymentsClearAlert": [
+  "Delete your shipping info and instruct all payment providers to remove your saved credit cards? Note that Telegram never stores your credit card data."
+ ],
+ "PrivacySettings": [
+  "Privacy and Security"
+ ],
+ "Proxy": [
+  "Proxy"
+ ],
+ "ProxyAdd": [
+  "Add proxy"
+ ],
+ "ProxyAvailable": [
+  "Available (%1$s)"
+ ],
+ "ProxyChecking": [
+  "Checking…"
+ ],
+ "ProxyConnected": [
+  "Connected (%1$s)"
+ ],
+ "ProxyConnections": [
+  "Connections"
+ ],
+ "ProxyCredentials": [
+  "Credentials"
+ ],
+ "ProxyCredentialsOptional": [
+  "Credentials (optional)"
+ ],
+ "ProxyDisabled": [
+  "Disabled"
+ ],
+ "ProxyEdit": [
+  "Edit proxy"
+ ],
+ "ProxyEnable": [
+  "Enable"
+ ],
+ "ProxyError": [
+  "Error"
+ ],
+ "ProxyErrorDetailed": [
+  "Error (%1$s)"
+ ],
+ "ProxyErrorDirect": [
+  "Problems detected"
+ ],
+ "ProxyHideErrors": [
+  "Hide error details"
+ ],
+ "ProxyHttp": [
+  "HTTP %1$s"
+ ],
+ "ProxyInfo": [
+  "Proxy servers may be helpful in accessing Telegram if there is no connection in a specific region."
+ ],
+ "ProxyMtproto": [
+  "MTPROTO %1$s"
+ ],
+ "ProxyNone": [
+  "Without Proxy"
+ ],
+ "ProxyOther": [
+  "Other settings"
+ ],
+ "ProxyPasswordHint": [
+  "Password"
+ ],
+ "ProxyRemove": [
+  "Remove proxy"
+ ],
+ "ProxyReorderByPing": [
+  "Reorder by ping"
+ ],
+ "ProxySaveForLater": [
+  "Save Proxy"
+ ],
+ "ProxySecretHint": [
+  "Secret"
+ ],
+ "ProxySettings": [
+  "Proxy settings"
+ ],
+ "ProxySetup": [
+  "Tap to set up"
+ ],
+ "ProxyShowErrors": [
+  "Show error details"
+ ],
+ "ProxySocks5": [
+  "SOCKS5 %1$s"
+ ],
+ "ProxyTorNetwork": [
+  "Tor Network %1$s"
+ ],
+ "ProxyUsernameHint": [
+  "Username"
+ ],
+ "QuickActionSettingNone": [
+  "None"
+ ],
+ "QuickActionSettingReply": [
+  "Reply"
+ ],
+ "QuickActionSettingShare": [
+  "Share"
+ ],
+ "ReEnterAPassword": [
+  "Re-enter a password"
+ ],
+ "RememberAlbumSetting": [
+  "Remember media grouping setting"
+ ],
+ "RemoveXMasks": [
+  "Remove %1$s mask",
+  "Remove %1$s masks"
+ ],
+ "RemoveXStickers": [
+  "Remove %1$s sticker",
+  "Remove %1$s stickers"
+ ],
+ "Reply": [
+  "Reply"
+ ],
+ "Reset": [
+  "Reset"
+ ],
+ "ResetStatistics": [
+  "Reset statistics"
+ ],
+ "ResetStatsHint": [
+  "Do you want to reset your network usage statistics?"
+ ],
+ "RestrictOnRoaming": [
+  "Restrict on roaming"
+ ],
+ "RestrictOnWiFi": [
+  "Restrict on Wi-Fi"
+ ],
+ "RestrictOverMobile": [
+  "Restrict on mobile data"
+ ],
+ "RoamingUsage": [
+  "Roaming Data Usage"
+ ],
+ "Save": [
+  "Save"
+ ],
+ "Saved": [
+  "Saved"
+ ],
+ "SecretFiles": [
+  "Secret media and files"
+ ],
+ "SelectChats": [
+  "Select Chats"
+ ],
+ "SendSticker": [
+  "Send sticker"
+ ],
+ "SendTo": [
+  "Send to"
+ ],
+ "Sent": [
+  "Sent"
+ ],
+ "Sessions": [
+  "Sessions"
+ ],
+ "SessionsTitle": [
+  "Active Sessions"
+ ],
+ "SetRecoveryEmail": [
+  "Set Recovery Email"
+ ],
+ "SetUpUsername": [
+  "Set Username"
+ ],
+ "Share": [
+  "Share"
+ ],
+ "Skip": [
+  "Skip"
+ ],
+ "Socks5Proxy": [
+  "SOCKS5 Proxy"
+ ],
+ "SoundDisabled": [
+  "Disabled"
+ ],
+ "Stickers": [
+  "Stickers"
+ ],
+ "StickersHide": [
+  "Archive"
+ ],
+ "StorageUsage": [
+  "Storage Usage"
+ ],
+ "SuggestContactsAlert": [
+  "This will delete all data about the people you message frequently as well as the inline bots you are likely to use."
+ ],
+ "SuggestContactsDone": [
+  "Delete and Disable"
+ ],
+ "SuggestStickers": [
+  "Sticker suggestions by emoji"
+ ],
+ "SuggestStickersAll": [
+  "Installed + recommended"
+ ],
+ "SuggestStickersInstalled": [
+  "Only installed"
+ ],
+ "SuggestStickersNone": [
+  "None"
+ ],
+ "SwipeReply": [
+  "Reply"
+ ],
+ "SwipeShare": [
+  "Share"
+ ],
+ "SyncContacts": [
+  "Sync Contacts"
+ ],
+ "SyncContactsDelete": [
+  "Delete Synced Contacts"
+ ],
+ "SyncContactsDeleteButton": [
+  "Delete Synced Contacts"
+ ],
+ "SyncContactsDeleteInfo": [
+  "This will remove your contacts from the Telegram servers. If 'Sync Contacts' is enabled, contacts will be re-synced."
+ ],
+ "SyncContactsInfoOff": [
+  "Turn on to continuously sync contacts from this device with your account."
+ ],
+ "SyncContactsInfoOn": [
+  "Contacts from this device will be added to your account."
+ ],
+ "TdlibLogClearOk": [
+  "OK. Freed %1$s."
+ ],
+ "TdlibLogs": [
+  "TDLib Logs"
+ ],
+ "TdlibLogsWarning": [
+  "**Warning:** TDLib Logs may contain **private data**.Do not share them with anyone, unless you know what you are doing."
+ ],
+ "TdlibLogsWarningConfirm": [
+  "Proceed"
+ ],
+ "TelegramFAQ": [
+  "Telegram FAQ"
+ ],
+ "TerminateAllSessions": [
+  "Terminate All Other Sessions"
+ ],
+ "TerminateAllWebSessions": [
+  "Disconnect All Websites"
+ ],
+ "TerminateSession": [
+  "Terminate session"
+ ],
+ "TerminateSessionFreshError": [
+  "For security reasons, you can't terminate older sessions from a device that you've just connected. Please use an earlier connection or wait for a few hours."
+ ],
+ "TerminateSessionQuestion": [
+  "Terminate this session?"
+ ],
+ "TerminateWebSessionQuestion": [
+  "Disconnect %1$s?"
+ ],
+ "TextSizeReset": [
+  "Reset to Default"
+ ],
+ "TextSizeScaleDisable": [
+  "Disable Size Scaling"
+ ],
+ "TextSizeScaleEnable": [
+  "Enable Size Scaling"
+ ],
+ "ThemeCyan": [
+  "Cyan"
+ ],
+ "ThemeGreen": [
+  "Green"
+ ],
+ "ThemeNight": [
+  "Night Black"
+ ],
+ "ThemeNightBlue": [
+  "Night Blue"
+ ],
+ "ThemeOrange": [
+  "Orange"
+ ],
+ "ThemePink": [
+  "Pink"
+ ],
+ "ThemeSettings": [
+  "Themes and Chats"
+ ],
+ "Themes": [
+  "Themes"
+ ],
+ "ThisLinkWillOpen": [
+  "This link will open a chat with you on Telegram:"
+ ],
+ "TotalDataUsage": [
+  "Total"
+ ],
+ "TouchYourSensor": [
+  "Touch your sensor"
+ ],
+ "Trending": [
+  "Trending"
+ ],
+ "TurnPasswordOffQuestion": [
+  "Are you sure you want to disable your password?"
+ ],
+ "TweakSettings": [
+  "Interface"
+ ],
+ "Tweaks": [
+  "Interface Options"
+ ],
+ "TwoStepVerification": [
+  "Two-Step Verification"
+ ],
+ "UnlockByFingerprint": [
+  "Touch sensor to unlock"
+ ],
+ "UnlockByGesture": [
+  "Draw your gesture to unlock"
+ ],
+ "UnmutesInX": [
+  "Unmute in %1$s"
+ ],
+ "UploadingPhotoWait": [
+  "Uploading photo, please wait…"
+ ],
+ "UseHqRoundVideos": [
+  "Record HQ Round Videos"
+ ],
+ "UseLessDataAlways": [
+  "Always"
+ ],
+ "UseLessDataForCallsDesc": [
+  "Using less data may improve your experience on bad networks, but will slightly decrease audio quality."
+ ],
+ "UseProxyForCalls": [
+  "Use proxy for calls"
+ ],
+ "UseProxyForCallsInfo": [
+  "Proxy servers may degrade the quality of your calls."
+ ],
+ "UseProxyPassword": [
+  "Password"
+ ],
+ "UseProxyPort": [
+  "Port"
+ ],
+ "UseProxyServer": [
+  "Server"
+ ],
+ "UseProxyUsername": [
+  "Username"
+ ],
+ "UseRearRoundVideos": [
+  "Start with rear-facing camera"
+ ],
+ "UserBio": [
+  "Bio"
+ ],
+ "Username": [
+  "Username"
+ ],
+ "UsernameAvailable": [
+  "%1$s is available."
+ ],
+ "UsernameChecking": [
+  "Checking username…"
+ ],
+ "UsernameHelp": [
+  "You can choose a username on **Telegram**. If you do, people will be able to find you by this username and contact you without knowing your phone number.You can use **a–z**, **0–9** and underscores.Minimum length is **5** characters."
+ ],
+ "UsernameInUse": [
+  "Sorry, this username is already taken."
+ ],
+ "UsernameInvalid": [
+  "Sorry, this username is invalid."
+ ],
+ "UsernameInvalidShort": [
+  "A username must have at least 5 characters."
+ ],
+ "UsernameInvalidStartNumber": [
+  "Usernames can't start with a number."
+ ],
+ "VibrateDisabled": [
+  "Disabled"
+ ],
+ "VideoMessages": [
+  "Video messages"
+ ],
+ "Videos": [
+  "Videos"
+ ],
+ "Voice": [
+  "Voice"
+ ],
+ "VoiceMessages": [
+  "Voice messages"
+ ],
+ "Wallpaper": [
+  "Wallpaper"
+ ],
+ "Warning": [
+  "Warning"
+ ],
+ "WebSessionsTitle": [
+  "Logged In with Telegram"
+ ],
+ "Websites": [
+  "Websites"
+ ],
+ "WhenUsingMobileData": [
+  "When switching to mobile data"
+ ],
+ "WhenUsingMobileDataOrRoaming": [
+  "When switching to mobile data or roaming"
+ ],
+ "WhenUsingRoaming": [
+  "When switching to roaming"
+ ],
+ "WhoCanAddMeInfo": [
+  "You can restrict who can add you to groups and channels with granular precision."
+ ],
+ "WhoCanAddYouToGroupsAndChannels": [
+  "Who can add you to groups and channels?"
+ ],
+ "WiFiUsage": [
+  "Wi-Fi Data Usage"
+ ],
+ "XButOnlyIfSilent": [
+  "%1$s (but only if silent)"
+ ],
+ "XOnlyIfSilent": [
+  "%1$s (only if silent)"
+ ],
+ "YourEmail": [
+  "Your Email"
+ ],
+ "YourEmailInfo": [
+  "Please add your valid email. It is the only way to recover a forgotten password."
+ ],
+ "YourEmailSkipWarningText": [
+  "No, seriously.If you forget your password, you will lose access to your Telegram account. There will be no way to restore it."
+ ],
+ "YourPassword": [
+  "Your Password"
+ ],
+ "cam_hint": [
+  "Please allow Telegram X to use camera in System Settings > Apps > Telegram X > Permissions"
+ ],
+ "fingerprint_fail": [
+  "Unknown finger"
+ ],
+ "format_minusPlus": [
+  "-%1$d, +%2$d"
+ ],
+ "format_ping": [
+  "ping: %1$sms"
+ ],
+ "format_pingBest": [
+  "ping: %1$sms, best"
+ ],
+ "format_plus": [
+  "+%1$d"
+ ],
+ "format_sessionsAndWebsites": [
+  "%1$s, %2$s"
+ ],
+ "inXHours": [
+  "in %1$s hour",
+  "in %1$s hours"
+ ],
+ "inXMinutes": [
+  "in %1$s minute",
+  "in %1$s minutes"
+ ],
+ "login_FirstName": [
+  "First name"
+ ],
+ "login_InvalidPhone": [
+  "Please enter a valid phone number"
+ ],
+ "login_LastName": [
+  "Last name (optional)"
+ ],
+ "login_Password": [
+  "Password"
+ ],
+ "network_Connecting": [
+  "Connecting…"
+ ],
+ "network_WaitingForNetwork": [
+  "Waiting for network…"
+ ],
+ "passcode_confirm_invisible": [
+  "%1$s (invisible)"
+ ],
+ "passcode_password_tooshort": [
+  "Password should be at least 1 character long"
+ ],
+ "passcode_pattern_tooshort": [
+  "Pattern should be at least 4 dots long"
+ ],
+ "prompt_network": [
+  "No network connection. Please try again later."
+ ],
+ "status_Online": [
+  "online"
+ ],
+ "xBytes": [
+  "%1$s byte",
+  "%1$s bytes"
+ ],
+ "xDays": [
+  "%1$s day",
+  "%1$s days"
+ ],
+ "xFiles": [
+  "%1$s file",
+  "%1$s files"
+ ],
+ "xGIFs": [
+  "%1$s GIF",
+  "%1$s GIFs"
+ ],
+ "xMonths": [
+  "%1$s month",
+  "%1$s months"
+ ],
+ "xMusicFiles": [
+  "%1$s music file",
+  "%1$s music files"
+ ],
+ "xPhotos": [
+  "%1$s photo",
+  "%1$s photos"
+ ],
+ "xProfilePhotos": [
+  "%1$s profile photo",
+  "%1$s profile photos"
+ ],
+ "xStickers": [
+  "%1$s sticker",
+  "%1$s stickers"
+ ],
+ "xStrings": [
+  "%1$s string",
+  "%1$s strings"
+ ],
+ "xThumbnails": [
+  "%1$s thumbnail",
+  "%1$s thumbnails"
+ ],
+ "xUsers": [
+  "%1$s user",
+  "%1$s users"
+ ],
+ "xVideoMessages": [
+  "%1$s video message",
+  "%1$s video messages"
+ ],
+ "xVideos": [
+  "%1$s video",
+  "%1$s videos"
+ ],
+ "xVoiceMessages": [
+  "%1$s voice message",
+  "%1$s voice messages"
+ ],
+ "xWallpapers": [
+  "%1$s wallpaper",
+  "%1$s wallpapers"
+ ],
+ "xWebsites": [
+  "%1$s website",
+  "%1$s websites"
+ ],
+ "xWeeks": [
+  "%1$s week",
+  "%1$s weeks"
+ ],
+ "xYears": [
+  "%1$s year",
+  "%1$s years"
  ]
 }

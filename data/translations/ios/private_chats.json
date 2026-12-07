@@ -5,6 +5,9 @@
  "Activity.ChoosingSticker": [
   "choosing a sticker"
  ],
+ "Activity.RecordingAudio": [
+  "recording voice"
+ ],
  "Activity.RecordingVideoMessage": [
   "recording video"
  ],
@@ -20,8 +23,17 @@
  "Activity.UploadingVideoMessage": [
   "sending a video"
  ],
- "Birthday.Title": [
-  "Birthday"
+ "AddContact.StatusSuccess": [
+  "%@ is now in your contacts."
+ ],
+ "Appearance.LargeEmoji": [
+  "Large Emoji"
+ ],
+ "Attachment.Gift": [
+  "Gift"
+ ],
+ "Attachment.Reply": [
+  "Reply"
  ],
  "Bot.GenericSupportStatus": [
   "support"
@@ -42,8 +54,20 @@
   "%@ day",
   "%@ days"
  ],
+ "Call.EmojiDescription": [
+  "If the emoji on %@'s screen are the same, this call is 100%% secure."
+ ],
+ "Call.EncryptedAlertText": [
+  "If the emoji on %@'s screen are the same, this call is 100% secure."
+ ],
+ "Call.EncryptedAlertTitle": [
+  "This call is end-to-end encrypted"
+ ],
  "Call.EncryptionKey.Title": [
   "Encryption Key"
+ ],
+ "Call.EncryptionKeyTooltip": [
+  "Encryption key of this call"
  ],
  "Call.Message": [
   "Message"
@@ -100,17 +124,32 @@
  "Calls.SubmitRating": [
   "Submit"
  ],
- "Camera.LiveStream.End": [
-  "End"
+ "Channel.NotificationLoading": [
+  "Loading..."
  ],
- "Camera.LiveStream.End.End": [
-  "End"
+ "ChannelBoost.Or": [
+  "or"
  ],
- "Camera.LiveStream.End.Text": [
-  "Are you sure you want to end this live stream?"
+ "Chat.AdminAction.ToastBannedText": [
+  "**1** user banned.",
+  "**%d** users banned."
  ],
- "Camera.LiveStream.End.Title": [
-  "End Live Stream"
+ "Chat.AdminAction.ToastMessagesDeletedTextMultiple": [
+  "Messages Deleted."
+ ],
+ "Chat.AdminAction.ToastMessagesDeletedTitleSingle": [
+  "Message Deleted"
+ ],
+ "Chat.AdminAction.ToastReactionsDeletedTextSingle": [
+  "Reaction Deleted."
+ ],
+ "Chat.AdminAction.ToastReportedSpamText": [
+  "**1** user reported for spam.",
+  "**%d** users reported for spam."
+ ],
+ "Chat.AdminAction.ToastRestrictedText": [
+  "**1** user restricted.",
+  "**%d** users restricted."
  ],
  "Chat.AdminActionSheet.DeleteTitle": [
   "Delete 1 Message",
@@ -137,6 +176,25 @@
  ],
  "Chat.AudioTranscriptionFeedbackTip": [
   "Thank you for your feedback."
+ ],
+ "Chat.BottomSearchPanel.DisplayModeChat": [
+  "Chat"
+ ],
+ "Chat.BottomSearchPanel.DisplayModeFormat": [
+  "Show as %@"
+ ],
+ "Chat.BottomSearchPanel.DisplayModeList": [
+  "List"
+ ],
+ "Chat.BottomSearchPanel.MessageCount": [
+  "message",
+  "messages"
+ ],
+ "Chat.BottomSearchPanel.MessageCountFormat": [
+  "%1$@ %2$@"
+ ],
+ "Chat.BusinessBotMessageTooltip": [
+  "Only you can see that thismessage was sent by a bot."
  ],
  "Chat.BusinessBotPanel.ActionStart": [
   "START"
@@ -165,29 +223,94 @@
  "Chat.CallMessage.MissedGroupCall": [
   "Missed Group Call"
  ],
- "Chat.Context.Date.SetReminder": [
-  "Set a Reminder"
+ "Chat.CommandList.EditQuickReplies": [
+  "Edit Quick Replies"
+ ],
+ "Chat.ConfirmationDeleteFromSavedMessages": [
+  "Delete from Saved Messages"
+ ],
+ "Chat.ConfirmationRemoveFromSavedMessages": [
+  "Remove from Saved Messages"
  ],
  "Chat.ContextMenu.AdSponsorInfoCopied": [
   "Text copied."
  ],
+ "Chat.ContextMenu.AuthorInfo": [
+  "Sent by %@"
+ ],
+ "Chat.ContextMenu.OpenInBrowser": [
+  "Open in Browser"
+ ],
+ "Chat.ContextMenu.SuggestedPost.Create": [
+  "Suggest Post"
+ ],
+ "Chat.ContextMenuReadDate.ReadAvailableBadge": [
+  "show when"
+ ],
+ "Chat.ContextMenuReadDate.ReadAvailablePrefix": [
+  "read"
+ ],
+ "Chat.ContextMenuTagsTitle": [
+  "Tag the message with an emoji for quick access later"
+ ],
+ "Chat.ContextReactionCount": [
+  "1 reaction",
+  "%@ reactions"
+ ],
  "Chat.CreateTopic": [
   "New Topic"
+ ],
+ "Chat.DeleteMessagesConfirmation": [
+  "Delete message",
+  "Delete %@ messages"
+ ],
+ "Chat.EditTagTitle.Placeholder": [
+  "Name"
+ ],
+ "Chat.EditTagTitle.Text": [
+  "You can label your emoji tag with a text name."
+ ],
+ "Chat.EditTagTitle.TitleEdit": [
+  "Edit Name"
+ ],
+ "Chat.EditTagTitle.TitleSet": [
+  "Set Name"
+ ],
+ "Chat.EmptyStateIntroFooter": [
+  "%@ added the message above for all empty chats"
  ],
  "Chat.EmptyStateIntroFooterAction": [
   "how?"
  ],
- "Chat.EmptyStatePaidMessaging.Action": [
-  "Buy Stars"
+ "Chat.EmptyStateMessagingRestrictedToPremium.Action": [
+  "Get Premium"
  ],
- "Chat.EnableSharingOffer.AcceptConfirmation.Accept": [
-  "Enable"
+ "Chat.EmptyStateMessagingRestrictedToPremium.Text": [
+  "Subscribe to **Premium**to message **%@**."
  ],
- "Chat.EnableSharingOffer.AcceptConfirmation.Text": [
-  "Are you sure you want to enable sharing?"
+ "Chat.EmptyStateMessagingRestrictedToPremiumDisabled.Text": [
+  "Subscribe to **Premium**to message **%@**."
+ ],
+ "Chat.EmptyStatePaidMessagingDisabled.Text": [
+  "**%1$@** charges **%2$@**for each message."
+ ],
+ "Chat.EnableSharingOffer.Accept": [
+  "Accept"
  ],
  "Chat.EnableSharingOffer.AcceptConfirmation.Title": [
   "Enable Sharing"
+ ],
+ "Chat.EnableSharingOffer.Reject": [
+  "Reject"
+ ],
+ "Chat.EphemeralMessage.AnchoredInfo": [
+  "This version of the message is only visible to you."
+ ],
+ "Chat.EphemeralMessage.Revert": [
+  "Revert"
+ ],
+ "Chat.EphemeralMessage.RevertInfo": [
+  "Restores the message to its original content"
  ],
  "Chat.ErrorQuoteOutdatedActionEdit": [
   "Edit"
@@ -198,45 +321,52 @@
  "Chat.ErrorQuoteOutdatedTitle": [
   "Quote Outdated"
  ],
- "Chat.GiftPurchaseOffer.Accept": [
-  "Accept"
+ "Chat.ForwardToSavedMessageTagSelectionTitle": [
+  "You can add a tag to the message"
  ],
- "Chat.GiftPurchaseOffer.AcceptConfirmation.BadValue": [
-  "The value of this gift is **%@** higher than the offer."
+ "Chat.ForwardToSavedMessagesTagSelectionTitle": [
+  "You can add a tag to messages"
  ],
- "Chat.GiftPurchaseOffer.AcceptConfirmation.Confirm": [
-  "Confirm Sale"
+ "Chat.GenericPsaTooltip": [
+  "This is a public service announcement"
  ],
- "Chat.GiftPurchaseOffer.AcceptConfirmation.Text": [
-  "Do you want to sell **%1$@** to %2$@ for **%3$@**? You'll receive **%4$@** after fees."
+ "Chat.Giveaway.Message.DateTitle": [
+  "Winner Selection Date"
  ],
- "Chat.GiftPurchaseOffer.AcceptConfirmation.Text.Stars": [
-  "%@ Star",
-  "%@ Stars"
+ "Chat.Giveaway.Message.Months": [
+  "**%@** month",
+  "**%@** months"
  ],
- "Chat.GiftPurchaseOffer.AcceptConfirmation.Title": [
-  "Confirm Sale"
+ "Chat.Giveaway.Message.Participants": [
+  "All subscribers of this channel:"
  ],
- "Chat.GiftPurchaseOffer.Reject": [
-  "Reject"
+ "Chat.Giveaway.Message.ParticipantsTitle": [
+  "Participants"
  ],
- "Chat.GiftPurchaseOffer.RejectConfirmation.Reject": [
-  "Reject"
+ "Chat.Giveaway.Message.PrizeText": [
+  "%1$@ for %2$@."
  ],
- "Chat.GiftPurchaseOffer.RejectConfirmation.Text": [
-  "Are you sure you want to reject the offer from **%@**?"
+ "Chat.Giveaway.Message.PrizeTitle": [
+  "Giveaway Prizes"
  ],
- "Chat.GiftPurchaseOffer.RejectConfirmation.Title": [
-  "Reject Offer"
+ "Chat.Giveaway.Message.Subscriptions": [
+  "**%@** Telegram Premium Subscription",
+  "**%@** Telegram Premium Subscriptions"
  ],
  "Chat.GramTransfer.Received": [
   "received"
  ],
- "Chat.GramTransfer.Sent": [
-  "sent"
- ],
  "Chat.GroupEmojiTooltip": [
   "All members of this group canuse the # **%@** set"
+ ],
+ "Chat.InlineTopicMenu.AllTab": [
+  "All"
+ ],
+ "Chat.InputPlaceholderMessageInTopic": [
+  "Message in %1$@"
+ ],
+ "Chat.InputTextPaidMessagePlaceholder": [
+  "Message for %@"
  ],
  "Chat.JoinedGroup.AddTag": [
   "Add Tag"
@@ -247,8 +377,20 @@
  "Chat.JumpToDate": [
   "Jump to Date"
  ],
+ "Chat.MessageContextMenu.NonPremiumTagsTitle": [
+  "Organize your Saved Messages with tags for quicker access. [Learn more...]()"
+ ],
+ "Chat.MessageContextMenu.Remove": [
+  "Remove"
+ ],
  "Chat.MessageEffectMenu.SectionMessageEffects": [
   "Message Effects"
+ ],
+ "Chat.MessageEffectMenu.TitleAddEffect": [
+  "Add an animated effect"
+ ],
+ "Chat.MessageForwardInfo.MessageHeader": [
+  "Forwarded from"
  ],
  "Chat.MessageHeaderBotNewThread": [
   "New Thread"
@@ -261,11 +403,21 @@
   "Messages for 1 day deleted.",
   "Messages for %@ days deleted."
  ],
+ "Chat.MessagesDeletedToast.Text": [
+  "Message Deleted",
+  "%d Messages Deleted"
+ ],
+ "Chat.MessagingRestrictedPlaceholder": [
+  "%@ only accepts messages from Premium users."
+ ],
+ "Chat.MessagingRestrictedPlaceholderAction": [
+  "Learn more..."
+ ],
+ "Chat.MultipleTextMessagesDisabled": [
+  "Slow Mode is enabled. You can't send multiple messages at once."
+ ],
  "Chat.NonContactUser.AnonymousNumber": [
   "Collectible"
- ],
- "Chat.NonContactUser.Disclaimer": [
-  "Not an official account"
  ],
  "Chat.NonContactUser.Groups": [
   "Shared Groups"
@@ -274,44 +426,97 @@
   "%@ group",
   "%@ groups"
  ],
- "Chat.NonContactUser.PhoneNumber": [
-  "Phone Number"
- ],
- "Chat.NonContactUser.Registration": [
-  "Registration"
- ],
  "Chat.NonContactUser.UpdatedMinutes": [
   "%@ minute ago",
   "%@ minutes ago"
  ],
- "Chat.PaidMessage.RemoveFee.Refund": [
-  "Refund the **%@** already paid"
+ "Chat.OutgoingContextMixedReactionCount": [
+  "%1$@/%2$@ reacted"
  ],
- "Chat.PaidMessage.RemoveFee.Refund.Stars": [
-  "%@ Star",
-  "%@ Stars"
+ "Chat.OutgoingContextReactionCount": [
+  "1 reacted",
+  "%@ reacted"
  ],
- "Chat.PaidMessage.RemoveFee.Yes": [
-  "Yes"
+ "Chat.PanelCustomStatusInfo": [
+  "This account uses %@ as a custom status next to its name. Such emoji statuses are available to all subscribers of Telegram Premium."
  ],
- "Chat.PaidMessage.Sent.Text": [
-  "You paid %@"
+ "Chat.PanelHidePinnedMessages": [
+  "Hide Pinned Messages"
  ],
- "Chat.PaidMessage.Sent.Text.Stars": [
-  "%@ Star",
-  "%@ Stars"
- ],
- "Chat.PaidMessageFee.RemoveFee": [
-  "Remove Fee"
- ],
- "Chat.PaidMessageFee.Text": [
-  "%1$@ must pay %2$@ for each message to you."
+ "Chat.PanelStatusAuthorHidden": [
+  "Senders of these messages restricted to linktheir name when forwarding."
  ],
  "Chat.PanelUnpinAllMessages": [
   "Unpin All Messages"
  ],
  "Chat.PauseVoiceMessageTooltip": [
   "Pause to trim or replay."
+ ],
+ "Chat.PinnedGroupCallTitle": [
+  "Pinned Group Call"
+ ],
+ "Chat.PinnedMessagesHiddenText": [
+  "Pinned messages will be shown again if a new message is pinned."
+ ],
+ "Chat.PinnedMessagesHiddenTitle": [
+  "Pinned Messages Hidden"
+ ],
+ "Chat.PlayOnceMesasge.DisableScreenCapture": [
+  "Sorry, you can't play this message while screen recording is active."
+ ],
+ "Chat.PlayOnceMesasgeClose": [
+  "Close"
+ ],
+ "Chat.PlayOnceMesasgeCloseAndDelete": [
+  "Close and Delete"
+ ],
+ "Chat.PlayOnceVideoMessageTooltip": [
+  "This video message can only be played once."
+ ],
+ "Chat.PlayOnceVideoMessageYourTooltip": [
+  "This message will disappear after **%@** plays it once."
+ ],
+ "Chat.PlayOnceVoiceMessageTooltip": [
+  "This voice message can only be played once."
+ ],
+ "Chat.PlayOnceVoiceMessageYourTooltip": [
+  "This message will disappear after **%@** plays it once."
+ ],
+ "Chat.PlayVideoMessageOnceTooltip": [
+  "The recipient will be able to play it only once."
+ ],
+ "Chat.PlayVoiceMessageOnceTooltip": [
+  "The recipient will be able to listen only once."
+ ],
+ "Chat.Poll.ContextMenu.SectionOption": [
+  "Option"
+ ],
+ "Chat.Poll.ContextMenu.SectionPoll": [
+  "Poll"
+ ],
+ "Chat.Poll.ContextMenu.SectionsInfo": [
+  "You're viewing actions for one option.You can switch to actions for the list."
+ ],
+ "Chat.Poll.RemoveOption": [
+  "Remove"
+ ],
+ "Chat.Poll.ReplyToOption": [
+  "Reply to Option"
+ ],
+ "Chat.Poll.VoteOption": [
+  "Vote"
+ ],
+ "Chat.PollOptionAddedTimestamp.Date": [
+  "Added by %1$@ %2$@"
+ ],
+ "Chat.PollOptionAddedTimestampYou.Date": [
+  "Added by you %1$@"
+ ],
+ "Chat.PollOptionAddedTimestampYou.TodayAt": [
+  "Added by you today at %1$@"
+ ],
+ "Chat.PollOptionAddedTimestampYou.YesterdayAt": [
+  "Added by you yesterday at %1$@"
  ],
  "Chat.PostApproval.DetailStatus.AdminFailedRefunded": [
   "Suggested post was refunded because the user didn't have enough funds"
@@ -342,20 +547,95 @@
  "Chat.PostApproval.Message.TitleApproved": [
   "🤝 Agreement Reached!"
  ],
+ "Chat.PostSuggestion.Approve.Action": [
+  "Publish"
+ ],
+ "Chat.PostSuggestion.Approve.AdminConfirmationPriceStars": [
+  "You will receive %1$@ Stars (%2$@%)for publishing this post. It must remain visible for **24** hours after publication."
+ ],
+ "Chat.PostSuggestion.Approve.AdminConfirmationPriceTon": [
+  "You will receive %1$@ Grams (%2$@%)for publishing this post. It must remain visible for **24** hours after publication."
+ ],
+ "Chat.PostSuggestion.Approve.AdminConfirmationText": [
+  "Do you really want to publish this post from **%@**?"
+ ],
+ "Chat.PostSuggestion.Approve.Title": [
+  "Accept Terms"
+ ],
  "Chat.PostSuggestion.StarsDisclaimer": [
   "Transactions in **Stars** may be reversed by the payment provider within **21** days. Only accept Stars from people you trust."
+ ],
+ "Chat.PrivateMessageEditTimestamp.TodayAt": [
+  "edited today at %@"
+ ],
+ "Chat.PrivateMessageEditTimestamp.YesterdayAt": [
+  "edited yesterday at %@"
+ ],
+ "Chat.PrivateMessageSeenTimestamp.Date": [
+  "read %@"
+ ],
+ "Chat.PrivateMessageSeenTimestamp.TodayAt": [
+  "read today at %@"
+ ],
+ "Chat.PrivateMessageSeenTimestamp.YesterdayAt": [
+  "read yesterday at %@"
+ ],
+ "Chat.PrivateMessageSentTimestamp.Date": [
+  "sent %@"
+ ],
+ "Chat.PrivateMessageSentTimestamp.TodayAt": [
+  "sent today at %@"
+ ],
+ "Chat.PrivateMessageSentTimestamp.YesterdayAt": [
+  "sent yesterday at %@"
+ ],
+ "Chat.ReactionContextMenu.EditTagLabel": [
+  "Edit Name"
+ ],
+ "Chat.ReactionContextMenu.FilterByTag": [
+  "Filter by Tag"
+ ],
+ "Chat.ReactionContextMenu.RemoveTag": [
+  "Remove Tag"
+ ],
+ "Chat.ReactionContextMenu.SetTagLabel": [
+  "Set Name"
+ ],
+ "Chat.ReactionSelectionTitleAddTag": [
+  "Tag a message with emojis for quick search"
+ ],
+ "Chat.ReactionSelectionTitleEditTag": [
+  "Edit tags of selected messages"
  ],
  "Chat.ReinstatePaidMessages": [
   "Charge Message Fee"
  ],
+ "Chat.ReplyPanel.ReplyToQuoteBy": [
+  "Reply to Quote from %@"
+ ],
  "Chat.RichText.ShowMore": [
   "Show more"
+ ],
+ "Chat.SaveForNotifications": [
+  "Save for Notifications"
  ],
  "Chat.SavedMessagesChatsTooltip": [
   "Tap to view your Saved Messages organized by type or source"
  ],
+ "Chat.SavedMessagesModeMenu.ViewAsChats": [
+  "View as Chats"
+ ],
+ "Chat.SavedMessagesModeMenu.ViewAsMessages": [
+  "View as Messages"
+ ],
+ "Chat.SavedMessagesStatusViewAsChats": [
+  "Tap to view as chats"
+ ],
  "Chat.SavedMessagesTabInfoText": [
   "Messages you sent to **Saved Messages**"
+ ],
+ "Chat.SearchTagsPlaceholder": [
+  "Search messages or tags"
  ],
  "Chat.SendGiftTooltip": [
   "Tap here to send a gift"
@@ -372,15 +652,36 @@
  "Chat.SimilarChannels.JoinedChannel": [
   "You joined channel **%@**."
  ],
+ "Chat.SlowmodeSendError": [
+  "Slow Mode is enabled."
+ ],
  "Chat.SlowmodeTooltipPending": [
   "Slow Mode is active. You can't send more than one message at once."
+ ],
+ "Chat.TagSearchHideMessages": [
+  "Hide Other Messages"
+ ],
+ "Chat.TagSearchShowMessages": [
+  "Show Other Messages"
+ ],
+ "Chat.TagsHeaderPanel.AddTags": [
+  "Add tags"
+ ],
+ "Chat.TagsHeaderPanel.AddTagsSuffix": [
+  "to your Saved Messages"
+ ],
+ "Chat.TapToPlayVideoMessageOnceTooltip": [
+  "Tap to set this message to **Play Once**"
+ ],
+ "Chat.TapToPlayVoiceMessageOnceTooltip": [
+  "Tap to set this message to **Play Once**"
+ ],
+ "Chat.TitleJoinGroupCall": [
+  "Join"
  ],
  "Chat.TitlePinnedMessages": [
   "Pinned Message",
   "%@ Pinned Messages"
- ],
- "Chat.ToastCallLinkExpired.Text": [
-  "This link is no longer active"
  ],
  "Chat.ToastMessageTagged.Action": [
   "View"
@@ -391,6 +692,9 @@
  "Chat.ToastPhoneNumberCopied": [
   "Phone number copied to clipboard."
  ],
+ "Chat.ToastQuoteChatUnavailbalePrivateChannel": [
+  "This quote is from a private channel"
+ ],
  "Chat.ToastVideoPublished.Action": [
   "View"
  ],
@@ -400,14 +704,61 @@
  "Chat.ToastVoiceMessageDeviceMuted": [
   "Device is muted."
  ],
- "Chat.ViewGroupCall": [
-  "JOIN GROUP CALL"
+ "Chat.Todo.ContextMenu.SectionList": [
+  "List"
  ],
- "Chat.ViewStyle": [
-  "VIEW STYLE"
+ "Chat.Todo.ContextMenu.SectionTask": [
+  "Task"
+ ],
+ "Chat.Todo.ContextMenu.SectionsInfo": [
+  "You're viewing actions for one task.You can switch to actions for the list."
+ ],
+ "Chat.Todo.ContextMenu.UncheckTask": [
+  "Uncheck"
+ ],
+ "Chat.Todo.Message.Completed": [
+  "%@ of {count} completed",
+  "%@ of {count} completed"
+ ],
+ "Chat.Todo.Message.CompletedBy": [
+  "%@ of {count} completed by {name}",
+  "%@ of {count} completed by {name}"
+ ],
+ "Chat.Todo.Message.TitleGroup": [
+  "Group Checklist"
+ ],
+ "Chat.Todo.Message.TitlePersonal": [
+  "%@'s Checklist"
+ ],
+ "Chat.Todo.ReplyToItem": [
+  "Reply to Item"
+ ],
+ "Chat.TodoItemCompletionTimestamp.YesterdayAt": [
+  "completed yesterday at %@"
+ ],
+ "Chat.TooltipAddTagLabel": [
+  "Tap and hold to add a name to your tag"
+ ],
+ "Chat.UnsendMyMessages": [
+  "Unsend My Messages"
+ ],
+ "Chat.UnsendMyMessagesAlertTitle": [
+  "Unsending will also delete messages you sent on %@'s side."
+ ],
+ "ChatContextMenu.TextSelectionTip": [
+  "Hold on a word, then move the cursor to select more| text to copy."
+ ],
+ "ChatContextMenu.TextSelectionTip2": [
+  "Hold a word, then move cursor to select more| text to copy or quote."
+ ],
+ "ChatList.AuthorHidden": [
+  "Author Hidden"
  ],
  "ChatList.ClearChatConfirmation": [
   "Are you sure you want to delete allmessages in the chat with %@?"
+ ],
+ "ChatList.ClearSavedMessagesConfirmation": [
+  "Are you sure you want to permanently delete all your Saved Messages?"
  ],
  "ChatList.Context.Back": [
   "Back"
@@ -420,6 +771,22 @@
  ],
  "ChatList.DeleteForCurrentUser": [
   "Delete just for me"
+ ],
+ "ChatList.DeleteForEveryone": [
+  "Delete for me and %@"
+ ],
+ "ChatList.DeleteSavedPeerConfirmation": [
+  "Are you sure you want to delete saved messages from %@?"
+ ],
+ "ChatList.DeleteSavedPeerMyNotesConfirmation": [
+  "Are you sure you want to delete all messages from %@?"
+ ],
+ "ChatList.DeleteSavedPeerMyNotesConfirmationTitle": [
+  "My Notes"
+ ],
+ "ChatList.ItemMoreMessagesFormat": [
+  "+1 MORE",
+  "+%d MORE"
  ],
  "CloudStorage.Title": [
   "Cloud Storage"
@@ -459,6 +826,22 @@
  ],
  "Conversation.AudioRateOptionsTooltip": [
   "Long press for more speed options."
+ ],
+ "Conversation.AutoremoveActionEdit": [
+  "Edit Auto-Delete Settings"
+ ],
+ "Conversation.AutoremoveChanged": [
+  "Auto-Delete timer set to %@."
+ ],
+ "Conversation.AutoremoveOff": [
+  "Auto-Delete is now off."
+ ],
+ "Conversation.AutoremoveRemainingDays": [
+  "auto-deletes in %@ day",
+  "auto-deletes in %@ days"
+ ],
+ "Conversation.AutoremoveRemainingTime": [
+  "auto-deletes in %@"
  ],
  "Conversation.BlockUser": [
   "Block User"
@@ -508,8 +891,51 @@
  "Conversation.CodeCopied": [
   "Code copied to clipboard"
  ],
+ "Conversation.ContactAddContact": [
+  "ADD"
+ ],
+ "Conversation.ContactAddContactLong": [
+  "ADD CONTACT"
+ ],
+ "Conversation.ContactMessage": [
+  "MESSAGE"
+ ],
+ "Conversation.ContextMenuAddFactCheck": [
+  "Add Fact Check"
+ ],
  "Conversation.ContextMenuBlock": [
   "Block User"
+ ],
+ "Conversation.ContextMenuCancelSending": [
+  "Cancel Sending"
+ ],
+ "Conversation.ContextMenuCopy": [
+  "Copy"
+ ],
+ "Conversation.ContextMenuCopyLink": [
+  "Copy Link"
+ ],
+ "Conversation.ContextMenuDelete": [
+  "Delete"
+ ],
+ "Conversation.ContextMenuEditFactCheck": [
+  "Edit Fact Check"
+ ],
+ "Conversation.ContextMenuForward": [
+  "Forward"
+ ],
+ "Conversation.ContextMenuListened": [
+  "1 Listened",
+  "%@ Listened"
+ ],
+ "Conversation.ContextMenuNoViews": [
+  "Nobody Viewed"
+ ],
+ "Conversation.ContextMenuNobodyListened": [
+  "Nobody Listened"
+ ],
+ "Conversation.ContextMenuNobodyWatched": [
+  "Nobody Watched"
  ],
  "Conversation.ContextMenuOpenProfile": [
   "Open Profile"
@@ -517,17 +943,32 @@
  "Conversation.ContextMenuReply": [
   "Reply"
  ],
- "Conversation.ContextMenuSendAnotherGift": [
-  "Send Another Gift"
+ "Conversation.ContextMenuReport": [
+  "Report"
  ],
- "Conversation.ContextMenuSendGiftTo": [
-  "Send Gift to %@"
+ "Conversation.ContextMenuSeen": [
+  "%@ Seen",
+  "%@ Seen"
+ ],
+ "Conversation.ContextMenuSelect": [
+  "Select"
  ],
  "Conversation.ContextMenuStickerPackAdd": [
   "Add Stickers"
  ],
+ "Conversation.ContextMenuWatched": [
+  "1 Listened",
+  "%@ Listened"
+ ],
+ "Conversation.ContextViewReplies": [
+  "View %@ Reply",
+  "View %@ Replies"
+ ],
  "Conversation.CopyProtectionInfoPrivate": [
   "**%@** disabled copying and forwarding in this chat."
+ ],
+ "Conversation.CopyProtectionInfoPrivateYou": [
+  "You disabled copying and forwarding in this chat."
  ],
  "Conversation.DateReminderSet": [
   "You have set a reminder in [Saved Messages]()."
@@ -544,17 +985,95 @@
  "Conversation.Dice.Stake": [
   "Stake:"
  ],
+ "Conversation.Dice.u1F3AF": [
+  "Send a dart emoji to try your luck."
+ ],
  "Conversation.Dice.u1F3B0": [
   "Send a slot machine emoji to try your luck."
  ],
+ "Conversation.Dice.u1F3B2": [
+  "Send a dice emoji to any chat to roll a die."
+ ],
+ "Conversation.Dice.u1F3B3": [
+  "Send a bowling emoji to try your luck."
+ ],
+ "Conversation.Dice.u1F3C0": [
+  "Send a basketball emoji to try your luck."
+ ],
+ "Conversation.Dice.u26BD": [
+  "Send a football emoji to try your luck."
+ ],
+ "Conversation.EmptyPlaceholder": [
+  "No messages here yet..."
+ ],
+ "Conversation.EncryptedDescription1": [
+  "Use end-to-end encryption"
+ ],
+ "Conversation.EncryptedDescription2": [
+  "Leave no trace on our servers"
+ ],
+ "Conversation.EncryptedDescription3": [
+  "Have a self-destruct timer"
+ ],
+ "Conversation.EncryptedDescription4": [
+  "Do not allow forwarding"
+ ],
+ "Conversation.EncryptedDescriptionTitle": [
+  "Secret chats:"
+ ],
  "Conversation.EncryptedPlaceholderTitleIncoming": [
   "%@ invited you to join a secret chat."
+ ],
+ "Conversation.EncryptedPlaceholderTitleOutgoing": [
+  "You invited %@ to join a Secret Chat."
+ ],
+ "Conversation.EncryptionProcessing": [
+  "Exchanging encryption keys..."
  ],
  "Conversation.EncryptionWaiting": [
   "Waiting for %@ to get online..."
  ],
  "Conversation.FactCheck.Description": [
   "This clarification was provided by Telegram."
+ ],
+ "Conversation.FactCheck.InnerDescription": [
+  "This clarification was provided by Telegram."
+ ],
+ "Conversation.ForwardFrom": [
+  "From: %@"
+ ],
+ "Conversation.ForwardOptions.CancelForwarding": [
+  "Cancel Forwarding"
+ ],
+ "Conversation.ForwardOptions.ForwardTitle": [
+  "Forward %@ Message",
+  "Forward %@ Messages"
+ ],
+ "Conversation.ForwardOptions.ForwardTitleSingle": [
+  "Forward Message"
+ ],
+ "Conversation.ForwardOptions.Messages": [
+  "%@ message",
+  "%@ messages"
+ ],
+ "Conversation.ForwardOptions.SenderNamesRemoved": [
+  "Sender names removed"
+ ],
+ "Conversation.ForwardOptions.ShowOptions": [
+  "Show Forwarding Options"
+ ],
+ "Conversation.ForwardOptions.Text": [
+  "What would you like to do with %1$@ from %2$@?"
+ ],
+ "Conversation.ForwardOptions.TextPersonal": [
+  "What would you like to do with %1$@ from your chat with %2$@?"
+ ],
+ "Conversation.ForwardOptions.TextSaved": [
+  "What would you like to do with %1$@ from your Saved Messages?"
+ ],
+ "Conversation.ForwardOptions.Title": [
+  "%@ Message",
+  "%@ Messages"
  ],
  "Conversation.ForwardTooltip.Chat.Many": [
   "Messages forwarded to **%@**."
@@ -581,14 +1100,32 @@
  "Conversation.ImageCopied": [
   "Image copied to clipboard."
  ],
+ "Conversation.ImportedMessageHint": [
+  "This message was imported from another app. We can't guarantee it's real."
+ ],
  "Conversation.Info": [
   "Info"
+ ],
+ "Conversation.InputTextBroadcastPlaceholder": [
+  "Broadcast"
  ],
  "Conversation.InputTextPlaceholder": [
   "Message"
  ],
  "Conversation.InstantPagePreview": [
   "INSTANT VIEW"
+ ],
+ "Conversation.InteractiveEmojiSyncTip": [
+  "If %@ had this chat open right now, they would also see the animation."
+ ],
+ "Conversation.LargeEmojiDisabledInfo": [
+  "You have disabled large emoji, so they appear small and show no effects."
+ ],
+ "Conversation.LargeEmojiEnable": [
+  "Enable Large Emoji"
+ ],
+ "Conversation.LargeEmojiEnabled": [
+  "Large emoji enabled."
  ],
  "Conversation.LinkDialogCopy": [
   "Copy"
@@ -599,8 +1136,19 @@
  "Conversation.LinksCopied": [
   "Links copied to clipboard"
  ],
+ "Conversation.MessageDialogEdit": [
+  "Edit"
+ ],
  "Conversation.MessageDoesntExist": [
   "Message doesn't exist"
+ ],
+ "Conversation.MessageViewComments": [
+  "[%@]Comment",
+  "[%@]Comments"
+ ],
+ "Conversation.Messages": [
+  "%@ message",
+  "%@ messages"
  ],
  "Conversation.Moderate.Report": [
   "Report Spam"
@@ -608,11 +1156,20 @@
  "Conversation.Mute": [
   "Mute"
  ],
+ "Conversation.MyNotes": [
+  "My Notes"
+ ],
+ "Conversation.OpenChatFolder": [
+  "VIEW CHAT LIST"
+ ],
  "Conversation.PeerNearbyText": [
   "Send a message or tap on the greeting below to show that you are ready to chat."
  ],
  "Conversation.PeerNearbyTitle": [
   "%1$@ is %2$@ away"
+ ],
+ "Conversation.Pin": [
+  "Pin"
  ],
  "Conversation.PinMessageAlertPin": [
   "Pin"
@@ -628,6 +1185,12 @@
  ],
  "Conversation.PinOlderMessageAlertTitle": [
   "Pin Message"
+ ],
+ "Conversation.PinnedMessage": [
+  "Pinned Message"
+ ],
+ "Conversation.PinnedPreviousMessage": [
+  "Previous Message"
  ],
  "Conversation.ReadAllPollVotes": [
   "Read All Votes"
@@ -649,6 +1212,9 @@
  ],
  "Conversation.ReportSpamGroupConfirmation": [
   "Are you sure you want to report this group for spam?"
+ ],
+ "Conversation.SaveToFiles": [
+  "Save to Files"
  ],
  "Conversation.SavedMessages": [
   "Saved Messages"
@@ -674,11 +1240,33 @@
  "Conversation.SecretLinkPreviewAlert": [
   "Would you like to enable extended link previews in Secret Chats? Note that link previews are generated on Telegram servers."
  ],
+ "Conversation.SelectedMessagesFormat": [
+  "{} Selected",
+  "{} Selected"
+ ],
  "Conversation.SendDice": [
   "Send"
  ],
+ "Conversation.SendMessage.SendWhenOnline": [
+  "Send When Online"
+ ],
  "Conversation.SendMessage.SetReminder": [
   "Set a Reminder"
+ ],
+ "Conversation.SendMessageErrorFlood": [
+  "Sorry, you can only send messages to mutual contacts at the moment."
+ ],
+ "Conversation.SendMessageErrorTooFast": [
+  "You are sending messages too fast. Please wait a bit."
+ ],
+ "Conversation.SendMessageErrorTooFastTitle": [
+  "Not so fast"
+ ],
+ "Conversation.SendMessageErrorTooMuchScheduled": [
+  "Sorry, you can not schedule more than 100 messages."
+ ],
+ "Conversation.SendingOptionsTooltip": [
+  "Hold this button to schedule your messageor send it without sound."
  ],
  "Conversation.SetReminder.RemindOn": [
   "Remind on %@ at %@"
@@ -711,26 +1299,42 @@
   "1 member",
   "%@ members"
  ],
+ "Conversation.StatusSubscribers": [
+  "%@ subscriber",
+  "%@ subscribers"
+ ],
  "Conversation.StatusTyping": [
   "typing"
  ],
  "Conversation.StopLiveLocation": [
   "Stop Sharing"
  ],
- "Conversation.SuggestedBirthdate.Day": [
-  "Day"
+ "Conversation.StopPollConfirmation": [
+  "Stop Poll"
  ],
- "Conversation.SuggestedBirthdate.Month": [
-  "Month"
+ "Conversation.StopPollConfirmationTitle": [
+  "If you stop this poll now, nobody will be able to vote in it anymore. This action cannot be undone."
  ],
- "Conversation.SuggestedBirthdate.Year": [
-  "Year"
+ "Conversation.StopQuizConfirmation": [
+  "Stop Quiz"
+ ],
+ "Conversation.StopQuizConfirmationTitle": [
+  "If you stop this quiz now, nobody will be able to submit answers. This action cannot be undone."
  ],
  "Conversation.SwipeToReplyHintText": [
   "Swipe left on any message to reply to it."
  ],
  "Conversation.SwipeToReplyHintTitle": [
   "Swipe To Reply"
+ ],
+ "Conversation.Theme.ChooseColorTitle": [
+  "Set a Color"
+ ],
+ "Conversation.Theme.ChooseWallpaperTitle": [
+  "Choose Wallpaper"
+ ],
+ "Conversation.Theme.NoTheme": [
+  "NoTheme"
  ],
  "Conversation.Theme.PreviewDark": [
   "Tap to view how %@ will see the chat when using night mode."
@@ -744,8 +1348,29 @@
  "Conversation.Theme.PreviewLightShort": [
   "Tap to view this theme in day mode."
  ],
+ "Conversation.Theme.Reset": [
+  "Reset Theme for This Chat"
+ ],
+ "Conversation.Theme.ResetWallpaper": [
+  "Remove Wallpaper"
+ ],
+ "Conversation.Theme.SetColorWallpaper": [
+  "Set a Color as Wallpaper"
+ ],
+ "Conversation.Theme.SetCustomColor": [
+  "Set Custom"
+ ],
+ "Conversation.Theme.SetNewPhotoWallpaper": [
+  "Choose a New Wallpaper"
+ ],
+ "Conversation.Theme.SetPhotoWallpaper": [
+  "Choose Wallpaper from Photos"
+ ],
  "Conversation.Theme.Subtitle": [
   "Theme will be also applied for %@"
+ ],
+ "Conversation.Theme.Title": [
+  "Select Theme"
  ],
  "Conversation.TitleUnmute": [
   "Unmute"
@@ -759,29 +1384,20 @@
  "Conversation.UnsupportedMedia.Title": [
   "Unsupported message"
  ],
+ "Conversation.UserSendMessage": [
+  "SEND MESSAGE"
+ ],
  "Conversation.VideoTimeLinkCopied": [
   "Link with start time at %@ copied to clipboard."
  ],
  "Conversation.ViewInChannel": [
   "View in Channel"
  ],
- "CreateExternalStream.ServerUrl": [
-  "server URL"
+ "Conversation.ViewReply": [
+  "View in Chat"
  ],
- "CreateExternalStream.StartStreaming": [
-  "Start Streaming"
- ],
- "CreateExternalStream.StartStreamingInfo": [
-  "Once you start broadcasting in your streamingapp, tap Start Streaming below."
- ],
- "CreateExternalStream.StreamKey": [
-  "stream key"
- ],
- "CreateExternalStream.Text": [
-  "To stream video with another app, enterthis Server URL and Stream Key in yourstreaming app."
- ],
- "CreateExternalStream.Title": [
-  "Stream With..."
+ "ConversationProfile.LeaveDeleteAndExit": [
+  "Delete and Leave"
  ],
  "CreatePoll.MediaUploading.Text": [
   "Poll media is still uploading..."
@@ -799,47 +1415,20 @@
  "Date.ChatDateHeaderYear": [
   "%1$@ %2$@, %3$@"
  ],
+ "DialogList.AwaitingEncryption": [
+  "Waiting for %@ to come online..."
+ ],
  "DialogList.ClearHistoryConfirmation": [
   "Clear History"
+ ],
+ "DialogList.MyNotes": [
+  "My Notes"
  ],
  "DialogList.You": [
   "You"
  ],
- "DisableSharing.Confirm": [
-  "Disable Sharing"
- ],
- "DisableSharing.Forwarding.Text": [
-  "Disable forwarding messages to other chats."
- ],
- "DisableSharing.Forwarding.Title": [
-  "No Forwarding"
- ],
- "DisableSharing.Saving.Text": [
-  "Disable copying text and saving photos or videos."
- ],
- "DisableSharing.Saving.Title": [
-  "No Saving"
- ],
- "DisableSharing.Screenshot.Text": [
-  "Disable screenshots and screen recordings in this chat."
- ],
- "DisableSharing.Screenshot.Title": [
-  "No Screenshots"
- ],
- "DisableSharing.Title": [
-  "Disable Sharing"
- ],
  "ENCRYPTION_REQUEST": [
   "New secret chat request%1$@"
- ],
- "EnableSharing.SendRequest": [
-  "Send Request"
- ],
- "EnableSharing.Text": [
-  "You need **%@**'s approval to enable sharing. Send a request?"
- ],
- "EnableSharing.Title": [
-  "Enable Sharing"
  ],
  "EncryptionKey.Description": [
   "This image and text were derived from the encryption key for this secret chat with %1$@.If they look the same on %2$@'s device, end-to-end encryption is guaranteed.Learn more at telegram.org"
@@ -847,55 +1436,31 @@
  "EncryptionKey.Title": [
   "Encryption Key"
  ],
+ "FolderLinkPreview.ChatSectionHeader": [
+  "1 CHAT IN THIS FOLDER",
+  "%d CHATS IN THIS FOLDER"
+ ],
+ "FolderLinkPreview.TextAllAdded": [
+  "You have already added thisfolder and its chats."
+ ],
+ "FolderLinkPreview.ToastAlreadyMemberChannel": [
+  "You are already subscribed to this channel."
+ ],
  "Forward.ChannelReadOnly": [
   "Sorry, you can't post to this channel."
  ],
- "Gift.Displayed.View": [
-  "View"
+ "ForwardedPolls": [
+  "Forwarded poll",
+  "%@ forwarded polls"
  ],
- "Gift.Hidden.NewText": [
-  "Gift was removed from your profile."
+ "Generic.ErrorMoreInfo": [
+  "Learn More"
  ],
- "Gift.Offer.Duration": [
-  "Offer Duration"
+ "Gift.Hidden.Text": [
+  "The gift is no longer displayed in [your profile]()."
  ],
- "Gift.Offer.Duration.Hours": [
-  "%@ Hour",
-  "%@ Hours"
- ],
- "Gift.Offer.DurationDescriptionStars": [
-  "Choose how long **%@** has to accept your offer. When it expires, your Stars will be automatically refunded."
- ],
- "Gift.Offer.Offer": [
-  "Offer"
- ],
- "Gift.Offer.OfferStars": [
-  "Offer Stars"
- ],
- "Gift.Offer.OfferTon": [
-  "Offer Grams"
- ],
- "Gift.Offer.PriceDescriptionStars": [
-  "Enter the amount of Stars you'd like to offer for **%@**."
- ],
- "Gift.Offer.PricePlaceholder": [
-  "Price"
- ],
- "Gift.Offer.PriceSectionStars": [
-  "STARS TO OFFER"
- ],
- "Gift.Offer.Title": [
-  "Offer to Buy"
- ],
- "Gift.Send.Buy": [
-  "Buy a Gift for"
- ],
- "Gift.Send.Limited.Success.Text": [
-  "You can send **%@** more.",
-  "You can send **%@** more."
- ],
- "Gift.Send.Limited.Success.Title": [
-  "Gift Sent!"
+ "Gift.Hidden.Title": [
+  "Gift Removed from Profile"
  ],
  "Gift.Transfer.Confirmation.Text": [
   "Do you want to transfer ownership of **%1$@** to **%2$@** for **%3$@**?"
@@ -920,23 +1485,18 @@
  "Gift.Transfer.SendViaBlockchain": [
   "Send via Blockchain"
  ],
- "Gift.Transfer.Success": [
-  "You have successfully gifted **%1$@** to **%2$@**."
- ],
  "Gift.Transfer.Title": [
   "Transfer"
  ],
  "Gift.Transfer.UnlockPending.Text": [
   "In %@, you'll be able to send this collectible to any TON blockchain address outside Telegram for sale or auction."
  ],
+ "Gift.Transfer.UnlockPending.Text.Days": [
+  "%@ day",
+  "%@ days"
+ ],
  "Gift.Transfer.UnlockPending.Title": [
   "Unlocking In Progress"
- ],
- "Gift.Upgrade.Upgrade": [
-  "Upgrade"
- ],
- "Gift.View.Availability": [
-  "Availability"
  ],
  "Gift.View.ConvertedDescription": [
   "You converted this gift to %@. [More About Stars >]()"
@@ -945,70 +1505,17 @@
   "%@ Star",
   "%@ Stars"
  ],
- "Gift.View.Date": [
-  "Date"
- ],
- "Gift.View.FreeUpgradeDescription": [
-  "Upgrade this gift for free to turn it into a unique collectible."
- ],
- "Gift.View.From": [
-  "From"
- ],
- "Gift.View.KeepOrConvertDescription": [
-  "You can add this gift to your Profile or convert it to %@. [More About Stars >]()"
- ],
- "Gift.View.KeepOrConvertDescription.Stars": [
-  "%@ Star",
-  "%@ Stars"
- ],
- "Gift.View.OtherDescription": [
-  "%1$@ can add this gift to their profile or convert it to %2$@. [More About Stars >]()"
- ],
- "Gift.View.OtherDescription.Stars": [
-  "%@ Star",
-  "%@ Stars"
- ],
  "Gift.View.ReceivedTitle": [
   "Received Gift"
- ],
- "Gift.View.Resale.Success.Text": [
-  "%@ has been notified about your gift."
- ],
- "Gift.View.Resale.Success.Title": [
-  "Gift Sent"
- ],
- "Gift.View.Self.Title": [
-  "Saved Gift"
- ],
- "Gift.View.Status": [
-  "Status"
- ],
- "Gift.View.Status.NonUnique": [
-  "Non-Unique"
- ],
- "Gift.View.Title": [
-  "Gift"
  ],
  "Gift.View.Unknown.Title": [
   "Gift"
  ],
- "Gift.View.UpgradeForFree": [
-  "Upgrade for Free"
- ],
- "Gift.View.UpgradedDescription": [
-  "This gift was turned into a unique collectible."
- ],
- "Gift.View.ViewUpgraded": [
-  "View Upgraded Gift"
- ],
  "Group.MessagePhotoRemoved": [
   "Group photo removed"
  ],
- "Invitation.GroupCall": [
-  "Group Call"
- ],
- "Invitation.JoinGroupCall": [
-  "Join Group Call"
+ "GroupInfo.DeleteAndExit": [
+  "Delete and Exit"
  ],
  "LastSeen.ALongTimeAgo": [
   "last seen a long time ago"
@@ -1042,49 +1549,6 @@
  "LastSeen.YesterdayAt": [
   "last seen yesterday at %@"
  ],
- "LiveStream.InputContextMenuEditStars": [
-  "Edit Stars"
- ],
- "LiveStream.InputContextMenuRemoveStars": [
-  "Remove Stars"
- ],
- "LiveStream.InputPlaceholder": [
-  "Comment"
- ],
- "LiveStream.StoryViewerCount": [
-  "1 watching",
-  "%@ watching"
- ],
- "LiveStreamSettings.AllowComments": [
-  "Allow Comments"
- ],
- "LiveStreamSettings.AllowScreenshots": [
-  "Allow Screenshots"
- ],
- "LiveStreamSettings.ConnectStream": [
-  "Connect Stream"
- ],
- "LiveStreamSettings.ConnectStreamInfo": [
-  "Stream with a different app."
- ],
- "LiveStreamSettings.PricePerComment": [
-  "PRICE PER COMMENT"
- ],
- "LiveStreamSettings.PricePerCommentInfo": [
-  "The price a viewer must pay to send a comment."
- ],
- "LiveStreamSettings.SaveSettings": [
-  "Save Settings"
- ],
- "LiveStreamSettings.StartLiveAs": [
-  "START LIVE AS"
- ],
- "LiveStreamSettings.Title": [
-  "Live Settings"
- ],
- "LiveStreamSettings.WhoCanView": [
-  "WHO CAN VIEW THIS LIVE"
- ],
  "Location.LiveLocationRequired.Description": [
   "For the alert to work, please share your live location in this chat."
  ],
@@ -1115,6 +1579,9 @@
  "MESSAGE_SCREENSHOT": [
   "%1$@ took a screenshot!"
  ],
+ "Media.SendingOptionsTooltip": [
+  "Hold this button to send your message with a self-destruct timer."
+ ],
  "MediaPicker.TimerTooltip": [
   "You can now set a self-destruct timer"
  ],
@@ -1133,6 +1600,12 @@
  "Message.AudioTranscription.SubscribeToPremiumAction": [
   "More"
  ],
+ "Message.FactCheck": [
+  "Fact Check"
+ ],
+ "Message.FactCheck.WhatIsThis": [
+  "what's this?"
+ ],
  "Message.File": [
   "File"
  ],
@@ -1142,11 +1615,56 @@
  "Message.FullDateFormat": [
   "%1$@, %2$@"
  ],
+ "Message.GenericForwardedPsa": [
+  "Public Service AnnouncementFrom: %@"
+ ],
+ "Message.ImageExpired": [
+  "Expired photo"
+ ],
  "Message.InvoiceLabel": [
   "INVOICE"
  ],
+ "Message.RepeatAt": [
+  "%1$@ at %2$@"
+ ],
+ "Message.RepeatPeriod.3Months": [
+  "every 3 months"
+ ],
+ "Message.RepeatPeriod.6Months": [
+  "every 6 months"
+ ],
+ "Message.RepeatPeriod.Biweekly": [
+  "biweekly"
+ ],
+ "Message.RepeatPeriod.Daily": [
+  "daily"
+ ],
+ "Message.RepeatPeriod.Monthly": [
+  "monthly"
+ ],
+ "Message.RepeatPeriod.Weekly": [
+  "weekly"
+ ],
+ "Message.RepeatPeriod.Yearly": [
+  "yearly"
+ ],
  "Message.ReplyActionButtonShowReceipt": [
   "Show Receipt"
+ ],
+ "Message.Theme": [
+  "Color Theme"
+ ],
+ "Message.VideoExpired": [
+  "Expired video"
+ ],
+ "Message.VideoMessageExpired": [
+  "Expired video message"
+ ],
+ "Message.VoiceMessageExpired": [
+  "Expired voice message"
+ ],
+ "Message.Wallpaper": [
+  "Chat Wallpaper"
  ],
  "MessageCalendar.DeleteAlertText": [
   "Are you sure you want to delete all messages for the selected day?",
@@ -1157,6 +1675,9 @@
  ],
  "MessagePoll.LabelAnonymous": [
   "Anonymous Poll"
+ ],
+ "MessagePoll.LabelClosed": [
+  "Final Results"
  ],
  "MessagePoll.ResultsIn": [
   "results in %@"
@@ -1217,8 +1738,23 @@
   "%@ year",
   "%@ years"
  ],
+ "Month.GenAugust": [
+  "August"
+ ],
+ "Month.GenDecember": [
+  "December"
+ ],
+ "Month.GenJuly": [
+  "July"
+ ],
+ "Month.GenNovember": [
+  "November"
+ ],
  "Month.GenOctober": [
   "October"
+ ],
+ "Month.GenSeptember": [
+  "September"
  ],
  "Month.NomApril": [
   "April"
@@ -1298,41 +1834,23 @@
  "Notification.CallOutgoing": [
   "Outgoing Call"
  ],
+ "Notification.ChangedToSameWallpaper": [
+  "%1$@ set the same wallpaper for this chat"
+ ],
+ "Notification.ChangedWallpaper": [
+  "%1$@ set a new wallpaper for this chat"
+ ],
  "Notification.CommunityRemovedBot": [
   "This bot was removed from a community"
  ],
- "Notification.CopyProtection.Disabled": [
-  "%1$@ enabled sharing in this chat"
- ],
- "Notification.CopyProtection.DisabledYou": [
-  "You enabled sharing in this chat"
- ],
- "Notification.CopyProtection.Enabled": [
-  "%1$@ disabled sharing in this chat"
- ],
- "Notification.CopyProtection.EnabledYou": [
-  "You disabled sharing in this chat"
- ],
- "Notification.CopyProtection.RequestChat": [
-  "%@ would like to enable sharing in this chat, which includes:"
- ],
- "Notification.CopyProtection.RequestChatInfo": [
-  "forwarding messagessaving photos and videoscopying messagestaking screenshots"
- ],
- "Notification.CopyProtection.RequestChatYou": [
-  "You suggested to enable sharing in this chat, which includes:"
- ],
- "Notification.CopyProtection.StillEnabled": [
-  "Sharing in this chat is still disabled"
+ "Notification.ForumTopicIconChangedAuthor": [
+  "%1$@ changed the topic icon to %2$@"
  ],
  "Notification.GramTransfer.UnknownUser": [
   "UNKNOWN USER"
  ],
  "Notification.GramTransfer.WithFiat": [
   "%1$@ sent you %2$@ (%3$@)"
- ],
- "Notification.GramTransfer.WithFiatYou": [
-  "You sent %1$@ %2$@ (%3$@)"
  ],
  "Notification.GramTransferUnknown": [
   "Someone sent you %@"
@@ -1373,6 +1891,15 @@
  "Notification.MessageLifetimeRemovedOutgoing": [
   "You disabled the self-destruct timer"
  ],
+ "Notification.OverviewTopicClosed": [
+  "%1$@ closed %2$@ %3$@"
+ ],
+ "Notification.OverviewTopicHidden": [
+  "%1$@ hid %2$@ %3$@"
+ ],
+ "Notification.OverviewTopicUnhidden": [
+  "%1$@ unhid %2$@ %3$@"
+ ],
  "Notification.PaidMessageYou": [
   "You paid %1$@ to send a message"
  ],
@@ -1383,8 +1910,14 @@
   "%@ Month Premium",
   "%@ Months Premium"
  ],
+ "Notification.PremiumGift.More": [
+  "more"
+ ],
  "Notification.PremiumGift.SubscriptionDescription": [
   "Subscription for exclusive Telegram features."
+ ],
+ "Notification.PremiumGift.UseGift": [
+  "Use Gift"
  ],
  "Notification.PremiumGift.View": [
   "View"
@@ -1416,6 +1949,9 @@
  "Notification.StarGift.Bot.Subtitle": [
   "Display this gift on your profile."
  ],
+ "Notification.StarGift.Burned": [
+  "burned"
+ ],
  "Notification.StarGift.Collectible": [
   "Collectible"
  ],
@@ -1428,22 +1964,8 @@
  "Notification.StarGift.Model": [
   "Model"
  ],
- "Notification.StarGift.OneOf": [
-  "1 of %@"
- ],
  "Notification.StarGift.Purchased.Title": [
   "Purchased Gift"
- ],
- "Notification.StarGift.Subtitle.Other": [
-  "%1$@ can add this gift to their profile or convert it to %2$@."
- ],
- "Notification.StarGift.Subtitle.Other.Stars": [
-  "%@ Star",
-  "%@ Stars"
- ],
- "Notification.StarGift.Subtitle.Stars": [
-  "%@ Star",
-  "%@ Stars"
  ],
  "Notification.StarGift.Symbol": [
   "Symbol"
@@ -1454,50 +1976,11 @@
  "Notification.StarGift.TitleShort": [
   "Gift"
  ],
- "Notification.StarGift.Unpack": [
-  "Unpack"
- ],
  "Notification.StarGift.Upgraded.Title": [
   "Upgraded Gift"
  ],
- "Notification.StarGift.View": [
-  "View"
- ],
- "Notification.StarGiftOffer.Expiration.Hours": [
-  "%@h",
-  "%@h"
- ],
- "Notification.StarGiftOffer.Expiration.Minutes": [
-  "%@m",
-  "%@m"
- ],
- "Notification.StarGiftOffer.Offer": [
-  "The user offered you **%2$@** for your gift **%3$@**."
- ],
- "Notification.StarGiftOffer.Offer.Stars": [
-  "%@ Star",
-  "%@ Stars"
- ],
- "Notification.StarGiftOffer.OfferYou": [
-  "You offered **%1$@** **%2$@** for their gift **%3$@**."
- ],
- "Notification.StarGiftOffer.Status.Accepted": [
-  "This offer was accepted."
- ],
- "Notification.StarGiftOffer.Status.Expired": [
-  "This offer has expired."
- ],
- "Notification.StarGiftOffer.Status.Expires": [
-  "This offer expires in %@"
- ],
- "Notification.StarGiftOffer.Status.Rejected": [
-  "This offer was rejected."
- ],
  "Notification.StarsGift.Assigned": [
   "You added %@ to your profile."
- ],
- "Notification.StarsGift.Bought": [
-  "%1$@ gifted you %2$@ for %3$@"
  ],
  "Notification.StarsGift.Bought.Stars": [
   "%@ Star",
@@ -1509,13 +1992,22 @@
  "Notification.StarsGift.Crafted": [
   "You crafted a new gift"
  ],
+ "Notification.StarsGift.Sent": [
+  "%1$@ sent you a gift for %2$@"
+ ],
  "Notification.StarsGift.SentSomeone": [
   "Someone sent you a gift"
  ],
  "Notification.StarsGift.SentYou": [
   "You sent a gift for %@"
  ],
- "Notification.StarsGift.Stars": [
+ "Notification.StarsGift.Subtitle": [
+  "Use Stars to unlock content and services on Telegram."
+ ],
+ "Notification.StarsGift.SubtitleYou": [
+  "With Stars, %@ will be able to unlock content and services on Telegram."
+ ],
+ "Notification.StarsGift.Title": [
   "%@ Star",
   "%@ Stars"
  ],
@@ -1531,19 +2023,8 @@
  "Notification.StarsGift.UpgradeYou": [
   "You turned the gift from %@ into a unique collectible"
  ],
- "Notification.StarsGiftOffer.Expired": [
-  "%1$@ didn't respond to your offer for %2$@ – your %4$@ have been refunded"
- ],
- "Notification.StarsGiftOffer.Expired.Stars": [
-  "%@ Star",
-  "%@ Stars"
- ],
  "Notification.StarsGiftOffer.Offer": [
   "The user offered you %2$@ for your gift %3$@"
- ],
- "Notification.StarsGiftOffer.Offer.Stars": [
-  "%@ Star",
-  "%@ Stars"
  ],
  "Notification.StarsGiftOffer.OfferYou": [
   "You offered %1$@ %2$@ for their gift %3$@"
@@ -1552,17 +2033,38 @@
   "%@ Star",
   "%@ Stars"
  ],
- "Notification.StarsGiftOffer.Rejected": [
-  "%1$@ rejected your offer for %2$@ – your %3$@ have been refunded"
+ "Notification.VideoCallCanceled": [
+  "Canceled Video Call"
  ],
- "Notification.StarsGiftOffer.RejectedYou": [
-  "You rejected %1$@'s offer"
+ "Notification.VideoCallIncoming": [
+  "Incoming Video Call"
+ ],
+ "Notification.VideoCallMissed": [
+  "Missed Video Call"
+ ],
+ "Notification.VideoCallOutgoing": [
+  "Outgoing Video Call"
  ],
  "Notification.VoiceChatEnded": [
   "Video chat ended (%@)"
  ],
  "Notification.VoiceChatEndedGroup": [
   "%1$@ ended the video chat (%2$@)"
+ ],
+ "Notification.Wallpaper.Remove": [
+  "Remove"
+ ],
+ "Notification.Wallpaper.View": [
+  "View Wallpaper"
+ ],
+ "Notification.YouChangedToSameWallpaper": [
+  "You set the same wallpaper as your chat partner."
+ ],
+ "Notification.YouChangedWallpaper": [
+  "You set a new wallpaper for this chat"
+ ],
+ "Notification.YouChangingWallpaper": [
+  "Setting new wallpaper"
  ],
  "Notifications.SaveSuccess.Text": [
   "You can use this sound as a notification tone in your [custom notification settings]()."
@@ -1575,6 +2077,12 @@
  ],
  "OpenFile.Proceed": [
   "Proceed"
+ ],
+ "OpenLinkConfirmation.Open": [
+  "Open"
+ ],
+ "OpenLinkConfirmation.Title": [
+  "Open link?"
  ],
  "Peer.DeletedUser": [
   "Deleted User"
@@ -1597,14 +2105,57 @@
  "PeerInfo.ButtonMute": [
   "Mute"
  ],
- "PeerInfo.DisableSharing": [
-  "Disable Sharing"
+ "PeerInfo.ClearConfirmationUser": [
+  "Do you want to delete all messages with %@?"
  ],
- "PeerInfo.EnableSharing": [
-  "Enable Sharing"
+ "PeerInfo.HiddenStatusBadge": [
+  "when?"
  ],
  "PeerInfo.PaneGroups": [
   "Groups"
+ ],
+ "PollResults.Collapse": [
+  "COLLAPSE"
+ ],
+ "PollResults.ShowMore": [
+  "Show More (%@)",
+  "Show More (%@)"
+ ],
+ "PollResults.Title": [
+  "Poll Results"
+ ],
+ "Premium.Gift.TitleShort": [
+  "Telegram Premium"
+ ],
+ "Premium.MessageTags.Proceed": [
+  "About Telegram Premium"
+ ],
+ "Premium.Wallpaper.Proceed": [
+  "About Telegram Premium"
+ ],
+ "Premium.Wallpapers": [
+  "Wallpapers for Both Sides"
+ ],
+ "Premium.WallpapersInfo": [
+  "Set custom wallpapers for you and your chat partner."
+ ],
+ "PrivacyInfo.ShowLastSeen.ButtonTitle": [
+  "Show My Last Seen to Everyone"
+ ],
+ "PrivacyInfo.ShowLastSeen.PremiumInfo": [
+  "Subscribing will let you see **%@'s** Last Seen status without showing yours."
+ ],
+ "PrivacyInfo.ShowLastSeen.Text": [
+  "To see **%@'s** Last Seen time, either start showing your own Last Seen Time..."
+ ],
+ "PrivacyInfo.ShowLastSeen.Title": [
+  "Show Your Last Seen"
+ ],
+ "PrivacyInfo.UpgradeToPremium.ButtonTitle": [
+  "Subscribe to Telegram Premium"
+ ],
+ "PrivacyInfo.UpgradeToPremium.Title": [
+  "Upgrade to Premium"
  ],
  "Profile.AddToExisting": [
   "Add to Existing Contact"
@@ -1642,6 +2193,9 @@
  "QrStudio.NoPaidToken.Invalid": [
   "This free message link is invalid or has expired."
  ],
+ "QuickReply.Title": [
+  "Quick Replies"
+ ],
  "ReportSpam.DeleteThisChat": [
   "Delete this Chat"
  ],
@@ -1660,44 +2214,41 @@
  "RichTextPreview.Music": [
   "Music"
  ],
- "ScheduleMessage.Repeat": [
-  "Repeat"
+ "SavedMessages.OpenChannel": [
+  "Open Channel"
  ],
- "ScheduleMessage.RepeatPeriod.3Months": [
-  "Every 3 Months"
+ "SavedMessages.OpenChat": [
+  "Open Chat"
  ],
- "ScheduleMessage.RepeatPeriod.6Months": [
-  "Every 6 Months"
+ "SavedMessages.OpenGroup": [
+  "Open Group"
  ],
- "ScheduleMessage.RepeatPeriod.Biweekly": [
-  "Biweekly"
+ "SavedMessages.SubChatDeleted": [
+  "Saved messages deleted."
  ],
- "ScheduleMessage.RepeatPeriod.Daily": [
-  "Daily"
+ "ScheduledMessages.Delete": [
+  "Delete Scheduled Message"
  ],
- "ScheduleMessage.RepeatPeriod.Monthly": [
-  "Monthly"
+ "ScheduledMessages.DeleteMany": [
+  "Delete Scheduled Messages"
  ],
- "ScheduleMessage.RepeatPeriod.Never": [
-  "Never"
+ "ScheduledMessages.EmptyPlaceholder": [
+  "No scheduled messages here yet..."
  ],
- "ScheduleMessage.RepeatPeriod.Weekly": [
-  "Weekly"
+ "ScheduledMessages.Reminder.Delete": [
+  "Delete Reminder"
  ],
- "ScheduleMessage.RepeatPeriod.Yearly": [
-  "Yearly"
- ],
- "ScheduleMessage.SilentPosting.UserDisabled": [
-  "%@ will be notified"
- ],
- "ScheduleMessage.SilentPosting.UserEnabled": [
-  "%@ will receive a silent notification"
- ],
- "ScheduleMessage.Time": [
-  "Time"
+ "ScheduledMessages.Reminder.DeleteMany": [
+  "Delete Reminders"
  ],
  "ScheduledMessages.ReminderNotification": [
   "📅 Reminder"
+ ],
+ "ScheduledMessages.RemindersTitle": [
+  "Reminders"
+ ],
+ "ScheduledMessages.ScheduledDate": [
+  "Scheduled for %@"
  ],
  "ScheduledMessages.ScheduledOnline": [
   "Scheduled until online"
@@ -1723,6 +2274,9 @@
  "SecretTimer.ImageDescription": [
   "If you set a timer, the photo will self-destruct after it was viewed."
  ],
+ "SecretTimer.VideoDescription": [
+  "If you set a timer, the video will self-destruct after it is viewed."
+ ],
  "SecretVideo.NotViewedYet": [
   "%@ hasn't played this video yet"
  ],
@@ -1737,6 +2291,18 @@
   "You scored %@ in {game}",
   "You scored %@ in {game}"
  ],
+ "Settings.Privacy.LastSeenRevealedToast": [
+  "Your last seen time is now visible."
+ ],
+ "ShareMenu.CopyShareLink": [
+  "Copy Link"
+ ],
+ "SponsoredMessageMenu.Hide": [
+  "Hide"
+ ],
+ "SponsoredMessageMenu.Info": [
+  "What are sponsoredmessages?"
+ ],
  "Stars.Gift.Received.Text": [
   "Use Stars to unlock content and services on Telegram. [See Examples >]()"
  ],
@@ -1749,9 +2315,6 @@
  "Stars.Gift.Sent.Title": [
   "Sent Gift"
  ],
- "Stars.Purchase.SendMessageInfo": [
-  "Buy Stars to send a message to **%@**."
- ],
  "Stars.Transaction.Date": [
   "Date"
  ],
@@ -1760,15 +2323,6 @@
  ],
  "Stars.Transaction.To": [
   "To"
- ],
- "Story.Privacy.KeepOnMyPage": [
-  "Post to My Profile"
- ],
- "SuggestBirthdate.Accept.Action": [
-  "Add to My Profile"
- ],
- "SuggestBirthdate.Accept.HideYear": [
-  "Hide the Year"
  ],
  "SuggestPost.SetTimeFormat.Date": [
   "%@"
@@ -1791,6 +2345,18 @@
  "Time.MonthOfYear_m8": [
   "August %@"
  ],
+ "Time.PreciseDate_m12": [
+  "Dec %1$@, %2$@ at %3$@"
+ ],
+ "Undo.ChatCleared": [
+  "Chat cleared."
+ ],
+ "Undo.ChatClearedForBothSides": [
+  "Chat cleared for both sides."
+ ],
+ "Undo.ScheduledMessagesCleared": [
+  "Scheduled messages cleared"
+ ],
  "Undo.Undo": [
   "Undo"
  ],
@@ -1803,14 +2369,26 @@
  "UserInfo.BlockConfirmationTitle": [
   "Do you want to block %@ from messaging and calling you on Telegram?"
  ],
+ "UserInfo.ChangeWallpaper": [
+  "Change Wallpaper"
+ ],
+ "UserInfo.ContactForwardTooltip.Chat.One": [
+  "Contact sent to **%@**."
+ ],
  "UserInfo.ContactForwardTooltip.ManyChats.One": [
   "Contact sent to **%@** and %@ other chats."
+ ],
+ "UserInfo.ContactForwardTooltip.SavedMessages.One": [
+  "Contact sent to **Saved Messages**."
+ ],
+ "UserInfo.ContactForwardTooltip.TwoChats.One": [
+  "Contact sent to **%@** and **%@**."
  ],
  "UserInfo.GroupsInCommon": [
   "Groups In Common"
  ],
- "Wallet.CopyAddress": [
-  "Copy Address"
+ "UserInfo.PhoneCall": [
+  "Phone Call"
  ],
  "Wallet.SendMoney": [
   "Send Money"
@@ -1821,17 +2399,35 @@
  "Wallet.Transaction.WhatIsGram": [
   "What is Gram?"
  ],
- "Wallet.Unavailable": [
-  "Money is currently unavailable."
- ],
- "Wallet.UnlinkedAddress": [
-  "This address has no linked Telegram account."
- ],
- "Wallet.ViewInExplorer": [
-  "View in Explorer"
- ],
  "Wallet.ViewProfile": [
   "View Profile >"
+ ],
+ "Wallpaper.ApplyForBoth": [
+  "Apply for Me and %@"
+ ],
+ "Wallpaper.ApplyForChat": [
+  "Apply For This Chat"
+ ],
+ "Wallpaper.ApplyForMe": [
+  "Apply for Me"
+ ],
+ "Wallpaper.Title": [
+  "Chat Wallpaper"
+ ],
+ "WallpaperPreview.Blurred": [
+  "Blurred"
+ ],
+ "WallpaperPreview.ChatBottomText": [
+  "Looks good."
+ ],
+ "WallpaperPreview.ChatTopText": [
+  "Apply the wallpaper in this chat."
+ ],
+ "WallpaperPreview.Motion": [
+  "Motion"
+ ],
+ "WallpaperPreview.NotAppliedInfo": [
+  "**%@** will be able to apply this wallpaper"
  ],
  "Watch.Conversation.Unblock": [
   "Unblock"
@@ -1845,11 +2441,29 @@
  "Watch.UserInfo.Unmute": [
   "Unmute"
  ],
+ "WebBrowser.Exception.OpenInApp": [
+  "Always open this site in-app"
+ ],
+ "WebBrowser.Exception.OpenInBrowser": [
+  "Always open this site in browser"
+ ],
  "WebBrowser.ExceptionAdded.Text": [
   "This site will always open in-app."
  ],
  "WebBrowser.ExceptionAdded.Title": [
   "Exception Added"
+ ],
+ "Weekday.ShortFriday": [
+  "Fri"
+ ],
+ "Weekday.ShortSaturday": [
+  "Sat"
+ ],
+ "Weekday.ShortSunday": [
+  "Sun"
+ ],
+ "Weekday.ShortThursday": [
+  "Thu"
  ],
  "Weekday.Today": [
   "Today"

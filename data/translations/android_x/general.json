@@ -9,11 +9,26 @@
  "AddComment": [
   "Add a comment…"
  ],
+ "AddContact": [
+  "Add Contact"
+ ],
  "AddToFavorites": [
   "Add to Favorites"
  ],
+ "AllowWriteAccess": [
+  "Allow %1$s to send me messages"
+ ],
  "AnimalsAndNature": [
   "Animals & Nature"
+ ],
+ "AnimatedSticker": [
+  "Animated Sticker"
+ ],
+ "AnswerCall": [
+  "Answer"
+ ],
+ "AppLogs": [
+  "Application Logs"
  ],
  "ApplyToAll": [
   "Apply to all"
@@ -27,17 +42,26 @@
  "Beginning": [
   "Beginning"
  ],
+ "BotStart": [
+  "START"
+ ],
  "CalculatingDistance": [
   "Calculating distance…"
  ],
  "CallBack": [
   "Call Back"
  ],
+ "CallBrandingIncoming": [
+  "Incoming Telegram Call"
+ ],
  "CallMessageIncomingDeclined": [
   "Declined Call"
  ],
  "Cancel": [
   "Cancel"
+ ],
+ "ChatContentFile": [
+  "File"
  ],
  "ChatLinkRemove": [
   "Remove Link"
@@ -47,6 +71,9 @@
  ],
  "ChatsAndContacts": [
   "Chats and Contacts"
+ ],
+ "ChildAbuse": [
+  "Child Abuse"
  ],
  "ClearHistory": [
   "Clear history"
@@ -93,8 +120,20 @@
  "Copyright": [
   "Copyright"
  ],
+ "CreateLink": [
+  "Create Link"
+ ],
+ "CreateLinkCancel": [
+  "Cancel"
+ ],
+ "CreateLinkDone": [
+  "Save"
+ ],
  "CurrentAccount": [
   "%1$s (current)"
+ ],
+ "DeclineCall": [
+  "Decline"
  ],
  "Default": [
   "Default"
@@ -108,8 +147,22 @@
  "DeleteFromCache": [
   "Clear from cache"
  ],
+ "DeleteLanguageConfirm": [
+  "Are you sure you want to delete this localization file?%1$s / %2$s will no longer be available in the list of installed languages."
+ ],
  "DeleteMessage": [
   "Delete message"
+ ],
+ "DeleteScheduled": [
+  "Delete scheduled message"
+ ],
+ "DeleteXMessages": [
+  "Delete %1$s message",
+  "Delete %1$s messages"
+ ],
+ "DeleteXScheduled": [
+  "Delete %1$s scheduled message",
+  "Delete %1$s scheduled messages"
  ],
  "DeletedMessage": [
   "Deleted message"
@@ -117,11 +170,20 @@
  "Description": [
   "Description"
  ],
+ "DirectionGo": [
+  "Go"
+ ],
  "Directions": [
   "Directions…"
  ],
  "DiscardChanges": [
   "Discard changes"
+ ],
+ "Done": [
+  "Done"
+ ],
+ "DoneSave": [
+  "Saved"
  ],
  "DownloadingOf": [
   "%1$s of %2$s"
@@ -132,6 +194,15 @@
  "DroppedPin": [
   "Dropped Pin"
  ],
+ "EnableProxyAlertHint": [
+  "You can change your proxy server later in Settings > Data and Storage."
+ ],
+ "EnableProxyAlertHintMtproto": [
+  "This proxy may display a sponsored channel in your chat list. This doesn't reveal any of your Telegram traffic."
+ ],
+ "EnableProxyAlertTitle": [
+  "Are you sure you want to enable this proxy?"
+ ],
  "EnterAPassword": [
   "Enter a password"
  ],
@@ -141,8 +212,18 @@
  "Error": [
   "Error"
  ],
+ "ErrorPinnedChatsLimit": [
+  "Sorry, you can pin up to %1$s chat and %1$s secret chat at once.",
+  "Sorry, you can pin up to %1$s chats and %1$s secret chats at once."
+ ],
+ "ErrorScheduled": [
+  "This action will become available after the message is published."
+ ],
  "File": [
   "File"
+ ],
+ "FileName": [
+  "File Name"
  ],
  "Flags": [
   "Flags"
@@ -155,6 +236,9 @@
  ],
  "ForgotPassword": [
   "Forgot password?"
+ ],
+ "FoundMessagesFromSelf": [
+  "messages from you"
  ],
  "FoundPlaces": [
   "Found Places"
@@ -181,8 +265,14 @@
  "HangUp": [
   "Hang up"
  ],
+ "HashtagDeleteHint": [
+  "Remove this hashtag from suggestions?"
+ ],
  "Help": [
   "Help"
+ ],
+ "HoldToSendAsCopy": [
+  "Hold to forward without quoting and other options."
  ],
  "IncomingCall": [
   "Incoming Call"
@@ -193,17 +283,74 @@
  "InstantView": [
   "Instant View"
  ],
+ "InvalidLocalisation": [
+  "Invalid Localization File"
+ ],
  "Invite": [
   "Invite"
  ],
  "InviteFriends": [
   "Invite Friends"
  ],
+ "InviteText": [
+  "Hey, let's switch to %1$s:%2$s"
+ ],
  "IsDefault": [
   "%1$s (default)"
  ],
+ "IsSendingContact": [
+  "%1$s is choosing a contact…"
+ ],
+ "IsSendingLocation": [
+  "%1$s is choosing location"
+ ],
  "IsSendingRound": [
   "%1$s is sending a video message"
+ ],
+ "Language": [
+  "Language"
+ ],
+ "LanguageInfo": [
+  "Are you sure you want to apply this localization file?Language: %1$s (%2$s)Locale: %3$s, %4$sTranslated: %5$d%% (%6$s)"
+ ],
+ "LanguageInstall": [
+  "Apply Localization"
+ ],
+ "LanguageSectionInstalled": [
+  "Installed"
+ ],
+ "LanguageSectionOfficial": [
+  "Official"
+ ],
+ "LanguageSectionRaw": [
+  "Beta"
+ ],
+ "LanguageWarning": [
+  "Warning: do not install localization files from untrusted sources."
+ ],
+ "LastName": [
+  "Last name"
+ ],
+ "LaunchApp": [
+  "Launch App"
+ ],
+ "LaunchAppCheckUpdate": [
+  "Check for Updates"
+ ],
+ "LaunchAppEraseDatabase": [
+  "Erase Database & Launch App"
+ ],
+ "LaunchAppGuideDatabaseBroken": [
+  "Telegram X has previously failed to launch because TDLib data has been corrupted. This could have happened because of device storage failure.Press **Launch App** to continue. If application keeps failing, follow these steps:• Check you have enough disk space available: **%1$s**.• Ensure there are no other storage issues, such as SD-card being ejected or unrecognized.• Restart your device.If this does not help, you may want to look for similar issues on [TDLib's GitHub page](https://github.com/tdlib/td/issues) for possible resolutions, or create a new one, including error message and device details."
+ ],
+ "LaunchAppShareError": [
+  "Share error details"
+ ],
+ "LaunchSubtitleDatabaseBroken": [
+  "Corrupted database"
+ ],
+ "LaunchTitle": [
+  "Aw, Snap!"
  ],
  "LayerMapDark": [
   "Dark"
@@ -217,17 +364,65 @@
  "LayerMapTerrain": [
   "Terrain"
  ],
+ "LiveLocationAlertPrivate": [
+  "Choose for how long %1$s will see your live location."
+ ],
+ "LiveLocationError": [
+  "Unable to detect current location."
+ ],
  "LoadingMessages": [
   "Loading messages…"
  ],
  "LoadingPlaces": [
   "Finding Places…"
  ],
+ "LocalisationApplied": [
+  "Localization successfully applied"
+ ],
+ "LocalisationShare": [
+  "Share as XML"
+ ],
+ "LocalizationCopy": [
+  "Copy original"
+ ],
+ "LocalizationCreateDone": [
+  "Create"
+ ],
+ "LocalizationCreateTitle": [
+  "Create Localization"
+ ],
+ "LocalizationEdit": [
+  "Edit Localization"
+ ],
+ "LocalizationEditConfirmDiscard": [
+  "Discard Changes"
+ ],
+ "LocalizationEditConfirmPrompt": [
+  "Current string (%1$s) has been modified. Would you like to save changes?"
+ ],
+ "LocalizationEditConfirmSave": [
+  "Save Changes"
+ ],
+ "LocalizationExit": [
+  "Save & Exit"
+ ],
+ "LocalizationFileNamePlaceholder": [
+  "YOUR_FILE_NAME"
+ ],
+ "LocalizationPaste": [
+  "Paste original"
+ ],
+ "LocalizationTranslation": [
+  "Translation"
+ ],
  "Locating": [
   "Waiting for location…"
  ],
  "Location": [
   "Location"
+ ],
+ "LogInAsOn": [
+  "Log in as %1$s on %2$s"
  ],
  "LogOut": [
   "Log out"
@@ -250,6 +445,12 @@
  "MicrophonePermissionDesc": [
   "Microphone access required in order to make calls."
  ],
+ "MoreForwardOptions": [
+  "More options…"
+ ],
+ "MoreLanguages": [
+  "More Languages"
+ ],
  "MoreMessageOptions": [
   "More"
  ],
@@ -259,11 +460,28 @@
  "Mute": [
   "Mute"
  ],
+ "MuteForXDays": [
+  "Mute for %1$s day",
+  "Mute for %1$s days"
+ ],
+ "MuteForXHours": [
+  "Mute for %1$s hour",
+  "Mute for %1$s hours"
+ ],
+ "MuteForever": [
+  "Mute forever"
+ ],
  "NearbyPlaces": [
   "Nearby Places"
  ],
  "NightMode": [
   "Night Mode"
+ ],
+ "NoAnswers": [
+  "No answers yet"
+ ],
+ "NoAnswersResult": [
+  "No answers"
  ],
  "NoGoogleMaps": [
   "This feature requires Google Maps installed."
@@ -273,6 +491,9 @@
  ],
  "NoMessages": [
   "No messages here yet…"
+ ],
+ "NoPlacesFound": [
+  "No places found"
  ],
  "NoStorageAccess": [
   "This feature requires storage access."
@@ -292,11 +513,32 @@
  "Open": [
   "Open"
  ],
+ "OpenBot": [
+  "View Bot"
+ ],
+ "OpenChannel": [
+  "View Channel"
+ ],
+ "OpenGroup": [
+  "View Group"
+ ],
  "OpenLinkAs": [
   "Open link as…"
  ],
+ "OpenLinkConfirm": [
+  "Do you want to open %1$s?"
+ ],
+ "OpenProfile": [
+  "View Profile"
+ ],
  "OpenThisLink": [
   "Open this link?%1$s"
+ ],
+ "Optimizing": [
+  "Optimizing Database"
+ ],
+ "OptimizingInfo": [
+  "Telegram optimizes the database after an update. Please wait. This operation may take a while."
  ],
  "Other": [
   "Other"
@@ -310,14 +552,35 @@
  "PlaceSearchError": [
   "Error Searching Places"
  ],
+ "PollResultsTitle": [
+  "Poll Results"
+ ],
  "Pornography": [
   "Pornography"
+ ],
+ "ProxyEnable": [
+  "Enable"
+ ],
+ "ProxySaveForLater": [
+  "Save Proxy"
  ],
  "ProxySettings": [
   "Proxy settings"
  ],
+ "ProxySponsorAlert": [
+  "This channel is shown by your proxy server. To remove this channel from your chat list, disable the proxy in Telegram Settings."
+ ],
  "PullToSeePlaces": [
   "Pull up to see places"
+ ],
+ "QuizAnonymous": [
+  "Anonymous Quiz"
+ ],
+ "QuizResults": [
+  "Final Results"
+ ],
+ "QuizResultsTitle": [
+  "Quiz Results"
  ],
  "ReadingXLine": [
   "Reading line %1$s…"
@@ -325,11 +588,17 @@
  "Recent": [
   "Recent"
  ],
+ "Reminder": [
+  "📅 Reminder"
+ ],
  "RemoveFromFavorites": [
   "Remove from Favorites"
  ],
  "RemoveGifConfirm": [
   "Delete saved GIF?"
+ ],
+ "RemoveLanguage": [
+  "Delete Localization"
  ],
  "Reply": [
   "Reply"
@@ -340,11 +609,17 @@
  "ReportChat": [
   "Report %1$s"
  ],
+ "ReportChatSpam": [
+  "Are you sure you want to report %1$s for spam?"
+ ],
  "ReportMessageUser": [
   "Report message from %1$s"
  ],
  "ReportMessagesUser": [
   "Report messages from %1$s"
+ ],
+ "ReportSpam": [
+  "Report spam"
  ],
  "Ringtone": [
   "Ringtone"
@@ -352,11 +627,26 @@
  "RingtoneDisabled": [
   "Disabled"
  ],
+ "SaveToDownloads": [
+  "Save to Downloads"
+ ],
  "SaveToMusic": [
   "Save to Music"
  ],
+ "Saved": [
+  "Saved"
+ ],
  "SavedMessages": [
   "Saved Messages"
+ ],
+ "ScheduledDate": [
+  "Scheduled for %1$s"
+ ],
+ "ScheduledMessages": [
+  "Scheduled Messages"
+ ],
+ "ScheduledTomorrow": [
+  "Scheduled for tomorrow"
  ],
  "Search": [
   "Search"
@@ -373,8 +663,37 @@
  "Send": [
   "Send"
  ],
+ "SendAndOpen": [
+  "Send and open chat"
+ ],
+ "SendAtCustomTime": [
+  "Send at specific date…"
+ ],
  "SendCurrentLocation": [
   "Send My Location"
+ ],
+ "SendDartHint": [
+  "Send a %1$s emoji to play darts."
+ ],
+ "SendDateAt": [
+  "Send %1$s at %2$s"
+ ],
+ "SendDice": [
+  "Send a dice"
+ ],
+ "SendDiceAsEmoji": [
+  "Send as emoji"
+ ],
+ "SendDiceHint": [
+  "Send a %1$s emoji to any chat to get a random number from Telegram."
+ ],
+ "SendInXHours": [
+  "Send in %1$s hour",
+  "Send in %1$s hours"
+ ],
+ "SendInXMinutes": [
+  "Send in %1$s minute",
+  "Send in %1$s minutes"
  ],
  "SendLiveLocationInfo": [
   "Updated in real time as you move"
@@ -385,8 +704,33 @@
  "SendMusicHint": [
   "Send audio and music files"
  ],
+ "SendNoSound": [
+  "Send without sound"
+ ],
+ "SendNow": [
+  "Send Now"
+ ],
+ "SendSchedule": [
+  "Schedule message"
+ ],
  "SendTo": [
   "Send to"
+ ],
+ "SendTodayAt": [
+  "Send today at %1$s"
+ ],
+ "SendTomorrowAt": [
+  "Send tomorrow at %1$s"
+ ],
+ "SendXMessagesNow": [
+  "Send %1$s message?",
+  "Send %1$s messages?"
+ ],
+ "SendingContact": [
+  "choosing a contact…"
+ ],
+ "SendingLocation": [
+  "choosing location"
  ],
  "SendingRound": [
   "sending a video message"
@@ -406,11 +750,97 @@
  "ShareAs": [
   "Share as…"
  ],
+ "ShareBtnLink": [
+  "Share Link"
+ ],
+ "ShareBtnMessage": [
+  "Share Link"
+ ],
+ "ShareBtnPost": [
+  "Share Link"
+ ],
  "ShareLiveLocation": [
   "Share Live Location"
  ],
  "ShareMyContactInfo": [
   "Share my contact"
+ ],
+ "ShareMyNumber": [
+  "Share my phone number with %1$s"
+ ],
+ "ShareTextBotLink": [
+  "Use %1$s on Telegram: %2$s"
+ ],
+ "ShareTextChannelLink": [
+  "Follow %1$s on Telegram: %2$s"
+ ],
+ "ShareTextFile": [
+  "File from %1$s"
+ ],
+ "ShareTextGif": [
+  "GIF from %1$s"
+ ],
+ "ShareTextMessage": [
+  "Check out %2$s's message: %1$s"
+ ],
+ "ShareTextMusic": [
+  "Music from %1$s"
+ ],
+ "ShareTextPost": [
+  "Check out %2$s's post: %1$s"
+ ],
+ "ShareTextProfile": [
+  "%1$s's profile photo"
+ ],
+ "ShareTextProfileLink": [
+  "Contact %1$s on Telegram: %2$s"
+ ],
+ "ShareTextProfileLink2": [
+  "Contact %1$s: %2$s"
+ ],
+ "ShareTextSharedMedia": [
+  "Chat with %1$s"
+ ],
+ "ShareTextVideo": [
+  "Video from %1$s"
+ ],
+ "ShareTitleAudio": [
+  "Share audio to…"
+ ],
+ "ShareTitleAudioX": [
+  "Share %1$s audio to…",
+  "Share %1$s audios to…"
+ ],
+ "ShareTitleFile": [
+  "Share file to…"
+ ],
+ "ShareTitleFileX": [
+  "Share %1$s file to…",
+  "Share %1$s files to…"
+ ],
+ "ShareTitleGif": [
+  "Share GIF to…"
+ ],
+ "ShareTitleGifX": [
+  "Share %1$s GIF to…",
+  "Share %1$s GIFs to…"
+ ],
+ "ShareTitleImage": [
+  "Share photo to…"
+ ],
+ "ShareTitleImageX": [
+  "Share %1$s photo to…",
+  "Share %1$s photos to…"
+ ],
+ "ShareTitleText": [
+  "Share to…"
+ ],
+ "ShareTitleVideo": [
+  "Share video to…"
+ ],
+ "ShareTitleVideoX": [
+  "Share %1$s video to…",
+  "Share %1$s videos to…"
  ],
  "SomeCallInProgressDesc": [
   "This action cannot be done while call is active."
@@ -424,17 +854,110 @@
  "SuggestInvitingUser": [
   "%1$s is not on Telegram yet. Would you like to invite them via SMS?"
  ],
+ "Support": [
+  "support"
+ ],
+ "SupportOnline": [
+  "support (online)"
+ ],
  "SymbolsAndObjects": [
   "Symbols & Objects"
  ],
+ "TdlibLogs": [
+  "TDLib Logs"
+ ],
+ "TextFormatBold": [
+  "Bold"
+ ],
+ "TextFormatItalic": [
+  "Italic"
+ ],
+ "TextFormatLink": [
+  "Create Link"
+ ],
+ "TextFormatMonospace": [
+  "Monospace"
+ ],
+ "TextFormatStrikethrough": [
+  "Strikethrough"
+ ],
+ "TextFormatUnderline": [
+  "Underline"
+ ],
+ "Today": [
+  "Today"
+ ],
+ "Tomorrow": [
+  "Tomorrow"
+ ],
+ "ToolsExportText": [
+  "%1$s / %2$sExported from %3$s"
+ ],
+ "ToolsLocalePlaceholder": [
+  "Locale. Examples: **ja-JP**, **zh-CN**, **ro-RO**"
+ ],
+ "ToolsStringSectionFormat": [
+  "Formats"
+ ],
+ "ToolsStringSectionMain": [
+  "Main"
+ ],
+ "ToolsStringSectionPlural": [
+  "Plurals"
+ ],
+ "ToolsStringSectionRelativeDate": [
+  "Relative dates"
+ ],
+ "ToolsStringSectionSimple": [
+  "Simple strings"
+ ],
+ "ToolsStringSectionSimpleFormatted": [
+  "Formatted strings"
+ ],
+ "ToolsStringSectionUrl": [
+  "URLs"
+ ],
+ "TranslationMoreCreate": [
+  "Create"
+ ],
+ "TranslationMoreDone": [
+  "Got it"
+ ],
+ "TranslationMoreText": [
+  "The list of available languages is managed by the [Translation Platform](https://translations.telegram.org).Telegram will offer you to switch to your language when a corresponding translation becomes officially available.While you're waiting, you can install custom localization files, join the [translation process](https://translations.telegram.org/en/android_x/), or create [your own](https://t.me/tgx_android_translate/) localization files."
+ ],
+ "TranslationMoreTitle": [
+  "Can't find your language?"
+ ],
+ "TranslationsMissing": [
+  "%1$s untranslated",
+  "%1$s untranslated"
+ ],
  "TravelAndPlaces": [
   "Travel & Places"
+ ],
+ "TryAgainMinutes": [
+  "Try again in %1$s minute",
+  "Try again in %1$s minutes"
+ ],
+ "TryAgainSeconds": [
+  "Try again in %1$s second",
+  "Try again in %1$s seconds"
+ ],
+ "URL": [
+  "URL"
  ],
  "Unmute": [
   "Unmute"
  ],
  "UnsupportedMessage": [
   "Unsupported message"
+ ],
+ "UseProxyPort": [
+  "Port"
+ ],
+ "UseProxyServer": [
+  "Server"
  ],
  "UserRestricted": [
   "Sorry, you were restricted by chat admins from performing this action."
@@ -444,6 +967,10 @@
  ],
  "Vibrate": [
   "Vibrate"
+ ],
+ "ViewXQuizResults": [
+  "View %1$s Result",
+  "View %1$s Results"
  ],
  "Violence": [
   "Violence"
@@ -459,6 +986,12 @@
  ],
  "VoipAudioRoutingSpeaker": [
   "Speaker"
+ ],
+ "VoipBranding": [
+  "Telegram Call"
+ ],
+ "VoipBusy": [
+  "Line Busy"
  ],
  "VoipDisconnect": [
   "Disconnected"
@@ -484,6 +1017,17 @@
  "VoipRinging": [
   "Ringing"
  ],
+ "WhatThisBotCanDo": [
+  "What can this bot do?"
+ ],
+ "XFoundMessagesFromSelf": [
+  "%1$s message from you",
+  "%1$s messages from you"
+ ],
+ "YouCantForwardMoreMessages": [
+  "Sorry, you can't forward more than %1$s message at once",
+  "Sorry, you can't forward more than %1$s messages at once"
+ ],
  "YouHaveNewMessage": [
   "You have a new message"
  ],
@@ -495,6 +1039,12 @@
  ],
  "failed": [
   "failed"
+ ],
+ "format_PasscodeTooManyAttempts": [
+  "Too many attempts. %1$s"
+ ],
+ "format_TooManyRequests": [
+  "Too many requests. %1$s"
  ],
  "format_concatSeparatorLast": [
   " and "
@@ -508,20 +1058,68 @@
  "format_ivAuthorDateSeparator": [
   " • "
  ],
+ "format_languageStatus": [
+  "%1$s (%2$d%%)"
+ ],
+ "format_mediaIndexAndTime": [
+  "%1$s, %2$s"
+ ],
+ "format_notificationScheduledChannel": [
+  "📅 Scheduled message posted in %1$s"
+ ],
+ "format_notificationScheduledGroup": [
+  "📅 Scheduled message for %1$s"
+ ],
+ "format_notificationScheduledPrivate": [
+  "📅 Scheduled message for %1$s"
+ ],
+ "format_notificationSilentText": [
+  "🔕 %1$s"
+ ],
+ "format_notificationSilentTitle": [
+  "%1$s 🔕"
+ ],
+ "format_numberSuffix_million": [
+  "M"
+ ],
+ "format_numberSuffix_thousand": [
+  "K"
+ ],
  "format_photosAndVideos": [
   "%1$s, %2$s"
+ ],
+ "format_timestamp": [
+  "%1$02d.%2$02d.%3$02d %4$s"
  ],
  "general_Messages": [
   "Messages"
  ],
+ "language_continueInLanguage": [
+  "Continue in English"
+ ],
+ "language_continueInLanguagePopupText": [
+  "**Telegram X** is now available in **English**.Would you like to switch app language?You can revert changes anytime later in Settings > Language."
+ ],
  "location_AwayKilometers": [
   "%1$s km away"
+ ],
+ "location_AwayMeters": [
+  "%1$s m away"
  ],
  "location_Nearby": [
   "Nearby"
  ],
  "location_personAwayKilometers": [
   "is %1$s km away"
+ ],
+ "login_FirstName": [
+  "First name"
+ ],
+ "login_LastName": [
+  "Last name (optional)"
+ ],
+ "login_PhoneNumber": [
+  "Phone number"
  ],
  "network_Updating": [
   "Updating…"
@@ -569,6 +1167,10 @@
  "timestamp_yesterday": [
   "yesterday at %1$s"
  ],
+ "xAnswers": [
+  "%1$s answer",
+  "%1$s answers"
+ ],
  "xAudios": [
   "%1$s audio",
   "%1$s audios"
@@ -581,9 +1183,17 @@
   "%1$s contact on Telegram",
   "%1$s contacts on Telegram"
  ],
+ "xCorrectAnswers": [
+  "%1$s correct answer",
+  "%1$s correct answers"
+ ],
  "xFiles": [
   "%1$s file",
   "%1$s files"
+ ],
+ "xHours": [
+  "%1$s hour",
+  "%1$s hours"
  ],
  "xLines": [
   "%1$s line",
@@ -592,6 +1202,10 @@
  "xMessages": [
   "%1$s message",
   "%1$s messages"
+ ],
+ "xMinutes": [
+  "%1$s minute",
+  "%1$s minutes"
  ],
  "xNewMessages": [
   "%1$s new message",
@@ -609,8 +1223,20 @@
   "%1$s sec",
   "%1$s sec"
  ],
+ "xSecondsShort": [
+  "%1$ss",
+  "%1$ss"
+ ],
+ "xStrings": [
+  "%1$s string",
+  "%1$s strings"
+ ],
  "xVideos": [
   "%1$s video",
   "%1$s videos"
+ ],
+ "xVotes": [
+  "%1$s vote",
+  "%1$s votes"
  ]
 }

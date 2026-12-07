@@ -76,6 +76,12 @@
  "Chat.AttachmentLimitReached": [
   "You can't select more items."
  ],
+ "ChatImportActivity.InProgress": [
+  "Please keep this window openuntil the import is completed."
+ ],
+ "ChatImportActivity.Title": [
+  "Importing Chat"
+ ],
  "Clipboard.SendPhoto": [
   "Send Photo"
  ],
@@ -84,6 +90,9 @@
  ],
  "Common.Cancel": [
   "Cancel"
+ ],
+ "Common.Edit": [
+  "Edit"
  ],
  "Common.OK": [
   "OK"
@@ -145,6 +154,10 @@
  "Conversation.SendMessage.SendSilently": [
   "Send Without Sound"
  ],
+ "Conversation.StatusMembers": [
+  "1 member",
+  "%@ members"
+ ],
  "Conversation.StopPoll": [
   "Stop Poll"
  ],
@@ -173,6 +186,12 @@
  "CreatePoll.AddOption": [
   "Add an Option"
  ],
+ "CreatePoll.AddingOptions": [
+  "Allow Adding Options"
+ ],
+ "CreatePoll.AddingOptionsInfo": [
+  "Participants can suggest new options"
+ ],
  "CreatePoll.AllOptionsAdded": [
   "You have added the maximum number of options."
  ],
@@ -182,11 +201,50 @@
  "CreatePoll.Create": [
   "Send"
  ],
+ "CreatePoll.EnableQuiz": [
+  "Set Correct Answer"
+ ],
+ "CreatePoll.EnableQuizMultiInfo": [
+  "Mark one or more options as the right answer"
+ ],
+ "CreatePoll.LimitDuration": [
+  "Limit Duration"
+ ],
+ "CreatePoll.LimitDurationInfo": [
+  "Automatically close the poll at a set time"
+ ],
+ "CreatePoll.MultiAnswer": [
+  "Allow Multiple Answers"
+ ],
+ "CreatePoll.MultiAnswerInfo": [
+  "Voters can select more than one option"
+ ],
  "CreatePoll.OptionPlaceholder": [
   "Option"
  ],
  "CreatePoll.OptionsHeader": [
   "POLL OPTIONS"
+ ],
+ "CreatePoll.Revoting": [
+  "Allow Revoting"
+ ],
+ "CreatePoll.RevotingInfo": [
+  "Voters can change their vote"
+ ],
+ "CreatePoll.SettingsTitle": [
+  "SETTINGS"
+ ],
+ "CreatePoll.ShowWhoVoted": [
+  "Show Who Voted"
+ ],
+ "CreatePoll.ShowWhoVotedInfo": [
+  "Display voter names on each option"
+ ],
+ "CreatePoll.ShuffleOptions": [
+  "Shuffle Options"
+ ],
+ "CreatePoll.ShuffleOptionsInfo": [
+  "Answers appear in a random order for each voter"
  ],
  "CreatePoll.TextHeader": [
   "QUESTION"
@@ -218,6 +276,39 @@
  "Gallery.GifSaved": [
   "Added to Favorite GIFs."
  ],
+ "Gallery.ImagesAndVideosSaved": [
+  "Media saved to Photos."
+ ],
+ "Gallery.VideoSettings.QualityAuto": [
+  "Auto"
+ ],
+ "Gallery.VideoSettings.QualityFHD": [
+  "Full HD"
+ ],
+ "Gallery.VideoSettings.QualityHD": [
+  "High"
+ ],
+ "Gallery.VideoSettings.QualityLow": [
+  "Low"
+ ],
+ "Gallery.VideoSettings.QualityMedium": [
+  "Medium"
+ ],
+ "Gallery.VideoSettings.QualityQHD": [
+  "Ultra-High"
+ ],
+ "Gallery.VideoSettings.QualitySectionTitle": [
+  "QUALITY"
+ ],
+ "Gallery.VideoSettings.SpeedControlTitle": [
+  "Speed"
+ ],
+ "Gallery.ViewOncePhotoTooltip": [
+  "This photo can only be viewed once."
+ ],
+ "Gallery.ViewOnceVideoTooltip": [
+  "This video can only be viewed once."
+ ],
  "Gif.NoGifsFound": [
   "No GIFs Found"
  ],
@@ -229,6 +320,10 @@
  ],
  "GroupInfo.SetGroupPhotoDelete": [
   "Remove Photo"
+ ],
+ "LastSeen.HoursAgo": [
+  "last seen 1 hour ago",
+  "last seen %@ hours ago"
  ],
  "MaskStickerSettings.Title": [
   "Masks"
@@ -272,17 +367,29 @@
  "MediaEditor.AddGif": [
   "Add GIF"
  ],
+ "MediaEditor.HoldToRecordVideo": [
+  "Hold to record video"
+ ],
  "MediaEditor.StickersTooMuch": [
   "Sorry, you've reached the maximum number of stickers in this set. Try a different one."
  ],
  "MediaPicker.AddCaption": [
   "Add a caption..."
  ],
+ "MediaPicker.CameraRoll": [
+  "Camera Roll"
+ ],
  "MediaPicker.ChooseCover": [
   "Choose Cover"
  ],
  "MediaPicker.GroupDescription": [
   "Group media into one message"
+ ],
+ "MediaPicker.InvertCaption.Updated.Down.Text": [
+  "Text will be shown below the media."
+ ],
+ "MediaPicker.InvertCaption.Updated.Down.Title": [
+  "Caption moved down"
  ],
  "MediaPicker.LivePhotoDescription": [
   "The live photo will autoplay and loop like a GIF."
@@ -293,14 +400,57 @@
  "MediaPicker.TapToUngroupDescription": [
   "Tap to send media separately"
  ],
+ "MediaPicker.Timer.Description": [
+  "Choose how long the media will be kept after opening."
+ ],
+ "MediaPicker.Timer.DoNotDelete": [
+  "Do Not Delete"
+ ],
+ "MediaPicker.Timer.Photo.KeepTooltip": [
+  "Photo will be kept in chat."
+ ],
+ "MediaPicker.Timer.Photo.TimerTooltip": [
+  "Photo will be deleted%@ seconds after opening."
+ ],
+ "MediaPicker.Timer.Photo.ViewOnceTooltip": [
+  "Photo set to view once."
+ ],
+ "MediaPicker.Timer.Seconds": [
+  "%d Second",
+  "%d Seconds"
+ ],
+ "MediaPicker.Timer.Video.KeepTooltip": [
+  "Video will be kept in chat."
+ ],
+ "MediaPicker.Timer.Video.TimerTooltip": [
+  "Video will be deleted in%@ seconds after opening."
+ ],
+ "MediaPicker.Timer.Video.ViewOnceTooltip": [
+  "Video set to view once."
+ ],
+ "MediaPicker.Timer.ViewOnce": [
+  "View Once"
+ ],
  "MediaPicker.UngroupDescription": [
   "Show media as separate messages"
  ],
  "MediaPicker.VideoMuteDescription": [
   "Sound is now muted, so the video will autoplay and loop like a GIF."
  ],
+ "MediaPicker.Videos": [
+  "Videos"
+ ],
+ "MediaPlayer.UnknownArtist": [
+  "Unknown Artist"
+ ],
+ "MediaPlayer.UnknownTrack": [
+  "Unknown Track"
+ ],
  "Message.Photo": [
   "Photo"
+ ],
+ "Message.VideoMessage": [
+  "Video Message"
  ],
  "MessagePoll.LabelAnonymous": [
   "Anonymous Poll"
@@ -319,6 +469,9 @@
   "1 vote",
   "%@ votes"
  ],
+ "MusicPlayer.VoiceNote": [
+  "Voice Message"
+ ],
  "Paint.Arrow": [
   "Arrow"
  ],
@@ -331,8 +484,26 @@
  "Paint.ClearConfirm": [
   "Clear Painting"
  ],
+ "Paint.ColorGrid": [
+  "Grid"
+ ],
+ "Paint.ColorOpacity": [
+  "OPACITY"
+ ],
+ "Paint.ColorSliders": [
+  "Sliders"
+ ],
+ "Paint.ColorSpectrum": [
+  "Spectrum"
+ ],
+ "Paint.ColorTitle": [
+  "Colors"
+ ],
  "Paint.Delete": [
   "Delete"
+ ],
+ "Paint.Draw": [
+  "Draw"
  ],
  "Paint.Duplicate": [
   "Duplicate"
@@ -373,8 +544,17 @@
  "Paint.Star": [
   "Star"
  ],
+ "Paint.Sticker": [
+  "Sticker"
+ ],
  "Paint.Stickers": [
   "Stickers"
+ ],
+ "Paint.Text": [
+  "Text"
+ ],
+ "PeerInfo.PanePolls": [
+  "Polls"
  ],
  "PhotoEditor.BlurToolLinear": [
   "Linear"
@@ -499,6 +679,9 @@
  ],
  "SearchImages.Title": [
   "Albums"
+ ],
+ "SecretVideo.ViewOnce.Title": [
+  "Disappearing Video"
  ],
  "Settings.RemoveVideo": [
   "Remove Photo"

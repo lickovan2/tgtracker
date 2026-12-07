@@ -12,6 +12,12 @@
  "Attachment.ProfileMusic": [
   "PROFILE MUSIC"
  ],
+ "Attachment.SelectFromFiles": [
+  "Select from Files"
+ ],
+ "AvatarEditor.Background": [
+  "BACKGROUND"
+ ],
  "AvatarEditor.Emoji": [
   "Emoji"
  ],
@@ -76,6 +82,9 @@
  "Calls.TabTitle": [
   "Calls"
  ],
+ "CancelResetAccount.TextSMS": [
+  "Somebody with access to your phone number %@ has requested to delete your Telegram account and reset your 2-Step Verification password.If it wasn't you, please enter the code we've just sent you via SMS to your number. You can also cancel this by **changing your phone number** to a number you control."
+ ],
  "CancelResetAccount.Title": [
   "Cancel Account Reset"
  ],
@@ -106,6 +115,18 @@
  "CollectibleItemInfo.PhoneTitle": [
   "%@ is a collectible phone number that belongs to"
  ],
+ "CollectibleItemInfo.ShareInlineText.LearnMore": [
+  "Learn more >"
+ ],
+ "CollectibleItemInfo.StoreName": [
+  "Fragment"
+ ],
+ "CollectibleItemInfo.UsernameText": [
+  "The username %1$@ was acquired on %2$@ on %3$@ for %4$@ (%5$@)."
+ ],
+ "CollectibleItemInfo.UsernameTitle": [
+  "%@ is a collectible username that belongs to"
+ ],
  "Common.Back": [
   "Back"
  ],
@@ -118,6 +139,9 @@
  "Common.Delete": [
   "Delete"
  ],
+ "Common.Done": [
+  "Done"
+ ],
  "Common.Edit": [
   "Edit"
  ],
@@ -126,6 +150,9 @@
  ],
  "Common.OK": [
   "OK"
+ ],
+ "Common.Search": [
+  "Search"
  ],
  "ContactInfo.BirthdayLabel": [
   "birthday"
@@ -167,6 +194,9 @@
  ],
  "Conversation.UsernameCopied": [
   "Username copied to clipboard."
+ ],
+ "DialogList.SavedMessages": [
+  "Saved Messages"
  ],
  "DialogList.Title": [
   "Chats"
@@ -224,6 +254,13 @@
  "Gift.Convert.Period.Unavailable.Text": [
   "Sorry, you can't convert this gift.Stars can only be claimed within %@ after receiving a gift."
  ],
+ "Gift.Convert.Stars": [
+  "%@ Star",
+  "%@ Stars"
+ ],
+ "Gift.Convert.Text": [
+  "Do you want to convert this gift from **%1$@** to **%2$@**?This will permanently destroy the gift."
+ ],
  "Gift.Convert.Title": [
   "Convert Gift to Stars"
  ],
@@ -279,6 +316,9 @@
  "Gift.Unique.Collectible": [
   "Collectible"
  ],
+ "Gift.Unique.CollectibleBy": [
+  "collectible %1$@ by %2$@"
+ ],
  "Gift.Unpin.Replace": [
   "Replace"
  ],
@@ -288,11 +328,20 @@
  "Gift.Unpin.Title": [
   "Too Many Pinned Gifts"
  ],
+ "Gift.Unpin.Unpin": [
+  "Unpin"
+ ],
  "Gift.Upgrade.AddName": [
   "Add sender's name"
  ],
  "Gift.Upgrade.Confirm": [
   "Confirm"
+ ],
+ "Gift.Upgrade.Description": [
+  "Turn your gift into a unique collectible that you can transfer or auction."
+ ],
+ "Gift.Upgrade.Soon": [
+  "SOON"
  ],
  "Gift.Upgrade.Title": [
   "Upgrade Gift"
@@ -302,6 +351,12 @@
  ],
  "Gift.Upgrade.Tradable.Title": [
   "Tradable"
+ ],
+ "Gift.Upgrade.Transferable.Description": [
+  "Send your upgraded gift to any of your friends on Telegram."
+ ],
+ "Gift.Upgrade.Transferable.Title": [
+  "Transferable"
  ],
  "Gift.Upgrade.Unique.Description": [
   "Get a unique number, model, backdrop and symbol for your gift."
@@ -347,6 +402,9 @@
  ],
  "Gift.View.Display": [
   "Add to My Profile"
+ ],
+ "Gift.View.Header.Share": [
+  "share"
  ],
  "Gift.View.Header.TakeOff": [
   "take off"
@@ -451,6 +509,12 @@
  "GroupInfo.ScamGroupWarning": [
   "⚠️ Warning: Many users reported this group as a scam or a fake account. Please be careful, especially if it asks you for money."
  ],
+ "GroupInfo.SetGroupPhotoDelete": [
+  "Remove Photo"
+ ],
+ "InviteLink.QRCode.Share": [
+  "Share QR Code"
+ ],
  "LastSeen.Lately": [
   "last seen recently"
  ],
@@ -459,6 +523,9 @@
  ],
  "LastSeen.WithinAWeek": [
   "last seen within a week"
+ ],
+ "MediaEditor.Audio.Title": [
+  "Audio"
  ],
  "MediaPicker.RemovePhoto": [
   "Remove Photo"
@@ -469,6 +536,15 @@
  "MediaPicker.UseAnEmoji": [
   "Use an Emoji"
  ],
+ "MediaPlayer.Playlist.SavedMusic": [
+  "%@'S PLAYLIST"
+ ],
+ "MediaPlayer.Playlist.SavedMusicYou": [
+  "YOUR PLAYLIST"
+ ],
+ "MediaPlayer.Playlist.ThisChat": [
+  "AUDIO IN THIS CHAT"
+ ],
  "MediaPlayer.PlaylistTitle": [
   "%@'s Playlist"
  ],
@@ -477,6 +553,9 @@
  ],
  "MediaPlayer.SavedMusic.AddToProfile": [
   "Add to Profile"
+ ],
+ "MediaPlayer.SavedMusic.RemoveFromProfile": [
+  "This audio is visible on your profile. [Remove >]()"
  ],
  "MediaPlayer.SavedMusic.RemoveFromProfileShort": [
   "Remove from Profile"
@@ -598,6 +677,12 @@
  "NameColor.AddProfileIcons": [
   "Add Icons To Profile"
  ],
+ "NameColor.AddRepliesIcons": [
+  "Add Icons To Replies"
+ ],
+ "NameColor.ChatPreview.Description.Account": [
+  "This color will be used for your name, the links you send, and replies to your messages."
+ ],
  "NameColor.ChatPreview.LinkSite": [
   "Telegram"
  ],
@@ -613,11 +698,17 @@
  "NameColor.ChatPreview.ReplyText.Account": [
   "Reply to your message"
  ],
+ "NameColor.GiftInfo": [
+  "Apply your collectible's unique look to your profile."
+ ],
  "NameColor.GiftTitle": [
   "USE A GIFT"
  ],
  "NameColor.TooltipPremium.Account": [
   "Subscribe to [Telegram Premium]() to choose a custom color for your name."
+ ],
+ "NameColor.WearCollectible": [
+  "Wear Collectible"
  ],
  "Notification.CallCanceled": [
   "Canceled Call"
@@ -627,6 +718,9 @@
  ],
  "Notification.CallOutgoing": [
   "Outgoing Call"
+ ],
+ "PeerInfo.AddNotesInfo": [
+  "Notes are only visible to you."
  ],
  "PeerInfo.AddNotesPlaceholder": [
   "Add Notes"
@@ -670,6 +764,12 @@
  "PeerInfo.BotBalance.Ton": [
   "Grams"
  ],
+ "PeerInfo.BusinessHours.DayClosed": [
+  "closed"
+ ],
+ "PeerInfo.BusinessHours.DayOpen24h": [
+  "open 24 hours"
+ ],
  "PeerInfo.BusinessHours.Label": [
   "business hours"
  ],
@@ -690,6 +790,15 @@
  "PeerInfo.BusinessHours.StatusOpensInMinutes": [
   "Opens in one minute",
   "Opens in %d minutes"
+ ],
+ "PeerInfo.BusinessHours.StatusOpensOnDate": [
+  "Opens %@"
+ ],
+ "PeerInfo.BusinessHours.StatusOpensTodayAt": [
+  "Opens today at %@"
+ ],
+ "PeerInfo.BusinessHours.StatusOpensTomorrowAt": [
+  "Opens tomorrow at %@"
  ],
  "PeerInfo.BusinessHours.TimezoneSwitchBusiness": [
   "local time"
@@ -790,6 +899,12 @@
  "PeerInfo.Gifts.CreateCollection.Placeholder": [
   "Title"
  ],
+ "PeerInfo.Gifts.CreateCollection.Text": [
+  "Choose a name for your collection and add your gifts."
+ ],
+ "PeerInfo.Gifts.CreateCollection.Title": [
+  "Create a New Collection"
+ ],
  "PeerInfo.Gifts.DeleteCollection": [
   "Delete Collection"
  ],
@@ -801,6 +916,9 @@
  ],
  "PeerInfo.Gifts.EmptyCollection.Title": [
   "Organize Your Gifts"
+ ],
+ "PeerInfo.Gifts.Info": [
+  "Tap on a gift to exchange it for Stars or change its privacy settings."
  ],
  "PeerInfo.Gifts.OneOf": [
   "1 of %@"
@@ -819,6 +937,9 @@
  ],
  "PeerInfo.Gifts.RenameCollection": [
   "Rename"
+ ],
+ "PeerInfo.Gifts.RenameCollection.Title": [
+  "Edit Collection Name"
  ],
  "PeerInfo.Gifts.Reorder": [
   "Reorder"
@@ -844,6 +965,9 @@
  ],
  "PeerInfo.Gifts.ToastPinned.Text": [
   "Now it will always be shown on the top."
+ ],
+ "PeerInfo.Gifts.ToastPinned.Title": [
+  "Gift Pinned"
  ],
  "PeerInfo.Gifts.ToastPinned.TitleNew": [
   "%@ Pinned"
@@ -930,6 +1054,9 @@
  ],
  "PeerInfo.QRCode.Scan": [
   "Scan QR Code"
+ ],
+ "PeerInfo.QRCode.Title": [
+  "QR Code"
  ],
  "PeerInfo.SetEmojiStatus": [
   "Set Emoji Status"
@@ -1019,14 +1146,26 @@
  "ProfileColorSetup.ApplyStyle": [
   "Apply Style"
  ],
+ "ProfileColorSetup.BrowseGiftsForPurchase": [
+  "Browse gifts available for purchase >"
+ ],
+ "ProfileColorSetup.IconSectionTitle": [
+  "ADD ICONS TO PROFILE"
+ ],
  "ProfileColorSetup.MyGifts": [
   "My Gifts"
+ ],
+ "ProfileColorSetup.NoNameGiftsPlaceholder": [
+  "You don't have any gifts you can use as styles for your name."
  ],
  "ProfileColorSetup.NoProfileGiftsPlaceholder": [
   "You don't have any gifts you can use as styles for your profile."
  ],
  "ProfileColorSetup.ProfileColorPreviewInfo": [
   "You can change the color of your name and customize replies to you. [Change >]()"
+ ],
+ "ProfileColorSetup.ResetAction": [
+  "Reset Profile Color"
  ],
  "ProfileColorSetup.TitleName": [
   "Name"
@@ -1043,11 +1182,29 @@
  "ProfileLevelInfo.Item0.Badge": [
   "ADDED"
  ],
+ "ProfileLevelInfo.Item0.Text": [
+  "100% of the Stars spent on gifts purchased from Telegram."
+ ],
+ "ProfileLevelInfo.Item0.Title": [
+  "Gifts from Telegram"
+ ],
  "ProfileLevelInfo.Item1.Badge": [
   "ADDED"
  ],
+ "ProfileLevelInfo.Item1.Text": [
+  "20% of the Stars spent on gifts or posts from users and channels."
+ ],
+ "ProfileLevelInfo.Item1.Title": [
+  "Gifts and Posts from Users"
+ ],
  "ProfileLevelInfo.Item2.Badge": [
   "DEDUCTED"
+ ],
+ "ProfileLevelInfo.Item2.Text": [
+  "10x refunded Stars and 85% of gifts converted back to Stars."
+ ],
+ "ProfileLevelInfo.Item2.Title": [
+  "Refunds and Conversions"
  ],
  "ProfileLevelInfo.LevelIndex": [
   "Level %@",
@@ -1083,17 +1240,35 @@
   "The rating updates today.%@ point is pending.",
   "The rating updates today.%@ points are pending."
  ],
+ "ProfileLevelInfo.MyText": [
+  "This rating reflects your activityon Telegram. It is based on:"
+ ],
  "ProfileLevelInfo.NegativeRating": [
   "Negative rating"
  ],
+ "ProfileLevelInfo.OtherDescription": [
+  "The rating reflects **%@'s** activity on Telegram. It is based on:"
+ ],
  "ProfileLevelInfo.RatingTitle": [
+  "Rating"
+ ],
+ "ProfileLevelInfo.Title": [
   "Rating"
  ],
  "ProfilePhoto.PublicPhoto": [
   "public photo"
  ],
+ "ProfilePhoto.PublicVideo": [
+  "public photo"
+ ],
  "ProfilePhoto.SetEmoji": [
   "Set Emoji"
+ ],
+ "ProfilePhoto.SetMainPhoto": [
+  "Set as Main Photo"
+ ],
+ "ProfilePhoto.SetMainVideo": [
+  "Set as Main Photo"
  ],
  "QrStudio.Colors.Profile": [
   "Colors"
@@ -1188,6 +1363,9 @@
  "ReportPeer.ReportReaction.Text": [
   "Are you sure you want to report reactions from this user?"
  ],
+ "Settings.About.PrivacyHelp": [
+  "You can add a few lines about yourself. Choose who can see your bio in [Settings]()."
+ ],
  "Settings.About.PrivacyHelpContacts": [
   "Only your contacts can see your bio. [Change >]()"
  ],
@@ -1215,6 +1393,12 @@
  "Settings.Birthday.Add": [
   "Add"
  ],
+ "Settings.Birthday.ContactsHelp": [
+  "Only your contacts can see your birthday. [Change >]()"
+ ],
+ "Settings.Birthday.Help": [
+  "Choose who can see your birthday in [Settings]()."
+ ],
  "Settings.Birthday.PrivacyHelpContacts": [
   "Only your contacts can see your birthday. [Change >]()"
  ],
@@ -1240,6 +1424,9 @@
   "Off"
  ],
  "Settings.EditPhoto": [
+  "Edit"
+ ],
+ "Settings.EditVideo": [
   "Edit"
  ],
  "Settings.Logout": [
@@ -1275,8 +1462,14 @@
  "Settings.PhoneNumber": [
   "Number"
  ],
+ "Settings.RemoveVideo": [
+  "Remove Photo"
+ ],
  "Settings.SavedMessages": [
   "Saved Messages"
+ ],
+ "Settings.SetNewProfilePhotoOrVideo": [
+  "Set New Photo"
  ],
  "Settings.SetPhoto": [
   "Set Photo"
@@ -1292,6 +1485,15 @@
  ],
  "Settings.YourColor": [
   "Your Color"
+ ],
+ "ShareMenu.CopyShareLink": [
+  "Copy Link"
+ ],
+ "ShareMenu.SelectChats": [
+  "Select chats"
+ ],
+ "ShareScreen.Title": [
+  "Share with"
  ],
  "SharedMedia.CalendarTooltip": [
   "Tap on this icon for calendar view"
@@ -1380,8 +1582,29 @@
  "Stories.AlbumEmptyButton": [
   "Add to Album"
  ],
+ "Stories.AlbumEmptyText": [
+  "Add some stories to this album."
+ ],
+ "Stories.AlbumEmptyTitle": [
+  "Organize Your Stories"
+ ],
+ "Stories.CreateAlbum.Placeholder": [
+  "Title"
+ ],
+ "Stories.CreateAlbum.Text": [
+  "Choose a name for your album and add your stories."
+ ],
+ "Stories.CreateAlbum.Title": [
+  "Create a New Album"
+ ],
  "Stories.DeleteAlbum.Confirmation": [
   "Delete %@?"
+ ],
+ "Stories.EditAlbum.Text": [
+  "Choose a new name for your album."
+ ],
+ "Stories.EditAlbum.Title": [
+  "Edit Album Name"
  ],
  "Stories.MenuDeleteAlbum": [
   "Delete Album"
@@ -1402,6 +1625,12 @@
  "Stories.ToastAlbumNotAvailable": [
   "This album is no longer available."
  ],
+ "Story.Footer.NoViews": [
+  "No views yet"
+ ],
+ "Story.HeaderYourStory": [
+  "Your story"
+ ],
  "StoryList.ArchiveDescription": [
   "Only you can see archived stories unless you choose to post them to your profile."
  ],
@@ -1416,6 +1645,10 @@
  ],
  "SuggestBirthdate.Suggest.Title": [
   "%@'s Birthday"
+ ],
+ "Time.HoursAgo": [
+  "%@ hour ago",
+  "%@ hours ago"
  ],
  "Time.PreciseDate_m9": [
   "Sep %1$@, %2$@ at %3$@"
@@ -1450,6 +1683,9 @@
  ],
  "UserInfo.CustomPhoto": [
   "photo set by you"
+ ],
+ "UserInfo.CustomPhotoInfo": [
+  "You can replace %@’s photo with another photo that only you will see."
  ],
  "UserInfo.CustomVideo": [
   "photo set by you"
@@ -1508,11 +1744,20 @@
  "UserInfo.SetCustomPhoto": [
   "Set Photo for %@"
  ],
+ "UserInfo.SetCustomPhoto.AlertPhotoText": [
+  "Do you want to set this photo for %@? It will replace any photo %@ sets – only you will see it."
+ ],
  "UserInfo.SetCustomPhoto.AlertSet": [
   "Set"
  ],
  "UserInfo.SetCustomPhoto.AlertVideoText": [
   "Do you want to set this photo for %@? It will replace any photo %@ sets — only you will see it."
+ ],
+ "UserInfo.SetCustomPhoto.SuccessPhotoText": [
+  "You will now always see this photo for **%@**."
+ ],
+ "UserInfo.SetCustomPhoto.SuccessVideoText": [
+  "You will now always see this photo for **%@**."
  ],
  "UserInfo.StartSecretChat": [
   "Start Secret Chat"

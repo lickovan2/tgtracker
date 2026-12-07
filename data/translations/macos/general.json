@@ -1,69 +1,34 @@
 {
- "AboutCocoon.Description": [
-  "Cocoon (**Co**nfidential **Co**mpute **O**pen **N**etwork) handles AI tasks **safely** and **efficiently**."
- ],
- "AboutCocoon.Feature.Efficient.Description": [
-  "Cocoon has allowed Telegram to reduce translation costs by 6x."
- ],
- "AboutCocoon.Feature.Efficient.Title": [
-  "Efficient"
- ],
- "AboutCocoon.Feature.ForEveryone.Description": [
-  "Any developer can use Cocoon for AI features. Learn more at [@cocoon](@cocoon) or [cocoon.org](cocoon.org)."
- ],
- "AboutCocoon.Feature.ForEveryone.Title": [
-  "For Everyone"
- ],
- "AboutCocoon.Feature.Private.Description": [
-  "No third party can access any data, such as translations, inside Cocoon."
- ],
- "AboutCocoon.Feature.Private.Title": [
-  "Private"
- ],
- "AboutCocoon.Footer": [
-  "Want to integrate Cocoon into your projects?Reach out at [t.me/cocoon](t.me/cocoon)"
- ],
- "AboutCocoon.Title": [
-  "COCOON"
- ],
- "Account.Confirm.AskQuestion": [
-  "Please note that Telegram Support is done by volunteers. We try to respond as quickly as possible, but it may take some time.Please take a look at the Telegram FAQ: it has important troubleshooting tips and answers to most questions."
- ],
- "Account.Confirm.GoToFaq": [
-  "Open FAQ"
- ],
- "Account.Confirm.Logout": [
-  "Log out?"
- ],
- "AccountSettings.AskQuestion": [
-  "Ask a Question"
- ],
- "AccountSettings.FAQ": [
-  "Telegram FAQ"
- ],
- "AccountSettings.General": [
-  "General"
- ],
- "AccountSettings.Language": [
-  "Language"
- ],
- "AccountSettings.Notifications": [
-  "Notifications and Sounds"
- ],
- "AccountSettings.PrivacyAndSecurity": [
-  "Privacy and Security"
- ],
- "AccountSettings.Stickers": [
-  "Stickers and Emoji"
- ],
  "Alert.SendError.Delete": [
   "Delete"
  ],
  "Alert.SendError.Header": [
   "Your message could not be sent"
  ],
+ "Alert.SendError.Ignore": [
+  "Ignore"
+ ],
  "Alert.SendError.Resend": [
   "Resend"
+ ],
+ "Alert.SendError.ResendItems": [
+  "Resend %d message",
+  "Resend %d messages"
+ ],
+ "Alert.SendError.Text": [
+  "An error occurred while sending the previous message. Would you like to try resending it?"
+ ],
+ "App.Tooltip.VideoRecord": [
+  "Hold to record video. Click to switch to voice."
+ ],
+ "App.Tooltip.VoiceRecord": [
+  "Hold to record voice. Click to switch to video."
+ ],
+ "ApplyLanguage.ChangeLanguageAction": [
+  "Change"
+ ],
+ "ApplyLanguage.ChangeLanguageOfficialText": [
+  "You are about to apply the language pack **%@**.This will translate the entire interface. You can suggest corrections in the [translation panel]().You can change your language back at any time in Settings."
  ],
  "ApplyLanguage.ChangeLanguageTitle": [
   "Change Language?"
@@ -74,8 +39,20 @@
  "ApplyLanguage.UnsufficientDataTitle": [
   "Insufficient Data"
  ],
- "Audio.UntitledSong": [
-  "Untitled"
+ "AutoremoveMessages.Day": [
+  "After 1 Day"
+ ],
+ "AutoremoveMessages.Day1": [
+  "1 Day"
+ ],
+ "AutoremoveMessages.Desc": [
+  "Automatically delete new messages sent in this chat after a certain period of time."
+ ],
+ "AutoremoveMessages.Header": [
+  "AUTO-DELETE MESSAGES"
+ ],
+ "AutoremoveMessages.Month1": [
+  "1 Month"
  ],
  "AutoremoveMessages.Never": [
   "Never"
@@ -86,8 +63,11 @@
  "AutoremoveMessages.Title.DeleteOnly": [
   "Auto-Deletion"
  ],
- "Badge.New": [
-  "NEW"
+ "AutoremoveMessages.Week": [
+  "After 1 Week"
+ ],
+ "AutoremoveMessages.Week1": [
+  "1 Week"
  ],
  "Birthday.Separator.Tomorrow": [
   "BIRTHDAY TOMORROW"
@@ -95,170 +75,8 @@
  "Birthday.Separator.Yesterday": [
   "BIRTHDAY YESTERDAY"
  ],
- "Business.Away.OnlyOffline": [
-  "Only if Offline"
- ],
- "Business.AwayMessage.CreateMessage": [
-  "Create an Away Message"
- ],
- "Business.AwayMessage.Enable": [
-  "Send Away Message"
- ],
- "Business.AwayMessage.Title": [
-  "Away Message"
- ],
- "Business.Chatbots.ChatTypes": [
-  "CHATS THE BOT CAN ACCESS"
- ],
- "Business.Chatbots.Header": [
-  "Add a bot to reply to messages on your behalf."
- ],
- "Business.Chatbots.Title": [
-  "Chat Automation"
- ],
- "Business.GreetingMessage.Enable": [
-  "Send Greeting Message"
- ],
- "Business.GreetingMessage.Title": [
-  "Greeting Message"
- ],
- "Business.Hours.24Hours": [
-  "24 hours"
- ],
- "Business.Hours.AddSet": [
-  "Add a Set of Hours"
- ],
- "Business.Hours.AddSet.Info": [
-  "Specify your working hours during the day."
- ],
- "Business.Hours.BusinessHours": [
-  "BUSINESS HOURS"
- ],
- "Business.Hours.Closed": [
-  "Closed"
- ],
- "Business.Hours.Header": [
-  "Turn this on to show your opening hours schedule to your customers."
- ],
- "Business.Hours.Set.ClosingTime": [
-  "Closing Time"
- ],
- "Business.Hours.Set.OpeningTime": [
-  "Opening Time"
- ],
- "Business.Hours.Set.Remove": [
-  "Remove"
- ],
- "Business.Hours.Set.Title": [
-  "Open On This Day"
- ],
- "Business.Hours.ShowHours": [
-  "Show Business Hours"
- ],
- "Business.Hours.Timezone": [
-  "Timezone"
- ],
- "Business.Hours.Title": [
-  "Business Hours"
- ],
- "Business.Intro.Empty.Text": [
-  "Send a message or click on the greeting below"
- ],
- "Business.Intro.Empty.Title": [
-  "No Messages here yet..."
- ],
- "Business.Intro.Info": [
-  "CUSTOMIZE YOUR START PAGE"
- ],
- "Business.Intro.Placeholder.Text": [
-  "Enter Message"
- ],
- "Business.Intro.Placeholder.Title": [
-  "Enter Title"
- ],
- "Business.Intro.Sticker.Info": [
-  "You can customize the message people see before they start a chat with you."
- ],
- "Business.Intro.Sticker.Random": [
-  "Random"
- ],
- "Business.Intro.Sticker.Text": [
-  "Custom Sticker"
- ],
- "Business.Intro.Title": [
-  "Start Page"
- ],
- "Business.Location.EnterAddress": [
-  "Enter Address"
- ],
- "Business.Location.Header": [
-  "Display the location of your business on your account."
- ],
- "Business.Location.SetOnMap": [
-  "Set Location on Map"
- ],
- "Business.Location.Title": [
-  "Location"
- ],
- "Business.Message.Recepients.All": [
-  "All Private Chats Except..."
- ],
- "Business.Message.Recepients.Exclude": [
-  "Exclude Chats..."
- ],
- "Business.Message.Recepients.Include": [
-  "Select Chats..."
- ],
- "Business.Message.Recepients.Include.Title": [
-  "INCLUDE CHATS"
- ],
- "Business.Message.Recepients.Selected": [
-  "Only Selected Chats"
- ],
- "Business.Message.Schedule.AlwaysSend": [
-  "Always Send"
- ],
- "Business.Message.Schedule.Custom": [
-  "Custom Schedule"
- ],
- "Business.Message.Schedule.Custom.EndTime": [
-  "End Time"
- ],
- "Business.Message.Schedule.Custom.StartTime": [
-  "Start Time"
- ],
- "Business.Message.Schedule.OutsideHours": [
-  "Outside of Business Hours"
- ],
- "Business.QuickReply.Add": [
-  "Add Quick Reply"
- ],
- "Business.QuickReply.Add.Info": [
-  "Add a shortcut for your quick reply."
- ],
- "Business.QuickReply.Add.Placeholder": [
-  "Enter name..."
- ],
- "Business.QuickReply.Edit.Info": [
-  "Add a shortcut for your quick reply."
- ],
- "Business.QuickReply.EditName": [
-  "Edit Name"
- ],
- "Business.QuickReply.Header": [
-  "Set up shortcuts with rich text and media to respond to messages faster."
- ],
- "Business.QuickReply.Title": [
-  "Quick Replies"
- ],
  "Business.SwitchAd": [
   "Do Not Hide Ads"
- ],
- "Business.SwitchAd.Info": [
-  "As a Premium subscriber, you don't see any ads on Telegram, but you can turn them on, for example, to view your own ads that you launched on the [Telegram Ad Platform >](https://ads.telegram.org)"
- ],
- "Business.SwitchAd.Title": [
-  "ADS IN CHANNELS"
  ],
  "Calendar.WeekDays.Friday": [
   "F"
@@ -283,27 +101,6 @@
  ],
  "Call.RatingModal.NotNow": [
   "Not Now"
- ],
- "Call.Recent.Incoming": [
-  "Incoming"
- ],
- "Call.Recent.Outgoing": [
-  "Outgoing"
- ],
- "Call.StatusBusy": [
-  "Busy"
- ],
- "Call.StatusCalling": [
-  "is calling you..."
- ],
- "Call.StatusEnded": [
-  "Call Ended"
- ],
- "Call.StatusRequesting": [
-  "Contacting..."
- ],
- "Call.StatusRinging": [
-  "Ringing..."
  ],
  "CallFeedback.AddComment": [
   "Add an optional comment"
@@ -335,6 +132,18 @@
  "CallFeedback.VideoReasonLowQuality": [
   "Video was pixelated"
  ],
+ "Canvas.Clear": [
+  "E"
+ ],
+ "Canvas.Draw": [
+  "L - LineA - Arrow"
+ ],
+ "Canvas.Redo": [
+  "⌘⇧Z"
+ ],
+ "Canvas.Undo": [
+  "⌘Z"
+ ],
  "Chat.Accessory.Forward": [
   "Forward Message",
   "Forward %d Messages"
@@ -345,11 +154,24 @@
  "Chat.Accessory.Forward.You": [
   "You"
  ],
+ "Chat.Accessory.Forward_countable": [
+  "%d"
+ ],
+ "Chat.Accessory.Hidden": [
+  "Forward Message (sender's name hidden)",
+  "Forward %d Messages (senders' names hidden)"
+ ],
+ "Chat.Accessory.Hidden_countable": [
+  "%d"
+ ],
  "Chat.Action.ViewTheme": [
   "VIEW THEME"
  ],
  "Chat.Alert.Forward.Action.Another": [
   "Forward to Another Chat"
+ ],
+ "Chat.Alert.Forward.Action.Cancel": [
+  "Cancel Forwarding"
  ],
  "Chat.Alert.Forward.Action.Hide1": [
   "Hide Sender's Name",
@@ -367,35 +189,40 @@
   "Show Caption",
   "Show Captions"
  ],
+ "Chat.Alert.Forward.Header": [
+  "%d Message",
+  "%d Messages"
+ ],
+ "Chat.Alert.Forward.Header_countable": [
+  "%d"
+ ],
+ "Chat.Alert.Forward.Text": [
+  "What would you like to do with %1$@ from %2$@?"
+ ],
+ "Chat.Alert.Forward.Text.Inner": [
+  "%d message",
+  "%d messages"
+ ],
+ "Chat.Alert.Forward.Text.Inner_countable": [
+  "%d"
+ ],
  "Chat.ApplyProxy": [
   "ADD PROXY"
  ],
  "Chat.ChatTheme.ApplyTheme": [
   "Apply Theme"
  ],
+ "Chat.ChatTheme.Cancel": [
+  "Cancel"
+ ],
  "Chat.ChatTheme.NoTheme": [
   "NoTheme"
- ],
- "Chat.Confirm.ActionUndonable": [
-  "This action can't be undone"
  ],
  "Chat.Confirm.Unpin.Header": [
   "Unpin message"
  ],
  "Chat.Confirm.Unpin.OK": [
   "Unpin"
- ],
- "Chat.ConnectingStatus.connectingToProxy": [
-  "Connecting to proxy"
- ],
- "Chat.ConnectingStatus.updating": [
-  "Updating"
- ],
- "Chat.ConnectingStatus.waitingNetwork": [
-  "Waiting for network"
- ],
- "Chat.Context.AddFavoriteSticker": [
-  "Add to Favorites"
  ],
  "Chat.Context.ClearHistory": [
   "Clear Chat History"
@@ -433,18 +260,15 @@
  "Chat.Context.Info": [
   "Info"
  ],
- "Chat.Context.Peer.Mention": [
-  "Mention"
- ],
- "Chat.Context.Peer.OpenInfo": [
-  "Open Profile"
- ],
- "Chat.Context.Peer.SendMessage": [
-  "Send Message"
+ "Chat.Context.Reacted": [
+  "%1$@/%2$@ Reacted"
  ],
  "Chat.Context.ReactedFast": [
   "%d Reacted",
   "%d Reacted"
+ ],
+ "Chat.Context.ReactedFast_countable": [
+  "%d"
  ],
  "Chat.Context.Reaction.Quick": [
   "Set As Quick"
@@ -458,14 +282,17 @@
  "Chat.Context.SaveRingtone.Add": [
   "Save for Notifications"
  ],
+ "Chat.Context.SaveRingtone.AddSuccess": [
+  "Tone saved to your sound library"
+ ],
  "Chat.Context.SaveRingtone.Remove": [
   "Remove Tone"
  ],
- "Chat.Context.Sticker.AddedToFavorites": [
-  "Sticker Added to Favorites"
+ "Chat.Context.SaveRingtone.RemoveSuccess": [
+  "Tone successfully removed"
  ],
- "Chat.Context.ViewEmojiSet": [
-  "View Emoji Set"
+ "Chat.ContextMenu.AutoDelete": [
+  "Auto-Deletes in %@"
  ],
  "Chat.CopySelectedText": [
   "Copy Selected Text"
@@ -473,26 +300,26 @@
  "Chat.Date.ScheduledFor": [
   "Scheduled for %@"
  ],
- "Chat.Empty.Business.AwayMessage": [
-  "New Away Message"
- ],
- "Chat.Empty.Business.AwayMessage.Info": [
-  "Add messages that are automatically sent when you are off."
- ],
- "Chat.Hashtag.MyMessages": [
-  "My Messages"
- ],
- "Chat.Hashtag.PublicPosts": [
-  "Public Posts"
+ "Chat.Edit.Attach.Error": [
+  "Sorry, you can't attach new media while editing a message."
  ],
  "Chat.InlineRequest.Loading": [
   "Loading..."
  ],
- "Chat.InstantView": [
-  "INSTANT VIEW"
+ "Chat.Input.AutoDelete.1Day": [
+  "Messages in this chat are automatically deleted 1 day after they have been sent."
+ ],
+ "Chat.Message.Ad.ReadMore": [
+  "Read More"
+ ],
+ "Chat.Message.Ad.Text": [
+  "Unlike other apps, Telegram never uses your private data to target ads. Sponsored messages on Telegram are based solely on the topic of the public channels in which they are shown. This means that no user data is mined or analyzed to display ads, and every user viewing a channel on Telegram sees the same sponsored messages.Unlike other apps, Telegram doesn't track whether you tapped on a sponsored message and doesn't profile you based on your activity. We also prevent external links in sponsored messages to ensure that third parties can’t spy on our users. We believe that everyone has the right to privacy, and technological platforms should respect that.Telegram offers a free and unlimited service to hundreds of millions of users, which involves significant server and traffic costs. In order to remain independent and stay true to its values, Telegram developed a paid tool to promote messages with user privacy in mind. We welcome responsible advertisers at:%@Sponsored Messages are currently in test mode. Once they are fully launched and allow Telegram to cover its basic costs, we will start sharing ad revenue with the owners of public channels in which sponsored messages are displayed.Online ads should no longer be synonymous with abuse of user privacy. Let us redefine how a tech company should operate – together."
  ],
  "Chat.Message.Context.Quote": [
   "Quote"
+ ],
+ "Chat.Message.Context.Quote.LimitExceed": [
+  "Too Long."
  ],
  "Chat.Message.ImportedShort": [
   "imported"
@@ -511,20 +338,35 @@
   "%d Seen",
   "%d Seen"
  ],
- "Chat.Message.Via": [
-  "via"
+ "Chat.Message.ReadStats.Seen_countable": [
+  "%d"
+ ],
+ "Chat.Message.Sponsored": [
+  "ad"
+ ],
+ "Chat.Message.Sponsored.Link": [
+  "https://ads.telegram.org"
+ ],
+ "Chat.Message.Sponsored.What": [
+  "What are sponsored messages?"
+ ],
+ "Chat.Message.UnsupportedNew": [
+  "This message is not supported in your version of Telegram. Please update to the latest version."
+ ],
+ "Chat.Message.ViewBot": [
+  "VIEW BOT"
  ],
  "Chat.Message.ViewChannel": [
   "VIEW CHANNEL"
- ],
- "Chat.Message.edited": [
-  "edited"
  ],
  "Chat.MessageAction.ShowMessage": [
   "SHOW MESSAGE"
  ],
  "Chat.ProxySponsored.CapTitle": [
   "Proxy Sponsor"
+ ],
+ "Chat.Replies.Desc": [
+  "This chat helps you keep track of replies to your comments in Channels."
  ],
  "Chat.ReplyMessagePanelTitle": [
   "Reply to %@"
@@ -538,48 +380,29 @@
  "Chat.Send.WithoutSound": [
   "Send Without Sound"
  ],
- "Chat.Service.Gift.View": [
-  "View"
+ "Chat.Service.Group.DisabledTimer": [
+  "A group admin disabled the auto-delete timer"
  ],
- "Chat.Service.PremiumGift.Info": [
-  "**Telegram Premium**for %d month",
-  "**Telegram Premium**for %d months"
+ "Chat.Service.Group.SetTimer": [
+  "A group admin set messages to auto-delete after %@"
  ],
- "Chat.Service.PremiumGift.Sent": [
-  "%1$@ sent you a gift for %2$@"
+ "Chat.Service.SecretChat.DisabledTimer.Self1": [
+  "You disabled the auto-delete timer"
  ],
- "Chat.Service.StarGift.From": [
-  "Gift from %@"
+ "Chat.Service.SecretChat.DisabledTimer1": [
+  "%@ disabled the auto-delete timer"
  ],
- "Chat.Service.StarGift.Sent": [
-  "%1$@ sent you a gift for %2$@"
+ "Chat.Service.SecretChat.SetTimer.Self1": [
+  "You set messages to auto-delete after %@"
  ],
- "Chat.ShareInlineResultActionHeader": [
-  "Share"
+ "Chat.Service.SecretChat.SetTimer1": [
+  "%@ set messages to auto-delete after %@"
  ],
  "Chat.Title.ScheduledMessages": [
   "Scheduled Messages"
  ],
- "Chat.Translate.Menu.DoNotTranslate": [
-  "Do Not Translate %@"
- ],
- "Chat.Translate.Menu.Hide": [
-  "Hide"
- ],
- "Chat.Translate.Menu.Hide.Tooltip": [
-  "Translation bar hidden.You can re-enable it in channel info."
- ],
- "Chat.Translate.Menu.To": [
-  "Choose Another Language"
- ],
- "Chat.Translate.ShowOriginal": [
-  "Show Original"
- ],
- "Chat.Translate.To": [
-  "Translate to %1$@"
- ],
- "ChatInput.Business.Away": [
-  "Away Message..."
+ "Chat.Unsupported.UpdatedApp": [
+  "UPDATE"
  ],
  "ChatInput.EditLink.AboveTheMessage": [
   "Above the Message"
@@ -605,14 +428,17 @@
  "ChatList.Context.LeaveGroup": [
   "Leave Group"
  ],
- "ChatList.Draft": [
-  "Draft:"
- ],
  "ChatList.Filter.Done": [
   "Create"
  ],
  "ChatList.Filter.Exclude.AddChat": [
   "Add Chats"
+ ],
+ "ChatList.Filter.Exclude.Desc": [
+  "Choose chats or types of chats that will not appear in this folder."
+ ],
+ "ChatList.Filter.Exclude.Header": [
+  "EXCLUDED CHATS"
  ],
  "ChatList.Filter.Exclude.RemoveChat": [
   "Remove"
@@ -620,17 +446,32 @@
  "ChatList.Filter.Include.AddChat": [
   "Add Chats"
  ],
+ "ChatList.Filter.Include.Desc": [
+  "Choose chats or types of chats that will appear in this folder."
+ ],
+ "ChatList.Filter.Include.Header": [
+  "INCLUDED CHATS"
+ ],
+ "ChatList.Filter.Name.Header": [
+  "FOLDER NAME"
+ ],
  "ChatList.Filter.NewTitle": [
   "Create Folder"
  ],
  "ChatList.Filter.NonContacts": [
   "Non-Contacts"
  ],
- "ChatList.Service.Call.Cancelled": [
-  "Canceled Call"
+ "ChatList.Filter.Tilte.Default.Channels": [
+  "Channels"
  ],
- "ChatTitle.Business.AwayMessages": [
-  "Away Messages"
+ "ChatTheme.Colorful": [
+  "Colorful"
+ ],
+ "ChatTheme.Theme": [
+  "Select Theme"
+ ],
+ "ChatTitle.ReportMessages": [
+  "Report Messages"
  ],
  "Confirm.Delete": [
   "Delete"
@@ -677,9 +518,6 @@
  "ContactInfo.URLLabelHomepage": [
   "homepage"
  ],
- "Contacts.AddContact": [
-  "Add Contact"
- ],
  "Contacts.FirstName.Placeholder": [
   "First Name"
  ],
@@ -692,129 +530,29 @@
  "Context.SaveMedia": [
   "Save As..."
  ],
- "Context.ViewEmojiSet": [
-  "View Emoji Set"
- ],
- "Context.ViewStickerSet": [
-  "View Sticker Set"
- ],
- "CrashRecovery.ContinueAnyway": [
-  "Continue Anyway"
- ],
- "CrashRecovery.Description": [
-  "Telegram closed right after it opened. The latest version usually fixes this."
- ],
- "CrashRecovery.Install": [
-  "Install and Relaunch"
- ],
- "CrashRecovery.ReadyDetail": [
-  "Telegram will relaunch with the new version."
- ],
- "CrashRecovery.ReadyVersion": [
-  "Telegram %1$@ is ready"
- ],
- "CrashRecovery.Reset": [
-  "Reset Local Data…"
- ],
- "CrashRecovery.Title": [
-  "Telegram Quit Unexpectedly"
- ],
- "CrashRecovery.WebsiteLink": [
-  "Download from macos.telegram.org"
+ "Context.ShowInFinder": [
+  "Show In Finder"
  ],
  "Date.Today": [
   "Today"
  ],
- "DiceRoll.EmojiStake": [
-  "Emoji Stake"
+ "EditInvitation.RequestApproval.Channel.On": [
+  "Turn this on if you want users to join only after they are approved by an admin."
  ],
- "DiceRoll.EmojiStakeDescription": [
-  "An emoji game for users with Level 5 or higher. 💎 earned in the game can only be spent on Telegram gifts and posts."
+ "EmptyChat.Appearance": [
+  "Appearance"
  ],
- "DiceRoll.ResultsAndReturns": [
-  "RESULTS AND RETURNS"
- ],
- "DiceRoll.SaveAndRoll": [
-  "Save and Roll"
- ],
- "DiceRoll.StreakResetInfo": [
-  "A streak resets after 3 %1$@ or a stake change."
- ],
- "DiceRoll.YourStake": [
-  "Your Stake: 💎%1$@  [change]()"
- ],
- "Emoji.ActivityAndSport": [
-  "Activity & Sport"
- ],
- "Emoji.AnimalsAndNature": [
-  "Animals & Nature"
- ],
- "Emoji.Context.Remove": [
-  "Remove"
- ],
- "Emoji.Context.SetStatus": [
-  "Set as Status"
- ],
- "Emoji.Flags": [
-  "Flags"
- ],
- "Emoji.FoodAndDrink": [
-  "Food & Drink"
- ],
- "Emoji.Objects": [
-  "Objects"
- ],
- "Emoji.Recent": [
-  "Frequently Used"
- ],
- "Emoji.RecentNew": [
-  "Frequently Used Emoji"
- ],
- "Emoji.Search.AnimatedEmoji": [
-  "ANIMATED EMOJI"
- ],
- "Emoji.Search.Emoji": [
-  "EMOJI"
- ],
- "Emoji.SmilesAndPeople": [
-  "Emoji & People"
- ],
- "Emoji.Symbols": [
-  "Symbols"
- ],
- "Emoji.TravelAndPlaces": [
-  "Travel & Places"
- ],
- "EmojiPack.Add": [
-  "Add %d Emoji",
-  "Add %d Emoji"
- ],
- "EmojiPack.Added.Info": [
-  "%@ has been added to your emoji."
- ],
- "EmojiPack.Added.Title": [
-  "Emoji Added"
- ],
- "EmojiPack.PremiumAlert": [
-  "Subscribe to Telegram Premium to unlock this emoji. [Read More]()"
- ],
- "EmojiPack.Removed.Info": [
-  "%@ is no longer in your emoji."
- ],
- "EmojiPack.Removed.Title": [
-  "Emoji Removed"
- ],
- "EmojiPack.Restore": [
-  "RESTORE"
- ],
- "EmojiPack.Unlock": [
-  "UNLOCK"
+ "EmptyChat.Appearance.ChatMode": [
+  "Chat Mode"
  ],
  "EmptyChat.Appearance.Colorful": [
   "Colorful"
  ],
  "EmptyChat.Appearance.Dark": [
   "Dark"
+ ],
+ "EmptyChat.Appearance.Desc": [
+  "You can change these parameters and many others in Settings > [Appearance](appearance)."
  ],
  "EmptyChat.Appearance.Light": [
   "Light"
@@ -831,26 +569,44 @@
  "EmptyChat.Navigation.Prev": [
   "Previous Tip"
  ],
- "EmptyPeer.Description": [
-  "Select a chat to start messaging"
+ "EmptyChat.StorageUsage": [
+  "Storage Usage"
  ],
- "Entertainment.Emoji.New": [
-  "Emoji"
+ "EmptyChat.StorageUsage.CacheDesc": [
+  "Telegram uses **%@** of your storage."
  ],
- "Entertainment.GIF.New": [
-  "GIFs"
+ "EmptyChat.StorageUsage.CacheDescEmpty": [
+  "Telegram cache is empty."
  ],
- "Entertainment.Stickers.New": [
-  "Stickers"
+ "EmptyChat.StorageUsage.Clear": [
+  "Clear Cache"
+ ],
+ "EmptyChat.StorageUsage.Clearing": [
+  "Clearing..."
+ ],
+ "EmptyChat.StorageUsage.Data": [
+  "Maximum Cache Size"
+ ],
+ "EmptyChat.StorageUsage.Low": [
+  "8 GB"
+ ],
+ "EmptyChat.StorageUsage.Medium": [
+  "32 GB"
+ ],
+ "EmptyChat.StorageUsage.NoLimit": [
+  "No Limit"
+ ],
+ "EmptyChat.StorageUsage.Tooltip.App": [
+  "Telegram%@"
+ ],
+ "EmptyChat.StorageUsage.Tooltip.System": [
+  "System%@"
+ ],
+ "Error.AnError": [
+  "An error occurred. Please try again later."
  ],
  "ExampleApps.Title": [
   "Examples"
- ],
- "FreezeAccount.ClickDetails": [
-  "Click to view details"
- ],
- "FreezeAccount.Title": [
-  "Your Account is Frozen"
  ],
  "Gallery.Context.CopyToClipboard": [
   "Copy Media"
@@ -858,92 +614,14 @@
  "Gallery.Context.SaveAs": [
   "Save As..."
  ],
- "Gallery.Context.ShowMessage": [
-  "Show Message"
- ],
  "Generic.ErrorMoreInfo": [
   "Learn More"
- ],
- "Gift.Send.Upgrade": [
-  "Make Unique for %@"
- ],
- "Gift.SoldOut.Error": [
-  "This gift has sold out"
- ],
- "Gift.Transfer.Confirmation.TextFree": [
-  "Do you want to transfer ownership of **%1$@** to **%2$@**?"
- ],
- "Gift.Transfer.Confirmation.Title": [
-  "Confirm Transfer"
- ],
- "Gift.Transfer.Confirmation.TransferFree": [
-  "Transfer"
- ],
- "Gift.Transfer.SendViaBlockchain": [
-  "Send via Blockchain"
- ],
- "Gift.Transfer.Title": [
-  "Transfer"
- ],
- "Gift.Transfer.UnlockPending.Text": [
-  "In %@, you'll be able to send this collectible to any TON blockchain address outside Telegram for sale or auction."
- ],
- "Gift.Transfer.UnlockPending.Title": [
-  "Unlocking In Progress"
- ],
- "Gift.Unavailable": [
-  "Unavailable"
- ],
- "Gift.Unique.Availability": [
-  "Availability"
- ],
- "Gift.Unique.Backdrop": [
-  "Backdrop"
- ],
- "Gift.Unique.Model": [
-  "Model"
- ],
- "Gift.Unique.Symbol": [
-  "Symbol"
- ],
- "Gift.Unique.Transfer": [
-  "change"
- ],
- "Gift.Upgrade.Pay": [
-  "Pay %@"
- ],
- "Gift.View.Status": [
-  "Status"
- ],
- "Gift.View.Status.NonUnique": [
-  "Non-Unique"
- ],
- "Gift.View.Status.Upgrade": [
-  "upgrade"
  ],
  "Gifting.Premium.Title": [
   "Gift Premium"
  ],
- "Gifting.StarGift.All": [
-  "All"
- ],
- "Gifting.StarGift.Info": [
-  "Give %@ gifts that can be kept on the profile or converted to Stars. [What are Stars >](stars)"
- ],
  "Gifting.StarGift.Limited": [
   "Limited"
- ],
- "Gifting.StarGift.Title": [
-  "Gift Stars"
- ],
- "Giveaway.PaymentOptions.Months": [
-  "%d Months"
- ],
- "Giveaway.PaymentOptions.Year": [
-  "1 Year"
- ],
- "GlobalTimer.Select.Apply": [
-  "Apply a %@ self-destruct timer"
  ],
  "GlobalTimer.Select.StatusDisabled": [
   "auto-delete disabled"
@@ -951,18 +629,8 @@
  "GlobalTimer.Select.StatusEnabled": [
   "auto-delete after %@"
  ],
- "HashtagSearch.StoriesFound": [
-  "%d Story Found",
-  "%d Stories Found"
- ],
- "HashtagSearch.StoriesFoundInfo": [
-  "View stories with %@"
- ],
- "InputAttach.Popover.Photo": [
-  "Photo"
- ],
- "InputAttach.Popover.Video": [
-  "Video"
+ "InputFormatter.Text.Header": [
+  "TEXT"
  ],
  "InputFormatter.Text.Placeholder": [
   "Text"
@@ -973,20 +641,8 @@
  "InputFormatter.URL.Placeholder": [
   "URL"
  ],
- "InputView.Settings": [
-  "Settings"
- ],
- "InputView.Settings.AutoBulletList": [
-  "Automatic Bullet Lists"
- ],
- "InputView.Settings.AutoDetectDates": [
-  "Auto-Detect Dates"
- ],
- "InputView.Settings.AutoNumberedList": [
-  "Automatic Numbered Lists"
- ],
- "InputView.Settings.DashConversion": [
-  "Dash Conversion"
+ "Link.Expired": [
+  "Sorry, this link has expired."
  ],
  "Location.Send.AccurateTo": [
   "Accurate to %@"
@@ -1002,15 +658,6 @@
  ],
  "Location.Send.ThisLocation.Unknown": [
   "Unknown Location"
- ],
- "Location.Set.Location": [
-  "Set This Location"
- ],
- "LocationPreview.Location": [
-  "Location"
- ],
- "Message.ActionsPanel.EmptySelected": [
-  "Select messages"
  ],
  "Message.Context.Delete": [
   "Delete"
@@ -1030,9 +677,6 @@
  "Message.Context.Report": [
   "Report"
  ],
- "Message.Context.SaveGif": [
-  "Add GIF"
- ],
  "Message.Context.Select": [
   "Select"
  ],
@@ -1045,50 +689,23 @@
  "MessageContext.CopyMessageLink1": [
   "Copy Message Link"
  ],
- "Messages.DeletedMessage": [
-  "Deleted message"
+ "MessageTimer.ShortMonths": [
+  "%@M"
  ],
- "Messages.ForwardHeader": [
-  "Forwarded messages"
- ],
- "Messages.Placeholder.SentMessage": [
-  "Write a message..."
+ "Messages.File.State.Local": [
+  "Show in Finder"
  ],
  "Messages.Placeholder.SentMessage.Small": [
   "Message..."
  ],
- "Messages.ReplyLoading.Loading": [
-  "Loading..."
- ],
  "Modal.Apply": [
   "Apply"
- ],
- "Modal.Cancel": [
-  "Cancel"
- ],
- "Modal.CopyLink": [
-  "Copy Link"
  ],
  "Modal.Done": [
   "Done"
  ],
- "Modal.OK": [
-  "OK"
- ],
- "Modal.Send": [
-  "Send"
- ],
- "Monetization.Intro.Understood": [
-  "Understood"
- ],
- "Navigation.Close": [
-  "Close"
- ],
- "Navigation.Done": [
-  "Done"
- ],
- "Navigation.Edit": [
-  "Edit"
+ "Modal.Report": [
+  "Report"
  ],
  "Passcode.EnterPasscodePlaceholder": [
   "Enter your passcode"
@@ -1096,30 +713,31 @@
  "Passcode.UseTouchId": [
   "Unlock with Touch ID"
  ],
- "Payments.Invoice.NotExists": [
-  "Invoice doesn't exist"
+ "Peer.Activity.Chat.ChoosingSticker": [
+  "%@ is choosing a sticker"
+ ],
+ "Peer.Activity.Chat.Multi.ChoosingSticker1": [
+  "%@ and %d others are choosing stickers"
  ],
  "Peer.Activity.User.ChoosingSticker": [
   "choosing a sticker"
  ],
- "Peer.Activity.User.TypingText": [
-  "typing"
+ "Peer.Media.Calendar.Media": [
+  "%d media",
+  "%d media"
  ],
- "Peer.DeletedUser": [
-  "Deleted Account"
+ "Peer.Media.Calendar.Media_countable": [
+  "%d"
+ ],
+ "Peer.Media.Calendar.Title": [
+  "Calendar"
  ],
  "Peer.RepliesNotifications": [
   "Reply Notifications"
  ],
- "Peer.ServiceNotifications": [
-  "service notifications"
- ],
  "Peer.Status.Member": [
   "%d member",
   "%d members"
- ],
- "Peer.Status.online": [
-  "online"
  ],
  "PeerInfo.Action.LiveStream": [
   "Live Stream"
@@ -1127,14 +745,8 @@
  "PeerInfo.AddContact": [
   "Add Contact"
  ],
- "PeerInfo.FirstName.Placeholder": [
-  "First Name"
- ],
- "PeerInfo.LastName.Placeholder": [
-  "Last Name"
- ],
- "PeerInfo.Report": [
-  "Report"
+ "PeerInfo.ChatColors": [
+  "Change Colors"
  ],
  "PeerInfo.ShareMyInfo": [
   "Share My Contact Info"
@@ -1142,180 +754,47 @@
  "PhoneNumber.ChangePhoneNumber": [
   "Change Phone Number"
  ],
+ "PhoneNumber.Code.Info": [
+  "We have sent you an SMS with a confirmation code, please enter it to finish the process."
+ ],
+ "PhoneNumber.Info": [
+  "Your new number will receive a confirmation code via call or SMS."
+ ],
  "PhoneNumber.SendCode": [
   "Send Code"
  ],
- "Premium.Boarding.Colors.Info": [
-  "Choose a color and logo for your profile and replies to your messages."
- ],
- "Premium.Boarding.Colors.Title": [
-  "Name and Profile Colors"
- ],
- "Premium.Boarding.Double.Info": [
-  "Up to %1$@ channels, %2$@ folders, %3$@ pins, %4$@ public links and more."
- ],
- "Premium.Boarding.Double.Title": [
-  "Doubled Limits"
- ],
- "Premium.Boarding.Download.Info": [
-  "No more limits on the speed with which media and documents are downloaded."
- ],
- "Premium.Boarding.Download.Title": [
-  "Faster Download Speed"
- ],
- "Premium.Boarding.FileSize.Info": [
-  "%2$@ per each document, unlimited storage for your chats and media overall."
- ],
- "Premium.Boarding.FileSize.Title": [
-  "Unlimited Cloud Storage"
- ],
- "Premium.Boarding.Info": [
-  "Go **beyond the limits** and **unlock dozens of exclusive** features by subscribing to **Telegram Premium**."
- ],
- "Premium.Boarding.LastSeen.Info": [
-  "View the last seen and read times of others even if you hide yours."
- ],
- "Premium.Boarding.LastSeen.Title": [
-  "Last Seen Times"
- ],
- "Premium.Boarding.Peer.Gift.Info": [
-  "You now have access to additional features."
- ],
- "Premium.Boarding.Peer.Gift.Title": [
-  "[%1$@](profile) has gifted you a %2$@-month subscription to Telegram Premium"
- ],
- "Premium.Boarding.Peer.Gift.You.Info": [
-  "They now have access to additional features."
- ],
- "Premium.Boarding.Peer.Gift.You.Title": [
-  "You gifted [%1$@](profile) a %2$@-month subscription to Telegram Premium"
- ],
- "Premium.Boarding.Peer.Info": [
-  "Owners of Telegram Premium accounts have exclusive access to multiple additional features."
- ],
- "Premium.Boarding.Peer.Title": [
-  "[%@](profile) is a subscriber ofTelegram Premium"
- ],
- "Premium.Boarding.ReactionsNew.Info": [
-  "React with thousands of emoji — with multiple reactions per message."
- ],
- "Premium.Boarding.ReactionsNew.Title": [
-  "Infinite Reactions"
- ],
- "Premium.Boarding.SavedTags.Info": [
-  "Organize your Saved Messages with tags for quicker access."
- ],
- "Premium.Boarding.SavedTags.Title": [
-  "Tags for Messages"
- ],
- "Premium.Boarding.Stories.Info": [
-  "Unlimited posting, priority order, stealth mode, permanent view history and more."
- ],
- "Premium.Boarding.Stories.Title": [
-  "Stories"
- ],
- "Premium.Boarding.Subscribe": [
-  "Subscribe for %@ per month"
+ "PhoneNumber.Title": [
+  "NEW PHONE NUMBER"
  ],
  "Premium.Boarding.Subscribe.Year": [
   "Subscribe for %@ / year"
  ],
- "Premium.Boarding.Title": [
-  "Telegram Premium"
- ],
- "Premium.Boarding.Translate.Info": [
-  "Real-time translation of chats and channels into other languages."
- ],
- "Premium.Boarding.Translate.Title": [
-  "Real-Time Translation"
- ],
- "Premium.Gift.Text": [
-  "Give **%@** access to exclusive features with **Telegram Premium**."
- ],
  "Premium.Gift.Title": [
   "Gift Telegram Premium"
  ],
- "Premium.Period.Annual": [
-  "Annual"
+ "PremiumBoarding.Business.Location": [
+  "Location"
  ],
- "Premium.Period.Monthly": [
-  "Monthly"
+ "PremiumBoarding.Business.Location.Info": [
+  "Display the location of your business on your account."
  ],
- "PremiumBoarding.Business.AwayMessages": [
-  "Away Messages"
+ "PremiumBoarding.Business.OpeningHours": [
+  "Opening Hours"
  ],
- "PremiumBoarding.Business.AwayMessages.Info": [
-  "Define messages that are automatically sent when you are off."
+ "PremiumBoarding.Business.OpeningHours.Info": [
+  "Show to your customers when you are open for business."
  ],
- "PremiumBoarding.Business.ChatBots": [
-  "ChatBots"
- ],
- "PremiumBoarding.Business.ChatBots.Info": [
-  "Add any third party chatbots that will process customer interactions."
- ],
- "PremiumBoarding.Business.GreetingMessages": [
-  "Greeting Messages"
- ],
- "PremiumBoarding.Business.GreetingMessages.Info": [
-  "Create greetings that will be automatically sent to new customers."
- ],
- "PremiumBoarding.Business.Intro": [
-  "Start Page"
- ],
- "PremiumBoarding.Business.Intro.Info": [
-  "Customize the message people see before they start a chat with you."
- ],
- "PremiumBoarding.Business.Links": [
-  "Links to Chat"
- ],
- "PremiumBoarding.Business.Links.Info": [
-  "Create links that start a chat with you, suggesting the first message."
- ],
- "PremiumBoarding.Business.QuickReplies.Info": [
-  "Set up shortcuts with rich text and media to respond to messages faster."
+ "PremiumBoarding.Business.QuickReplies": [
+  "Quick Replies"
  ],
  "PremiumBoarding.Business.TelegramBusiness": [
   "Telegram Business"
  ],
- "PremiumBoarding.Business.TelegramBusiness.HeaderInfo2": [
-  "Turn your account into a business page with these additional features. The benefits of Telegram Business are temporarily included with Telegram Premium."
+ "PremiumBoarding.Business.TelegramBusiness.HeaderInfo1": [
+  "You have now unlocked these additional business features. These features are temporarily included with your Premium Subscription."
  ],
- "PremiumBoarding.Business.TelegramBusiness.Info": [
-  "Upgrade your account with business features such as location, opening hours and quick replies."
- ],
- "PremiumBoarding.MoreBusinessHeader": [
-  "+%d MORE TELEGRAM PREMIUM FEATURE",
-  "+%d MORE TELEGRAM PREMIUM FEATURES"
- ],
- "PremiumGift.ButtonText": [
-  "Gift subscription for %@"
- ],
- "PremiumGift.Month": [
-  "%@ / Month"
- ],
- "Presence.bot": [
-  "bot"
- ],
- "PreviewSender.SendAsSpoiler": [
-  "Send With Spoiler"
- ],
- "PreviewSender.SpoilerTooltip.Disable": [
-  "Disable Spoiler"
- ],
- "PreviewSender.SpoilerTooltip.Enable": [
-  "Hide with Spoiler"
- ],
- "QuickReply.ChatRemoveAwayMessage.Text": [
-  "You didn't create an away message. Exiting will remove it."
- ],
- "QuickReply.ChatRemoveAwayMessage.Title": [
-  "Remove Away Message"
- ],
- "QuickSwitcher.Popular": [
-  "Popular"
- ],
- "QuickSwitcher.Recently": [
-  "Recent"
+ "Report.AdditionText": [
+  "Please enter any additional details relevant for your report."
  ],
  "Report.AdditionText.Button": [
   "Report"
@@ -1350,6 +829,9 @@
  "ReportReason.Violence": [
   "Violence"
  ],
+ "SavedAs.ModalOk": [
+  "Saved![Show In Finder]()"
+ ],
  "Schedule.SendDate": [
   "Send on %@ at %@"
  ],
@@ -1359,14 +841,11 @@
  "ScheduleController.Title": [
   "Schedule Message"
  ],
- "SearchField.Search": [
-  "Search"
+ "Search.Filter.Files": [
+  "Files"
  ],
  "ShareModal.Select": [
   "Select"
- ],
- "Star.BuyScreen.Gift": [
-  "With Stars, **%@** will be able to unlock content and services on Telegram. [See Examples >](examples)"
  ],
  "Star.Gift.Limited": [
   "limited"
@@ -1387,83 +866,8 @@
  "Star.List.MyBalance": [
   "Balance%1$@**%2$@**"
  ],
- "Star.List.Tos": [
-  "By proceeding and purchasing Stars, you agree with the [Terms and Conditions](https://telegram.org/tos/stars)."
- ],
- "Star.Nft.Unlist": [
-  "Unlist"
- ],
- "Star.Transaction.Availability.Of": [
-  "%1$d of %2$@"
- ],
- "Star.Transaction.Availability.OfLeft": [
-  "%1$@ of %2$@ left"
- ],
- "Star.Transaction.FirstSale": [
-  "First Sale"
- ],
- "Star.Transaction.From": [
-  "From"
- ],
- "Star.Transaction.LastSale": [
-  "Last Sale"
- ],
- "Star.Transaction.SendGift": [
-  "send a gift"
- ],
- "Star.Transaction.StarGift.HideFromMyPage": [
-  "Hide from my profile"
- ],
- "Star.Transaction.Tos": [
-  "Review the [Terms of Services](https://telegram.org/tos/stars) for Stars."
- ],
- "Star.Transaction.Value": [
-  "Value"
- ],
- "StarGift.Preview.Title": [
-  "Send a Gift"
- ],
  "Stars.Gift.Title": [
   "Gift Stars"
- ],
- "Stars.GiftPreview.Customize": [
-  "CUSTOMIZE YOUR GIFT"
- ],
- "Stars.GiftPreview.Display": [
-  "Add this gift to your profile or convert it to %@"
- ],
- "Stars.GiftPreview.HideMyName": [
-  "Hide My Name"
- ],
- "Stars.GiftPreview.HideMyName.Info": [
-  "Hide my name and message from visitors to %1$@'s profile. %2$@ will still see your name and message."
- ],
- "Stars.GiftPreview.MessagePlaceholder": [
-  "Enter Message"
- ],
- "Stars.GiftPreview.Send": [
-  "Send a Gift for %@"
- ],
- "Stars.Promo.Header": [
-  "What are Stars?"
- ],
- "Stars.Promo.HeaderInfo": [
-  "Telegram Stars allow users to:"
- ],
- "Stars.Promo.Option1.Info": [
-  "Give your friends gifts that can be added to their profiles or converted to Stars."
- ],
- "Stars.Promo.Option1.Title": [
-  "Send Gifts to Friends"
- ],
- "Stars.Promo.Option2.Info": [
-  "Buy additional content and services in Telegram mini apps. [See Examples >](examples)"
- ],
- "Stars.Promo.Option2.Title": [
-  "Use Stars in mini apps"
- ],
- "Stars.Transaction.Gift": [
-  "Gift"
  ],
  "StatusBar.Activate": [
   "Show Telegram"
@@ -1471,42 +875,24 @@
  "StatusBar.Quit": [
   "Quit"
  ],
- "Sticker.Premium.Click.Info": [
-  "This set contains premium stickers like this one. [View Set]()"
- ],
  "StickerPack.Add1": [
   "Add %d Sticker",
   "Add %d Stickers"
  ],
- "StickerPack.Added.Info": [
-  "%@ has been added to your stickers."
- ],
- "StickerPack.Added.Title": [
-  "Stickers Added"
- ],
- "StickerPack.Removed.Info": [
-  "%@ is no longer in your stickers."
- ],
- "StickerPack.Removed.Title": [
-  "Stickers Removed"
- ],
  "Stickers.Premium": [
   "Premium"
  ],
- "Stickers.Recent": [
-  "Recent"
- ],
  "Stickers.Trending": [
   "Trending Stickers"
+ ],
+ "Telegram.UpgradeDatabase.Text": [
+  "Telegram needs to optimize its database after this update. This may take a few minutes, sorry for the inconvenience."
  ],
  "Text.Context.Copy.Code": [
   "Copy Code"
  ],
  "Text.Context.Copy.Email": [
   "Copy Email"
- ],
- "Text.Context.Copy.EmojiPack": [
-  "Copy Emoji Set"
  ],
  "Text.Context.Copy.Hashtag": [
   "Copy Hashtag"
@@ -1526,17 +912,26 @@
  "Text.CopyText": [
   "Copy Text"
  ],
- "TextView.Transform.Bold": [
-  "Bold"
+ "Text.View.Transformations": [
+  "Formatting"
  ],
- "TextView.Transform.Code": [
-  "Monospace"
+ "TextView.Transform.RemoveAll": [
+  "Clear Formatting"
  ],
- "TextView.Transform.Italic": [
-  "Italic"
+ "Time.PreciseDate_m2": [
+  "Feb %@, %@ at %@"
  ],
- "Time.yesterday": [
-  "yesterday"
+ "VoiceChat.End.Third": [
+  "End Video Chat"
+ ],
+ "WallpaperPreview.DoesntExists": [
+  "Sorry, this wallpaper doesn't seem to exist."
+ ],
+ "Widged.Storage.InfoText": [
+  "More data and storage settings are available inSettings > [Data And Storage](storage)."
+ ],
+ "Widget.Recent.Desc": [
+  "Use ⌘+K or ESC to enter [search](search) mode."
  ],
  "Widget.Recent.Mixed": [
   "Both"
@@ -1546,5 +941,8 @@
  ],
  "Widget.Recent.Recent": [
   "Recent"
+ ],
+ "Widget.Recent.Title": [
+  "Chats"
  ]
 }
