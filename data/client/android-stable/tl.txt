@@ -75,6 +75,8 @@ TL_account.clearRecentEmojiStatuses
 TL_account.confirmBotConnection
 TL_account.confirmPasswordEmail
 TL_account.confirmPhone
+TL_account.confirmSimBind
+TL_account.confirmSimBindOutbound
 TL_account.connectedBots
 TL_account.contactBirthdays
 TL_account.contentSettings
@@ -122,6 +124,7 @@ TL_account.getSavedMusicByID
 TL_account.getSavedMusicIds
 TL_account.getSavedRingtones
 TL_account.getSecureValue
+TL_account.getSimBindState
 TL_account.getTheme
 TL_account.getThemes
 TL_account.getTmpPassword
@@ -135,6 +138,9 @@ TL_account.initPasskeyRegistration
 TL_account.inputPasskeyCredentialPublicKey
 TL_account.inputPasskeyResponseLogin
 TL_account.inputPasskeyResponseRegister
+TL_account.inputSimBindDiagnosticEvent
+TL_account.inputSimBindDiagnosticSubscription
+TL_account.inputSimInfo
 TL_account.installTheme
 TL_account.installWallPaper
 TL_account.paidMessagesRevenue
@@ -148,6 +154,10 @@ TL_account.registerPasskey
 TL_account.reorderUsernames
 TL_account.reportPeer
 TL_account.reportProfilePhoto
+TL_account.reportSimBindDiagnostics
+TL_account.reportSimState
+TL_account.requestSimBind
+TL_account.requestSimBindOutbound
 TL_account.requirementToContactEmpty
 TL_account.requirementToContactPaidMessages
 TL_account.requirementToContactPremium
@@ -180,6 +190,8 @@ TL_account.setContentSettings
 TL_account.setGlobalPrivacySettings
 TL_account.setPrivacy
 TL_account.setReactionsNotifySettings
+TL_account.simBindChallenge
+TL_account.simBindState
 TL_account.tmpPassword
 TL_account.toggleConnectedBotPaused
 TL_account.toggleNoPaidMessagesException
@@ -201,6 +213,7 @@ TL_account.updateNotifySettings
 TL_account.updatePasswordSettings
 TL_account.updatePersonalChannel
 TL_account.updateProfile
+TL_account.updateSimBindState
 TL_account.updateStatus
 TL_account.updateTheme
 TL_account.updateUsername
@@ -947,7 +960,12 @@ TL_feed
 TL_feed.FeedItem
 TL_feed.FeedMessages
 TL_feed.FeedPosition
+TL_feed.FeedSettings
+TL_feed.FeedSourcesSettings
 TL_feed.ForYouFeed
+TL_feed.HiddenChannel
+TL_feed.HiddenChannels
+TL_feed.InputFeedPost
 TL_feed.InterestCategories
 TL_feed.InterestCategory
 TL_feed.TL_feedItemInterestCategories
@@ -958,11 +976,19 @@ TL_feed.TL_feedMessagesNotModified
 TL_feed.TL_feed_dislikePost
 TL_feed.TL_feed_getFeed
 TL_feed.TL_feed_getForYou
+TL_feed.TL_feed_getHiddenChannels
 TL_feed.TL_feed_getInterestCategories
+TL_feed.TL_feed_getSettings
 TL_feed.TL_feed_getSponsoredMessages
 TL_feed.TL_feed_likePost
 TL_feed.TL_feed_readFeed
+TL_feed.TL_feed_setChannelHidden
+TL_feed.TL_feed_setForYouSettings
 TL_feed.TL_feed_setInterestCategories
+TL_feed.TL_feed_setSelectedTab
+TL_feed.TL_feed_translatePosts
+TL_feed.TL_inputFeedPost
+TL_feed.TL_inputFeedPostText
 TL_feed.TL_interestCategories
 TL_feed.TL_interestCategoriesNotModified
 TL_fileEncryptedLocation
@@ -2989,6 +3015,7 @@ TL_update.TL_updateEncryption
 TL_update.TL_updateEphemeralBotCallbackQuery
 TL_update.TL_updateFavedStickers
 TL_update.TL_updateFolderPeers
+TL_update.TL_updateForYouSettings
 TL_update.TL_updateGeoLiveViewed
 TL_update.TL_updateGroupCall
 TL_update.TL_updateGroupCallChainBlocks

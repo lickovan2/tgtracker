@@ -29,6 +29,7 @@ actions_graph
 activate_animation
 activated_count
 active_date
+active_subscription_count
 active_time_in_view_ms
 active_until_date
 activity_code
@@ -36,7 +37,9 @@ activity_name
 actor_id
 add_account
 add_admins
+add_chats
 add_contact
+add_news
 add_offset
 add_phone_privacy_exception
 add_stargift
@@ -160,6 +163,7 @@ asr_langs
 asr_live_captions
 asr_live_text
 asr_local_premium
+asr_paragraphs
 asr_show_detected
 asr_video_captions
 atop_macro
@@ -235,6 +239,7 @@ background_connection
 background_dark_color
 background_emoji_id
 background_query
+background_seconds
 backslashcr_macro
 backup_enabled
 badge_count
@@ -400,6 +405,7 @@ cache_limit
 cache_time
 cached_page
 cached_page_views
+cached_state_age_seconds
 call_access_hash
 call_active
 call_apply_block
@@ -548,6 +554,7 @@ chats_draft
 chats_message
 chats_name
 chatthemeconfig_emoji
+check_duration_ms
 check_limit
 choose_brackets
 choose_macro
@@ -559,6 +566,7 @@ chroma_sample_loc_type_top_field
 classes_to_restore
 clear_draft
 client_data
+client_date
 client_id
 client_seed
 client_side_logging
@@ -571,6 +579,7 @@ close_text_alpha_end_close
 clrlap_macro
 code_comment
 code_constant
+code_entry
 code_function
 code_keyword
 code_number
@@ -655,6 +664,7 @@ cooldown_until_date
 copy_link
 copy_text
 correct_answers
+correlation_id
 count_remains
 counterparty_address
 countries_iso2
@@ -823,6 +833,7 @@ distorted_speech
 distorted_video
 dns_wallet
 do_not_log_to_logcat
+do_not_translate_langs
 document_id
 document_no
 doteq_macro
@@ -936,6 +947,7 @@ events_mask
 example_english
 except_ids
 exchange_id
+exclude_archive
 exclude_archived
 exclude_featured
 exclude_muted
@@ -957,7 +969,6 @@ exit_code
 exp_month
 exp_year
 expected_amount
-experimental_settings_allowed
 expiration_month
 expiration_year
 expire_date
@@ -1026,6 +1037,7 @@ files_all
 fill_shapes
 filled_default
 filter_id
+filter_ids
 final_path
 finish_dark
 finish_date
@@ -1071,6 +1083,8 @@ for_personal
 for_profile
 for_select
 for_you
+for_you_do_not_translate_langs
+for_you_translate_to_lang
 force_file
 force_gif
 force_large_media
@@ -1284,6 +1298,7 @@ header_dark_color
 header_done_button_shape
 header_done_button_style
 height_to_viewport_ratio_permille
+hidden_at
 hidden_members_group_size_min
 hidden_prehistory
 hidden_translation_at
@@ -1295,6 +1310,7 @@ hide_via
 hint_color
 history_deleted
 hline_macro
+home_mcc_mnc
 home_screen_added
 home_screen_checked
 home_screen_failed
@@ -1328,6 +1344,7 @@ import_id
 in_app
 in_app_message_result_receiver
 in_app_origin
+in_chats
 in_msg
 in_news
 in_pos
@@ -1389,6 +1406,7 @@ invoice_media
 invoice_slug
 ios_push_secret
 ios_sound
+ios_token
 ip_address
 is_active
 is_admin
@@ -1487,6 +1505,7 @@ last_sale_price
 last_seen
 last_selected_mute_until_time
 last_selected_mute_until_time2
+last_server_outcome
 last_session_id
 last_space_check
 last_stories_has_more
@@ -1532,6 +1551,7 @@ live_story
 lmoustache_macro
 loc_args
 loc_key
+local_bound_subscription_id
 local_id
 local_uri
 location_checked
@@ -1562,6 +1582,7 @@ longdiv_macro
 low_delay_hrd_flag
 magnification_macro
 main_button_pressed
+main_shown
 main_tab
 makeatletter_macro
 makeatother_macro
@@ -1786,6 +1807,15 @@ newcommand_macro
 newenvironment_macro
 news_expanded
 news_feed
+news_interests_cache
+news_pinch
+news_pinch_done
+news_settings_cache
+news_sources
+news_src_archive_answered
+news_src_folders_answered
+news_tr_answered
+news_translate
 next_level_boosts
 next_level_stars
 next_media_on_tap
@@ -1870,6 +1900,7 @@ only_boosts
 only_left
 only_new_subscribers
 onramp_provider_name
+open_added
 open_answers
 open_channel
 open_common
@@ -2362,6 +2393,8 @@ result_receiver
 result_text
 result_url
 resuming_sender
+retriever_error
+retriever_result
 retry_contacts
 retry_date
 return_back
@@ -2582,6 +2615,12 @@ signature_profiles
 signatures_enabled
 silent_local
 silent_remote
+sim_bind_diagnostics
+sim_bind_primary
+sim_changed
+sim_present
+sim_state
+simbind_diag
 simcolon_macro
 simcoloncolon_macro
 similar_channels
@@ -2589,6 +2628,7 @@ single_use
 site_name
 size_macros
 skip_scaling_list_data
+slot_index
 slowmode_enabled
 slowmode_next_send_date
 slowmode_seconds
@@ -2806,6 +2846,7 @@ strong_intra_smoothing_enabled_flag
 sub_chain_id
 sub_extend
 subscribers_only
+subscription_changed
 subscription_expired
 subscription_form_id
 subscription_id
@@ -3064,6 +3105,7 @@ u_diffuse
 u_tex
 udp_p2p
 udp_reflector
+ui_event
 uid_type_date_mid_idx_media_topics_v2
 unclaimed_count
 underaccent_macro
