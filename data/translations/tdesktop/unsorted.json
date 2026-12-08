@@ -1094,6 +1094,33 @@
  "lng_age_verify_title": [
   "Age Verification"
  ],
+ "lng_ai_compose_auto_rewrite_off": [
+  "Auto-Rewrite is OFF"
+ ],
+ "lng_ai_compose_auto_rewrite_off_about": [
+  "Right-click to turn it on."
+ ],
+ "lng_ai_compose_auto_rewrite_turn_off": [
+  "Turn Off Auto-Rewrite"
+ ],
+ "lng_ai_compose_chat_style_about": [
+  "Every message you send in this chat will be rewritten with these settings."
+ ],
+ "lng_ai_compose_chat_style_option": [
+  "{style}, {option}"
+ ],
+ "lng_ai_compose_chat_style_proofread": [
+  "proofread"
+ ],
+ "lng_ai_compose_chat_style_subtitle": [
+  "→ {style}"
+ ],
+ "lng_ai_compose_chat_style_title": [
+  "Always use in this chat"
+ ],
+ "lng_ai_compose_chat_style_tone_language": [
+  "{tone} {language}"
+ ],
  "lng_ai_compose_error": [
   "AI request failed."
  ],
@@ -1111,6 +1138,9 @@
  ],
  "lng_ai_compose_increase_limit": [
   "Increase Limit"
+ ],
+ "lng_ai_compose_rewrite_with_ai": [
+  "Rewrite with AI"
  ],
  "lng_ai_compose_tone_deleted": [
   "Style deleted."
@@ -1950,8 +1980,14 @@
  "lng_channel_added_to_chats": [
   "Added to Chats"
  ],
+ "lng_channel_added_to_chats_toast": [
+  "Channel added to **Chats**."
+ ],
  "lng_channel_added_to_news": [
   "Added to News"
+ ],
+ "lng_channel_added_to_news_toast": [
+  "Channel added to **News**."
  ],
  "lng_channel_badge": [
   "channel"
@@ -2029,6 +2065,12 @@
  ],
  "lng_channel_remove_from_news_sure": [
   "Removing this private channel from News will make you lose access to its posts."
+ ],
+ "lng_channel_removed_from_chats_toast": [
+  "Channel removed from **Chats**."
+ ],
+ "lng_channel_removed_from_news_toast": [
+  "Channel removed from **News**."
  ],
  "lng_channel_usernames_activate_description": [
   "Do you want to show this link on the channel info page?"
@@ -2380,6 +2422,9 @@
  ],
  "lng_context_open_group": [
   "Open Group"
+ ],
+ "lng_context_pin_selected": [
+  "Pin Selected"
  ],
  "lng_context_rate_transcription": [
   "Rate transcription"
@@ -3185,11 +3230,29 @@
  "lng_gift_buy_onchain_gas": [
   "Gas"
  ],
+ "lng_gift_buy_onchain_network_fee": [
+  "Network fee"
+ ],
  "lng_gift_buy_onchain_not_for_sale": [
   "This gift is no longer for sale."
  ],
  "lng_gift_buy_onchain_total": [
   "Total"
+ ],
+ "lng_gift_buy_wallet_done": [
+  "You will receive {gift} once the payment is confirmed. If the purchase fails, the Stars will stay on your balance."
+ ],
+ "lng_gift_buy_wallet_done_recipient": [
+  "{user} will receive {gift} once the payment is confirmed. If the purchase fails, the Stars will stay on your balance."
+ ],
+ "lng_gift_buy_wallet_link": [
+  "Buy with Grams from My Wallet {arrow}"
+ ],
+ "lng_gift_buy_wallet_repriced": [
+  "The price in Grams has changed. Check the new amount and press Buy again."
+ ],
+ "lng_gift_buy_wallet_warnings": [
+  "• Pay the exact amount in one transfer. Partial or split payments are lost.• Paying more buys no extra Stars: exactly the listing's price is credited.• The same payment is never credited twice.• If the purchase fails, the Stars stay on your balance, even if the gift was for someone else."
  ],
  "lng_gift_collectible_tag": [
   "gift"
@@ -4267,6 +4330,18 @@
  "lng_news_for_you_empty": [
   "No recommended posts yet."
  ],
+ "lng_news_hidden_channels": [
+  "Hidden Channels"
+ ],
+ "lng_news_hidden_channels_about": [
+  "Channels you marked as not interesting."
+ ],
+ "lng_news_hidden_channels_limit": [
+  "You can't hide more channels. Unhide a channel in News Settings first."
+ ],
+ "lng_news_hidden_channels_unhide": [
+  "Unhide"
+ ],
  "lng_news_hidden_fewer": [
   "You'll see fewer posts like this"
  ],
@@ -4318,8 +4393,72 @@
  "lng_news_search_empty": [
   "No posts found."
  ],
+ "lng_news_settings_archive": [
+  "Include archived channels"
+ ],
+ "lng_news_settings_archive_about": [
+  "Show posts from your archived channels."
+ ],
+ "lng_news_settings_expanded": [
+  "Expanded View"
+ ],
+ "lng_news_settings_expanded_about": [
+  "Show larger posts and media in the feed."
+ ],
+ "lng_news_settings_folders": [
+  "Channels from folders"
+ ],
+ "lng_news_settings_folders_about": [
+  "Select folders to see their channels in News."
+ ],
+ "lng_news_settings_interests_about": [
+  "Posts on these topics appear in For You."
+ ],
+ "lng_news_settings_saved": [
+  "**Settings saved**You can change them here anytime."
+ ],
+ "lng_news_settings_title": [
+  "News Settings"
+ ],
+ "lng_news_settings_translate": [
+  "Translate Posts"
+ ],
+ "lng_news_settings_translate_skip": [
+  "Don't translate posts in"
+ ],
+ "lng_news_settings_translate_to": [
+  "Translate posts to {language}"
+ ],
+ "lng_news_sources_archive": [
+  "Include {count} archived channel here?",
+  "Include {count} archived channels here?"
+ ],
+ "lng_news_sources_folders": [
+  "Show channels from these folders:"
+ ],
  "lng_news_title": [
   "News"
+ ],
+ "lng_news_translate_offer": [
+  "Translate posts in other languages into {language}?"
+ ],
+ "lng_news_translate_offer_error": [
+  "Couldn't save translation settings."
+ ],
+ "lng_news_translated": [
+  "Translated"
+ ],
+ "lng_news_translated_from": [
+  "Translated from {language}"
+ ],
+ "lng_news_translating": [
+  "Translating..."
+ ],
+ "lng_news_unsubscribe": [
+  "Unsubscribe"
+ ],
+ "lng_news_unsubscribe_sure": [
+  "Are you sure you want to unsubscribe from {channel}?"
  ],
  "lng_no_conversations": [
   "You have noconversations yet."
@@ -4647,6 +4786,10 @@
  "lng_pinned_hide_all": [
   "Hide Pinned Messages"
  ],
+ "lng_pinned_pin_many_sure": [
+  "Would you like to pin {count} message?",
+  "Would you like to pin {count} messages?"
+ ],
  "lng_pinned_quiz": [
   "Pinned quiz"
  ],
@@ -4826,6 +4969,15 @@
  ],
  "lng_premium_more_about": [
   "About Telegram Premium"
+ ],
+ "lng_premium_stories_subtitle_caption_formatting": [
+  "Links and Formatting"
+ ],
+ "lng_premium_stories_subtitle_longer_captions": [
+  "Longer Captions"
+ ],
+ "lng_premium_stories_subtitle_period": [
+  "Expiration Options"
  ],
  "lng_premium_subscribe_months_6": [
   "Semiannual"
@@ -5651,8 +5803,18 @@
  "lng_settings_add_account_about": [
   "You can add up to four accounts with different phone numbers."
  ],
+ "lng_settings_archive_packs_sure": [
+  "Archive {count} selected set?",
+  "Archive {count} selected sets?"
+ ],
  "lng_settings_calls_privacy": [
   "Phone calls privacy"
+ ],
+ "lng_settings_clear_recent_stickers": [
+  "Clear recent stickers"
+ ],
+ "lng_settings_clear_recent_stickers_sure": [
+  "Clear your recently used stickers?"
  ],
  "lng_settings_close_sure": [
   "Are you sure you want to close this page? You didn't save your changes."
@@ -5690,8 +5852,23 @@
  "lng_settings_dictation": [
   "Dictation"
  ],
+ "lng_settings_dynamic_pack_order": [
+  "Dynamic pack order"
+ ],
+ "lng_settings_dynamic_pack_order_about": [
+  "Move recently used sticker sets to the front of the panel."
+ ],
+ "lng_settings_dynamic_pack_order_off": [
+  "Dynamic pack order turned off"
+ ],
  "lng_settings_edit_info": [
   "Edit information"
+ ],
+ "lng_settings_emoji_installed": [
+  "My emoji sets"
+ ],
+ "lng_settings_emoji_packs": [
+  "Emoji sets"
  ],
  "lng_settings_error_email_not_alowed": [
   "Sorry, this email is not allowed"
@@ -5723,6 +5900,13 @@
  "lng_settings_notifications_display_default": [
   "Default"
  ],
+ "lng_settings_notify_active_only": [
+  "Active account only"
+ ],
+ "lng_settings_packs_selected": [
+  "{count} set selected",
+  "{count} sets selected"
+ ],
  "lng_settings_passkey_unknown": [
   "Passkey"
  ],
@@ -5738,6 +5922,10 @@
  "lng_settings_peer_to_peer": [
   "Peer-to-Peer"
  ],
+ "lng_settings_remove_packs_sure": [
+  "Remove {count} selected set?",
+  "Remove {count} selected sets?"
+ ],
  "lng_settings_scale": [
   "Interface scale"
  ],
@@ -5750,11 +5938,35 @@
  "lng_settings_send_silent_on": [
   "Messages are sent without sound by default."
  ],
+ "lng_settings_sticker_packs_empty": [
+  "No sets here yet."
+ ],
+ "lng_settings_sticker_suggestions": [
+  "Suggest stickers by emoji"
+ ],
+ "lng_settings_sticker_suggestions_all": [
+  "All sets"
+ ],
+ "lng_settings_sticker_suggestions_my": [
+  "My sets"
+ ],
+ "lng_settings_sticker_suggestions_none": [
+  "None"
+ ],
+ "lng_settings_stickers_created": [
+  "Created by You"
+ ],
+ "lng_settings_stickers_installed": [
+  "My sticker sets"
+ ],
  "lng_settings_suggestion_password_step_finish_about": [
   "You still remember your password."
  ],
  "lng_settings_suggestion_password_step_finish_title": [
   "Perfect!"
+ ],
+ "lng_settings_switch_notify_active_only": [
+  "Notify from active account only"
  ],
  "lng_settings_title_chat_icon": [
   "Show chat icon"
@@ -5799,6 +6011,9 @@
  ],
  "lng_shortcuts_add_another": [
   "Add another"
+ ],
+ "lng_shortcuts_highlighted_message_menu": [
+  "Open highlighted message menu"
  ],
  "lng_shortcuts_reset_sure": [
   "Are you sure you want to reset all keyboard shortcuts to their default values?"
@@ -6284,6 +6499,48 @@
  "lng_stealth_mode_enable_and_open": [
   "Enable and open the story"
  ],
+ "lng_sticker_cover_change": [
+  "Change Set Cover"
+ ],
+ "lng_sticker_cover_updated": [
+  "Set cover updated"
+ ],
+ "lng_sticker_cover_use": [
+  "Use as Set Cover"
+ ],
+ "lng_sticker_pack_create": [
+  "Create Sticker Set"
+ ],
+ "lng_sticker_pack_create_emoji": [
+  "Create Emoji Set"
+ ],
+ "lng_sticker_pack_created": [
+  "Your set is ready to share."
+ ],
+ "lng_sticker_pack_discard": [
+  "Discard this set draft?"
+ ],
+ "lng_sticker_pack_link": [
+  "Short link name (optional)"
+ ],
+ "lng_sticker_pack_name": [
+  "Set name"
+ ],
+ "lng_sticker_pack_preparing": [
+  "Preparing set…"
+ ],
+ "lng_sticker_pack_publish": [
+  "Publish Set"
+ ],
+ "lng_sticker_pack_publish_failed": [
+  "Could not publish your set. Your draft is ready to retry."
+ ],
+ "lng_sticker_pack_publishing": [
+  "Publishing set…"
+ ],
+ "lng_sticker_pack_uploading": [
+  "Uploading {index} of {total} · {percent}%"
+ ],
  "lng_stickers_add_emoji": [
   "Add emoji"
  ],
@@ -6353,6 +6610,15 @@
  "lng_stories_location_add": [
   "Add This Location"
  ],
+ "lng_stories_profile_add_post": [
+  "Add a post"
+ ],
+ "lng_stories_profile_archive_button": [
+  "Archived Posts"
+ ],
+ "lng_stories_profile_recent_button": [
+  "Posts"
+ ],
  "lng_stories_view_anonymously": [
   "View Anonymously"
  ],
@@ -6387,6 +6653,9 @@
  ],
  "lng_story_boosts_required": [
   "This channel needs more boosts to post stories."
+ ],
+ "lng_story_boosts_required_group": [
+  "This group needs more boosts to post stories."
  ],
  "lng_story_caption_ph": [
   "Add a caption..."
