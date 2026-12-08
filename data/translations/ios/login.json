@@ -14,6 +14,9 @@
  "AuthSessions.AddDevice.UrlLoginHint": [
   "This code can be used to allow someone to log in to your Telegram account.To confirm Telegram login, please go to Settings > Devices > Add Device and scan the code."
  ],
+ "AuthSessions.AddDeviceIntro.Title": [
+  "Log in by QR Code"
+ ],
  "ChangePhoneNumberCode.CallTimer": [
   "Telegram will call you in %@"
  ],
@@ -74,6 +77,12 @@
  "EnterPasscode.EnterPasscode": [
   "Enter your Telegram Passcode"
  ],
+ "EnterPasscode.EnterTitle": [
+  "Enter your Telegram Passcode"
+ ],
+ "EnterPasscode.TouchId": [
+  "Unlock Telegram"
+ ],
  "Login.AddEmailPlaceholder": [
   "Enter your email"
  ],
@@ -104,6 +113,12 @@
  "Login.BannedPhoneBody": [
   "I'm trying to use my mobile phone number: %@But Telegram says it's banned, please help."
  ],
+ "Login.BannedPhoneSubject": [
+  "Banned phone number: %@"
+ ],
+ "Login.CallRequestState1": [
+  "Telegram will call you in %d:%.2d"
+ ],
  "Login.CallRequestState2": [
   "Requesting a call from Telegram…"
  ],
@@ -118,6 +133,12 @@
  ],
  "Login.CancelSignUpConfirmation": [
   "Do you want to stop the registration process?"
+ ],
+ "Login.CheckOtherSessionMessages": [
+  "Check your Telegram messages"
+ ],
+ "Login.Code": [
+  "Code"
  ],
  "Login.CodeExpiredError": [
   "Code expired, please start over."
@@ -142,6 +163,9 @@
  ],
  "Login.Continue": [
   "Continue"
+ ],
+ "Login.ContinueWithLocalization": [
+  "Continue in English"
  ],
  "Login.CountryCode": [
   "Country Code"
@@ -184,6 +208,12 @@
  ],
  "Login.EmailNotConfiguredError": [
   "An email account is required so that you can send us details about the error.Please go to your device‘s settings > Mail, then tap Accounts > Add account and set up an email account."
+ ],
+ "Login.EmailPhoneBody": [
+  "I'm trying to use my mobile phone number: %@But Telegram says it's invalid. Please help.Additional Info: %@, %@."
+ ],
+ "Login.EmailPhoneSubject": [
+  "Invalid number %@"
  ],
  "Login.EnterCodeEmailText": [
   "Please enter the code we have sent to your email %@."
@@ -295,11 +325,23 @@
  "Login.HaveNotReceivedCodeInternal": [
   "Didn't get the code?"
  ],
+ "Login.InfoAvatarAdd": [
+  "add"
+ ],
+ "Login.InfoAvatarPhoto": [
+  "photo"
+ ],
  "Login.InfoDeletePhoto": [
   "Remove Photo"
  ],
+ "Login.InfoFirstNamePlaceholder": [
+  "First Name"
+ ],
  "Login.InfoHelp": [
   "Enter your name and add a profile photo."
+ ],
+ "Login.InfoLastNamePlaceholder": [
+  "Last Name"
  ],
  "Login.InfoTitle": [
   "Your Info"
@@ -397,6 +439,9 @@
  "Login.SelectCountry": [
   "Country"
  ],
+ "Login.SelectCountry.Title": [
+  "Country"
+ ],
  "Login.SendCodeViaCall": [
   "Get code on this phone"
  ],
@@ -409,8 +454,14 @@
  "Login.ShortCallTitle": [
   "In a few seconds you shouldreceive a short call from:"
  ],
+ "Login.SmsRequestState1": [
+  "Sending you an SMS in %d:%.2d"
+ ],
  "Login.SmsRequestState2": [
   "Requesting an SMS from Telegram…"
+ ],
+ "Login.SmsRequestState3": [
+  "Telegram sent you an SMS[Didn't get the code?]"
  ],
  "Login.TermsOfService.ProceedBot": [
   "Agree and proceed to %@."
@@ -432,6 +483,9 @@
  ],
  "Login.UnknownError": [
   "An error occurred, please try again later."
+ ],
+ "Login.WillCallYou": [
+  "Telegram will call you in %@"
  ],
  "Login.WillSendSms": [
   "Telegram will send you an SMS in %@"
@@ -459,6 +513,9 @@
  ],
  "LoginPassword.FloodError": [
   "Too many attempts, please try again later."
+ ],
+ "LoginPassword.ForgotPassword": [
+  "Forgot password?"
  ],
  "LoginPassword.InvalidPasswordError": [
   "Invalid password, please try again."
@@ -490,6 +547,10 @@
  ],
  "Notifications.PermissionsAllow": [
   "Turn Notifications ON"
+ ],
+ "PasscodeSettings.FailedAttempts": [
+  "%@ Failed Passcode Attempt",
+  "%@ Failed Passcode Attempts"
  ],
  "PasscodeSettings.TryAgainIn1Minute": [
   "Try again in 1 minute"
@@ -530,11 +591,20 @@
  "PrivacyPolicy.DeclineDeclineAndDelete": [
   "Decline & Delete"
  ],
+ "PrivacyPolicy.DeclineDeleteNow": [
+  "Delete Now"
+ ],
  "PrivacyPolicy.DeclineLastWarning": [
   "Warning, this will irreversibly delete your Telegram account and all the data you store in the Telegram cloud.Important: You can Cancel now and export your data first instead of losing it. (To do this, open the latest version of Telegram Desktop and go to Settings > Advanced > Export Telegram data.)"
  ],
  "PrivacyPolicy.DeclineMessage": [
   "Unfortunately, there are no other options. Unlike other apps, Telegram does not use user data for ad targeting or other commercial purposes. Telegram only stores the information it needs to function as a feature-rich cloud service. You can adjust how your data is used in Privacy and Security settings.If you are not comfortable with Telegram's modest needs, it won't be possible for us to provide you with this service."
+ ],
+ "PrivacyPolicy.DeclineTitle": [
+  "Decline"
+ ],
+ "PrivacyPolicy.Title": [
+  "Privacy Policy and Terms of Service"
  ],
  "SessionReview.NoticeText": [
   "Never send your login code to anyone or you can lose your Telegram account!"
@@ -551,8 +621,44 @@
  "Settings.Logout": [
   "Log Out"
  ],
+ "Tour.StartButton": [
+  "Start Messaging"
+ ],
+ "Tour.Text1": [
+  "The world's **fastest** messaging app.It is **free** and **secure**."
+ ],
+ "Tour.Text2": [
+  "**Telegram** delivers messagesfaster than any other application."
+ ],
+ "Tour.Text3": [
+  "**Telegram** has no limits onthe size of your media and chats."
+ ],
+ "Tour.Text4": [
+  "**Telegram** keeps your messagessafe from hacker attacks."
+ ],
+ "Tour.Text5": [
+  "**Telegram** lets you access yourmessages from multiple devices."
+ ],
  "Tour.Text6": [
   "**Telegram** provides free unlimitedcloud storage for chats and media."
+ ],
+ "Tour.Title1": [
+  "Telegram"
+ ],
+ "Tour.Title2": [
+  "Fast"
+ ],
+ "Tour.Title3": [
+  "Powerful"
+ ],
+ "Tour.Title4": [
+  "Secure"
+ ],
+ "Tour.Title5": [
+  "Cloud-Based"
+ ],
+ "Tour.Title6": [
+  "Free"
  ],
  "TwoStepAuth.EnterPasswordForgot": [
   "Forgot password?"

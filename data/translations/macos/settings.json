@@ -1,9 +1,18 @@
 {
+ "1Xt-HY-uBw.title": [
+  "Telegram"
+ ],
  "AccountSettings.AddAccount": [
   "Add Account"
  ],
  "AccountSettings.AskQuestion": [
   "Ask a Question"
+ ],
+ "AccountSettings.Bio": [
+  "Bio"
+ ],
+ "AccountSettings.CurrentLanguage": [
+  "English"
  ],
  "AccountSettings.DataAndStorage": [
   "Data and Storage"
@@ -58,6 +67,12 @@
  ],
  "AccountSettings.SendGift": [
   "Send a Gift"
+ ],
+ "AccountSettings.SetBio": [
+  "Set a Bio"
+ ],
+ "AccountSettings.SetUsername": [
+  "Set a Username"
  ],
  "AccountSettings.Stars": [
   "My Stars"
@@ -179,23 +194,77 @@
  "AppearanceSettings.ChatPreview.3": [
   "It's morning in Tokyo 😎"
  ],
+ "AppearanceSettings.ChatPreview.FirstText": [
+  "Ah, you kids today with techno music! You should enjoy the classics, like Hasselhoff!"
+ ],
+ "AppearanceSettings.ChatPreview.Header": [
+  "CHAT PREVIEW"
+ ],
+ "AppearanceSettings.ChatPreview.SecondText": [
+  "I can't even take you seriously right now."
+ ],
+ "AppearanceSettings.ChatPreview.UserName1": [
+  "Lucio"
+ ],
+ "AppearanceSettings.ChatPreview.UserName2": [
+  "Reinhardt"
+ ],
+ "AppearanceSettings.ChatPreview.ZeroText": [
+  "Reinhardt, we need to find you some new tunes 🎶."
+ ],
  "AppearanceSettings.ChatView.Bubbles": [
   "Bubbles"
+ ],
+ "AppearanceSettings.ChatView.Classic": [
+  "Minimalist"
+ ],
+ "AppearanceSettings.ChatView.Header": [
+  "CHAT VIEW"
+ ],
+ "AppearanceSettings.ColorTheme.Header": [
+  "COLOR THEME"
+ ],
+ "AppearanceSettings.ColorTheme.dark": [
+  "Dark"
+ ],
+ "AppearanceSettings.ColorTheme.day": [
+  "Day"
  ],
  "AppearanceSettings.ColorTheme.dayClassic": [
   "Day Classic"
  ],
+ "AppearanceSettings.ColorTheme.day_classic": [
+  "Day Classic"
+ ],
+ "AppearanceSettings.ColorTheme.mojave": [
+  "Dark Mojave"
+ ],
  "AppearanceSettings.ColorTheme.nightAccent": [
   "Night Accent"
  ],
+ "AppearanceSettings.ColorTheme.night_blue": [
+  "Night Blue"
+ ],
  "AppearanceSettings.ColorTheme.system": [
   "System"
+ ],
+ "AppearanceSettings.FollowSystemAppearance": [
+  "Follow System Appearance"
+ ],
+ "AppearanceSettings.FollowSystemAppearance.DefaultDark": [
+  "Select the default dark theme which will be used for the system dark mode."
  ],
  "AppearanceSettings.FollowSystemAppearance.DefaultDay": [
   "Select the default light theme which will be used for the system light mode."
  ],
  "AppearanceSettings.FollowSystemAppearance.DefaultHeader": [
   "DEFAULT PALETTES"
+ ],
+ "AppearanceSettings.TextSize.Header": [
+  "TEXT SIZE"
+ ],
+ "ApplyLanguage.ChangeLanguageAction": [
+  "Change"
  ],
  "ApplyLanguage.ChangeLanguageTitle": [
   "Change Language?"
@@ -235,6 +304,9 @@
  ],
  "Archive.UnmutedChats.Title": [
   "UNMUTED CHATS"
+ ],
+ "ArchivedStickers.Description": [
+  "You can have up to 200 sticker sets installed. Unused stickers are archived when you add more."
  ],
  "ArchivedStickers.Empty": [
   "Your archived sticker sets will appear here"
@@ -278,6 +350,12 @@
  "AutoNight.Settings.Scheduled": [
   "Scheduled"
  ],
+ "AutoNight.Settings.Sunrise.Desc": [
+  "Calculating sunset & sunrise times requires a one-time check of your approximate location. Note that this location is only stored locally on your device.Sunset: %@Sunrise: %@"
+ ],
+ "AutoNight.Settings.Sunrise.Desc.NA": [
+  "Calculating sunset & sunrise times requires a one-time check of your approximate location. Note that this location is only stored locally on your device.Sunset: N/ASunrise: N/A"
+ ],
  "AutoNight.Settings.SunsetAndSunrise": [
   "Use Local Sunset & Sunrise"
  ],
@@ -295,6 +373,9 @@
  ],
  "AutoNight.Settings.UpdateLocation.Error": [
   "Can't determine your location. Please check your system settings and try again."
+ ],
+ "Bio.Description": [
+  "Any details such as age, occupation or city.Example: 23 y.o. designer from San Francisco"
  ],
  "Bio.Header": [
   "BIO"
@@ -338,8 +419,23 @@
  "CallSettings.Title": [
   "Call Settings"
  ],
+ "ChangeNumber.ConfirmCode.Error.Generic": [
+  "An error occurred."
+ ],
+ "ChangeNumber.ConfirmCode.Error.codeExpired": [
+  "Code expired."
+ ],
+ "ChangeNumber.ConfirmCode.Error.limitExceeded": [
+  "You have entered invalid code too many times. Please try again later."
+ ],
+ "ChangeNumber.ConfirmCode.Success": [
+  "You have changed your phone number to %@."
+ ],
  "ChangeNumber.SendData.Error.InvalidPhoneNumber": [
   "The phone number you entered is not valid. Please enter the correct number along with your country code."
+ ],
+ "ChangeNumber.SendData.Error.LimitExceeded": [
+  "You have requested for an authorization code too many times. Please try again later."
  ],
  "ChangeNumber.SendData.Error.PhoneNumberOccupied": [
   "The number %@ is already connected to a Telegram account. Please delete that account before using this number."
@@ -470,6 +566,9 @@
  "ConnectingStatus.connecting": [
   "connecting"
  ],
+ "ConnectingStatus.connectingToProxy": [
+  "connecting to proxy"
+ ],
  "Context.Remove": [
   "Remove"
  ],
@@ -488,6 +587,9 @@
  "DarkMode.Confirm.NightMode.Text": [
   "You have enabled auto-night mode. If you want to change dark mode settings, you'll need to disable it first."
  ],
+ "DataAndStorage.AutomaticAudioDownload.Header": [
+  "AUTOMATIC AUDIO DOWNLOAD"
+ ],
  "DataAndStorage.AutomaticDownload": [
   "Auto-Download Media"
  ],
@@ -496,6 +598,12 @@
  ],
  "DataAndStorage.AutomaticDownload.GIFs": [
   "GIFs"
+ ],
+ "DataAndStorage.AutomaticDownload.GroupsChannels": [
+  "Groups and Channels"
+ ],
+ "DataAndStorage.AutomaticDownload.Header": [
+  "AUTOMATIC MEDIA DOWNLOAD"
  ],
  "DataAndStorage.AutomaticDownload.InstantVideo": [
   "Video Messages"
@@ -511,6 +619,12 @@
  ],
  "DataAndStorage.AutomaticDownload.Voice": [
   "Voice Messages"
+ ],
+ "DataAndStorage.AutomaticPhotoDownload.Header": [
+  "AUTOMATIC PHOTO DOWNLOAD"
+ ],
+ "DataAndStorage.AutomaticVideoDownload.Header": [
+  "AUTOMATIC VIDEO DOWNLOAD"
  ],
  "DataAndStorage.Autoplay.GIFs": [
   "GIFs"
@@ -542,6 +656,15 @@
  "DataAndStorage.CategorySettings.PrivateChats": [
   "Private Chats"
  ],
+ "DataAndStorage.CateroryFileSize.Unlimited": [
+  "Unlimited"
+ ],
+ "DataAndStorage.CateroryFileSizeLimit.Header": [
+  "LIMIT BY SIZE"
+ ],
+ "DataAndStorage.Confirm.ResetSettings": [
+  "Undo all custom auto-download settings."
+ ],
  "DataAndStorage.DownloadFolder": [
   "Download Folder"
  ],
@@ -566,6 +689,9 @@
  "DataAndStorage.StorageUsage": [
   "Storage Usage"
  ],
+ "DefaultSoundName": [
+  "Default"
+ ],
  "EditAccount.AddAccount": [
   "Add Account"
  ],
@@ -574,6 +700,9 @@
  ],
  "EditAccount.Logout": [
   "Log Out"
+ ],
+ "EditAccount.NameDesc": [
+  "Enter your name and add a profile photo."
  ],
  "EditAccount.Title": [
   "Edit Profile"
@@ -632,17 +761,35 @@
  "EmptyChat.Stickers.Trending": [
   "Trending Stickers"
  ],
+ "Error.Username.AlreadyTaken": [
+  "This username is already taken."
+ ],
+ "Error.Username.Invalid": [
+  "This username is invalid."
+ ],
  "Error.Username.MinimumLength": [
   "Usernames must have at least 5 characters."
  ],
  "Error.Username.NumberStart": [
   "Usernames can't start with a number."
  ],
+ "Error.Username.UnderscopeEnd": [
+  "A username can't end with an underscore."
+ ],
+ "Error.Username.UnderscopeStart": [
+  "A username can't start with an underscore."
+ ],
+ "GeneralSettings.AccentColor": [
+  "Accent Color"
+ ],
  "GeneralSettings.AcceptSecretChats": [
   "Accept Secret Chats"
  ],
  "GeneralSettings.AdvancedHeader": [
   "ADVANCED"
+ ],
+ "GeneralSettings.AutoplayGifs": [
+  "Autoplay GIFs"
  ],
  "GeneralSettings.BigEmoji": [
   "Large Emoji"
@@ -686,14 +833,32 @@
  "GeneralSettings.ForceTouch.Reply": [
   "Reply to Message"
  ],
+ "GeneralSettings.ForceTouchHeader": [
+  "FORCE TOUCH ACTION"
+ ],
+ "GeneralSettings.GeneralSettings": [
+  "GENERAL SETTINGS"
+ ],
  "GeneralSettings.InAppSounds": [
   "In-App Sounds"
+ ],
+ "GeneralSettings.InputSettings": [
+  "INPUT SETTINGS"
+ ],
+ "GeneralSettings.InstantView.ScrollBySpace": [
+  "Scroll With Spacebar"
+ ],
+ "GeneralSettings.InstantViewHeader": [
+  "INSTANT VIEW"
  ],
  "GeneralSettings.InterfaceHeader": [
   "INTERFACE"
  ],
  "GeneralSettings.LiteMode": [
   "Power Saving Mode"
+ ],
+ "GeneralSettings.MediaKeysForInAppPlayer": [
+  "Handle media keys for in-app player"
  ],
  "GeneralSettings.OpenLatestChatOnLaunch": [
   "Reopen Last Chat On Launch"
@@ -709,6 +874,9 @@
  ],
  "GeneralSettings.ShortcutsHeader": [
   "SHORTCUTS"
+ ],
+ "GeneralSettings.ShowArticlesInSearch": [
+  "Suggest Articles in Search"
  ],
  "GeneralSettings.ShowCallsTab": [
   "Show Calls Tab"
@@ -779,6 +947,9 @@
  "InstalledStickers.LoopAnimated": [
   "Loop Animated Stickers"
  ],
+ "InstalledStickers.PacksTitle": [
+  "STICKER SETS"
+ ],
  "InstalledStickers.QuickReaction": [
   "Quick Reaction"
  ],
@@ -788,11 +959,17 @@
  "InstalledStickers.Remove.Delete": [
   "Delete"
  ],
+ "InstalledStickers.Remove.Description": [
+  "This sticker set will be archived. You can quickly restore it later from the Archived Stickers section."
+ ],
  "InstalledStickers.Tranding": [
   "Trending Stickers"
  ],
  "InviteLink.Create.Copied": [
   "Link created and copied to clipboard."
+ ],
+ "Language.RemovePack": [
+  "Are you sure you want to remove this language pack?"
  ],
  "Language.TranslateMessages.Channel": [
   "Translate Entire Chats"
@@ -890,6 +1067,15 @@
  "Login.PasswordForgot": [
   "Forgot password?"
  ],
+ "Login.YourCodeLabel": [
+  "your code"
+ ],
+ "Login.codePlaceholder": [
+  "code"
+ ],
+ "Login.willCall": [
+  "Telegram will call you in %d:%@"
+ ],
  "LogoutOptions.AddAccountText": [
   "Connect other Telegram accounts and easily switch between them."
  ],
@@ -962,8 +1148,26 @@
  "NetworkUsage.BytesSent": [
   "Data Sent"
  ],
+ "NetworkUsage.Header.Audio": [
+  "AUDIO"
+ ],
+ "NetworkUsage.Header.Files": [
+  "FILES"
+ ],
+ "NetworkUsage.Header.Generic": [
+  "MESSAGES"
+ ],
+ "NetworkUsage.Header.Images": [
+  "PHOTOS"
+ ],
+ "NetworkUsage.Header.Videos": [
+  "VIDEOS"
+ ],
  "NetworkUsage.NetworkUsage": [
   "Network Usage"
+ ],
+ "NetworkUsage.NetworkUsageSince": [
+  "Network usage since %@"
  ],
  "NetworkUsage.NetworkUsageSinceNever": [
   "Network usage since you've logged in on this device."
@@ -1013,8 +1217,14 @@
  "NotificationSettings.AllAccounts": [
   "All Accounts"
  ],
+ "NotificationSettings.BadgeDesc": [
+  "Switch off to show the number of unread chats instead of messages."
+ ],
  "NotificationSettings.BadgeEnabled": [
   "Enabled"
+ ],
+ "NotificationSettings.BadgeHeader": [
+  "BADGE COUNTER"
  ],
  "NotificationSettings.BounceDockIcon": [
   "Bounce Dock Icon"
@@ -1037,8 +1247,23 @@
  "NotificationSettings.IncludeGroups": [
   "Include Groups"
  ],
+ "NotificationSettings.IncludeMutedChats": [
+  "Include Muted Chats"
+ ],
+ "NotificationSettings.IncludePublicGroups": [
+  "Include Public Groups"
+ ],
  "NotificationSettings.MessagesPreview": [
   "Message Preview"
+ ],
+ "NotificationSettings.NotificationTone": [
+  "Notification Tone"
+ ],
+ "NotificationSettings.ResetNotifications": [
+  "Reset Notifications"
+ ],
+ "NotificationSettings.ResetNotificationsText": [
+  "You can set custom notifications for specific chats below."
  ],
  "NotificationSettings.SendMessageEffect": [
   "Sent Message"
@@ -1073,6 +1298,9 @@
  "NotificationSettings.ToggleNotifications.Header": [
   "NOTIFICATIONS"
  ],
+ "NotificationSettings.Tone.Default": [
+  "Default"
+ ],
  "NotificationSettings.TurnOn": [
   "Allow in System Settings"
  ],
@@ -1081,6 +1309,9 @@
  ],
  "NotificationSettings.TurnOn.Text.Title": [
   "Allow Notifications"
+ ],
+ "NotificationSettingsToneNone": [
+  "None"
  ],
  "NotificationSound.Title": [
   "Notification Sound"
@@ -1160,11 +1391,23 @@
  "Passcode.AutoLock.Disabled": [
   "Disabled"
  ],
+ "Passcode.AutoLock.IfAway": [
+  "If away for %@"
+ ],
  "Passcode.Autolock": [
   "Auto-Lock"
  ],
  "Passcode.Change": [
   "Change passcode"
+ ],
+ "Passcode.EnterCurrentPlaceholder": [
+  "Enter your current passcode"
+ ],
+ "Passcode.EnterNewPlaceholder": [
+  "Enter the new passcode"
+ ],
+ "Passcode.ReEnterPlaceholder": [
+  "Re-enter the passcode"
  ],
  "Passcode.SettingsViewController.LockTelegram": [
   "Lock Telegram"
@@ -1210,6 +1453,9 @@
  ],
  "PasscodeController.ReEnterPasscode.Placeholder": [
   "Re-enter new passcode"
+ ],
+ "PasscodeController.Text": [
+  "To lock, hover over the Settings icon in the tab bar and choose \"Lock Telegram\" or use ⌘ + L.Note: if you forget your local passcode, you'll need to log out of Telegram for macOS and log in again."
  ],
  "PasscodeController.WalletBiometrics.Title": [
   "Confirm with Touch ID"
@@ -1439,6 +1685,9 @@
  "PrivacyAndSecurity.SensitiveText": [
   "Disable filtering"
  ],
+ "PrivacyAndSecurity.WebAuthorizationHeader": [
+  "CONNECTED WEBSITES"
+ ],
  "PrivacyPhoneNumberSettings.CustomDisabledHelp": [
   "Users who add your number to their contacts will see it on Telegram only if they are your contacts."
  ],
@@ -1456,6 +1705,12 @@
  ],
  "PrivacySettings.DeleteAccount": [
   "If Away For"
+ ],
+ "PrivacySettings.DeleteAccountDescription": [
+  "If you do not come online at least once within this period, your account will be deleted along with all messages and contacts."
+ ],
+ "PrivacySettings.DeleteAccountHeader": [
+  "DELETE MY ACCOUNT"
  ],
  "PrivacySettings.GlobalTimer": [
   "Auto-Delete Messages"
@@ -1476,8 +1731,26 @@
  "PrivacySettings.LastSeen": [
   "Last Seen & Online"
  ],
+ "PrivacySettings.LastSeenContactsMinus": [
+  "My Contacts (-%@)"
+ ],
+ "PrivacySettings.LastSeenContactsMinusPlus": [
+  "My Contacts (-%@, +%@)"
+ ],
+ "PrivacySettings.LastSeenContactsPlus": [
+  "My Contacts (+%@)"
+ ],
+ "PrivacySettings.LastSeenEverybodyMinus": [
+  "Everybody (-%@)"
+ ],
+ "PrivacySettings.LastSeenNobodyPlus": [
+  "Nobody (+%@)"
+ ],
  "PrivacySettings.Passcode": [
   "Passcode Lock"
+ ],
+ "PrivacySettings.PeerSelect.AddNew": [
+  "Add New"
  ],
  "PrivacySettings.PeerSelect.AddUserOrGroup": [
   "Add Users or Groups"
@@ -1485,8 +1758,17 @@
  "PrivacySettings.PhoneNumber": [
   "Phone Number"
  ],
+ "PrivacySettings.PrivacyHeader": [
+  "PRIVACY"
+ ],
  "PrivacySettings.ProfilePhoto": [
   "Profile Photos"
+ ],
+ "PrivacySettings.ProxyHeader": [
+  "CONNECTION TYPE"
+ ],
+ "PrivacySettings.SecurityHeader": [
+  "SECURITY"
  ],
  "PrivacySettings.TwoStepVerification": [
   "Two-Step Verification"
@@ -1536,6 +1818,12 @@
  "PrivacySettingsController.Forwards.WhoCanForward": [
   "WHO CAN ADD A LINK TO MY ACCOUNT WHEN FORWARDING MY MESSAGES"
  ],
+ "PrivacySettingsController.GroupDescription": [
+  "You can restrict who can add you to groups and channels with granular precision."
+ ],
+ "PrivacySettingsController.GroupHeader": [
+  "WHO CAN ADD ME TO GROUP CHATS"
+ ],
  "PrivacySettingsController.Header": [
   "Last Seen & Online"
  ],
@@ -1569,6 +1857,9 @@
  "PrivacySettingsController.P2p.Desc": [
   "Disabling peer-to-peer will relay all calls through Telegram servers to avoid revealing your IP address, but may decrease audio and video quality."
  ],
+ "PrivacySettingsController.P2p.Header": [
+  "PEER TO PEER"
+ ],
  "PrivacySettingsController.P2p.Never": [
   "Never"
  ],
@@ -1577,6 +1868,9 @@
  ],
  "PrivacySettingsController.PhoneCallDescription": [
   "Choose exactly who can and can't call you."
+ ],
+ "PrivacySettingsController.PhoneCallHeader": [
+  "WHO CAN CALL ME"
  ],
  "PrivacySettingsController.PhoneNumber.AlwaysAllow.Title": [
   "Always Share With…"
@@ -1621,11 +1915,47 @@
  "PrivacySettingsController.VoiceMessagesHeader": [
   "WHO CAN SEND ME VOICE AND VIDEO MESSAGES"
  ],
+ "Proxy.ForceEnable.Enable": [
+  "Enable Proxy"
+ ],
+ "Proxy.ForceEnable.Header1": [
+  "Do you want to add this proxy?"
+ ],
+ "Proxy.ForceEnable.MTPDesc": [
+  "This proxy may display a sponsored channel in your chat list. This doesn't reveal any of your Telegram traffic."
+ ],
+ "Proxy.ForceEnable.OK": [
+  "Add Proxy"
+ ],
+ "Proxy.ForceEnable.Text": [
+  "You can change your proxy server later in Settings > Privacy and Security."
+ ],
+ "Proxy.ForceEnable.Text.IP": [
+  "Server: %@"
+ ],
+ "Proxy.ForceEnable.Text.Password": [
+  "Password: %@"
+ ],
+ "Proxy.ForceEnable.Text.Port": [
+  "Port: %d"
+ ],
+ "Proxy.ForceEnable.Text.Secret": [
+  "Secret: %@"
+ ],
+ "Proxy.ForceEnable.Text.Username": [
+  "Username: %@"
+ ],
  "ProxySettings.AddProxy": [
   "Add Proxy"
  ],
+ "ProxySettings.ConnectionHeader": [
+  "Connection"
+ ],
  "ProxySettings.CopyLink": [
   "Share proxy link"
+ ],
+ "ProxySettings.CredentialsHeader": [
+  "CREDENTIALS (OPTIONAL)"
  ],
  "ProxySettings.Disabled": [
   "Disabled"
@@ -1633,14 +1963,26 @@
  "ProxySettings.Enable": [
   "Proxy"
  ],
+ "ProxySettings.ExportDescription": [
+  "If your clipboard contains socks5-link (**t.me/socks?server=127.0.0.1&port=80**) it will apply immediately"
+ ],
+ "ProxySettings.ExportLink": [
+  "Export link from clipboard"
+ ],
  "ProxySettings.IncorrectSecret": [
   "Incorrect secret. Please try again."
+ ],
+ "ProxySettings.Item.Available": [
+  "available (ping: %@ ms)"
  ],
  "ProxySettings.Item.Checking": [
   "checking"
  ],
  "ProxySettings.Item.Connected": [
   "connected"
+ ],
+ "ProxySettings.Item.ConnectedPing": [
+  "connected (ping: %@ ms)"
  ],
  "ProxySettings.Item.NeverConnected": [
   "unavailable"
@@ -1657,8 +1999,14 @@
  "ProxySettings.Port": [
   "Port"
  ],
+ "ProxySettings.ProxyNotFound": [
+  "Proxy settings not found in clipboard."
+ ],
  "ProxySettings.QR.Text": [
   "Your friends can add this proxy by scanning the code with their camera."
+ ],
+ "ProxySettings.Save": [
+  "Save"
  ],
  "ProxySettings.Secret": [
   "Secret"
@@ -1666,11 +2014,20 @@
  "ProxySettings.Server": [
   "Server"
  ],
+ "ProxySettings.Share": [
+  "Share this link with friends to circumvent censorship in your country"
+ ],
+ "ProxySettings.ShareProxyList": [
+  "Share Proxy List"
+ ],
  "ProxySettings.Socks5": [
   "SOCKS5"
  ],
  "ProxySettings.Title": [
   "Proxy Settings"
+ ],
+ "ProxySettings.Type": [
+  "Proxy Type"
  ],
  "ProxySettings.UseForCalls": [
   "Use for Calls"
@@ -1690,11 +2047,23 @@
  "Reaction.Settings.Quick.Title": [
   "Quick Reaction"
  ],
+ "RecentSessions.Confirm.Revoke": [
+  "Do you want to terminate this session?"
+ ],
+ "RecentSessions.Confirm.TerminateOthers": [
+  "Are you sure you want to terminate all other sessions?"
+ ],
+ "RecentSessions.Error.FreshReset": [
+  "For security reasons, you can't terminate older sessions from a device that you've just connected. Please use an earlier connection or wait for a few hours."
+ ],
  "RecentSessions.IncompleteAttemptDesc": [
   "These devices have no access to your account. The code was entered correctly, but no correct password was given."
  ],
  "RecentSessions.IncompleteAttemptHeader": [
   "INCOMPLETE LOGIN ATTEMPTS"
+ ],
+ "RecentSessions.Revoke": [
+  "Revoke"
  ],
  "RecentSessions.TTL.Header": [
   "AUTOMATICALLY TERMINATE OLD SESSIONS"
@@ -1780,14 +2149,29 @@
  "SessionPreview.Title": [
   "Session"
  ],
+ "Sessions.ActiveSessionsHeader": [
+  "ACTIVE SESSIONS"
+ ],
  "Sessions.CurrentSessionHeader": [
   "THIS DEVICE"
+ ],
+ "Sessions.TerminateDescription": [
+  "Logs out all devices except for this one."
  ],
  "Sessions.TerminateOthers": [
   "Terminate all other sessions"
  ],
  "SettingsSearch.EmptyItem": [
   "Search results from Settings and the Telegram FAQ will appear here."
+ ],
+ "Share.Link.Copied": [
+  "Copied to Clipboard"
+ ],
+ "ShareExtension.Search": [
+  "Search"
+ ],
+ "ShareExtension.Share": [
+  "Share"
  ],
  "ShareFolder.Context.Delete": [
   "Delete"
@@ -1983,6 +2367,9 @@
  "StickerPack.ShowMore": [
   "Discover More"
  ],
+ "StickerSet.Remove": [
+  "Remove"
+ ],
  "Stickers.Set.Count1": [
   "%d sticker",
   "%d stickers"
@@ -1998,6 +2385,21 @@
  ],
  "Stickers.SuggestStickers": [
   "Suggest Stickers by Emoji"
+ ],
+ "Storage.Clear": [
+  "Clear %@"
+ ],
+ "Storage.Clear.Audio": [
+  "Audio"
+ ],
+ "Storage.Clear.Documents": [
+  "Documents"
+ ],
+ "Storage.Clear.Photos": [
+  "Photos"
+ ],
+ "Storage.Clear.Videos": [
+  "Videos"
  ],
  "Storage.ClearAll": [
   "Clear All"
@@ -2032,6 +2434,9 @@
  "StorageExceptions.Title.Private": [
   "Private Chats"
  ],
+ "StorageUsage.Calculating": [
+  "Telegram is calculating the current cache size.This can take a few minutes."
+ ],
  "StorageUsage.Category.Avatars": [
   "Avatars"
  ],
@@ -2058,6 +2463,9 @@
  ],
  "StorageUsage.CategoryText": [
   "All media will stay in the Telegram cloud and can be re-downloaded if you need them again."
+ ],
+ "StorageUsage.ChatsHeader": [
+  "CHATS"
  ],
  "StorageUsage.CleaningProcess": [
   "Freeing up space by clearing your local cache..."
@@ -2092,8 +2500,14 @@
  "StorageUsage.Header": [
   "Storage Usage"
  ],
+ "StorageUsage.KeepMedia": [
+  "Keep Media"
+ ],
  "StorageUsage.KeepMedia.Channels": [
   "Channels"
+ ],
+ "StorageUsage.KeepMedia.Description": [
+  "Photos, videos and other files from cloud chats that you have **not accessed** during this period will be removed from this device to save disk space.All media will stay in the Telegram cloud and can be re-downloaded if you need it again."
  ],
  "StorageUsage.KeepMedia.Description1": [
   "Photos, videos and other files from cloud chats that you have **not accessed** during this period will be removed from this device to save disk space."
@@ -2174,8 +2588,20 @@
  "Suggest.Frequent.Contacts": [
   "Suggest Frequent Contacts"
  ],
+ "Suggest.Frequent.Contacts.Alert": [
+  "This will delete all data about the people you message frequently as well as the inline bots you are likely to use."
+ ],
+ "Suggest.Frequent.Contacts.Desc": [
+  "Display people you message frequently at the top of the search section for quick access."
+ ],
  "Telegram.AppearanceViewController": [
   "Appearance"
+ ],
+ "Telegram.ArchivedStickerPacksController": [
+  "Archived Stickers"
+ ],
+ "Telegram.BlockedPeersViewController": [
+  "Blocked Users"
  ],
  "Telegram.DataAndStorageViewController": [
   "Data and Storage"
@@ -2204,8 +2630,17 @@
  "Telegram.PrivacyAndSecurityViewController": [
   "Privacy and Security"
  ],
+ "Telegram.ProxySettingsViewController": [
+  "Proxy"
+ ],
  "Telegram.RecentSessionsController": [
   "Active Sessions"
+ ],
+ "Telegram.StorageUsageController": [
+  "Storage Usage"
+ ],
+ "Telegram.TwoStepVerificationUnlockController": [
+  "Two-Step Verification"
  ],
  "Telegram.UsernameSettingsViewController": [
   "Username"
@@ -2272,14 +2707,35 @@
  "TwoStepAuth.ChangePasswordDesc": [
   "Please enter a new password which will be used to protect your data."
  ],
+ "TwoStepAuth.Confirm.DisablePassword": [
+  "Are you sure you want to disable your password?"
+ ],
  "TwoStepAuth.ConfirmEmailCodeDesc": [
   "Please enter the code we've just emailed to %@."
+ ],
+ "TwoStepAuth.ConfirmationAbort": [
+  "Cancel Two-Step Verification Setup"
+ ],
+ "TwoStepAuth.ConfirmationText": [
+  "Please check your email and click on the validation link to complete Two-Step Verification setup. Be sure to check the spam folder as well."
  ],
  "TwoStepAuth.Email": [
   "Email"
  ],
+ "TwoStepAuth.EmailHelp": [
+  "Please add your valid email. It is the only way to recover a forgotten password."
+ ],
  "TwoStepAuth.EmailHelpChange": [
   "Please enter your new recovery email. It is the only way to recover a forgotten password."
+ ],
+ "TwoStepAuth.EmailSkipAlert": [
+  "No, seriously.If you forget your password, you will lose access to your Telegram account. There will be no way to restore it."
+ ],
+ "TwoStepAuth.EnterPasswordForgot": [
+  "Forgot password?"
+ ],
+ "TwoStepAuth.EnterPasswordHint": [
+  "Hint: %@"
  ],
  "TwoStepAuth.EnterPasswordPassword": [
   "Password"
@@ -2293,8 +2749,23 @@
  "TwoStepAuth.Error.HaventEmail.ResetHeader": [
   "Reset Password"
  ],
+ "TwoStepAuth.Error.InvalidEmail": [
+  "Please enter a valid email address."
+ ],
+ "TwoStepAuth.Error.LimitExceeded": [
+  "You have entered an invalid password too many times. Please try again later."
+ ],
+ "TwoStepAuth.Error.PasswordsDontMatch": [
+  "Passwords don't match.Please try again."
+ ],
  "TwoStepAuth.FloodError": [
   "Too many attempts, please try again later."
+ ],
+ "TwoStepAuth.GenericHelp": [
+  "You have enabled Two-Step verification.You'll need the password you set up here to log in to your Telegram account."
+ ],
+ "TwoStepAuth.PendingEmailHelp": [
+  "Your recovery email %@ is not yet active and pending confirmation."
  ],
  "TwoStepAuth.RecoveryCode": [
   "Code"
@@ -2302,11 +2773,20 @@
  "TwoStepAuth.RecoveryCodeHelp": [
   "Please check your email and enter the 6-digit code we've sent there to deactivate your cloud password."
  ],
+ "TwoStepAuth.RecoveryCodeInvalid": [
+  "Invalid code. Please try again."
+ ],
+ "TwoStepAuth.RecoveryEmailUnavailable": [
+  "Having trouble accessing your email %@?"
+ ],
  "TwoStepAuth.RecoveryEmailUnavailableNew": [
   "Unable to access your email[%@]()?"
  ],
  "TwoStepAuth.RecoveryTitle": [
   "Email Code"
+ ],
+ "TwoStepAuth.RecoveryUnavailable": [
+  "Since you didn't provide a recovery email when setting up your password, your remaining options are either to remember your password or to reset your account."
  ],
  "TwoStepAuth.RemovePassword": [
   "Disable Password"
@@ -2326,6 +2806,9 @@
  "TwoStepAuth.SetupEmailTitle": [
   "Recovery Email"
  ],
+ "TwoStepAuth.SetupHint": [
+  "Please create a hint for your password"
+ ],
  "TwoStepAuth.SetupHintDesc": [
   "You can create an optional hint for your password."
  ],
@@ -2335,8 +2818,20 @@
  "TwoStepAuth.SetupHintTitle": [
   "Password Hint"
  ],
+ "TwoStepAuth.SetupPasswordConfirmFailed": [
+  "Passwords don't match. Please try again."
+ ],
+ "TwoStepAuth.SetupPasswordConfirmPassword": [
+  "Please re-enter your password"
+ ],
  "TwoStepAuth.SetupPasswordDesc": [
   "Please create a password which will be used to protect your data."
+ ],
+ "TwoStepAuth.SetupPasswordEnterPassword": [
+  "Enter your cloud password"
+ ],
+ "TwoStepAuth.SetupPasswordEnterPasswordNew": [
+  "Enter your new password"
  ],
  "TwoStepAuth.SetupPasswordTitle": [
   "Your Password"
@@ -2350,8 +2845,14 @@
  "UsernameSettings.ChangeDescription": [
   "You can choose a username on Telegram. If you do, people will be able to find you by this username and contact you without needing your phone number.You can use a-z, 0-9 and underscores. Minimum length is 5 characters."
  ],
+ "UsernameSettings.Done": [
+  "Done"
+ ],
  "UsernameSettings.InputPlaceholder": [
   "Enter your username"
+ ],
+ "UsernameSettings.available": [
+  "%@ is available"
  ],
  "VoiceChat.ClickToUnmute.Secondary.PressDefault": [
   "press ⎵"
@@ -2392,11 +2893,23 @@
  "WallpaperPreview.Plain": [
   "Plain"
  ],
+ "WebAuthorizations.Confirm.Revoke": [
+  "Do you want to disconnect this website?"
+ ],
+ "WebAuthorizations.Confirm.RevokeAll": [
+  "Are you sure you want to disconnect all websites?"
+ ],
+ "WebAuthorizations.LoggedIn.Descrpiption": [
+  "CONNECTED WEBSITES"
+ ],
  "WebAuthorizations.Logout": [
   "Disconnect"
  ],
  "WebAuthorizations.LogoutAll": [
   "Disconnect All Websites"
+ ],
+ "WebAuthorizations.LogoutAll.Description": [
+  "You can log in on websites that support signing in with Telegram."
  ],
  "Widged.Stickers.InfoText": [
   "More trending stickers are available inSettings > Stickers > [Trending Stickers](trending)."

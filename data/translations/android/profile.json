@@ -8,23 +8,59 @@
  "AddNotes": [
   "Add Notes..."
  ],
+ "AddNotesInfo": [
+  "Notes are only visible to you."
+ ],
  "AddPhoto": [
   "Set Profile Photo"
  ],
  "AddShortcut": [
   "Add to Home Screen"
  ],
+ "AddToTheGroup": [
+  "Add %1$s to the group?"
+ ],
+ "AddToTheGroupForwardCount": [
+  "Number of previous messages to forward:"
+ ],
+ "AreYouSureBlockContact": [
+  "Are you sure you want to block this contact?"
+ ],
+ "AreYouSureBlockContact2": [
+  "Are you sure you want to block **%1$s**?"
+ ],
+ "AreYouSureDeleteContact": [
+  "Are you sure you want to delete this contact?"
+ ],
+ "AreYouSureDeleteVideo": [
+  "Are you sure you want to delete this video?"
+ ],
  "AreYouSureDeleteVideoTitle": [
   "Delete video"
+ ],
+ "AreYouSureSecretChat": [
+  "Are you sure you want to start a secret chat?"
  ],
  "AreYouSureSecretChatTitle": [
   "Secret chat"
  ],
+ "AreYouSureUnblockContact": [
+  "Are you sure you want to unblock this user?"
+ ],
  "AudioAddToProfile": [
   "Add to Profile"
  ],
+ "AudioAddedToProfileRemove": [
+  "This audio is visible on your Profile. **Remove >**"
+ ],
+ "AudioAutodownload": [
+  "Voice messages"
+ ],
  "AudioSaveTo": [
   "Save To..."
+ ],
+ "AudioSaveToInfo": [
+  "Choose where you want this audio to be saved."
  ],
  "AudioSaveToMusicFolder": [
   "To Music Folder"
@@ -47,6 +83,12 @@
  "AutoDeletePopupTitle": [
   "Auto-Delete"
  ],
+ "BanFromTheGroup": [
+  "BAN FROM THE GROUP"
+ ],
+ "BirthdayClearMessage": [
+  "Are you sure you want to remove your birthday from your profile?"
+ ],
  "BirthdayClearTitle": [
   "Remove birthday"
  ],
@@ -65,6 +107,9 @@
  ],
  "BusinessBotUpdated": [
   "Updated %s’s settings."
+ ],
+ "BusinessHoursClearMessage": [
+  "Are you sure you want to remove business opening hours?"
  ],
  "BusinessHoursClearTitle": [
   "Remove Hours"
@@ -107,6 +152,9 @@
  ],
  "BusinessHoursProfileSwitchMy": [
   "my time"
+ ],
+ "BusinessLocationClearMessage": [
+  "Are you sure you want to remove business location?"
  ],
  "BusinessLocationClearTitle": [
   "Remove Location"
@@ -169,6 +217,9 @@
  "Copy": [
   "Copy"
  ],
+ "CustomAvatarTooltip": [
+  "photo set by you"
+ ],
  "CustomNotifications": [
   "Custom Notifications"
  ],
@@ -196,6 +247,9 @@
  "EditAccountInfoHeader": [
   "Your Info"
  ],
+ "EditAdminCantEdit": [
+  "You can't edit the rights of this admin."
+ ],
  "EditContact": [
   "Edit Contact"
  ],
@@ -205,8 +259,17 @@
  "EditName": [
   "Edit Name"
  ],
+ "EditProfileBio": [
+  "Your bio"
+ ],
+ "EditProfileBioHint": [
+  "Write about yourself..."
+ ],
  "EditProfileBioHint2": [
   "Bio"
+ ],
+ "EditProfileBioInfo": [
+  "You can add a few lines about yourself. Choose who can see your bio in **Settings**."
  ],
  "EditProfileBioInfo2": [
   "A few words about you."
@@ -225,6 +288,27 @@
  ],
  "EditProfileBioInfoUnknown": [
   "Choose who can see your bio in **Settings**."
+ ],
+ "EditProfileBirthday": [
+  "Your birthday"
+ ],
+ "EditProfileBirthdayAdd": [
+  "Add"
+ ],
+ "EditProfileBirthdayInfo": [
+  "Choose who can see your birthday in **Settings**."
+ ],
+ "EditProfileBirthdayInfoContacts": [
+  "Only your contacts can see your birthday. **Change >**"
+ ],
+ "EditProfileBirthdayRemove": [
+  "Remove Birthday"
+ ],
+ "EditProfileBirthdayText": [
+  "Birthday"
+ ],
+ "EditProfileChannel": [
+  "Your channel"
  ],
  "EditProfileChannelAdd": [
   "Add"
@@ -253,11 +337,17 @@
  "EditProfileChatAutomationInfo": [
   "Add a bot to answer messages on your behalf."
  ],
+ "EditProfileColor": [
+  "Edit Profile Color"
+ ],
  "EditProfileFirstName": [
   "First name"
  ],
  "EditProfileHours": [
   "Change Opening Hours"
+ ],
+ "EditProfileInfo": [
+  "Profile Info"
  ],
  "EditProfileLastName": [
   "Last name"
@@ -267,6 +357,9 @@
  ],
  "EditProfileName": [
   "Your name"
+ ],
+ "EventLogOriginalCaptionEmpty": [
+  "Empty"
  ],
  "FallbackTooltip": [
   "public photo"
@@ -280,11 +373,23 @@
  "FragmentPhoneCopy": [
   "Copy Phone Number"
  ],
+ "FragmentPhoneMessage": [
+  "This phone number was bought on **Fragment** on %1$s for **%2$s** %3$s"
+ ],
+ "FragmentPhoneTitle": [
+  "**%s** is a collectible phone number that belongs to"
+ ],
  "FragmentUsernameCopy": [
   "Copy Link"
  ],
+ "FragmentUsernameMessage": [
+  "This username was bought on **Fragment** on %1$s for **%2$s** %3$s"
+ ],
  "FragmentUsernameOpen": [
   "Learn More"
+ ],
+ "FragmentUsernameTitle": [
+  "**%s** is a collectible username that belongs to"
  ],
  "General": [
   "General"
@@ -301,11 +406,17 @@
  "Gift2ActionWear": [
   "Wear"
  ],
+ "Gift2ActionWearDone": [
+  "You put on **%s**"
+ ],
  "Gift2ActionWearNeededPremium": [
   "Subscribe to **Telegram Premium** to wear collectibles."
  ],
  "Gift2ActionWearOff": [
   "Take Off"
+ ],
+ "Gift2ActionWearOffDone": [
+  "You took off **%s**"
  ],
  "Gift2AddToCollection": [
   "Add to Collection"
@@ -325,6 +436,17 @@
  ],
  "Gift2AttributeSymbol": [
   "Symbol"
+ ],
+ "Gift2BuyDoPrice": [
+  "Buy for ⭐️%d"
+ ],
+ "Gift2BuyPriceSelfText": [
+  "Do you want to buy **%2$s** for **%1$d Star**?",
+  "Do you want to buy **%2$s** for **%1$d Stars**?"
+ ],
+ "Gift2BuyPriceText": [
+  "Do you want to buy **%2$s** for **%1$d Star** and gift it to **%3$s**?",
+  "Do you want to buy **%2$s** for **%1$d Stars** and gift it to **%3$s**?"
  ],
  "Gift2CantDoText": [
   "Move this gift from your wallet to your profile to unlock this action."
@@ -346,6 +468,9 @@
  ],
  "Gift2CollectionEmptyButton": [
   "Add Gifts"
+ ],
+ "Gift2CollectionEmptyText": [
+  "Add some gifts to this collection."
  ],
  "Gift2CollectionEmptyTitle": [
   "Organize Your Gifts"
@@ -384,6 +509,9 @@
  "Gift2ExportTONFragmentOpen": [
   "Open Fragment"
  ],
+ "Gift2ExportTONFragmentText": [
+  "You can use Fragment, a third-party service, to transfer **%s** to the TON blockchain. After that, you can manage it as an NFT with any TON wallet application.You can also move such NFTs back to your Telegram account via Fragment."
+ ],
  "Gift2ExportTONFragmentTitle": [
   "Manage with Fragment"
  ],
@@ -408,6 +536,9 @@
  "Gift2NewCollectionHint": [
   "Title"
  ],
+ "Gift2NewCollectionText": [
+  "Choose a name for your collection and add your gifts."
+ ],
  "Gift2NewCollectionTitle": [
   "Create a New Collection"
  ],
@@ -416,6 +547,12 @@
  ],
  "Gift2Owner": [
   "Owner"
+ ],
+ "Gift2PeerColorEmptyButton": [
+  "**Browse gifts available for purchase >**"
+ ],
+ "Gift2PeerColorProfileEmptyTitle": [
+  "You don't have any gifts you can use as a profile cover."
  ],
  "Gift2Pin": [
   "Pin"
@@ -426,12 +563,31 @@
  "Gift2PinnedTitle": [
   "Gift pinned"
  ],
+ "Gift2ProfileInvisible3": [
+  "This gift is hidden from your profile. **Show >**"
+ ],
+ "Gift2ProfileInvisible4": [
+  "This gift is hidden. **Show on Profile >**"
+ ],
+ "Gift2ProfileVisible3": [
+  "This gift is visible on your profile. **Hide >**"
+ ],
+ "Gift2ProfileVisible4": [
+  "This gift is visible. **Hide from profile >**"
+ ],
  "Gift2Quantity": [
   "Quantity"
+ ],
+ "Gift2QuantityIssued1": [
+  "",
+  "%d/"
  ],
  "Gift2QuantityIssued2": [
   "",
   "%d issued"
+ ],
+ "Gift2RarityHint": [
+  "Only %s of such collectibles have this attribute"
  ],
  "Gift2RemoveFromCollection": [
   "Remove From Collection"
@@ -454,11 +610,17 @@
  "Gift2ResaleEnable": [
   "%s is now for sale!"
  ],
+ "Gift2SelfInfoUpgrade": [
+  "You can add this gift to your profile or turn it into a unique transferable collectible."
+ ],
  "Gift2ShowGift": [
   "Show"
  ],
  "Gift2ShowOnProfile": [
   "Show on Profile"
+ ],
+ "Gift2StarsInfoProfileLink": [
+  "%s’s Gifts"
  ],
  "Gift2TabAll": [
   "All Gifts"
@@ -478,8 +640,23 @@
  "Gift2TransferOption": [
   "Transfer"
  ],
+ "Gift2TransferToTONAlertText": [
+  "You can transfer your gift to TON if you have:"
+ ],
+ "Gift2TransferToTONAlertText1": [
+  "Enabled **Two-Step Verification** more than **7 days** ago."
+ ],
+ "Gift2TransferToTONAlertText2": [
+  "Logged in on this device more than **24 hours** ago."
+ ],
+ "Gift2TransferToTONAlertText3": [
+  "Please come back later."
+ ],
  "Gift2TransferToTONAlertTitle": [
   "Security Check"
+ ],
+ "Gift2UnlistText": [
+  "Are you sure you want to unlist your gift?"
  ],
  "Gift2UnlistTitle": [
   "Unlist %s"
@@ -502,11 +679,20 @@
  "Gift2Wear": [
   "Wear"
  ],
+ "Gift2WearFeature1Text": [
+  "This gift will be displayed next to your name with a glittering icon."
+ ],
  "Gift2WearFeature1Title": [
   "Radiant Badge"
  ],
+ "Gift2WearFeature2Text": [
+  "Your profile will have the same backdrop and symbol as this gift."
+ ],
  "Gift2WearFeature2Title": [
   "Unique Profile Design"
+ ],
+ "Gift2WearFeature3Text": [
+  "Tapping the icon next to your name will show the gift's owner and attributes."
  ],
  "Gift2WearFeature3Title": [
   "Proof of Ownership"
@@ -552,6 +738,12 @@
  "GraceSuggestionTitle": [
   "Access to Telegram Premium is expiring!"
  ],
+ "GroupsInCommon": [
+  "Groups in Common"
+ ],
+ "GroupsInCommonTitle": [
+  "Groups In Common"
+ ],
  "HideStoriesFromAlbum": [
   "Remove Story from Album",
   "Remove Stories from Album"
@@ -559,8 +751,17 @@
  "Info": [
   "Info"
  ],
+ "InviteToGroupError": [
+  "Sorry, you can't add this user to groups because of their privacy settings."
+ ],
  "LastName": [
   "Last name (optional)"
+ ],
+ "LastSeen": [
+  "last seen"
+ ],
+ "LoginEmailResetPremiumRequiredMessage": [
+  "Due to the high cost of SMS in your country, you need a **Telegram Premium** account to immediately reset this email via an SMS code.You can ask a friend to gift a Premium subscription for your account **%1$s**"
  ],
  "LoginEmailResetPremiumRequiredTitle": [
   "Telegram Premium Required"
@@ -595,8 +796,23 @@
  "NoArchivedStoriesTitle": [
   "No stories yet…"
  ],
+ "NoContactsYet": [
+  "You have no contacts on Telegram yet"
+ ],
+ "NoContactsYetLine1": [
+  "Invite friends to try Telegram"
+ ],
+ "NoContactsYetLine2": [
+  "Find people nearby to chat with"
+ ],
+ "NoContactsYetLine3": [
+  "Search people by username"
+ ],
  "NoEmojiOrStickersFound": [
   "No emoji or stickers found"
+ ],
+ "NoSharedFilesSecret": [
+  "Files and documents from this chat will be shown here."
  ],
  "Notifications": [
   "Notifications"
@@ -606,6 +822,15 @@
  ],
  "NotificationsCustomize": [
   "Customize"
+ ],
+ "NotificationsDefaultOff": [
+  "Default (Off)"
+ ],
+ "NotificationsDefaultOn": [
+  "Default (On)"
+ ],
+ "NotificationsEnableCustom": [
+  "Enable Custom Notifications"
  ],
  "NotificationsImportance": [
   "Priority"
@@ -634,6 +859,9 @@
  "PhoneMobile": [
   "Mobile"
  ],
+ "PleaseEnterCurrentPasswordGiftTransfer": [
+  "Please enter your password to send **%s** to Fragment."
+ ],
  "PopupDisabled": [
   "Disabled"
  ],
@@ -642,6 +870,12 @@
  ],
  "PremiumAvatarToast": [
   "Subscribe to **Telegram Premium** to set premium avatars."
+ ],
+ "PriorityInfo": [
+  "Higher priority notifications will work even in Do Not Disturb mode."
+ ],
+ "PrivacyBirthdayTooOftenMessage": [
+  "Sorry, you can’t change your birthday so often."
  ],
  "PrivacyBirthdayTooOftenTitle": [
   "Oops"
@@ -725,6 +959,9 @@
  "ProfileChannelChange": [
   "Change Channel"
  ],
+ "ProfileChannelClearMessage": [
+  "Are you sure you want to remove the channel from your profile?"
+ ],
  "ProfileChannelClearTitle": [
   "Remove channel"
  ],
@@ -752,6 +989,9 @@
  "ProfileGiftsCount": [
   "%d gift",
   "%d gifts"
+ ],
+ "ProfileGiftsInfo": [
+  "Tap on a gift to convert it to Stars or change its privacy settings."
  ],
  "ProfileGiftsNotFoundButton": [
   "View All Gifts"
@@ -809,6 +1049,9 @@
  ],
  "ProfilePopupNotification": [
   "Popup notifications"
+ ],
+ "ProfilePopupNotificationInfo": [
+  "New messages from this contact will appear on your screen when you are not using Telegram."
  ],
  "ProfileSendAGift": [
   "Send a Gift"
@@ -929,6 +1172,9 @@
  "ResetToOriginalPhoto": [
   "Reset to Original Photo"
  ],
+ "ResetToOriginalPhotoMessage": [
+  "Are you sure you want to reset to %s's original photo?"
+ ],
  "ResetToOriginalPhotoTitle": [
   "Reset Photo"
  ],
@@ -959,6 +1205,18 @@
  "SetProfilePhoto": [
   "Set Profile Photo"
  ],
+ "SetProfilePhotoAvatarConstructor": [
+  "Set Profile Photo"
+ ],
+ "SetSuggestedPhotoTooltip": [
+  "%s suggests this photo for your Telegram profile."
+ ],
+ "SetSuggestedVideoTooltip": [
+  "%s suggests this photo for your Telegram profile."
+ ],
+ "SetUserPhotoSelfAlertMessage": [
+  "Do you want to set this as your profile photo?"
+ ],
  "SetVideo": [
   "Set Photo"
  ],
@@ -968,6 +1226,12 @@
  "ShareQrCode": [
   "Share QR Code"
  ],
+ "SharedAudioFiles": [
+  "Audio files"
+ ],
+ "SharedContent": [
+  "Shared content"
+ ],
  "SharedLinks": [
   "Links"
  ],
@@ -976,6 +1240,9 @@
  ],
  "SharedMediaFastScrollHint": [
   "You can hold and move this bar for faster scrolling."
+ ],
+ "SharedPhotosAndVideos": [
+  "Photos and videos"
  ],
  "ShowInChat": [
   "Show in chat"
@@ -989,11 +1256,54 @@
  "SoundDefault": [
   "Default"
  ],
+ "StarRatingAdded": [
+  "ADDED"
+ ],
+ "StarRatingButtonUnderstood": [
+  "Understood"
+ ],
+ "StarRatingDeduces": [
+  "DEDUCTED"
+ ],
+ "StarRatingDescription": [
+  "This rating reflects **%s's** activityon Telegram. It is based on:"
+ ],
+ "StarRatingDescription1": [
+  "%s 100% of the Stars spent on gifts purchased from Telegram."
+ ],
+ "StarRatingDescription2": [
+  "%s 20% of the Stars spent on resold gifts, paid messages and channel posts."
+ ],
+ "StarRatingDescription3": [
+  "%s 10x refunded Stars and 85% of gifts converted back to Stars."
+ ],
+ "StarRatingFuture": [
+  "This rating will update in %d day.",
+  "This rating will update in %d days."
+ ],
+ "StarRatingFuturePendingPoints": [
+  "%d point is pending.",
+  "%d points are pending."
+ ],
+ "StarRatingFuturePendingPointsPreviewBack": [
+  "**Back >**"
+ ],
+ "StarRatingFuturePreview1": [
+  "This will be your rating in %d day, after",
+  "This will be your rating in %d days, after"
+ ],
+ "StarRatingFuturePreview2": [
+  "%d point are added.",
+  "%d points are added."
+ ],
  "StarRatingLevel": [
   "Level %d"
  ],
  "StarRatingLevelNegative": [
   "Negative Rating"
+ ],
+ "StarRatingSelfDescription": [
+  "This rating reflects your activityon Telegram. It is based on:"
  ],
  "StarRatingTitle": [
   "Rating"
@@ -1016,6 +1326,9 @@
  "StoriesAlbumAddAlbum": [
   "Add Album"
  ],
+ "StoriesAlbumAddHint": [
+  "Choose a name for your album and add your stories."
+ ],
  "StoriesAlbumAddToAlbum": [
   "Add to Album"
  ],
@@ -1030,6 +1343,9 @@
  ],
  "StoriesAlbumMenuDeleteAlbum": [
   "Delete Album"
+ ],
+ "StoriesAlbumMenuDeleteAlbumAsk": [
+  "Are you sure you want to delete the **%s** album?"
  ],
  "StoriesAlbumMenuEditName": [
   "Edit Name"
@@ -1052,14 +1368,24 @@
  "StoriesAlbumNewAlbum": [
   "New Album"
  ],
+ "StoriesAlbumOrganizeDescription": [
+  "Add some of your stories to this album."
+ ],
  "StoriesAlbumOrganizeTitle": [
   "Organize Your Stories"
  ],
  "StoriesAlbumRename": [
   "Rename Album"
  ],
+ "StoriesAlbumRenameHint": [
+  "Choose a new name for your album."
+ ],
  "StoriesAlbumTitleInputHint": [
   "Title"
+ ],
+ "StoryAddedToAlbumTitle": [
+  "%d story saved to **%s**",
+  "%d stories saved to **%s**"
  ],
  "StoryAddedToAlbumX": [
   "This story has been added to **%s** album."
@@ -1073,8 +1399,14 @@
  "SuggestedVideo": [
   "Suggested Photo"
  ],
+ "TodayAtFormatted": [
+  "at %1$s"
+ ],
  "Unblock": [
   "Unblock user"
+ ],
+ "UserBioInfo": [
+  "You can add a few lines about yourself. Choose who can see your bio in Settings."
  ],
  "UserBlocked": [
   "User blocked."
@@ -1084,6 +1416,9 @@
  ],
  "UserColorApplyCollectible": [
   "Wear Collectible"
+ ],
+ "UserColorApplyIcon": [
+  "Apply Color and Icon"
  ],
  "UserColorTabName": [
   "Name"
@@ -1097,6 +1432,9 @@
  "UserProfileCollectibleHeader": [
   "Use a gift"
  ],
+ "UserProfileCollectibleInfo": [
+  "Apply your collectible's unique look to your profile."
+ ],
  "UserProfileColorApplied": [
   "Your profile color has been updated!"
  ],
@@ -1108,6 +1446,9 @@
  ],
  "UserProfileColorResetApplied": [
   "Your profile color has been reset!"
+ ],
+ "UserProfileHint": [
+  "Choose a color and a logo for your profile"
  ],
  "UserProfileIcon": [
   "Add Icons to Profile"
@@ -1139,11 +1480,17 @@
  "VoipNotificationSettings": [
   "Calls"
  ],
+ "VoipOfflineAirplane": [
+  "You have airplane mode enabled. Please turn it off or connect to Wi-Fi to make calls."
+ ],
  "VoipOfflineAirplaneTitle": [
   "Airplane Mode"
  ],
  "VoipOfflineOpenSettings": [
   "Settings"
+ ],
+ "VoipOngoingAlert": [
+  "End call with **%1$s** and start a new one with **%2$s**?"
  ],
  "VoipOngoingAlertTitle": [
   "Another call in progress"

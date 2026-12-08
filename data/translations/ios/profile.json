@@ -30,6 +30,9 @@
  "AvatarEditor.PremiumNeeded.Sticker": [
   "Subscribe to Telegram Premium to choose this sticker."
  ],
+ "AvatarEditor.Set": [
+  "Set"
+ ],
  "AvatarEditor.SetChannelPhoto": [
   "Set as Channel Photo"
  ],
@@ -71,6 +74,12 @@
  ],
  "Call.CallInProgressTitle": [
   "Call in Progress"
+ ],
+ "Call.ConnectionErrorMessage": [
+  "Please check your Internet connection and try again."
+ ],
+ "Call.ConnectionErrorTitle": [
+  "Unable to Call"
  ],
  "Call.Minutes": [
   "%@ minute",
@@ -184,6 +193,12 @@
  "Conversation.PhoneCopied": [
   "Phone copied to clipboard."
  ],
+ "Conversation.SendMessage": [
+  "Send Message"
+ ],
+ "Conversation.ShareMyContactInfo": [
+  "Share My Contact Info"
+ ],
  "Conversation.StatusMembers": [
   "1 member",
   "%@ members"
@@ -192,8 +207,14 @@
   "%@ subscriber",
   "%@ subscribers"
  ],
+ "Conversation.UnblockUser": [
+  "Unblock User"
+ ],
  "Conversation.UsernameCopied": [
   "Username copied to clipboard."
+ ],
+ "ConversationProfile.ErrorCreatingConversation": [
+  "An error occurred"
  ],
  "DialogList.SavedMessages": [
   "Saved Messages"
@@ -206,6 +227,9 @@
  ],
  "EmojiSearch.SearchStatusesEmptyResult": [
   "No emoji found"
+ ],
+ "EmojiSearch.SearchStatusesPlaceholder": [
+  "Search Statuses"
  ],
  "EmojiStatus.AppliedText": [
   "Your emoji status has been updated."
@@ -597,6 +621,14 @@
   "in 1 day",
   "in %@ days"
  ],
+ "MuteExpires.Hours": [
+  "in 1 hour",
+  "in %@ hours"
+ ],
+ "MuteExpires.Minutes": [
+  "in 1 minute",
+  "in %@ minutes"
+ ],
  "MuteFor.Days": [
   "Mute for 1 day",
   "Mute for %@ days"
@@ -719,6 +751,9 @@
  "Notification.CallOutgoing": [
   "Outgoing Call"
  ],
+ "Notification.Mute1h": [
+  "Mute for 1 hour"
+ ],
  "PeerInfo.AddNotesInfo": [
   "Notes are only visible to you."
  ],
@@ -832,6 +867,9 @@
  ],
  "PeerInfo.EnableAutoDelete": [
   "Enable Auto-Delete"
+ ],
+ "PeerInfo.GiftPremium": [
+  "Gift Premium"
  ],
  "PeerInfo.Gifts.AddCollection": [
   "Add Collection"
@@ -1086,6 +1124,9 @@
   "Your status expires in 1 minute",
   "Your status expires in %@ minutes"
  ],
+ "PeerStatusExpiration.TomorrowAt": [
+  "Your status expires tomorrow at %@"
+ ],
  "PeerStatusSetup.NoTimerTitle": [
   "Long tap to set a timer"
  ],
@@ -1121,6 +1162,9 @@
  ],
  "Presence.online": [
   "online"
+ ],
+ "Preview.DeletePhoto": [
+  "Delete Photo"
  ],
  "Preview.SaveToCameraRoll": [
   "Add to Photos"
@@ -1255,11 +1299,17 @@
  "ProfileLevelInfo.Title": [
   "Rating"
  ],
+ "ProfilePhoto.OpenGallery": [
+  "Open Gallery"
+ ],
  "ProfilePhoto.PublicPhoto": [
   "public photo"
  ],
  "ProfilePhoto.PublicVideo": [
   "public photo"
+ ],
+ "ProfilePhoto.SearchWeb": [
+  "Search Web"
  ],
  "ProfilePhoto.SetEmoji": [
   "Set Emoji"
@@ -1353,6 +1403,9 @@
  ],
  "ReportPeer.Report": [
   "Report"
+ ],
+ "ReportPeer.ReportReaction": [
+  "Report Reaction"
  ],
  "ReportPeer.ReportReaction.BanAndReport": [
   "Ban and Report"
@@ -1501,6 +1554,9 @@
  "SharedMedia.CommonGroupCount": [
   "%@ group in common",
   "%@ groups in common"
+ ],
+ "SharedMedia.FastScrollTooltip": [
+  "You can hold and move this bar for faster scrolling."
  ],
  "SharedMedia.FileCount": [
   "1 file",
@@ -1656,6 +1712,9 @@
  "UserInfo.About.Placeholder": [
   "Bio"
  ],
+ "UserInfo.AddContact": [
+  "Add to Contacts"
+ ],
  "UserInfo.AddToExisting": [
   "Add to Existing"
  ],
@@ -1692,6 +1751,9 @@
  ],
  "UserInfo.DeleteContact": [
   "Delete Contact"
+ ],
+ "UserInfo.GenericPhoneLabel": [
+  "mobile"
  ],
  "UserInfo.LinkForwardTooltip.Chat.One": [
   "Link sent to **%@**."
@@ -1759,6 +1821,12 @@
  "UserInfo.SetCustomPhoto.SuccessVideoText": [
   "You will now always see this photo for **%@**."
  ],
+ "UserInfo.SetCustomPhotoTitle": [
+  "Do you want to set a custom profile photo for %@?"
+ ],
+ "UserInfo.ShareMyContactInfo": [
+  "Share My Contact Info"
+ ],
  "UserInfo.StartSecretChat": [
   "Start Secret Chat"
  ],
@@ -1782,6 +1850,9 @@
  ],
  "UserInfo.SuggestPhoto.AlertVideoText": [
   "Do you want to suggest this photo for %@'s Telegram profile?"
+ ],
+ "UserInfo.TapToCall": [
+  "Tap to make an end-to-end encrypted call"
  ],
  "UserInfo.TelegramCall": [
   "Telegram Call"
