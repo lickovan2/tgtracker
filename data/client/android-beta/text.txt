@@ -1940,8 +1940,8 @@ AudioRecord.startRecording failed:
 AudioRecord.stop failed:
 AudioRecord: buffer size in frames:
 AudioRecord: session ID:
-AudioRecorder legacy selected: account=
 AudioRecorderV2
+AudioRecorderV2 draft restore failed
 AudioRecorderV2 failed
 AudioRecorderV2 selected: account=
 AudioRecorderV2 trim rejected:
@@ -3818,7 +3818,6 @@ Holder at
 Host unresponsive when dispatching call
 Hunter Green
 Hz
-Hz isn't a multiple of 16 kHz: no transcript
 I don't know how to deal with UInt64! long is not sufficient and I don't want to use BigInt
 I recorded it this morning on my way to the office.
 I think dictation looks really nice now and the text keeps every word even when I pause for a while
@@ -3939,6 +3938,7 @@ Ignoring unknown WAV chunk:
 Ignoring unknown alignment:
 Ignoring unrecognized transport
 Ignoring unsupported tag:
+Ignoring visibility inset not available for IME
 Illegal AMR
 Illegal Capacity:
 Illegal alphabet length
@@ -6447,6 +6447,7 @@ Unable to read the Profiling Manager file
 Unable to register zone as one already registered with that ID:
 Unable to release
 Unable to rename
+Unable to restore AudioRecorderV2 draft
 Unable to retrieve metadata value for enableBillingOverridesTesting.
 Unable to revoke access!
 Unable to save version control info
@@ -6875,7 +6876,7 @@ VoiceLive: overlay bounds top=
 VoiceLive: overlay removed
 VoiceLive: overlay shown at index
 VoiceLive: recogniser ended error=
-VoiceLive: recorder rate
+VoiceLive: recorder rate 48000 Hz isn't a multiple of 16 kHz: no transcript
 VoiceLive: resampler self-test (expect 1000Hz≈0dB, 12000Hz<-50dB):
 VoiceLive: review: back to the text before the style
 VoiceLive: review: voice paused, restyling
@@ -7447,8 +7448,6 @@ cant find topic
 cant get hash from
 cant import contact token, err=
 cant import contact token. token=
-cant init encoder
-cant resume audio encoder
 capabilities changed:
 capture FPS range selected:
 capture error after session end
@@ -7719,10 +7718,6 @@ delete channel global internal
 delete channel internal
 delete dialog with id
 delete file
-delete voice file
-delete voice file (from resume)
-delete voice file (joined)
-delete voice file (trimmed)
 deleted
 deleted ASC
 deleted by size limit info: files
@@ -8061,7 +8056,6 @@ file already exist
 file cannot be null
 file db backup created
 file not found
-file not found :( recordTimeCount
 file ref not found in messages, replacing message
 file reference expired
 file size=
@@ -9547,7 +9541,6 @@ receivedIntegrityCheckClassic failed
 receiverSessionId %s is not valid for hash
 record missing
 record state
-recordTimeCount
 recording rejected as too short: durationMs=
 recording segment interrupted in state=
 recording segment rejected; earlier segments are kept
@@ -9638,6 +9631,7 @@ resolved path =
 resource not found:
 response totalItems
 responseJson must not be empty, and must be a valid JSON
+restore requested: file=
 restore response
 restore transfer
 restoreAllState: back stack #
@@ -9979,7 +9973,6 @@ start play youtube video
 start preloading file to temp =
 start read contacts from phone
 start record
-start recording internal
 start recover database
 start requested
 start ringtone with
@@ -10009,10 +10002,6 @@ sticker in EmojiAnimations
 stop encoder
 stop listen
 stop record
-stop recording internal
-stop recording internal filename
-stop recording internal in queue
-stop recording recordingAudioFileToSend == null in queue
 stopped
 stopped (
 stopped,
@@ -10366,6 +10355,7 @@ videoplayerholderbase.start(): preparePlayer new player uri=
 view == null
 view is not a child, cannot hide
 visibility is invalid:
+voice draft is unusable: path=
 volume =
 volume_id =
 vs
@@ -10501,8 +10491,6 @@ write int64 error
 write raw error
 write string error
 write string null
-writedFrames
-writing frame failed
 wrong Vector magic in TL_StoryPrivacy
 wrong Vector magic in TL_StoryPrivacy (2)
 wrong Vector magic in TL_StoryPrivacy (3)
