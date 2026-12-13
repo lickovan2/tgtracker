@@ -370,6 +370,12 @@
  "AddAdminErrorNotAMember": [
   "You can't add this user as an admin because they are not a member of this group and you are not allowed to add them."
  ],
+ "AddAdminNotMemberConfirm": [
+  "**%1$s** is not a member of this group. Add them to the group and promote them to admin?"
+ ],
+ "AddAdminNotSubscriberConfirm": [
+  "**%1$s** is not a subscriber of this channel. Add them to the channel and promote them to admin?"
+ ],
  "AddBannedErrorAdmin": [
   "You can't ban this user because they are an admin in this group and you are not allowed to demote them."
  ],
@@ -2375,6 +2381,9 @@
  "BotAttachMenuShortcatAddedSide": [
   "**%s** shortcut added in side menu."
  ],
+ "BotAuthLoggedInSuccess": [
+  "You're now logged in to %1$s."
+ ],
  "BotCantAddToAttachMenu": [
   "This bot can't be added to the attachment menu."
  ],
@@ -2407,6 +2416,9 @@
  ],
  "BotOpenPageTitle": [
   "Open page"
+ ],
+ "BotPermissionGameAlert": [
+  "Allow %1$s to pass your Telegram name and id (not your phone number) to pages you open with this bot?"
  ],
  "BotPreviews.SubtitleCount": [
   "%d preview",
@@ -2627,6 +2639,9 @@
  "BusinessLinkEditTitle": [
   "Edit Link"
  ],
+ "BusinessLinkInvalid": [
+  "Invalid link to chat"
+ ],
  "BusinessLinkNewTitle": [
   "New Link"
  ],
@@ -2787,6 +2802,15 @@
  ],
  "Call.Decline": [
   "Decline"
+ ],
+ "Call.EncryptedAlertText": [
+  "If the emoji on %1$@'s screen are the same, this call is 100% secure."
+ ],
+ "Call.EncryptedAlertTitle": [
+  "This call is end-to-end encrypted"
+ ],
+ "Call.EncryptionKeyTooltip": [
+  "Encryption key of this call"
  ],
  "Call.End": [
   "End"
@@ -5417,6 +5441,12 @@
   "**%d person** was removed from the call.",
   "**%d people** were removed from the call."
  ],
+ "ConferenceCall.Invite.Limit": [
+  "This is currently the maximum allowed number of participants."
+ ],
+ "ConferenceCall.Invite.NotConnected": [
+  "You can add more people once you're connected."
+ ],
  "ConferenceCall.Invite.Title": [
   "Add People"
  ],
@@ -5489,6 +5519,9 @@
  ],
  "ConferenceEncryptedInfo": [
   "These four emojis represent the call's encryption key. They must match for all participants and change when someone joins or leaves."
+ ],
+ "ConferenceEncryptedShort": [
+  "Encrypted"
  ],
  "ConferenceEncryptedSyncing": [
   "End-to-End Encrypted"
@@ -6466,6 +6499,12 @@
  "Exceptions": [
   "Exceptions"
  ],
+ "Experimental.A11y.RestartOff": [
+  "Restart Telegram to turn off keyboard and screen reader support? Every Telegram tab of this site reloads."
+ ],
+ "Experimental.A11y.RestartOn": [
+  "Restart Telegram to turn on keyboard and screen reader support? Every Telegram tab of this site reloads."
+ ],
  "Experimental.BubbleSandbox": [
   "Bubble Sandbox"
  ],
@@ -6477,6 +6516,12 @@
  ],
  "Experimental.HideNonContactLinks.Subtitle": [
   "Even where the server does not ask to"
+ ],
+ "Experimental.InstantChatList": [
+  "Instant Chat List"
+ ],
+ "Experimental.InstantChatList.Subtitle": [
+  "Shows the chat list from the last session while the app loads"
  ],
  "Experimental.Logs.Cleared": [
   "Logs cleared."
@@ -6498,6 +6543,15 @@
  ],
  "Experimental.OnNotice": [
   "Experimental settings are on"
+ ],
+ "Experimental.OpenHint": [
+  "Experimental settings"
+ ],
+ "Experimental.OpusDred": [
+  "Lost Speech Recovery"
+ ],
+ "Experimental.OpusDred.Subtitle": [
+  "Calls carry what lets speech a bad network lost be rebuilt (Opus DRED)"
  ],
  "Experimental.PopupSandbox": [
   "Popup Sandbox"
@@ -7421,8 +7475,26 @@
  "IdCopied": [
   "ID copied to clipboard."
  ],
+ "ImportedInfo": [
+  "This message was imported from another app. It may not be real."
+ ],
+ "ImportedMessage": [
+  "imported"
+ ],
  "InAppBrowser.Minimize": [
   "Minimize"
+ ],
+ "InAppBrowser.PdfImageLeftOut": [
+  "An image in this file is too large to show here. Download the file to see it whole."
+ ],
+ "InAppBrowser.PdfPageOf": [
+  "Page %1$d of %2$d"
+ ],
+ "InAppBrowser.PdfPartLeftOut": [
+  "Part of this file could not be shown here. Download the file to see it whole."
+ ],
+ "InAppBrowser.PdfTabGone": [
+  "This file is no longer open here. Open it again from its chat in Telegram."
  ],
  "InAppBrowser.Restore": [
   "Restore"
@@ -10228,8 +10300,23 @@
  "Popup.Attach.EnableSpoilers": [
   "Hide all with spoilers"
  ],
+ "Popup.Attach.FileActions": [
+  "File actions"
+ ],
  "Popup.Attach.GroupMedia": [
   "Group all media"
+ ],
+ "Popup.Attach.ItemPosition": [
+  "%1$s, %2$d of %3$d"
+ ],
+ "Popup.Attach.MoveEarlier": [
+  "Move earlier"
+ ],
+ "Popup.Attach.MoveLater": [
+  "Move later"
+ ],
+ "Popup.Attach.Moved": [
+  "Moved to %1$d of %2$d"
  ],
  "Popup.Attach.RemoveSpoilers": [
   "Remove all spoilers"
@@ -11852,6 +11939,9 @@
  ],
  "Schedule.SendWhenOnline": [
   "Send When Online"
+ ],
+ "Schedule.TimeInPast": [
+  "This time has already passed. Choose a time in the future."
  ],
  "ScheduleController.at": [
   "at"
@@ -14277,6 +14367,12 @@
  "SuggestedPosts.AcceptOfferDescription.ForSubscriber": [
   "Do you want to allow publishing this post to **%s**?"
  ],
+ "SuggestedPosts.AcceptOfferDescription.ForSubscriberPaid": [
+  "Do you want to allow publishing this post to **%s**?You will pay **%s** for publishing **%s**."
+ ],
+ "SuggestedPosts.AcceptOfferDescription.ForSubscriberPaidNow": [
+  "Do you want to allow publishing this post to **%s**?You will pay **%s** for publishing right now."
+ ],
  "SuggestedPosts.AgreementReached": [
   "%s Agreement Reached!"
  ],
@@ -15212,6 +15308,9 @@
  "VoiceChat.Chat.StartNew.OK": [
   "Start"
  ],
+ "VoiceChat.DiscardInvite": [
+  "Discard invite"
+ ],
  "VoiceChat.DiscussionGroup": [
   "discussion group"
  ],
@@ -15230,6 +15329,15 @@
  "VoiceChat.HandRaised": [
   "Hand raised"
  ],
+ "VoiceChat.Invite.AddToGroup.All": [
+  "Those users aren't members of «%1$@». Add them to the group?"
+ ],
+ "VoiceChat.Invite.AddToGroup.One": [
+  "%1$@ isn't a member of «%2$@». Add them to the group?"
+ ],
+ "VoiceChat.Invite.AddToGroup.Some": [
+  "Some of those users aren't members of «%1$@». Add them to the group?"
+ ],
  "VoiceChat.Invite.Button": [
   "Invite"
  ],
@@ -15239,6 +15347,21 @@
  ],
  "VoiceChat.Invite.InviteMembers": [
   "Invite members"
+ ],
+ "VoiceChat.Invite.Members": [
+  "Group members"
+ ],
+ "VoiceChat.Invite.SearchResults": [
+  "Search results"
+ ],
+ "VoiceChat.InviteLink.CanSpeak": [
+  "Users with this link can speak"
+ ],
+ "VoiceChat.InviteLink.CopyListenerLink": [
+  "Copy Listener Link"
+ ],
+ "VoiceChat.InviteLink.CopySpeakerLink": [
+  "Copy Speaker Link"
  ],
  "VoiceChat.JoinConfirm": [
   "Join the video chat **%@**?"
@@ -15297,8 +15420,14 @@
  "VoiceChat.StartAs.Channel": [
   "Start Live Stream as..."
  ],
+ "VoiceChat.Status.Calling": [
+  "calling..."
+ ],
  "VoiceChat.Status.Connecting": [
   "Connecting..."
+ ],
+ "VoiceChat.Status.Invited": [
+  "invited"
  ],
  "VoiceChat.Status.Listening": [
   "listening"
@@ -15321,6 +15450,9 @@
  ],
  "VoiceChat.Status.You": [
   "This is you"
+ ],
+ "VoiceChat.StopCalling": [
+  "Stop calling"
  ],
  "VoiceChat.TitleChanged": [
   "Video chat title changed to **%1$@**"
@@ -16045,6 +16177,9 @@
  "Wallet.Row.Withdrawal": [
   "Withdrawal"
  ],
+ "Wallet.Send.DepositFunds": [
+  "Deposit funds >"
+ ],
  "Wallet.Send.NetworkFee": [
   "Network fee:"
  ],
@@ -16453,6 +16588,9 @@
  "WalletOldWalletsBalance": [
   "You also have %1$s in old wallets"
  ],
+ "WalletOpenMyMoney": [
+  "Open My Money"
+ ],
  "WalletOpenMyWallet": [
   "Open My Money"
  ],
@@ -16484,8 +16622,17 @@
  "WalletPrivateCommentInfo": [
   "Visible only to you and the recipient."
  ],
+ "WalletProfileOwnsGrams": [
+  "%1$s owns %2$s on the TON Blockchain."
+ ],
+ "WalletProfileOwnsNoGrams": [
+  "%1$s doesn't own any Grams yet."
+ ],
  "WalletProtectAccount": [
   "Protect your account"
+ ],
+ "WalletPublicBalanceNote": [
+  "Your balance is public due toblockchain transparency."
  ],
  "WalletPublicCommentInfo": [
   "The comment is visible to everyone."
