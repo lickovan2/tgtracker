@@ -2,6 +2,12 @@
  "AccDescrCaptureStory": [
   "Capture story"
  ],
+ "AccDescrGIFs": [
+  "GIFs"
+ ],
+ "AccDescrStickers": [
+  "Stickers"
+ ],
  "AccDescrSwitchCamera": [
   "Switch camera"
  ],
@@ -66,6 +72,12 @@
  "AvailableIn": [
   "Available in %s"
  ],
+ "Back": [
+  "Back"
+ ],
+ "BoostBtn": [
+  "Boost"
+ ],
  "BoostChannel": [
   "Boost Channel"
  ],
@@ -85,8 +97,21 @@
  "BoostersInfoDescription": [
   "Your channel is currently boosted by these users."
  ],
+ "BoostersInfoGroupDescription": [
+  "Your group is currently boosted by these users."
+ ],
  "BoostingBoostAgain": [
   "Boost Again"
+ ],
+ "BoostingBoostForChannels": [
+  "Boosts for Channels"
+ ],
+ "BoostingBoostForChannelsInfo": [
+  "Subscribers of your channel can **boost** it so that it **levels up** and gets **exclusive features**."
+ ],
+ "BoostingBoostsCount": [
+  "%1$d Boost",
+  "%1$d Boosts"
  ],
  "BoostingEnableStories": [
   "Enable Stories"
@@ -97,8 +122,17 @@
  "BoostingEnableStoriesForChannel2": [
   "Enable stories for this channel"
  ],
+ "BoostingExpires": [
+  "boost expires on %s"
+ ],
  "BoostingGetMoreBoostByGifting": [
   "To boost **%1$s**, get more boosts by gifting **Telegram Premium** to a friend."
+ ],
+ "BoostingGiveaway": [
+  "Giveaway"
+ ],
+ "BoostingGiveawayCreated": [
+  "Giveaway created"
  ],
  "BoostingIncreaseLevel": [
   "Increase Story Limit"
@@ -111,6 +145,9 @@
  ],
  "BoostsExisting": [
   "Active Boosts"
+ ],
+ "BoostsExpireOn": [
+  "boosts expire on %s"
  ],
  "BoostsLevel": [
   "Level %d"
@@ -129,6 +166,9 @@
  ],
  "CachedStory": [
   "cached story"
+ ],
+ "Cancel": [
+  "Cancel"
  ],
  "CantBoostTooOften": [
   "Can't boost too often!"
@@ -161,6 +201,9 @@
  "ChannelNeedBoostsDescriptionNextLevel": [
   "Your channel needs %1$s to post %2$s per day.Ask your Premium subscribers to boost your channel with this link:"
  ],
+ "Comment": [
+  "Comment"
+ ],
  "CommentFor": [
   "Comment for ⭐️%s"
  ],
@@ -169,6 +212,9 @@
  ],
  "CreateMultipleStories": [
   "Create Multiple Stories"
+ ],
+ "Delete": [
+  "Delete"
  ],
  "DeleteStoriesSubtitle": [
   "Are you sure you want to delete %d story?",
@@ -186,17 +232,26 @@
  "DeletedFromYourContacts": [
   "%s deleted from your contacts"
  ],
+ "Discard": [
+  "Discard"
+ ],
  "DiscardChanges": [
   "Discard changes"
  ],
  "DoNotLinkPreview": [
   "Do Not Preview"
  ],
+ "EditBotPreview": [
+  "Edit Preview"
+ ],
  "EditStory": [
   "Edit Story"
  ],
  "EditedMessage": [
   "edited"
+ ],
+ "Emoji": [
+  "Emoji"
  ],
  "EnableStealthMode": [
   "Enable Stealth Mode"
@@ -224,6 +279,9 @@
  ],
  "FailedToUploadStory": [
   "failed to upload"
+ ],
+ "FeaturesBtn": [
+  "Features"
  ],
  "FilterStories": [
   "Stories"
@@ -282,8 +340,17 @@
   "Tap here to view your %d story",
   "Tap here to view your %d stories"
  ],
+ "IVInteractionsChartTitle": [
+  "IV Interactions"
+ ],
  "IncreaseLimit": [
   "Increase Limit"
+ ],
+ "LastSeenFormatted": [
+  "last seen %1$s"
+ ],
+ "Lately": [
+  "last seen recently"
  ],
  "LearnMore": [
   "Learn More"
@@ -308,6 +375,12 @@
  ],
  "LimitReachedStoriesWeeklyPremium": [
   "Sorry, you can't post more than **%1$d** stories per week."
+ ],
+ "LinkActionCopy": [
+  "Copy"
+ ],
+ "LinkActionShare": [
+  "Share"
  ],
  "LinkForBoosting": [
   "Link for boosting"
@@ -449,8 +522,25 @@
   "%d story from this location",
   "%d stories from this location"
  ],
+ "Members": [
+  "%1$d member",
+  "%1$d members"
+ ],
+ "MembersLanguageChartTitle": [
+  "Members' primary language"
+ ],
  "MessageSent": [
   "Message sent."
+ ],
+ "MinutesAgo": [
+  "%1$d minute ago",
+  "%1$d minutes ago"
+ ],
+ "Monetization": [
+  "Monetization"
+ ],
+ "MonetizationTransactionsTON": [
+  "Gram Transactions"
  ],
  "MoreBoosts": [
   "**%d** more boost",
@@ -481,6 +571,9 @@
  "NoPublicStoriesTitle": [
   "No public stories"
  ],
+ "NoPublicStoriesTitle2": [
+  "No posts yet…"
+ ],
  "NoReactions": [
   "No reactions"
  ],
@@ -490,8 +583,14 @@
  "NoStoriesSubtitle": [
   "Open the 'Archive' tab to select stories you want to be displayed on your profile."
  ],
+ "NoStoriesSubtitle2": [
+  "Publish photos and videos to display on your profile page"
+ ],
  "NoStoriesTitle": [
   "No posted stories"
+ ],
+ "NoViews": [
+  "No views"
  ],
  "NoViewsStub": [
   "No one has viewed this story so far."
@@ -499,14 +598,14 @@
  "NobodyViews": [
   "No views yet"
  ],
+ "NobodyViewsArchived": [
+  "No views available"
+ ],
  "NotificationChannelStory": [
   "%s shared a story"
  ],
  "NotificationChatStory": [
   "%s shared a story to the group"
- ],
- "NotificationStories": [
-  "Stories"
  ],
  "NotificationStory": [
   "%s shared a story with you"
@@ -547,6 +646,9 @@
  "NotifyMeAboutNewStories": [
   "New Stories"
  ],
+ "OK": [
+  "OK"
+ ],
  "OpenChannel2": [
   "Open Channel"
  ],
@@ -570,6 +672,9 @@
  ],
  "PipMinimize": [
   "Minimize"
+ ],
+ "PremiumMembers": [
+  "Premium members"
  ],
  "PremiumNeeded": [
   "Premium needed"
@@ -733,6 +838,9 @@
  "SavedStories": [
   "Posted Stories"
  ],
+ "Search": [
+  "Search"
+ ],
  "SearchImagesType": [
   "Type to search."
  ],
@@ -789,6 +897,13 @@
  "SortByTime": [
   "Newest First"
  ],
+ "Speed": [
+  "Speed"
+ ],
+ "Stars": [
+  "%d Star",
+  "%d Stars"
+ ],
  "StarsAddHighlightedMessage": [
   "Add ⭐️%s"
  ],
@@ -797,6 +912,9 @@
  ],
  "StarsReactionSend": [
   "Send ⭐️%s"
+ ],
+ "StarsTransactionAds": [
+  "Ads"
  ],
  "StatisticOverview": [
   "Overview"
@@ -815,12 +933,6 @@
  ],
  "StealthModeButton": [
   "Hide My View"
- ],
- "StealthModeConfirmMessage": [
-  "If you send a reply or reaction, the creator of the story will see you in the list of viewers."
- ],
- "StealthModeConfirmTitle": [
-  "You are in Stealth Mode now"
  ],
  "StealthModeCooldownHint": [
   "Please wait until **Stealth Mode** is ready to use again."
@@ -849,12 +961,18 @@
  "StoriesAlbum": [
   "Album"
  ],
+ "StoriesAlbumAddToAlbum": [
+  "Add to Album"
+ ],
  "StoriesAlbumCount": [
   "%d Album",
   "%d Albums"
  ],
  "StoriesAlbumNameAllStories": [
   "All Stories"
+ ],
+ "StoriesAlbumNewAlbum": [
+  "New Album"
  ],
  "StoriesCollage": [
   "Combine into Collage"
@@ -903,9 +1021,6 @@
  "StoriesMovedToContacts": [
   "Stories of **%s** were moved to the **Archive**."
  ],
- "StoriesMovedToDialogs": [
-  "Stories of **%s** were moved to **Chats**."
- ],
  "StoriesPinLimit": [
   "",
   "You can’t pin more than %d posts."
@@ -921,18 +1036,12 @@
  "StoriesPremiumHint": [
   "Posting stories is currently available only to subscribers of **Telegram Premium**."
  ],
- "StoriesPremiumHint2": [
-  "Posting stories is currently available only to subscribers of **Telegram Premium**."
- ],
  "StoriesRemoveFromRecent": [
   "Remove from Recent"
  ],
  "StoriesSelected": [
   "%d Selected",
   "%d Selected"
- ],
- "StoriesSoundEnabled": [
-  "Stories"
  ],
  "StoriesTooMuch": [
   "You can't post more than **%d story** in **24 hours**.",
@@ -997,6 +1106,9 @@
  ],
  "StoryCameraSavedDualFrontHint": [
   "Tap here to disable the selfie camera"
+ ],
+ "StoryChannelDisableKeep": [
+  "The story will disappear after it expires."
  ],
  "StoryChannelEnableKeep": [
   "Users will see this story on the channel page even after it expires."
@@ -1077,6 +1189,9 @@
  "StoryEditCoverMenu": [
   "Edit Cover"
  ],
+ "StoryEditWaitUpload": [
+  "Wait until current upload is complete"
+ ],
  "StoryEnableKeep": [
   "Users allowed to view your story will see it on your profile even after it expires."
  ],
@@ -1094,6 +1209,12 @@
  ],
  "StoryGroupReactionsHint": [
   "Send reaction as a message"
+ ],
+ "StoryGroupRepliesLocked": [
+  "Comments restricted"
+ ],
+ "StoryHidAccount": [
+  "This account was hidden by the user"
  ],
  "StoryHidFromToast": [
   "%s will not be able to see your stories."
@@ -1176,6 +1297,10 @@
  ],
  "StoryLiveAllowComments": [
   "Allow Comments"
+ ],
+ "StoryLiveBlockList": [
+  "**%d person** will never see your Live Stories.",
+  "**%d people** will never see your Live Stories."
  ],
  "StoryLiveBlockListEmpty": [
   "**Select people** who will never see your Live Stories."
@@ -1288,12 +1413,6 @@
  ],
  "StoryPremiumWidgets": [
   "Subscribe to **Telegram Premium** to add up to 5 reaction stickers to a story."
- ],
- "StoryPrivacyAlertAsMessageSubtitle": [
-  "Choose recipients"
- ],
- "StoryPrivacyAlertAsMessageTitle": [
-  "Send as message"
  ],
  "StoryPrivacyAlertBlocklistSubtitle": [
   "Select people"
@@ -1471,12 +1590,6 @@
  "StoryReplyDisabled": [
   "You can’t reply to this story"
  ],
- "StoryRestrictions": [
-  "Privacy Restrictions"
- ],
- "StoryRestrictionsInfo": [
-  "The privacy settings of your story will prevent some users you tagged (%s) from viewing it."
- ],
  "StoryRoundRemove": [
   "Remove Video"
  ],
@@ -1502,9 +1615,6 @@
  "StoryShared": [
   "Story shared"
  ],
- "StorySharedTo": [
-  "Story forwarded to **%s**."
- ],
  "StorySharedToAllContacts": [
   "This story is now shown to all your contacts."
  ],
@@ -1521,13 +1631,6 @@
  ],
  "StorySharedToEveryone": [
   "This story is now shown to everyone."
- ],
- "StorySharedToManyChats": [
-  "Story forwarded to **a chat**.",
-  "Story forwarded to **%1$d chats**."
- ],
- "StorySharedToSavedMessages": [
-  "Story forwarded to **Saved Messages**"
  ],
  "StoryShowBackTo": [
   "Do Not Hide My Stories From %s"
@@ -1595,11 +1698,30 @@
  "Streaming": [
   "Streaming"
  ],
+ "Subscribers": [
+  "%1$d subscriber",
+  "%1$d subscribers"
+ ],
+ "TodayAtFormatted": [
+  "at %1$s"
+ ],
+ "TodayAtFormattedWithToday": [
+  "today at %1$s"
+ ],
  "TryAgain": [
   "Try Again"
  ],
+ "TypeMessage": [
+  "Message"
+ ],
  "UnarchiveStories": [
   "Unhide Stories"
+ ],
+ "Undo": [
+  "UNDO"
+ ],
+ "UnlockPremium": [
+  "Subscribe to **Telegram Premium** to unlock this and many other features."
  ],
  "UnlockStealthMode": [
   "Unlock Stealth Mode"
@@ -1619,14 +1741,20 @@
  "UsersDeselectAll": [
   "Deselect All"
  ],
+ "VideoSpeedCustom": [
+  "Custom %s"
+ ],
+ "VideoSpeedNormal": [
+  "Normal"
+ ],
+ "VideoSpeedSlow": [
+  "Slow"
+ ],
  "ViewAnonymously": [
   "ViewAnonymously"
  ],
  "ViewStatistics": [
   "View Statistics"
- ],
- "ViewStory": [
-  "View Story"
  ],
  "Viewers": [
   "Viewers"
@@ -1646,6 +1774,9 @@
  ],
  "VoipChatStreamWithAnotherAppDescriptionStory": [
   "Once you start broadcasting in your streaming app, tap Connect Stream below."
+ ],
+ "VoipGroupPersonalAccount": [
+  "personal account"
  ],
  "VoipStreamStart": [
   "To stream video with another app,enter the server URL and Stream Keyin your streaming app."

@@ -1885,6 +1885,12 @@
  "lng_bot_webview_failed": [
   "Could not initialize WebView."
  ],
+ "lng_bot_webview_vulnerable_text": [
+  "The WebKitGTK library on your system is outdated and is known to be **vulnerable**.Continue only if you **fully trust** {bot}. Otherwise it may **take control of your computer**."
+ ],
+ "lng_bot_webview_vulnerable_title": [
+  "Security warning"
+ ],
  "lng_bots_create_limit": [
   "Subscribe to {link} to create up to {premium_count} bots, or delete one of your **{count}** bot via {bot}.",
   "Subscribe to {link} to create up to {premium_count} bots, or delete one of your **{count}** bots via {bot}."
@@ -3230,8 +3236,14 @@
  "lng_gift_buy_onchain_gas": [
   "Gas"
  ],
+ "lng_gift_buy_onchain_move_pending": [
+  "The gift will appear in My Gifts once the transfer is confirmed. If the transfer fails, it will stay in {path}."
+ ],
  "lng_gift_buy_onchain_network_fee": [
   "Network fee"
+ ],
+ "lng_gift_buy_onchain_network_fee_approx": [
+  "Network fee: ~{amount} Grams"
  ],
  "lng_gift_buy_onchain_not_for_sale": [
   "This gift is no longer for sale."
@@ -3272,8 +3284,17 @@
  "lng_gift_craft_another_button": [
   "Craft Another Gift"
  ],
+ "lng_gift_craft_confirming_about": [
+  "You can craft once it's done."
+ ],
+ "lng_gift_craft_confirming_title": [
+  "Confirming purchase…"
+ ],
  "lng_gift_craft_failed": [
   "Crafting failed. Gifts consumed :("
+ ],
+ "lng_gift_craft_purchasing": [
+  "Purchase in progress..."
  ],
  "lng_gift_craft_search_none": [
   "Could not find other gifts from this collection."
@@ -4078,6 +4099,18 @@
  ],
  "lng_mac_touchbar_favorite_stickers": [
   "Favorite stickers"
+ ],
+ "lng_mac_touchbar_picture_in_picture": [
+  "Picture in Picture"
+ ],
+ "lng_mac_touchbar_rotate": [
+  "Rotate left"
+ ],
+ "lng_mac_touchbar_seek_bar": [
+  "Seek bar"
+ ],
+ "lng_mac_touchbar_track_position": [
+  "Playback position"
  ],
  "lng_main_menu": [
   "Main menu"
@@ -7544,6 +7577,9 @@
  ],
  "lng_wallet_connect_request_preview": [
   "Preview"
+ ],
+ "lng_wallet_connect_request_preview_about": [
+  "This preview is an estimate. Incoming transfers are not guaranteed."
  ],
  "lng_wallet_connect_request_recipients": [
   "{count} recipient",

@@ -1,4 +1,10 @@
 {
+ "ALongTimeAgo": [
+  "last seen a long time ago"
+ ],
+ "AddAccount": [
+  "Add Account"
+ ],
  "AddBirthday": [
   "Add Birthday"
  ],
@@ -17,11 +23,30 @@
  "AddShortcut": [
   "Add to Home Screen"
  ],
+ "AddToContacts": [
+  "Add to contacts"
+ ],
+ "AddToGroupOrChannel": [
+  "Add to Group or Channel"
+ ],
  "AddToTheGroup": [
   "Add %1$s to the group?"
  ],
  "AddToTheGroupForwardCount": [
   "Number of previous messages to forward:"
+ ],
+ "AddedSubscribersToChannel": [
+  "",
+  "**%d subscribers** added to the channel"
+ ],
+ "AgentProviderConnected": [
+  "%1$s connected!"
+ ],
+ "AgentStart": [
+  "Start"
+ ],
+ "AnonymousNumber": [
+  "Collectible Number"
  ],
  "AreYouSureBlockContact": [
   "Are you sure you want to block this contact?"
@@ -46,6 +71,9 @@
  ],
  "AreYouSureUnblockContact": [
   "Are you sure you want to unblock this user?"
+ ],
+ "AttachLocation": [
+  "Location"
  ],
  "AudioAddToProfile": [
   "Add to Profile"
@@ -80,11 +108,20 @@
  "AudioSaveToSavedMessagesSaved": [
   "Audio sent to Saved Messages."
  ],
+ "AutoDeleteHintOffText": [
+  "Auto-delete is now disabled."
+ ],
+ "AutoDeleteHintOnText": [
+  "New messages in this chat will be automatically deleted after %1$s."
+ ],
  "AutoDeletePopupTitle": [
   "Auto-Delete"
  ],
  "BanFromTheGroup": [
   "BAN FROM THE GROUP"
+ ],
+ "BanFromTheGroupNoCaps": [
+  "Ban from the group"
  ],
  "BirthdayClearMessage": [
   "Are you sure you want to remove your birthday from your profile?"
@@ -97,6 +134,28 @@
  ],
  "BlockUser": [
   "Block user"
+ ],
+ "Bot": [
+  "bot"
+ ],
+ "BotAddToGroupOrChannelInfo": [
+  "This bot is able to manage a group or channel."
+ ],
+ "BotInviteToBot": [
+  "Invite to Bot"
+ ],
+ "BotProfilePermissions": [
+  "Allow access to"
+ ],
+ "BotRemoveVerificationText": [
+  "This account is already verified by you.Do you want to revoke verification?"
+ ],
+ "BotRemoveVerificationTitle": [
+  "Remove verification"
+ ],
+ "BotUsers": [
+  "%d monthly user",
+  "%d monthly users"
  ],
  "Bots": [
   "%1$d bot",
@@ -192,8 +251,14 @@
  "Cancel": [
   "Cancel"
  ],
+ "ChannelAdminSettings": [
+  "Channel Settings"
+ ],
  "ChannelAutotranslation": [
   "Auto-Translate Messages"
+ ],
+ "ChannelSubscribers": [
+  "Subscribers"
  ],
  "CheckPhoneNumberYes2": [
   "👍 Yes"
@@ -217,14 +282,30 @@
  "Copy": [
   "Copy"
  ],
+ "CopyLink": [
+  "Copy Link"
+ ],
+ "Create": [
+  "Create"
+ ],
+ "CreateGroupWith": [
+  "Create Group with %1$s"
+ ],
  "CustomAvatarTooltip": [
   "photo set by you"
  ],
  "CustomNotifications": [
   "Custom Notifications"
  ],
+ "Days": [
+  "%1$d day",
+  "%1$d days"
+ ],
  "DefaultRingtone": [
   "Default"
+ ],
+ "Delete": [
+  "Delete"
  ],
  "DeleteAlertReaction": [
   "Are you sure you want to delete the reaction from this user?"
@@ -240,6 +321,12 @@
  ],
  "DescriptionMore": [
   "more"
+ ],
+ "DescriptionPlaceholder": [
+  "Description"
+ ],
+ "DisableSharing": [
+  "Disable Sharing"
  ],
  "EditAccountInfo2": [
   "Account"
@@ -358,8 +445,17 @@
  "EditProfileName": [
   "Your name"
  ],
+ "EnableSharing": [
+  "Enable Sharing"
+ ],
+ "EncryptionKey": [
+  "Encryption Key"
+ ],
  "EventLogOriginalCaptionEmpty": [
   "Empty"
+ ],
+ "FakeMessage": [
+  "FAKE"
  ],
  "FallbackTooltip": [
   "public photo"
@@ -393,6 +489,9 @@
  ],
  "General": [
   "General"
+ ],
+ "Gift2ActionResell": [
+  "Sell"
  ],
  "Gift2ActionShare": [
   "Share"
@@ -434,8 +533,26 @@
  "Gift2AttributeModel": [
   "Model"
  ],
+ "Gift2AttributeOriginalDetails": [
+  "Gifted by %1$s to %2$s on %3$s."
+ ],
+ "Gift2AttributeOriginalDetailsComment": [
+  "Gifted by %1$s to %2$s on %3$s with the comment: \"%4$s\""
+ ],
+ "Gift2AttributeOriginalDetailsNoSender": [
+  "Gifted to %1$s on %2$s."
+ ],
+ "Gift2AttributeOriginalDetailsSelf": [
+  "Saved by %1$s on %2$s."
+ ],
+ "Gift2AttributeOriginalDetailsSelfComment": [
+  "Gifted by %1$s on %2$s with the comment: \"%3$s\""
+ ],
  "Gift2AttributeSymbol": [
   "Symbol"
+ ],
+ "Gift2Availability": [
+  "Availability"
  ],
  "Gift2BuyDoPrice": [
   "Buy for ⭐️%d"
@@ -515,8 +632,14 @@
  "Gift2ExportTONFragmentTitle": [
   "Manage with Fragment"
  ],
+ "Gift2HideFromProfile": [
+  "Hide from Profile"
+ ],
  "Gift2HideGift": [
   "Hide"
+ ],
+ "Gift2InBlockchain": [
+  "This gift is on the TON Blockchain. **View >**"
  ],
  "Gift2Limited1OfRibbon": [
   "1 of %s"
@@ -526,6 +649,9 @@
  ],
  "Gift2MadePrivateTitle": [
   "Gift Hidden"
+ ],
+ "Gift2MadePublicTitle": [
+  "Gift Shown"
  ],
  "Gift2MovedToWallet": [
   "Gift moved to your wallet."
@@ -655,6 +781,12 @@
  "Gift2TransferToTONAlertTitle": [
   "Security Check"
  ],
+ "Gift2TransferToTONSetPassword": [
+  "Set Password"
+ ],
+ "Gift2TransferredTitle": [
+  "Gift Transferred"
+ ],
  "Gift2UnlistText": [
   "Are you sure you want to unlist your gift?"
  ],
@@ -673,8 +805,14 @@
  "Gift2UnpinAlertTitle": [
   "Too Many Pinned Gifts"
  ],
+ "Gift2Unpinned": [
+  "Gift unpinned"
+ ],
  "Gift2Unwear": [
   "Take Off"
+ ],
+ "Gift2UpgradedTitle": [
+  "Gift Upgraded"
  ],
  "Gift2Wear": [
   "Wear"
@@ -713,6 +851,12 @@
   "Gift Collection forwarded to **a chat**.",
   "Gift Collection forwarded to **%1$d chats**."
  ],
+ "GiftCraftButtonNext": [
+  "Craft New Gift"
+ ],
+ "GiftCrafted": [
+  "crafted"
+ ],
  "GiftOfferDuration": [
   "Offer Duration"
  ],
@@ -723,11 +867,78 @@
  "GiftOfferToBuyMenu": [
   "Offer to buy"
  ],
+ "GiftOnSale": [
+  "On sale for %s"
+ ],
+ "GiftOnchainGramAmount": [
+  "%s Gram"
+ ],
+ "GiftOnchainOfferDecline": [
+  "Decline"
+ ],
+ "GiftOnchainOfferRowPlatformFee": [
+  "Platform fee"
+ ],
+ "GiftOnchainOfferSellButton": [
+  "Sell"
+ ],
+ "GiftOnchainOfferSellText": [
+  "Sell **%1$s**for **%2$s**?"
+ ],
+ "GiftOnchainOfferSellTitle": [
+  "Confirm Sale"
+ ],
+ "GiftOnchainRowContractFee": [
+  "Contract fee"
+ ],
+ "GiftOnchainRowPrice": [
+  "Price"
+ ],
+ "GiftOnchainRowYouReceive": [
+  "You receive"
+ ],
+ "GiftOnchainTransferUnlistFirst": [
+  "This gift is on sale. Remove it from sale first to transfer it."
+ ],
+ "GiftOnchainUnlistConfirmText": [
+  "The gift will be removed from sale on Fragment and stay in your wallet."
+ ],
+ "GiftOnchainUnlistConfirmTextFixed": [
+  "The gift will be removed from sale and stay in your wallet."
+ ],
  "GiftPremium": [
   "Gift Premium"
  ],
+ "GiftRarityEpic": [
+  "epic"
+ ],
+ "GiftRarityLegendary": [
+  "legendary"
+ ],
+ "GiftRarityRare": [
+  "rare"
+ ],
+ "GiftRarityUncommon": [
+  "uncommon"
+ ],
+ "GiftSelfTopAction": [
+  "You bought this gift on **%1$s**"
+ ],
+ "GiftSelfTopActionCrafted": [
+  "You crafted this gift on **%1$s**"
+ ],
+ "GiftTopAction": [
+  "**%1$s** sent you this gift on **%2$s**"
+ ],
+ "GiftTopActionFromTo": [
+  "**%1$s** sent this gift to **%2$s** on **%3$s**"
+ ],
  "GiftsBirthdaySetup": [
   "Add Your Birthday"
+ ],
+ "GiftsPinLimit": [
+  "You can't pin more than %d gift.",
+  "You can't pin more than %d gifts."
  ],
  "GraceSuggestionButton": [
   "Restore Subscription"
@@ -748,8 +959,18 @@
   "Remove Story from Album",
   "Remove Stories from Album"
  ],
+ "Hours": [
+  "%1$d hour",
+  "%1$d hours"
+ ],
  "Info": [
   "Info"
+ ],
+ "InviteLink": [
+  "Invite Link"
+ ],
+ "InviteLinkPrivate": [
+  "This topic link will only work for group members"
  ],
  "InviteToGroupError": [
   "Sorry, you can't add this user to groups because of their privacy settings."
@@ -760,11 +981,39 @@
  "LastSeen": [
   "last seen"
  ],
+ "LastSeenDateFormatted": [
+  "last seen %1$s"
+ ],
+ "LastSeenFormatted": [
+  "last seen %1$s"
+ ],
+ "Lately": [
+  "last seen recently"
+ ],
+ "LinkSharedTo": [
+  "Link forwarded to **%s**."
+ ],
+ "LinkSharedToManyChats": [
+  "Link forwarded to **a chat**.",
+  "Link forwarded to **%1$d chats**."
+ ],
+ "LinkSharedToSavedMessages": [
+  "Link forwarded to **Saved Messages**"
+ ],
+ "LogOut": [
+  "Log Out"
+ ],
  "LoginEmailResetPremiumRequiredMessage": [
   "Due to the high cost of SMS in your country, you need a **Telegram Premium** account to immediately reset this email via an SMS code.You can ask a friend to gift a Premium subscription for your account **%1$s**"
  ],
  "LoginEmailResetPremiumRequiredTitle": [
   "Telegram Premium Required"
+ ],
+ "MainProfilePhotoSetHint": [
+  "This is your main profile photo now."
+ ],
+ "MainProfileVideoSetHint": [
+  "This is your main profile photo now."
  ],
  "MediaShowPhotos": [
   "Show Photos"
@@ -777,6 +1026,16 @@
  ],
  "MediaZoomOut": [
   "Zoom Out"
+ ],
+ "MegaLocation": [
+  "Location-based Group"
+ ],
+ "Members": [
+  "%1$d member",
+  "%1$d members"
+ ],
+ "MessageLifetime": [
+  "Self-Destruct Timer"
  ],
  "MessagePreview": [
   "Show Message Previews"
@@ -847,11 +1106,23 @@
  "NotificationsTurnOn": [
   "Turn On"
  ],
+ "NowInContacts": [
+  "%1$s is now in your contacts."
+ ],
  "NumberUnknown": [
   "Unknown"
  ],
  "OK": [
   "OK"
+ ],
+ "Online": [
+  "online"
+ ],
+ "OpenFragment": [
+  "Open Fragment"
+ ],
+ "PhoneCopied": [
+  "Phone copied to clipboard"
  ],
  "PhoneHidden": [
   "Unknown"
@@ -940,12 +1211,25 @@
  "ProfileBirthdayTodayValue": [
   "🎂 %1$s"
  ],
+ "ProfileBirthdayTodayValueYear": [
+  "",
+  "🎂 %2$s (%1$d years old)"
+ ],
  "ProfileBirthdayValue": [
   "%1$s"
  ],
  "ProfileBirthdayValueYear": [
   "",
   "%2$s (%1$d years old)"
+ ],
+ "ProfileBotOpenApp": [
+  "Open App"
+ ],
+ "ProfileBotOpenAppInfo": [
+  "By launching this mini app, you agree to the **Terms of Service for Mini Apps**."
+ ],
+ "ProfileBotOpenAppInfoOwner": [
+  "By publishing this mini app, you agree to the **Telegram Terms of Service for Developers**."
  ],
  "ProfileButtonMute": [
   "Mute"
@@ -1002,6 +1286,9 @@
  "ProfileGiftsSend": [
   "Send Gifts to Friends"
  ],
+ "ProfileGiftsSendChannel": [
+  "Send Gifts to Channel"
+ ],
  "ProfileGiftsSendUser": [
   "Send a Gift to %s"
  ],
@@ -1028,6 +1315,9 @@
  ],
  "ProfileLocationView": [
   "View location"
+ ],
+ "ProfileMyStoriesTab": [
+  "Posted"
  ],
  "ProfileNotes": [
   "Notes"
@@ -1059,6 +1349,23 @@
  "ProfileStories": [
   "Posts"
  ],
+ "ProfileStoriesArchive": [
+  "Story Archive"
+ ],
+ "ProfileStoriesArchiveCount": [
+  "%d archived story",
+  "%d archived stories"
+ ],
+ "ProfileStoriesArchiveHint": [
+  "Only you can see archived stories unless you choose to post them to your profile."
+ ],
+ "ProfileStoriesArchiveTab": [
+  "Archive"
+ ],
+ "ProfileStoriesCount": [
+  "%d story",
+  "%d stories"
+ ],
  "ProfileStoriesCountZero": [
   "no stories"
  ],
@@ -1076,6 +1383,9 @@
  ],
  "QrBrowseGifts": [
   "Browse Gifts"
+ ],
+ "QrCreatingLink": [
+  "Creating link…"
  ],
  "QrEmojiPresets": [
   "Presets"
@@ -1146,8 +1456,14 @@
  "Remove": [
   "Remove"
  ],
+ "Rename": [
+  "Rename"
+ ],
  "ReportAlertReaction": [
   "Are you sure you want to report reactions from this user?"
+ ],
+ "ReportBot": [
+  "Report"
  ],
  "ReportProfilePhoto": [
   "Report"
@@ -1161,6 +1477,16 @@
  "ResellGiftBuy": [
   "Buy for ⭐️%d",
   "Buy for ⭐️%d"
+ ],
+ "ResellGiftBuyEq": [
+  "Equal to ⭐️%d",
+  "Equal to ⭐️%d"
+ ],
+ "ResellGiftBuyOrTON": [
+  "or ⭐️%s GRAM"
+ ],
+ "ResellGiftBuyTON": [
+  "Buy for ⭐️%s Grams"
  ],
  "ResellGiftInfoMin": [
   "Minimum price is %d Star.",
@@ -1180,6 +1506,9 @@
  ],
  "ScanQrCode": [
   "Scan QR Code"
+ ],
+ "SendMessageLocation": [
+  "Send Message"
  ],
  "SetAsMain": [
   "Set as Main"
@@ -1214,14 +1543,26 @@
  "SetSuggestedVideoTooltip": [
   "%s suggests this photo for your Telegram profile."
  ],
+ "SetUserPhotoAlertMessage": [
+  "Do you want to set this photo for **%1$s**? It will replace any photo %2$s sets – only you will see it."
+ ],
  "SetUserPhotoSelfAlertMessage": [
   "Do you want to set this as your profile photo?"
  ],
  "SetVideo": [
   "Set Photo"
  ],
+ "Settings": [
+  "Settings"
+ ],
  "SettingsAccounts": [
   "Accounts"
+ ],
+ "ShareContact": [
+  "Share contact"
+ ],
+ "ShareFile": [
+  "Share"
  ],
  "ShareQrCode": [
   "Share QR Code"
@@ -1232,7 +1573,19 @@
  "SharedContent": [
   "Shared content"
  ],
+ "SharedFilesTab2": [
+  "Files"
+ ],
+ "SharedGIFsTab2": [
+  "GIFs"
+ ],
+ "SharedGroupsTab2": [
+  "Groups"
+ ],
  "SharedLinks": [
+  "Links"
+ ],
+ "SharedLinksTab2": [
   "Links"
  ],
  "SharedMedia": [
@@ -1241,8 +1594,17 @@
  "SharedMediaFastScrollHint": [
   "You can hold and move this bar for faster scrolling."
  ],
+ "SharedMediaTab2": [
+  "Media"
+ ],
+ "SharedMusicTab2": [
+  "Music"
+ ],
  "SharedPhotosAndVideos": [
   "Photos and videos"
+ ],
+ "SharedVoiceTab2": [
+  "Voice"
  ],
  "ShowInChat": [
   "Show in chat"
@@ -1285,6 +1647,9 @@
   "%d point is pending.",
   "%d points are pending."
  ],
+ "StarRatingFuturePendingPointsPreview": [
+  "**Preview >**"
+ ],
  "StarRatingFuturePendingPointsPreviewBack": [
   "**Back >**"
  ],
@@ -1301,6 +1666,13 @@
  ],
  "StarRatingLevelNegative": [
   "Negative Rating"
+ ],
+ "StarRatingLevelNegativeOther": [
+  "A negative rating indicates that **%1$s’s** payments are unreliable."
+ ],
+ "StarRatingLevelNegativeYou": [
+  "A negative rating indicates that your payments are unreliable. Spend **%1$d Star** to fix this issue.",
+  "A negative rating indicates that your payments are unreliable. Spend **%1$d Stars** to fix this issue."
  ],
  "StarRatingSelfDescription": [
   "This rating reflects your activityon Telegram. It is based on:"
@@ -1322,6 +1694,9 @@
  ],
  "StartEncryptedChat": [
   "Start Secret Chat"
+ ],
+ "StoriesAddPost": [
+  "Add a post"
  ],
  "StoriesAlbumAddAlbum": [
   "Add Album"
@@ -1383,12 +1758,23 @@
  "StoriesAlbumTitleInputHint": [
   "Title"
  ],
+ "StoriesSoundEnabled": [
+  "Stories"
+ ],
  "StoryAddedToAlbumTitle": [
   "%d story saved to **%s**",
   "%d stories saved to **%s**"
  ],
  "StoryAddedToAlbumX": [
   "This story has been added to **%s** album."
+ ],
+ "StoryArchived": [
+  "%d story removed from your profile",
+  "%d stories removed from your profile"
+ ],
+ "Subscribers": [
+  "%1$d subscriber",
+  "%1$d subscribers"
  ],
  "SuggestUserPhoto": [
   "Suggest Photo for %s"
@@ -1399,11 +1785,29 @@
  "SuggestedVideo": [
   "Suggested Photo"
  ],
+ "TapToChangePhone": [
+  "Tap to change phone number"
+ ],
+ "TextCopied": [
+  "Text copied to clipboard."
+ ],
  "TodayAtFormatted": [
   "at %1$s"
  ],
  "Unblock": [
   "Unblock user"
+ ],
+ "Understood": [
+  "👌 Understood"
+ ],
+ "UniqueGiftFrom": [
+  "From **%s**"
+ ],
+ "UniqueGiftNotFound": [
+  "Gift not found."
+ ],
+ "UserBio": [
+  "Bio"
  ],
  "UserBioInfo": [
   "You can add a few lines about yourself. Choose who can see your bio in Settings."
@@ -1450,8 +1854,17 @@
  "UserProfileHint": [
   "Choose a color and a logo for your profile"
  ],
+ "UserProfileHint2": [
+  "You can change the color of your name and customize replies to you. **Change >**"
+ ],
  "UserProfileIcon": [
   "Add Icons to Profile"
+ ],
+ "UserReplyIconOff": [
+  "Off"
+ ],
+ "UserSetAsAdminHint": [
+  "**%1$s** promoted to admin."
  ],
  "UserSetPhoto": [
   "Set photo for %s"
@@ -1467,6 +1880,12 @@
  ],
  "UserUnblocked": [
   "User unblocked."
+ ],
+ "Username": [
+  "Username"
+ ],
+ "UsernameAlso": [
+  "also %1$s"
  ],
  "Vibrate": [
   "Vibrate"
@@ -1497,5 +1916,29 @@
  ],
  "VoipSettingsRingtone": [
   "Ringtone"
+ ],
+ "WalletGiftAddToCard": [
+  "Add to Card"
+ ],
+ "WalletGiftApplyColor": [
+  "Apply Color"
+ ],
+ "WalletGiftRemoveColor": [
+  "Remove Color"
+ ],
+ "WalletGiftRemoveFromCard": [
+  "Remove from Card"
+ ],
+ "WalletSendMoney": [
+  "Send Money"
+ ],
+ "WithinAWeek": [
+  "last seen within a week"
+ ],
+ "Yesterday": [
+  "yesterday"
+ ],
+ "YourBioChanged": [
+  "Bio updated."
  ]
 }

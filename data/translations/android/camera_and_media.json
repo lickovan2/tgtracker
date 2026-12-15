@@ -1,4 +1,7 @@
 {
+ "ALongTimeAgo": [
+  "last seen a long time ago"
+ ],
  "Add": [
   "Add"
  ],
@@ -20,6 +23,33 @@
  "AddCaption": [
   "Add a caption..."
  ],
+ "AddManyEmojiPacksCount": [
+  "Add emoji set",
+  "Add %1$d emoji sets"
+ ],
+ "AddManyMembersAlertNamesText": [
+  "Are you sure you want to add member to **%2$s**?",
+  "Are you sure you want to add %1$d members to **%2$s**?"
+ ],
+ "AddManyMembersAlertTitle": [
+  "Add member",
+  "Add %1$d members"
+ ],
+ "AddToContacts": [
+  "Add to contacts"
+ ],
+ "AddToGroupOrChannel": [
+  "Add to Group or Channel"
+ ],
+ "AddToTheGroupAlertText": [
+  "Do you want to add **%1$s** to the group **%2$s**?"
+ ],
+ "AddToTheGroupAlertTitle": [
+  "Add bot"
+ ],
+ "Added": [
+  "Added"
+ ],
  "AllMedia": [
   "All media"
  ],
@@ -38,6 +68,12 @@
  "AppFolderInfo": [
   "Browse the app's folder"
  ],
+ "AppName": [
+  "Telegram"
+ ],
+ "ArchivePinned": [
+  "Archive pinned"
+ ],
  "AreYouSureDeleteGIF": [
   "Are you sure you want to delete this GIF?"
  ],
@@ -47,6 +83,9 @@
  "AreYouSureDeleteGIFTitle": [
   "Delete GIF"
  ],
+ "AreYouSureDeletePhoto": [
+  "Are you sure you want to delete this photo?"
+ ],
  "AreYouSureDeletePhotoEveryone": [
   "Are you sure you want to delete this photo for everyone?"
  ],
@@ -55,6 +94,9 @@
  ],
  "ArticleDateByAuthor": [
   "%1$s by %2$s"
+ ],
+ "AttachArticle": [
+  "Article"
  ],
  "AttachContact": [
   "Contact"
@@ -68,11 +110,21 @@
  "AttachMusic": [
   "Music"
  ],
+ "AttachQuickReplies": [
+  "Replies"
+ ],
  "AudioTitle": [
   "Shared Music"
  ],
  "AudioUnknownArtist": [
   "Unknown artist"
+ ],
+ "BirthdayTodayMultipleMessage2": [
+  "Send them a Gift."
+ ],
+ "BirthdayTodayMultipleTitle": [
+  "",
+  "%d contacts have **birthdays** today! 🎂"
  ],
  "BlurLinear": [
   "Linear"
@@ -82,6 +134,35 @@
  ],
  "BlurRadial": [
   "Radial"
+ ],
+ "Bot": [
+  "bot"
+ ],
+ "BotAddToGroupOrChannelInfo": [
+  "This bot is able to manage a group or channel."
+ ],
+ "BotAlreadyAddedToAttachMenu": [
+  "This bot is already added to your attachment menu."
+ ],
+ "BotProfilePermissionEmojiStatus": [
+  "Emoji Status"
+ ],
+ "BotProfilePermissions": [
+  "Allow access to"
+ ],
+ "BotSetAttachLinkNotBot": [
+  "This link does not lead to a bot."
+ ],
+ "BotUsers": [
+  "%d monthly user",
+  "%d monthly users"
+ ],
+ "BotUsersShort": [
+  "%d user",
+  "%d users"
+ ],
+ "BusinessProfileLocation": [
+  "Location"
  ],
  "Cancel": [
   "Cancel"
@@ -95,11 +176,26 @@
  "CantPlayVideo": [
   "App was unable to play this video. Try to play it with external player?"
  ],
+ "ChannelAdminSettings": [
+  "Channel Settings"
+ ],
+ "ChannelBlacklist": [
+  "Removed Users"
+ ],
+ "ChannelPublic": [
+  "Public Channel"
+ ],
+ "ChannelSubscribers": [
+  "Subscribers"
+ ],
  "ChatCamera": [
   "Camera"
  ],
  "ChatDocument": [
   "File"
+ ],
+ "ChatEmoji": [
+  "Emoji"
  ],
  "ChatGallery": [
   "Gallery"
@@ -107,8 +203,18 @@
  "ChatLocation": [
   "Location"
  ],
+ "ChatSticker": [
+  "Sticker"
+ ],
  "ChatVideo": [
   "Video"
+ ],
+ "ChatWasMovedToMainList": [
+  "The chat was moved to your main list."
+ ],
+ "ChatsSelected": [
+  "%1$d chat",
+  "%1$d chats"
  ],
  "ChromecastStartedTo": [
   "Started streaming media to %s."
@@ -116,11 +222,21 @@
  "ClearRecentHistory": [
   "Clear History"
  ],
+ "CommonGroups": [
+  "%1$d group in common",
+  "%1$d groups in common"
+ ],
  "Contrast": [
   "Contrast"
  ],
+ "CreateGroupWith": [
+  "Create Group with %1$s"
+ ],
  "CreateLinkHeader": [
   "CREATE"
+ ],
+ "CreateSticker": [
+  "Create Sticker"
  ],
  "Crop": [
   "CROP"
@@ -154,6 +270,15 @@
  ],
  "Delete": [
   "Delete"
+ ],
+ "DeleteForAll": [
+  "Delete for all members"
+ ],
+ "DeleteForUser": [
+  "Also delete for %1$s"
+ ],
+ "DeleteReactionMenu": [
+  "Delete Reaction"
  ],
  "DiscardChanges": [
   "Discard changes"
@@ -218,6 +343,10 @@
  "Emoji8": [
   "Flags"
  ],
+ "EmojiCount": [
+  "%1$d emoji",
+  "%1$d emoji"
+ ],
  "EmojiSuggestions": [
   "Emoji suggestions"
  ],
@@ -236,6 +365,9 @@
  "Fade": [
   "Fade"
  ],
+ "FakeMessage": [
+  "FAKE"
+ ],
  "FeaturedGifs": [
   "Trending GIFs"
  ],
@@ -247,8 +379,23 @@
   "File saved to Downloads.",
   "%1$d files saved to Downloads."
  ],
+ "FilterChatAddedToExisting": [
+  "**%1$s** added to **%2$s**."
+ ],
+ "FilterChatRemovedFrom": [
+  "**%1$s** removed from **%2$s**."
+ ],
+ "FilterChatsAddedToExisting": [
+  "**%1$s** added to **%2$s**."
+ ],
+ "FilterUserAddedToExisting": [
+  "**%1$s** added to **%2$s**."
+ ],
  "FinalResults": [
   "Final Results"
+ ],
+ "Flip": [
+  "Flip"
  ],
  "GIFs": [
   "%1$d GIF",
@@ -266,8 +413,14 @@
  "GifsTab2": [
   "GIFs"
  ],
+ "Gift2Limited1OfRibbon": [
+  "1 of %s"
+ ],
  "Grain": [
   "Grain"
+ ],
+ "GroupMembers": [
+  "Members"
  ],
  "GroupPhotosHelp": [
   "Group media into one message"
@@ -284,17 +437,45 @@
  "InternalStorage": [
   "Internal Storage"
  ],
+ "InviteLink": [
+  "Invite Link"
+ ],
  "January": [
   "January"
  ],
+ "LastSeenFormatted": [
+  "last seen %1$s"
+ ],
+ "Lately": [
+  "last seen recently"
+ ],
+ "Links": [
+  "%1$d link",
+  "%1$d links"
+ ],
  "LinksTitle": [
   "Shared Links"
+ ],
+ "LivePhotoOff": [
+  "Motion Photo **Off**"
+ ],
+ "LivePhotoOn": [
+  "Motion Photo **On**"
  ],
  "MainChannelProfilePhotoSetHint": [
   "This is the main channel photo now."
  ],
  "MainChannelProfileVideoSetHint": [
   "This is the main channel photo now."
+ ],
+ "MainTabsChats": [
+  "Chats"
+ ],
+ "MainTabsContacts": [
+  "Contacts"
+ ],
+ "MainTabsProfile": [
+  "Profile"
  ],
  "Media": [
   "%1$d media",
@@ -303,6 +484,16 @@
  "MediaSelected": [
   "%1$d media selected",
   "%1$d media selected"
+ ],
+ "Members": [
+  "%1$d member",
+  "%1$d members"
+ ],
+ "MoreSimilarBotsButton": [
+  "Show More Bots"
+ ],
+ "MoreSimilarBotsText": [
+  "Subscribe to **Telegram Premium**to unlock up to %s similar bots."
  ],
  "MusicFiles": [
   "%1$d music file",
@@ -313,6 +504,75 @@
  ],
  "NewPoll": [
   "New Poll"
+ ],
+ "NewsCaughtUpSubtitle": [
+  "The world can wait. Go live a little."
+ ],
+ "NewsCaughtUpSubtitleHeadlines": [
+  "Your brain deserves a little vacation."
+ ],
+ "NewsCaughtUpSubtitleScroll": [
+  "Go make some news of your own."
+ ],
+ "NewsCaughtUpTitle": [
+  "You're all caught up!"
+ ],
+ "NewsCaughtUpTitleHeadlines": [
+  "No more headlines!"
+ ],
+ "NewsCaughtUpTitleScroll": [
+  "Nothing left to scroll."
+ ],
+ "NewsForYou": [
+  "For you"
+ ],
+ "NewsHiddenChannelsLimit": [
+  "You can hide up to 1000 channels. Unhide some in News Settings to hide more."
+ ],
+ "NewsInterests": [
+  "What are you interested in?"
+ ],
+ "NewsInterestsError": [
+  "Could not save your interests. Please try again."
+ ],
+ "NewsInterestsSaved": [
+  "Interests saved"
+ ],
+ "NewsNewPosts": [
+  "New posts"
+ ],
+ "NewsPinchOutHint": [
+  "Pinch out to expand the list"
+ ],
+ "NewsSaveInterests": [
+  "Save Interests"
+ ],
+ "NewsSettingsSaved": [
+  "Settings saved"
+ ],
+ "NewsSettingsSavedText": [
+  "You can change them here anytime."
+ ],
+ "NewsSourcesFoldersSave": [
+  "Save"
+ ],
+ "NewsTitle": [
+  "News"
+ ],
+ "NewsTranslateMore": [
+  "More"
+ ],
+ "NewsTranslateNotNow": [
+  "Not now"
+ ],
+ "NewsTranslatePrompt": [
+  "Translate posts in other languages into %1$s?"
+ ],
+ "NewsTranslateSkip": [
+  "Don't translate posts in"
+ ],
+ "NewsTranslateYes": [
+  "Translate"
  ],
  "NoAudio": [
   "Add files to the music library on your device to see them here."
@@ -332,6 +592,9 @@
  "NoGIFsFound": [
   "No GIFs found"
  ],
+ "NoGroupsInCommon": [
+  "No common groups"
+ ],
  "NoMedia": [
   "Share photos and videos in this chat and access them on any of your devices."
  ],
@@ -340,6 +603,12 @@
  ],
  "NoPhotos": [
   "No photos yet"
+ ],
+ "NoRecentSearches": [
+  "No recent searches"
+ ],
+ "NoResult": [
+  "No results"
  ],
  "NoSharedAudio": [
   "Share music in this chat and access it on any of your devices."
@@ -350,20 +619,40 @@
  "NoSharedFiles": [
   "Share files and documents in this chat and access them on any of your devices."
  ],
+ "NoSharedFilesSecret": [
+  "Files and documents from this chat will be shown here."
+ ],
+ "NoSharedGifSecret": [
+  "GIFs from this chat will be shown here."
+ ],
  "NoSharedLinks": [
   "Share links in this chat and access them on any of your devices."
  ],
  "NoSharedVoiceSecret": [
   "Voice messages from this chat will be shown here."
  ],
+ "NoUsernameFound": [
+  "Username not found."
+ ],
  "NoVotes": [
   "No votes"
+ ],
+ "NotificationsMutedHintChats": [
+  "Notifications muted for %d chat",
+  "Notifications muted for %d chats"
+ ],
+ "NotificationsUnmutedHintChats": [
+  "Notifications unmuted for %d chat",
+  "Notifications unmuted for %d chats"
  ],
  "OK": [
   "OK"
  ],
  "Of": [
   "%1$d of %2$d"
+ ],
+ "Online": [
+  "online"
  ],
  "OpenFile": [
   "OPEN FILE"
@@ -378,8 +667,14 @@
  "OptionHint": [
   "Option"
  ],
+ "OtherStickers": [
+  "More Stickers"
+ ],
  "PaintArrow": [
   "Arrow"
+ ],
+ "PaintBringToFront": [
+  "To Front"
  ],
  "PaintDelete": [
   "Delete"
@@ -408,11 +703,23 @@
  "PaintRegular": [
   "Regular"
  ],
+ "PassportDeleteScanAlert": [
+  "Do you want to delete this scan?"
+ ],
+ "PassportDeleteSelfieAlert": [
+  "Do you want to delete this selfie?"
+ ],
+ "PhoneMobile": [
+  "Mobile"
+ ],
  "PhotoCaption": [
   "Photo Caption"
  ],
  "PhotoSavedHint": [
   "Photo saved to gallery."
+ ],
+ "PhotoWillBeSentInHD": [
+  "The photo will be sent in high quality."
  ],
  "Photos": [
   "%1$d photo",
@@ -421,6 +728,13 @@
  "PhotosSelected": [
   "%1$d photo selected",
   "%1$d photos selected"
+ ],
+ "PinnedDialogsCount": [
+  "Chat pinned",
+  "%1$d chats pinned"
+ ],
+ "PipMinimize": [
+  "Minimize"
  ],
  "PleaseDownload": [
   "Please download media first"
@@ -449,17 +763,71 @@
  "PreviewFeedback2": [
   "Wrong layout?"
  ],
+ "ProfileActionsMessage": [
+  "Message"
+ ],
+ "ProfileActionsShare": [
+  "Share"
+ ],
+ "ProfileActionsStop": [
+  "Stop"
+ ],
+ "ProfileBotAddPreview": [
+  "Add Preview"
+ ],
+ "ProfileBotOpenApp": [
+  "Open App"
+ ],
+ "ProfileBotOpenAppInfo": [
+  "By launching this mini app, you agree to the **Terms of Service for Mini Apps**."
+ ],
+ "ProfileBotPreviewFooterGeneral": [
+  "This preview will be displayed for all users except those for whom you provide a translated version."
+ ],
+ "ProfileBotPreviewTab": [
+  "Preview"
+ ],
+ "ProfileButtonMute": [
+  "Mute"
+ ],
+ "ProfileGifts": [
+  "Gifts"
+ ],
+ "ProfileGiftsCount": [
+  "%d gift",
+  "%d gifts"
+ ],
+ "ProfileGiftsSendUser": [
+  "Send a Gift to %s"
+ ],
+ "ProfileStories": [
+  "Posts"
+ ],
+ "ProfileStoriesCount": [
+  "%d story",
+  "%d stories"
+ ],
  "QuestionHint": [
   "Ask a question"
  ],
  "QuizInfo": [
   "Polls in Quiz Mode have one correct answer. Users can't revoke their answers."
  ],
+ "ReactionInDialog": [
+  "Reacted with %s to your message"
+ ],
  "RecentFiles": [
   "Recent files"
  ],
  "RecentFilesAZ": [
   "Files A-Z"
+ ],
+ "RecorderEditStory": [
+  "Edit"
+ ],
+ "RemoveManyEmojiPacksCount": [
+  "Remove emoji set",
+  "Remove %1$d emoji sets"
  ],
  "RepeatList": [
   "Repeat List"
@@ -470,14 +838,32 @@
  "ReplacePhoto": [
   "Replace photo"
  ],
+ "Reply": [
+  "Reply"
+ ],
+ "ReportReactionAndBan2": [
+  "Ban and Report Reaction"
+ ],
  "ReverseOrder": [
   "Reverse Order"
  ],
  "Saturation": [
   "Saturation"
  ],
+ "SaveToGIFs": [
+  "Add to GIFs"
+ ],
  "SaveToGallery": [
   "Save to Gallery"
+ ],
+ "SavedMessages": [
+  "Saved Messages"
+ ],
+ "Search": [
+  "Search"
+ ],
+ "SearchChats": [
+  "Search Chats"
  ],
  "SearchEmojiHint": [
   "Search emoji"
@@ -494,11 +880,23 @@
  "SearchImagesTitle": [
   "Search web"
  ],
+ "SearchMessages": [
+  "Messages"
+ ],
  "SearchMusic": [
   "Search music"
  ],
  "SearchTrendingStickersHint": [
   "Search trending stickers"
+ ],
+ "SegmentationCutObject": [
+  "Cut Out an Object"
+ ],
+ "SegmentationTabToCrop": [
+  "Tap on an object to crop it"
+ ],
+ "SelectEmoji": [
+  "Select emoji"
  ],
  "SelectFile": [
   "Select File"
@@ -527,6 +925,12 @@
  "SendWithoutGrouping": [
   "Send without grouping"
  ],
+ "SendWithoutSound": [
+  "Send Without Sound"
+ ],
+ "SetAsMain": [
+  "Set as Main"
+ ],
  "Settings": [
   "Settings"
  ],
@@ -545,6 +949,9 @@
  "SharedGIFsTab2": [
   "GIFs"
  ],
+ "SharedGroupsTab2": [
+  "Groups"
+ ],
  "SharedLinksTab2": [
   "Links"
  ],
@@ -553,6 +960,9 @@
  ],
  "SharedMediaTab2": [
   "Media"
+ ],
+ "SharedMediaTabFull2": [
+  "Shared Media"
  ],
  "SharedMediaTitle": [
   "Shared Media"
@@ -566,6 +976,14 @@
  "Sharpen": [
   "Sharpen"
  ],
+ "ShortHoursAgo": [
+  "%dh",
+  "%dh"
+ ],
+ "ShortMinutesAgo": [
+  "%dm",
+  "%dm"
+ ],
  "ShowAllFiles": [
   "Show all files"
  ],
@@ -575,8 +993,14 @@
  "ShowInChat": [
   "Show in chat"
  ],
+ "ShowStickers": [
+  "Show stickers"
+ ],
  "ShuffleList": [
   "Shuffle List"
+ ],
+ "SimilarBotsTab": [
+  "Similar Bots"
  ],
  "SoundMuted": [
   "Sound muted"
@@ -586,6 +1010,13 @@
  ],
  "SpeedNormal": [
   "Normal"
+ ],
+ "StarsSubscriptionExpiredHintText": [
+  "Insufficient funds to cover your subscription."
+ ],
+ "StarsSubscriptionExpiredHintTitle2": [
+  "⭐️%1$d Star needed for %2$s",
+  "⭐️%1$d Stars needed for %2$s"
  ],
  "Stickers": [
   "%1$d sticker",
@@ -609,6 +1040,12 @@
  "StopPollAlertTitle": [
   "Stop poll?"
  ],
+ "StoriesAlbumNameAllStories": [
+  "All Stories"
+ ],
+ "SupportStatus": [
+  "support"
+ ],
  "SystemRoot": [
   "System Root"
  ],
@@ -617,6 +1054,9 @@
  ],
  "TapHereGifs": [
   "Tap here to access saved GIFs"
+ ],
+ "TapOnThePencilButton": [
+  "Tap on the button to start a new chat"
  ],
  "TapToDownload": [
   "Tap to download"
@@ -627,8 +1067,30 @@
  "TintShadows": [
   "SHADOWS"
  ],
+ "TodayAtFormatted": [
+  "at %1$s"
+ ],
+ "TodayAtFormattedWithToday": [
+  "today at %1$s"
+ ],
+ "Todo": [
+  "Checklist"
+ ],
+ "TypeMessage": [
+  "Message"
+ ],
+ "UnpinnedDialogsCount": [
+  "Chat unpinned",
+  "%1$d chats unpinned"
+ ],
  "Unvote": [
   "Retract Vote"
+ ],
+ "UserBio": [
+  "Bio"
+ ],
+ "Username": [
+  "Username"
  ],
  "VideoCaption": [
   "Video Caption"
@@ -642,8 +1104,24 @@
  "VideoPlayerChromecast": [
   "Chromecast"
  ],
+ "VideoPlayerLiveCaptions": [
+  "Live Captions"
+ ],
+ "VideoPlayerLiveCaptionsOff": [
+  "Disabled"
+ ],
+ "VideoPlayerLiveCaptionsOn": [
+  "Enabled"
+ ],
+ "VideoQualityIsTooLow": [
+  "Video quality is too low to change compression settings."
+ ],
  "VideoSavedHint": [
   "Video saved to gallery."
+ ],
+ "Videos": [
+  "%1$d video",
+  "%1$d videos"
  ],
  "VideosSelected": [
   "%1$d video selected",
@@ -660,6 +1138,12 @@
   "%1$d voice message",
   "%1$d voice messages"
  ],
+ "VoipGroupStopRecordingText": [
+  "Do you want to stop recording this video chat?"
+ ],
+ "VoipGroupStopRecordingTitle": [
+  "Stop recording"
+ ],
  "Vote": [
   "%1$d vote",
   "%1$d votes"
@@ -669,6 +1153,9 @@
  ],
  "YesterdayAtFormatted": [
   "yesterday at %1$s"
+ ],
+ "YouWereKicked": [
+  "you were removed"
  ],
  "formatDateAtTime": [
   "%1$s at %2$s"

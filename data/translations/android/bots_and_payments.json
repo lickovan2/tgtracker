@@ -44,6 +44,9 @@
  "AddShortcut": [
   "Add to Home Screen"
  ],
+ "AddToGroupOrChannel": [
+  "Add to Group or Channel"
+ ],
  "AddToTheGroupTitle": [
   "Add %1$s to the chat %2$s?"
  ],
@@ -149,11 +152,26 @@
  "AreYouSureDeleteThisChatWithBotWithCheckmark": [
   "Are you sure you want to delete the chat with **%1$s**?"
  ],
+ "AreYouSureDeleteVideoEveryone": [
+  "Are you sure you want to delete this video for everyone?"
+ ],
+ "AreYouSureDeleteVideoTitle": [
+  "Delete video"
+ ],
+ "AreYouSureSendChatToBotAdd": [
+  "This will also add **%1$s** to **%2$s**."
+ ],
+ "AreYouSureSendChatToBotAddRights": [
+  "This will also add **%1$s** to **%2$s** with the following rights: %3$s."
+ ],
  "AreYouSureSendChatToBotMessage": [
   "Are you sure you want to send **%1$s** to **%2$s**?"
  ],
  "AreYouSureSendChatToBotTitle": [
   "Send %1$s to %2$s?"
+ ],
+ "AreYouSureSessionTitle": [
+  "Terminate session"
  ],
  "AreYouSureShareMyContactInfoBot": [
   "The bot will know your phone number. This can be useful for integration with other services.⚠️ Warning! Never enter your Telegram login codes in mini apps."
@@ -163,6 +181,17 @@
  ],
  "BlockBot": [
   "Block bot"
+ ],
+ "BoostingReduceQuantity": [
+  "Reduce Quantity"
+ ],
+ "BoostingReduceQuantityTextPlural": [
+  "You can’t purchase **%1$d** %2$s subscription in the app. Do you want to reduce the prize quantity to **%3$d**?",
+  "You can’t purchase **%1$d** %2$s subscriptions in the app. Do you want to reduce the prize quantity to **%3$d**?"
+ ],
+ "BoostingReduceUsersTextPlural": [
+  "You can’t purchase **%1$d** subscription in the app. Only **%2$s** available.",
+  "You can’t purchase **%1$d** subscriptions in the app. Only **%2$s** available."
  ],
  "Bot": [
   "bot"
@@ -369,6 +398,9 @@
  "BotInvite": [
   "Add to Group"
  ],
+ "BotInviteToBot": [
+  "Invite to Bot"
+ ],
  "BotLocationPermissionDecline": [
   "Decline"
  ],
@@ -427,6 +459,12 @@
  "BotPublicLink": [
   "Public Link"
  ],
+ "BotPublicLinks": [
+  "Public Links"
+ ],
+ "BotPublicLinksCount": [
+  "%1$s/%2$s"
+ ],
  "BotRemoveFromMenu": [
   "This will remove **%1$s** shortcuts from all menus."
  ],
@@ -484,6 +522,9 @@
  "BotStart": [
   "START"
  ],
+ "BotStatsStars": [
+  "Stars"
+ ],
  "BotStatusCantRead": [
   "has no access to messages"
  ],
@@ -510,6 +551,13 @@
  ],
  "BotUsernameHelp": [
   "This link cannot be edited. You can acquire additional usernames on *Fragment*."
+ ],
+ "BotUsernamesHelp": [
+  "Drag and drop links to change the order in which they will be displayed on the bot info page."
+ ],
+ "BotUsers": [
+  "%d monthly user",
+  "%d monthly users"
  ],
  "BotWebAppDisclaimerCheck": [
   "I agree to the **Terms of Use**"
@@ -613,6 +661,9 @@
  "Cancel": [
   "Cancel"
  ],
+ "ChangeEmail": [
+  "Change Email"
+ ],
  "ChannelAffiliateProgramFeature1": [
   "Receive guaranteed commissions for spending by users you refer."
  ],
@@ -673,11 +724,17 @@
  "ChannelAffiliateProgramLinkOpenedNone": [
   "No one has opened %s through this link."
  ],
+ "ChannelAffiliateProgramLinkRejoin": [
+  "Rejoin Program"
+ ],
  "ChannelAffiliateProgramLinkSendTo": [
   "Commissions will be sent to:"
  ],
  "ChannelAffiliateProgramLinkTextChannel": [
   "Share this link with your subscribers to earn a **%1$s** commission on their spending in **%2$s** for **%3$s**."
+ ],
+ "ChannelAffiliateProgramLinkTextRevoked": [
+  "You revoked this referral link."
  ],
  "ChannelAffiliateProgramLinkTextUser": [
   "Share this link with your friends to earn a **%1$s** commission on their spending in **%2$s** for **%3$s**."
@@ -718,6 +775,21 @@
  "ChannelAffiliatePrograms": [
   "Affiliate Programs"
  ],
+ "ChannelEdit": [
+  "Edit"
+ ],
+ "ChannelMuteNoCaps": [
+  "Mute"
+ ],
+ "ChannelPublic": [
+  "Public Channel"
+ ],
+ "ChatSetPhotoOrVideo": [
+  "Set Photo"
+ ],
+ "ChooseBot": [
+  "Choose a Bot"
+ ],
  "ChooseChannel": [
   "Choose a Channel"
  ],
@@ -727,8 +799,30 @@
  "ChooseUser": [
   "Choose a User"
  ],
+ "Clear": [
+  "Clear"
+ ],
  "ClearAllHistory": [
   "Clear All History"
+ ],
+ "ClearSearchAlertPartial": [
+  "Do you want to remove this chat from your search history?",
+  "Do you want to remove these %1$d chats from your search history?"
+ ],
+ "ClearSearchAlertPartialTitle": [
+  "Remove from search history"
+ ],
+ "CommunityAddBotToCommunity": [
+  "Add Bot to a Community"
+ ],
+ "CommunityAddBotToCommunityInfo": [
+  "Make your bot part of a community with multiple related chats."
+ ],
+ "Confirm": [
+  "Confirm"
+ ],
+ "Continue": [
+  "Continue"
  ],
  "CopyLink": [
   "Copy Link"
@@ -781,6 +875,9 @@
  "CreateManagedBotUsernameSuffixesOr": [
   "%1$s or %2$s"
  ],
+ "Crop": [
+  "CROP"
+ ],
  "Delete": [
   "Delete"
  ],
@@ -800,6 +897,35 @@
  "DeleteBotPreviewsTitle": [
   "Delete Previews"
  ],
+ "DeleteSelectedTopic": [
+  "Are you sure you want to delete %s?"
+ ],
+ "DeleteSelectedTopics": [
+  "Are you sure you want to delete these topics?"
+ ],
+ "DeleteStoriesSubtitle": [
+  "Are you sure you want to delete %d story?",
+  "Are you sure you want to delete %d stories?"
+ ],
+ "DeleteStoriesTitle": [
+  "Delete Stories"
+ ],
+ "DeleteStorySubtitle": [
+  "Are you sure you want to delete this story?"
+ ],
+ "DeleteStoryTitle": [
+  "Delete Story"
+ ],
+ "DeleteTopics": [
+  "Delete topic",
+  "Delete topics"
+ ],
+ "DescriptionOptionalPlaceholder": [
+  "Description (optional)"
+ ],
+ "EditAdminAddUsers": [
+  "Add Users"
+ ],
  "EditAdminGroupDeleteMessages": [
   "Delete Messages"
  ],
@@ -808,6 +934,220 @@
  ],
  "EditBotPreview": [
   "Edit Preview"
+ ],
+ "EmailLoginChangeMessage": [
+  "This email address will be used every time you log in to your Telegram account from a new device."
+ ],
+ "ErrorSendRestrictedDocuments": [
+  "Sorry, the admins of this group have restricted you from sending documents."
+ ],
+ "ErrorSendRestrictedPhoto": [
+  "Sorry, the admins of this group have restricted you from sending photos."
+ ],
+ "ErrorSendRestrictedRound": [
+  "Sorry, the admins of this group have restricted you from sending video messages."
+ ],
+ "ErrorSendRestrictedTodo": [
+  "Sorry, the admins of this group have restricted you from sending checklists."
+ ],
+ "ErrorSendRestrictedVoice": [
+  "Sorry, the admins of this group have restricted you from sending voice messages."
+ ],
+ "ForwardTo": [
+  "Forward to..."
+ ],
+ "Gift2ChangePrice": [
+  "Change Price"
+ ],
+ "Gift2ChannelDoesntSupportGiftsText": [
+  "This channel can't receive Telegram gifts."
+ ],
+ "Gift2ChannelDoesntSupportGiftsTitle": [
+  "Not Available"
+ ],
+ "GiftCraftCantChooseFirst": [
+  "This gift can't be used as the first one in crafting because it has been recorded on the blockchain."
+ ],
+ "GiftCraftCantChooseFirstTitle": [
+  "Can't Choose as First"
+ ],
+ "GiftCraftLaterText": [
+  "You will be able to craft this gift on %s."
+ ],
+ "GiftCraftLaterTitle": [
+  "Try Later"
+ ],
+ "GiftCraftUnavailableTextTime": [
+  "This gift will become available for crafting on **%s**."
+ ],
+ "GiftCraftUnavailableTitle": [
+  "Crafting Unavailable"
+ ],
+ "GiftMonths": [
+  "%1$d-month",
+  "%1$d-months"
+ ],
+ "GiftOnchainBuyConfirmButton": [
+  "Buy"
+ ],
+ "GiftOnchainBuyConfirmText": [
+  "Buy **%1$s** for **%2$s**?"
+ ],
+ "GiftOnchainBuyConfirmTitle": [
+  "Confirm Purchase"
+ ],
+ "GiftOnchainBuyTitle": [
+  "Buy %s"
+ ],
+ "GiftOnchainChangePriceConfirmText": [
+  "Change the price of **%1$s** to **%2$s**?"
+ ],
+ "GiftOnchainErrorBuyForSelfOnly": [
+  "A gift listed on Fragment can only be bought for yourself."
+ ],
+ "GiftOnchainErrorNotForSale": [
+  "This gift is no longer for sale on Fragment."
+ ],
+ "GiftOnchainErrorNotForSaleFixed": [
+  "This gift is no longer for sale."
+ ],
+ "GiftOnchainErrorNotMinted": [
+  "Only gifts recorded on the blockchain can be sold on Fragment."
+ ],
+ "GiftOnchainErrorNotMintedFixed": [
+  "Only gifts recorded on the blockchain can be sold at a fixed price."
+ ],
+ "GiftOnchainErrorNotOwner": [
+  "This gift is not in your wallet."
+ ],
+ "GiftOnchainErrorPriceChanged": [
+  "The price of this gift on Fragment has changed. Please check the new price and try again."
+ ],
+ "GiftOnchainErrorPriceChangedFixed": [
+  "The price of this gift has changed. Please check the new price and try again."
+ ],
+ "GiftOnchainErrorPriceInvalidRange": [
+  "The price must be between %1$s and %2$s."
+ ],
+ "GiftOnchainErrorSaleActive": [
+  "This gift is already for sale on Fragment."
+ ],
+ "GiftOnchainErrorSaleActiveFixed": [
+  "This gift is already for sale."
+ ],
+ "GiftOnchainErrorSaleDisabled": [
+  "Sales on Fragment are currently unavailable."
+ ],
+ "GiftOnchainErrorSaleDisabledFixed": [
+  "Fixed price sales are currently unavailable."
+ ],
+ "GiftOnchainErrorSaleInactive": [
+  "This gift is not for sale on Fragment."
+ ],
+ "GiftOnchainErrorSaleInactiveFixed": [
+  "This gift is not for sale."
+ ],
+ "GiftOnchainErrorSelfPurchase": [
+  "You can’t buy your own gift on Fragment."
+ ],
+ "GiftOnchainErrorSelfPurchaseFixed": [
+  "You can’t buy your own gift."
+ ],
+ "GiftOnchainErrorSendFailed": [
+  "The transaction wasn’t sent. Please try again."
+ ],
+ "GiftOnchainErrorSendUncertain": [
+  "The transaction may have been sent anyway. Check your wallet’s history before trying again."
+ ],
+ "GiftOnchainErrorTitle": [
+  "Fragment"
+ ],
+ "GiftOnchainErrorTitleFixed": [
+  "Fixed Price Sale"
+ ],
+ "GiftOnchainErrorTransactionFailed": [
+  "Couldn’t prepare the transaction. Please try again."
+ ],
+ "GiftOnchainErrorUnsupported": [
+  "This transaction can’t be signed by this version of Telegram. Please update the app."
+ ],
+ "GiftOnchainErrorWalletUnavailable": [
+  "Gifts on Fragment are bought and sold with your wallet. Set up your wallet to continue."
+ ],
+ "GiftOnchainErrorWalletUnavailableFixed": [
+  "On-chain gifts are bought and sold with your wallet. Set up your wallet to continue."
+ ],
+ "GiftOnchainGramAmount": [
+  "%s Gram"
+ ],
+ "GiftOnchainOfferConfirmText": [
+  "Do you want to make this offer for **%1$s**?"
+ ],
+ "GiftOnchainOfferConfirmTextUser": [
+  "Do you want to make this offer to **%1$s** for **%2$s**?"
+ ],
+ "GiftOnchainOfferConfirmTitle": [
+  "Confirm Offer"
+ ],
+ "GiftOnchainOfferDecline": [
+  "Decline"
+ ],
+ "GiftOnchainOfferDeclineText": [
+  "Decline the offer of **%1$s** for **%2$s**? The Grams will be returned to the buyer."
+ ],
+ "GiftOnchainOfferDeclineTitle": [
+  "Decline Offer"
+ ],
+ "GiftOnchainOfferRefundNote": [
+  "If the seller declines your offer or it expires, your Grams will be automatically returned to you."
+ ],
+ "GiftOnchainOfferRowExpires": [
+  "Offer expires"
+ ],
+ "GiftOnchainOfferRowPlatformFee": [
+  "Platform fee"
+ ],
+ "GiftOnchainOfferRowYouPay": [
+  "You pay"
+ ],
+ "GiftOnchainOfferRowYourOffer": [
+  "Your offer"
+ ],
+ "GiftOnchainOfferWithdraw": [
+  "Withdraw"
+ ],
+ "GiftOnchainOfferWithdrawFee": [
+  "Withdrawing early costs about **%1$s**.About **%2$s** will be returned to you."
+ ],
+ "GiftOnchainOfferWithdrawFor": [
+  "Withdraw for %s"
+ ],
+ "GiftOnchainOfferWithdrawFree": [
+  "About **%s** will be returned to you."
+ ],
+ "GiftOnchainOfferWithdrawTitle": [
+  "Withdraw Offer?"
+ ],
+ "GiftOnchainOpenWallet": [
+  "Open My Money"
+ ],
+ "GiftOnchainRowCancellationFee": [
+  "Cancellation fee"
+ ],
+ "GiftOnchainRowContractFee": [
+  "Contract fee"
+ ],
+ "GiftOnchainRowPrice": [
+  "Price"
+ ],
+ "GiftOnchainRowYouReceive": [
+  "You receive"
+ ],
+ "GiftOnchainWalletTitle": [
+  "Money"
+ ],
+ "Hide": [
+  "Hide"
  ],
  "Images": [
   "%d image",
@@ -831,8 +1171,36 @@
  "Lifetime": [
   "Lifetime"
  ],
+ "LoginPassword": [
+  "Password"
+ ],
+ "MainTabsChats": [
+  "Chats"
+ ],
+ "MainTabsContacts": [
+  "Contacts"
+ ],
+ "MainTabsProfile": [
+  "Profile"
+ ],
  "ManagedBotChatInfo": [
   "**%1$s** is ready!Tap **Start** below to test your new chatbot. Its behavior is defined by **%2$s**."
+ ],
+ "MegaPrivate": [
+  "Private Group"
+ ],
+ "Members": [
+  "%1$d member",
+  "%1$d members"
+ ],
+ "MonetizationTransactionDetailWithdraw": [
+  "Collecting rewards"
+ ],
+ "MonetizationTransactionPending": [
+  "Pending"
+ ],
+ "MonoforumSpan": [
+  "DIRECT"
  ],
  "MonthsShort": [
   "%1$dm",
@@ -850,11 +1218,26 @@
  "NoSuchGroupsInfo": [
   "You don't have groups that meet the requirements for this bot"
  ],
+ "NoSuchUsers": [
+  "No such users"
+ ],
+ "NoSuchUsersInfo": [
+  "No users found that meet the requirements for this bot"
+ ],
  "OK": [
   "OK"
  ],
  "OpenUrlAlert": [
   "Open this link: %1$s?"
+ ],
+ "OpenUrlOption2": [
+  "Allow **%1$s** to send me messages"
+ ],
+ "PasskeyNoOptionsText": [
+  "Install app that supports saving passkeys on your phone or physical ledgers."
+ ],
+ "PasskeyNoOptionsTitle": [
+  "No Passkey App"
  ],
  "PaymentBillingAddress": [
   "Billing address"
@@ -892,6 +1275,9 @@
  "PaymentCheckoutAcceptRecurrent": [
   "I accept the *Terms of Service* of %1$s."
  ],
+ "PaymentCheckoutAcceptRecurrentFee": [
+  "I accept the *Terms of Service*."
+ ],
  "PaymentCheckoutEmail": [
   "Contact address"
  ],
@@ -925,6 +1311,9 @@
  "PaymentConnectionFailed": [
   "Unable to reach payment server. Please check your Internet connection and try again."
  ],
+ "PaymentEmailToProvider": [
+  "Email address will be passed to %1$s as billing info."
+ ],
  "PaymentFailed": [
   "Sorry, the payment was declined."
  ],
@@ -937,9 +1326,6 @@
  ],
  "PaymentInvoice": [
   "INVOICE"
- ],
- "PaymentNoShippingMethod": [
-  "Sorry, it is not possible to deliver to your address."
  ],
  "PaymentPassword": [
   "Password & Email"
@@ -968,8 +1354,8 @@
  "PaymentPhoneEmailToProvider": [
   "Phone and email address will be passed to %1$s as billing info."
  ],
- "PaymentPrecheckoutFailed": [
-  "Sorry, the payment was canceled by the bot."
+ "PaymentPhoneToProvider": [
+  "Phone will be passed to %1$s as billing info."
  ],
  "PaymentReceipt": [
   "Receipt"
@@ -1052,14 +1438,29 @@
  "PaymentWarningText": [
   "Neither Telegram, nor %1$s will have access to your credit card information. Credit card details will be handled only by the payment system, %2$s.Payments will go directly to the developer of %1$s. Telegram cannot provide any guarantees, so proceed at your own risk. In case of problems, please contact the developer of %1$s or your bank."
  ],
+ "PeerRequirementChannelCreatorTrue": [
+  "You must be the owner of the channel."
+ ],
+ "PeerRequirementChannelPublicTrue": [
+  "The channel must be public."
+ ],
  "PeerRequirementForumFalse": [
   "The group must have topics turned off."
+ ],
+ "PeerRequirementForumTrue": [
+  "The group must have topics turned on."
+ ],
+ "PeerRequirementGroupBotParticipant": [
+  "The bot must be in the group."
  ],
  "PeerRequirementGroupCreatorTrue": [
   "You must be the owner of the group."
  ],
  "PeerRequirementGroupPublicTrue": [
   "The group must be public."
+ ],
+ "PeerRequirementPremiumTrue": [
+  "The user must have a Premium subscription."
  ],
  "PeerRequirementUserRight": [
   "You must have admin rights to"
@@ -1091,6 +1492,15 @@
  ],
  "PrivacyPaymentsShippingInfoCleared": [
   "Shipping info cleared."
+ ],
+ "ProfileActionsMessage": [
+  "Message"
+ ],
+ "ProfileActionsShare": [
+  "Share"
+ ],
+ "ProfileActionsStop": [
+  "Stop"
  ],
  "ProfileBotAddPreview": [
   "Add Preview"
@@ -1168,14 +1578,38 @@
  "ProfileBotUnSelect": [
   "Unselect"
  ],
+ "ProfileButtonMute": [
+  "Mute"
+ ],
+ "Reduce": [
+  "Reduce"
+ ],
  "ReportBot": [
   "Report"
+ ],
+ "RestoreEmailSent": [
+  "We've sent a recovery code to the email you provided:%1$s"
+ ],
+ "RestoreEmailSentTitle": [
+  "Recovery code"
+ ],
+ "Save": [
+  "Save"
  ],
  "Search": [
   "Search"
  ],
+ "SearchChats": [
+  "Search Chats"
+ ],
+ "SearchEngine": [
+  "Search Engine"
+ ],
  "SecretChatContextBotAlert": [
   "Please note that inline bots are provided by third-party developers. For the bot to work, the symbols you type after the bot's username are sent to its respective developer."
+ ],
+ "Send": [
+  "Send"
  ],
  "SendBotNoThread": [
   "Off-topic message"
@@ -1186,11 +1620,17 @@
  "SendGameToGroup": [
   "Share game to %1$s?"
  ],
+ "Settings": [
+  "Settings"
+ ],
  "ShareComment": [
   "Add a comment..."
  ],
  "ShareMyContactInfo": [
   "Share My Contact"
+ ],
+ "ShareSendTo": [
+  "Send to..."
  ],
  "ShareYouLocationInfo": [
   "This will send your current location to the bot."
@@ -1201,14 +1641,20 @@
  "ShareYouLocationTitle": [
   "Share Your Location?"
  ],
- "ShareYouLocationUnable": [
-  "App was unable to determine your current location"
- ],
- "ShareYouLocationUnableManually": [
-  "Choose manually"
- ],
  "ShareYouPhoneNumberTitle": [
   "Share your phone number?"
+ ],
+ "SharedFilesTab2": [
+  "Files"
+ ],
+ "SharedLinksTab2": [
+  "Links"
+ ],
+ "SharedMediaTab2": [
+  "Media"
+ ],
+ "Show": [
+  "Show"
  ],
  "StarMediaPurchase": [
   "Media Purchase"
@@ -1219,6 +1665,32 @@
  "StarsConfirmPurchaseButton": [
   "Confirm and Pay ⭐️ %d Star",
   "Confirm and Pay ⭐️ %d Stars"
+ ],
+ "StarsConfirmPurchaseMediaBotTwo2": [
+  "Do you want to unlock %2$s and %3$s from **%4$s** for **%1$d star**?",
+  "Do you want to unlock %2$s and %3$s from **%4$s** for **%1$d stars**?"
+ ],
+ "StarsConfirmPurchaseMediaOne2": [
+  "Do you want to unlock %2$s in **%3$s** for **%1$d star**?",
+  "Do you want to unlock %2$s in **%3$s** for **%1$d stars**?"
+ ],
+ "StarsConfirmPurchaseMediaTwo2": [
+  "Do you want to unlock %2$s and %3$s in **%4$s** for **%1$d Star**?",
+  "Do you want to unlock %2$s and %3$s in **%4$s** for **%1$d Stars**?"
+ ],
+ "StarsConfirmPurchaseMedia_Photos": [
+  "**%d photo**",
+  "**%d photos**"
+ ],
+ "StarsConfirmPurchaseMedia_SinglePhoto": [
+  "a **photo**"
+ ],
+ "StarsConfirmPurchaseMedia_SingleVideo": [
+  "a **video**"
+ ],
+ "StarsConfirmPurchaseMedia_Videos": [
+  "**%s video**",
+  "**%s videos**"
  ],
  "StarsConfirmPurchaseTOS": [
   "By purchasing you agree to the **Terms of Service**."
@@ -1244,6 +1716,9 @@
  "StarsConfirmSubscriptionText2": [
   "Do you want to subscribe to **%2$s** in **%3$s** for **%1$d** Star per month?",
   "Do you want to subscribe to **%2$s** in **%3$s** for **%1$d** Stars per month?"
+ ],
+ "StarsConfirmSubscriptionTitle": [
+  "Confirm Your Subscription"
  ],
  "StarsNeededText": [
   "Buy **Stars** and use them in **%s** and other mini apps."
@@ -1286,8 +1761,17 @@
  "StarsTransactionSource": [
   "Via"
  ],
+ "StarsTransactionTONDate": [
+  "Gram Transaction Date"
+ ],
  "StarsTransactionTOS": [
   "Review the **Terms of Service** for Stars."
+ ],
+ "StarsTransactionUnsupported": [
+  "In-App Purchase"
+ ],
+ "StarsTransactionViewInBlockchainExplorer": [
+  "View in Explorer"
  ],
  "StarsTransactionsAll": [
   "All Transactions"
@@ -1301,11 +1785,74 @@
  "StoreCollageRetake": [
   "Retake"
  ],
+ "StoriesAlbumAddToAlbum": [
+  "Add to Album"
+ ],
+ "StoriesAlbumMenuArchive": [
+  "Archive"
+ ],
+ "StoriesAlbumMenuDeleteAlbumAsk": [
+  "Are you sure you want to delete the **%s** album?"
+ ],
+ "StoriesAlbumMenuPin": [
+  "Pin"
+ ],
+ "StoriesAlbumMenuSelect": [
+  "Select"
+ ],
+ "StoriesAlbumMenuUnpin": [
+  "Unpin"
+ ],
  "StoryCollageMenuHint": [
   "Hold and drag tiles to reorder them."
  ],
+ "StoryPrivacyGroupAddContacts": [
+  "Add %1$d contact",
+  "Add %1$d contacts"
+ ],
+ "StoryPrivacyGroupNoContacts": [
+  "All group members that are not in your contact list."
+ ],
+ "StoryPrivacyGroupNonContacts": [
+  "%1$d member is not in your contact list",
+  "%1$d members are not in your contact list"
+ ],
+ "Subscribers": [
+  "%1$d subscriber",
+  "%1$d subscribers"
+ ],
+ "SuggestPhotoAlertMessage": [
+  "Do you want to suggest this photo for **%s's** Telegram profile?"
+ ],
+ "SuggestPhotoShort": [
+  "Suggest"
+ ],
+ "SuggestVideoAlertMessage": [
+  "Do you want to suggest this photo for **%s's** Telegram profile?"
+ ],
+ "SyncContactsDeleteText": [
+  "This will remove your contacts from the Telegram servers.If '**Sync Contacts**' is enabled, your current phonebook will be re-synced."
+ ],
+ "SyncContactsDeleteTitle": [
+  "Delete contacts"
+ ],
+ "TelegramPassportDeleteAlert": [
+  "Are you sure you want to delete your Telegram Passport?"
+ ],
+ "TelegramPassportDeleteTitle": [
+  "Delete Telegram passport"
+ ],
+ "Terminate": [
+  "Terminate"
+ ],
+ "TerminateSessionText": [
+  "Are you sure you want to terminate this session?"
+ ],
  "TermsOfUse": [
   "Terms of Use"
+ ],
+ "UnableForward": [
+  "Unable to forward"
  ],
  "UnsavedChanges": [
   "Unsaved Changes"
@@ -1316,11 +1863,53 @@
  "UserAddedAsAdminHint": [
   "**%1$s** added as admin"
  ],
+ "UserBio": [
+  "Bio"
+ ],
+ "Username": [
+  "Username"
+ ],
+ "UsernameActivateLink": [
+  "Activate link"
+ ],
+ "UsernameActivateLinkProfileMessage": [
+  "Do you want to show this link on your info page?"
+ ],
+ "UsernameDeactivateLink": [
+  "Deactivate link"
+ ],
+ "UsernameDeactivateLinkProfileMessage": [
+  "Do you want to hide this link from your info page?"
+ ],
+ "UsernameProfileLinkActive": [
+  "active"
+ ],
+ "UsernameProfileLinkInactive": [
+  "not active"
+ ],
+ "UsernamesProfileHeader": [
+  "Username order"
+ ],
  "VerifyChatInfo": [
   "Third-party services, like websites and stores, can send verification codes to your phone number via Telegram instead of SMS. Such codes will appear in this chat.If you didn't request any codes — don't worry! Most likely, someone made a mistake when entering their number."
  ],
  "ViaBot": [
   "via"
+ ],
+ "WalletReviewSigningData": [
+  "Carefully review the message, and if you agree, sign data."
+ ],
+ "WalletSign": [
+  "Sign"
+ ],
+ "WalletSignData": [
+  "Sign Data"
+ ],
+ "WalletSigningData": [
+  "Data"
+ ],
+ "WalletSigningDataCopied": [
+  "Data copied to clipboard"
  ],
  "WebAppDisclaimerUrl": [
   "https://telegram.org/tos/mini-apps"

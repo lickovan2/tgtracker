@@ -14,9 +14,6 @@
  "AddEmailTitle": [
   "Choose a login email"
  ],
- "Agree": [
-  "Agree"
- ],
  "AllowFillNumber": [
   "Please allow Telegram to receive calls so that we can automatically confirm your phone number."
  ],
@@ -74,6 +71,9 @@
  "Calling": [
   "Calling you..."
  ],
+ "Cancel": [
+  "Cancel"
+ ],
  "CancelAccountReset": [
   "Cancel account reset"
  ],
@@ -88,6 +88,9 @@
  ],
  "CancelLinkSuccess": [
   "The deletion process was canceled for your account %1$s. You may close this window now."
+ ],
+ "CancelLinkSuccessTitle": [
+  "Success!"
  ],
  "CheckYourEmail": [
   "Check Your Email"
@@ -140,12 +143,22 @@
  "Country": [
   "Country"
  ],
+ "CreatePassword": [
+  "Create a Password"
+ ],
+ "Days": [
+  "%1$d day",
+  "%1$d days"
+ ],
  "DaysBold": [
   "**%1$d** day",
   "**%1$d** days"
  ],
  "Deactivate": [
   "DELETE NOW"
+ ],
+ "DebugTestBackend": [
+  "Test Backend"
  ],
  "Decline": [
   "Decline"
@@ -176,6 +189,9 @@
  ],
  "EnterCode": [
   "Enter code"
+ ],
+ "EnterNewEmail": [
+  "Enter New Email"
  ],
  "EnterPassword": [
   "Enter password"
@@ -238,11 +254,17 @@
  "Later": [
   "LATER"
  ],
+ "LoginCantAccessThisEmail": [
+  "Can't access this email?"
+ ],
  "LoginEmailResetButton": [
   "Reset Login Email"
  ],
  "LoginEmailResetMessage": [
   "You can change your login email if you are logged into Telegram from another device. Otherwise, if you don't have access to email %1$s, you can reset this email with an **SMS** code in **%2$s**."
+ ],
+ "LoginEmailResetPleaseWait": [
+  "Resetting email, please wait..."
  ],
  "LoginEmailResetTitle": [
   "Reset Email"
@@ -263,11 +285,11 @@
  "NoChatsHelp": [
   "Start messaging by tapping the chat bubble icon in the bottom right."
  ],
- "NoMailInstalled": [
-  "Please send an email describing your problem to reports@stel.com"
- ],
  "OK": [
   "OK"
+ ],
+ "OpenFragment": [
+  "Open Fragment"
  ],
  "Page1Message": [
   "The world's **fastest** messaging app.It is **free** and **secure**."
@@ -307,6 +329,9 @@
  ],
  "PasscodesDoNotMatchTryAgain": [
   "Passcodes don't match. Please try again."
+ ],
+ "PassportPhone": [
+  "Phone Number"
  ],
  "PasswordCode": [
   "Code"
@@ -377,6 +402,9 @@
  "RestoreEmailTrouble": [
   "Unable to access %1$s?"
  ],
+ "RestoreEmailTroubleNoEmail": [
+  "Having trouble accessing your email?"
+ ],
  "RestoreEmailTroubleText": [
   "If you can't restore access to your email, your remaining options are either to remember your password or to reset your account."
  ],
@@ -385,6 +413,18 @@
  ],
  "RestorePasswordNoEmailTitle": [
   "Sorry"
+ ],
+ "RestorePasswordResetAccount": [
+  "RESET ACCOUNT"
+ ],
+ "ReturnEnteringPhrase": [
+  "Return to entering the phrase >"
+ ],
+ "ReturnEnteringSMS": [
+  "Return to entering the code >"
+ ],
+ "ReturnEnteringWord": [
+  "Return to entering the word >"
  ],
  "SMSPhrase": [
   "Secret phrase"
@@ -420,11 +460,17 @@
  "SentCallOnly": [
   "Calling your phone **%1$s** to dictate the code."
  ],
+ "SentFragmentCode": [
+  "Get the code for %1$s in the Numbers section on Fragment."
+ ],
  "SentSmsCode": [
   "We’ve sent an SMS with an activation code to your phone **%1$s**."
  ],
  "SentSmsCodeTitle": [
   "Enter code"
+ ],
+ "SignInWithGoogle": [
+  "Sign in with Google"
  ],
  "SignUp": [
   "Sign Up"
@@ -461,12 +507,6 @@
  ],
  "TermsOfServiceLogin": [
   "By signing up, you agreeto the *Terms of Service*."
- ],
- "TosAgeText": [
-  "Tap Agree to confirm that you are %1$s or older."
- ],
- "TosAgeTitle": [
-  "Age Verification"
  ],
  "TosDecline": [
   "Unfortunately, this means you can't sign up for Telegram.Unlike other apps, Telegram does not use user data for ad targeting or other commercial purposes. Telegram only stores the information it needs to function as a feature-rich cloud service. You can adjust how your data is used (e.g., delete synced contacts) in Privacy & Security settings.If you are not comfortable with Telegram's modest needs, it won't be possible for us to provide you with this service."
@@ -529,6 +569,9 @@
  "WrongCode": [
   "Wrong code, please try again."
  ],
+ "WrongCodeTitle": [
+  "Wrong code"
+ ],
  "WrongCountry": [
   "Invalid country code"
  ],
@@ -538,11 +581,20 @@
  "YourCode": [
   "Phone Verification"
  ],
+ "YourEmail": [
+  "Your email"
+ ],
  "YourName": [
   "Your Name"
  ],
+ "YourNewEmail": [
+  "Your new email"
+ ],
  "YourNumber": [
   "Your phone number"
+ ],
+ "YourPassword": [
+  "Your Password"
  ],
  "YourPasswordHeader": [
   "Your password"

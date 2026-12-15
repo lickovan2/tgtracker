@@ -56,6 +56,9 @@
  "AddProxy": [
   "Add Proxy"
  ],
+ "AddToGroupOrChannel": [
+  "Add to Group or Channel"
+ ],
  "AgeVerificationButton": [
   "Verify My Age"
  ],
@@ -65,6 +68,9 @@
  "AgeVerificationTitle": [
   "Age Verification"
  ],
+ "Agree": [
+  "Agree"
+ ],
  "AllAccounts": [
   "All Accounts"
  ],
@@ -73,6 +79,9 @@
  ],
  "AllowBackgroundActivityInfo": [
   "This will improve reliability for incoming notifications and Telegram calls."
+ ],
+ "AllowBackgroundActivityInfoOneUIBelowS": [
+  "This will improve reliability for incoming notifications and Telegram calls. Go to your device's Settings > Battery and turn on **Allow background activity**."
  ],
  "AlternativeOptions": [
   "Alternative options"
@@ -167,6 +176,9 @@
  "ArchiveStickersAlertMessage": [
   "Are you sure you want to archive the selected sticker sets?"
  ],
+ "ArchivedChats": [
+  "Archived Chats"
+ ],
  "ArchivedMasks": [
   "Archived Masks"
  ],
@@ -242,6 +254,12 @@
  "AuthAnotherClientInfo5": [
   "Go to *getdesktop.telegram.org* or *web.telegram.org* to get a QR code"
  ],
+ "AuthAnotherClientOk": [
+  "Auth successful"
+ ],
+ "AutoDeleteAfter": [
+  "auto-delete after %s"
+ ],
  "AutoDeleteCachedMedia": [
   "Auto-remove cached media"
  ],
@@ -250,6 +268,9 @@
  ],
  "AutoDeleteMediaNever": [
   "Never"
+ ],
+ "AutoDeleteMessages": [
+  "Auto-Delete Messages"
  ],
  "AutoDownloadAudioInfo": [
   "Voice messages are tiny, so they're always downloaded automatically."
@@ -420,6 +441,9 @@
  "AutoNightTheme": [
   "Auto-Night Mode"
  ],
+ "AutoNightThemeOff": [
+  "Off"
+ ],
  "AutoNightTo": [
   "To"
  ],
@@ -564,6 +588,13 @@
  ],
  "BlurInChat": [
   "Blur in chat"
+ ],
+ "BotAddToGroupOrChannelInfo": [
+  "This bot is able to manage a group or channel."
+ ],
+ "BotUsers": [
+  "%d monthly user",
+  "%d monthly users"
  ],
  "Brown": [
   "Brown"
@@ -731,6 +762,9 @@
  "CacheOpenFile": [
   "Open File"
  ],
+ "CacheStories": [
+  "Stories"
+ ],
  "CacheWasCleared": [
   "%s freed on your device!"
  ],
@@ -809,11 +843,17 @@
  "ChangePhoneNumberOccupied": [
   "The number %1$s is already connected to a Telegram account. Please delete that account before using this number."
  ],
+ "ChangePhoneNumberSuccessWithPhone": [
+  "Your phone number has been successfully changed to %1$s."
+ ],
  "ChangeRecoveryEmail": [
   "Change Recovery Email"
  ],
  "ChangeUserNameColor": [
   "Change Name Color"
+ ],
+ "ChangeWallpaperToColor": [
+  "Are you sure you want to change your chat wallpaper to a color?"
  ],
  "ChannelColorApplied": [
   "Your channel color has been updated!"
@@ -869,6 +909,12 @@
  ],
  "ChatList": [
   "Chat list view"
+ ],
+ "ChatListDefault": [
+  "Two lines"
+ ],
+ "ChatListExpanded": [
+  "Three lines"
  ],
  "ChatListSwipeGesture": [
   "Chat list swipe gesture"
@@ -933,6 +979,9 @@
  ],
  "ChromeCustomTabsInfo": [
   "Open external links within the app"
+ ],
+ "Clear": [
+  "Clear"
  ],
  "ClearButton": [
   "Clear All"
@@ -1012,6 +1061,9 @@
  "CompactMode": [
   "Compact Mode"
  ],
+ "Confirm": [
+  "Confirm"
+ ],
  "ConfirmCreatePasscode": [
   "Re-enter your passcode"
  ],
@@ -1078,6 +1130,15 @@
  "CountSent": [
   "Sent"
  ],
+ "Create": [
+  "Create"
+ ],
+ "CreateNewFilter": [
+  "Create New Folder"
+ ],
+ "CreateNewFilterInfo": [
+  "Create folders for different groups of chats and quickly switch between them."
+ ],
  "CreateNewTheme": [
   "Create a New Theme"
  ],
@@ -1126,11 +1187,17 @@
  "CustomShareSettingsHelp": [
   "You can add users or entire groups as exceptions that will override the settings above."
  ],
+ "CustomSound": [
+  "Custom Sound"
+ ],
  "CustomThemes": [
   "Custom themes"
  ],
  "DataSettings": [
   "Data and Storage"
+ ],
+ "DataUsage": [
+  "Disk and network usage"
  ],
  "DataUsageSectionsInfo": [
   "Tap on each section for details."
@@ -1171,6 +1238,12 @@
  ],
  "DebugMenuDontUseSystemBoldFont": [
   "Don't use Bold Font from System"
+ ],
+ "DebugMenuDualOn": [
+  "Show Dual Camera"
+ ],
+ "DebugMenuEnableCamera": [
+  "Enable in-app camera"
  ],
  "DebugMenuEnableLogs": [
   "Enable Logs"
@@ -1270,6 +1343,9 @@
  ],
  "DeleteThemeAlert": [
   "Are you sure you want to delete this theme?"
+ ],
+ "DeleteThemeTitle": [
+  "Delete theme"
  ],
  "DeleteTones": [
   "Delete %d tone",
@@ -1392,6 +1468,10 @@
  ],
  "EmojiBotInfo": [
   "Artists are welcome to add their own emoji sets using our @stickers bot."
+ ],
+ "EmojiCount": [
+  "%1$d emoji",
+  "%1$d emoji"
  ],
  "EmpryUsersPlaceholder": [
   "Add Users"
@@ -1583,6 +1663,12 @@
  "FilterNoChatsToDisplayInfo": [
   "No chats currently belong to this folder."
  ],
+ "FilterNoUnreadChats": [
+  "No unread chats"
+ ],
+ "FilterNoUnreadChatsInfo": [
+  "You have read all chats here."
+ ],
  "FilterShare": [
   "Share Folder"
  ],
@@ -1592,8 +1678,17 @@
  "FilterShareFolderButton": [
   "Create an Invite Link"
  ],
+ "FilterShowAllChats": [
+  "Show All Chats"
+ ],
+ "FilterUnreadOnlyShown": [
+  "only unread chats shown"
+ ],
  "Filters": [
   "Chat Folders"
+ ],
+ "FloatingDebugEnable": [
+  "Enable floating debug"
  ],
  "FolderLinkAddedChats": [
   "Chat added to folder",
@@ -1630,6 +1725,14 @@
  "FolderTagNoColorPremium": [
   "Premium expired"
  ],
+ "FolderUpdatesSubtitle": [
+  "Tap here to view it",
+  "Tap here to view them"
+ ],
+ "FolderUpdatesTitle": [
+  "You can join **%d new chat**",
+  "You can join **%d new chats**"
+ ],
  "FoldersLimitSubtitle": [
   "Organize your chats into %d folders"
  ],
@@ -1657,6 +1760,9 @@
  "ForgotPassword": [
   "Forgot password?"
  ],
+ "ForwardedFrom": [
+  "Forwarded from"
+ ],
  "ForwardedMessage": [
   "Forwarded message"
  ],
@@ -1672,8 +1778,17 @@
  "General": [
   "General"
  ],
+ "GiftPremiumOptionDiscount": [
+  "-%1$d%%"
+ ],
  "GotIt": [
   "Got it"
+ ],
+ "GpsDisabledAlertText": [
+  "Please enable your GPS to access location-based features."
+ ],
+ "GramEarnings": [
+  "Gram Earnings"
  ],
  "Gray": [
   "Gray"
@@ -1827,6 +1942,9 @@
  "KeepMediaPopupDescription": [
   "Choose how often to clear cached media from this chat."
  ],
+ "Language": [
+  "Language"
+ ],
  "LanguageAlert": [
   "You are about to apply a language pack (**%1$s**) that is %2$d%% complete.This will translate the entire interface. You can suggest corrections via the [translation platform].You can change your language back at any time in Settings."
  ],
@@ -1864,6 +1982,9 @@
  "LargeEmoji": [
   "Large Emoji"
  ],
+ "LastActiveCommunities": [
+  "Least active communities"
+ ],
  "LastSeenContacts": [
   "My Contacts"
  ],
@@ -1893,6 +2014,9 @@
  ],
  "LastSeenEverybodyMinus": [
   "Everybody (-%1$d)"
+ ],
+ "LastSeenFormatted": [
+  "last seen %1$s"
  ],
  "LastSeenNobody": [
   "Nobody"
@@ -1930,11 +2054,21 @@
  "LimitReached": [
   "Limit Reached"
  ],
+ "LimitReachedCommunities": [
+  "You are a member of **%1$d** groups and channels. Please leave some before joining a new one — or subscribe to **Telegram Premium** to double the limit to **%2$d** groups and channels."
+ ],
  "LimitReachedFolders": [
   "You have reached the limit of **%1$d** folders. You can double the limit to **%2$d** folders by subscribing to **Telegram Premium**."
  ],
+ "LimitReachedPublicLinks": [
+  "You have reserved too many public links. Try revoking the link from an older group or channel, or subscribe to **Telegram Premium** to double the limit to **%2$d** public links."
+ ],
  "LimitReachedPublicLinksPremium": [
   "You have reserved too many public links. Try revoking the link from an older group or channel."
+ ],
+ "LimitReachedStoriesCount2Premium": [
+  "Sorry, you can’t post more than **%d** story in **24** hours.",
+  "Sorry, you can’t post more than **%d** stories in **24** hours."
  ],
  "LinkActionCopy": [
   "Copy"
@@ -2041,6 +2175,9 @@
  "LiteSmoothTransitionsInfo": [
   "You can disable animated transitions between different sections of the app."
  ],
+ "Loading": [
+  "Loading..."
+ ],
  "LoadingFullImage": [
   "loading full image..."
  ],
@@ -2133,6 +2270,15 @@
  ],
  "MainProfileVideoSetHint": [
   "This is your main profile photo now."
+ ],
+ "MainTabsChats": [
+  "Chats"
+ ],
+ "MainTabsContacts": [
+  "Contacts"
+ ],
+ "MainTabsProfile": [
+  "Profile"
  ],
  "MapPreviewProvider": [
   "Map Preview Provider"
@@ -2239,6 +2385,9 @@
  "MuteDisable": [
   "Disable"
  ],
+ "MyStory": [
+  "My Story"
+ ],
  "MyTON": [
   "My Grams"
  ],
@@ -2289,6 +2438,24 @@
  ],
  "NewTheme": [
   "New color theme"
+ ],
+ "NewThemePreviewLine1": [
+  "Do you know what time it is?"
+ ],
+ "NewThemePreviewLine3": [
+  "It's morning in *Tokyo* 😎"
+ ],
+ "NewThemePreviewName": [
+  "Bob Harris"
+ ],
+ "NewThemePreviewReply": [
+  "Good morning! 👋"
+ ],
+ "NewThemeTitle": [
+  "New Theme"
+ ],
+ "Next": [
+  "Next"
  ],
  "NextMediaTap": [
   "Tap to show next media"
@@ -2349,6 +2516,9 @@
  ],
  "NotificationShowSenderNames": [
   "Show Sender's Name"
+ ],
+ "NotificationStories": [
+  "Stories"
  ],
  "Notifications": [
   "Notifications"
@@ -2533,6 +2703,9 @@
  "NotifyFromNobody": [
   "Off"
  ],
+ "NotifyLessOptions": [
+  "Fewer Options"
+ ],
  "NotifyMeAbout": [
   "Notify me about…"
  ],
@@ -2707,6 +2880,12 @@
  "PasskeyLastUsedOn": [
   "Last used %s"
  ],
+ "PasskeyPopupText": [
+  "Log in with your face, fingerprint or screen lock"
+ ],
+ "PasskeyPopupTitle": [
+  "🔑  Protect your account"
+ ],
  "PasskeyTopInfo": [
   "Manage your passkey, stored safely in the cloud service you choose."
  ],
@@ -2716,8 +2895,14 @@
  "PassportEmail": [
   "Email"
  ],
+ "PassportEmailUploadInfo": [
+  "Note: You will receive a confirmation code on the email address you provide."
+ ],
  "PasswordAsHintError": [
   "Hint must be different from your password"
+ ],
+ "PasswordCode": [
+  "Code"
  ],
  "PasswordDoNotMatch": [
   "Passwords do not match"
@@ -2734,6 +2919,9 @@
  "PasswordOff": [
   "Off"
  ],
+ "PasswordOn": [
+  "On"
+ ],
  "PasswordRecovery": [
   "Password Recovery"
  ],
@@ -2748,6 +2936,9 @@
  ],
  "PauseMusicOnRecordInfo": [
   "Pause music when you start recording a video message"
+ ],
+ "PaymentPassword": [
+  "Password & Email"
  ],
  "PaymentShippingEmailPlaceholder": [
   "Email"
@@ -2787,6 +2978,9 @@
  ],
  "PhoneHidden": [
   "Unknown"
+ ],
+ "PhoneMobile": [
+  "Mobile"
  ],
  "PhoneNumber": [
   "Phone number"
@@ -2839,6 +3033,15 @@
  "PleaseEnterNewFirstPassword": [
   "Enter a new password"
  ],
+ "PleaseEnterNewFirstPasswordHint": [
+  "Enter new password"
+ ],
+ "PleaseEnterNewFirstPasswordLogin": [
+  "You can now set a new password that will be used to log into your account."
+ ],
+ "PleaseEnterNewSecondPasswordHint": [
+  "Re-enter new password"
+ ],
  "PopupDisabled": [
   "Disabled"
  ],
@@ -2877,6 +3080,12 @@
  ],
  "PremiumPreviewDownloadSpeedDescription": [
   "No more limits on the speed with which media and documents are downloaded."
+ ],
+ "PremiumPreviewEmoji": [
+  "Animated Emoji"
+ ],
+ "PremiumPreviewEmojiDescription": [
+  "Include animated emoji from different sets in any message you send."
  ],
  "PremiumPreviewEmojiStatus": [
   "Emoji Statuses"
@@ -2932,6 +3141,18 @@
  "PremiumPreviewStickersDescription": [
   "Exclusive enlarged stickers featuring additional effects, updated regularly."
  ],
+ "PremiumPreviewStories": [
+  "Stories"
+ ],
+ "PremiumPreviewStoriesDescription": [
+  "Unlimited posting, priority order, stealth mode, permanent view history and more."
+ ],
+ "PremiumPreviewTags2": [
+  "Tags in Saved Messages"
+ ],
+ "PremiumPreviewTagsDescription2": [
+  "Organize your Saved Messages with tags for quicker access."
+ ],
  "PremiumPreviewTranslations": [
   "Real-Time Translation"
  ],
@@ -2959,6 +3180,48 @@
  "PremiumStickers": [
   "Premium Stickers"
  ],
+ "PremiumStoriesExpiration": [
+  "Expiration Options"
+ ],
+ "PremiumStoriesExpirationDescription": [
+  "Set custom durations like 6 or 48 hours for your stories."
+ ],
+ "PremiumStoriesPriority": [
+  "Priority Order"
+ ],
+ "PremiumStoriesPriorityDescription": [
+  "Get more views as your stories are always displayed first."
+ ],
+ "PremiumStoriesQuality": [
+  "Higher quality"
+ ],
+ "PremiumStoriesQualityDescription": [
+  "View video stories in double the resolution."
+ ],
+ "PremiumStoriesStealth": [
+  "Stealth Mode"
+ ],
+ "PremiumStoriesStealthDescription": [
+  "Hide the fact that you viewed other people's stories."
+ ],
+ "PremiumStoriesViews": [
+  "Permanent View History"
+ ],
+ "PremiumStoriesViewsDescription": [
+  "Check who opens your stories — even after they expire."
+ ],
+ "PremiumTierAnnual": [
+  "Annual"
+ ],
+ "PremiumTierMonthly": [
+  "Monthly"
+ ],
+ "PricePerMonthMe": [
+  "%1$s/month"
+ ],
+ "PricePerYear": [
+  "%1$s/year"
+ ],
  "PriorityInfo": [
   "Higher priority notifications will work even in Do Not Disturb mode."
  ],
@@ -2970,6 +3233,9 @@
  ],
  "PrivacyBioInfo": [
   "You can restrict who can see the bio on your profile with granular precision."
+ ],
+ "PrivacyBioInfo3": [
+  "You can add users or entire groups that will not see your bio."
  ],
  "PrivacyBioTitle": [
   "Who can see my bio?"
@@ -3024,6 +3290,9 @@
  ],
  "PrivacyContactsAndBotUsersPlus": [
   "Contacts & Mini Apps (+%1$d)"
+ ],
+ "PrivacyDeleteCloudDrafts": [
+  "Delete All Cloud Drafts"
  ],
  "PrivacyFloodControlError": [
   "Too many requests. Please wait before changing privacy settings again."
@@ -3292,6 +3561,19 @@
  "Proceed": [
   "Proceed"
  ],
+ "ProfileBirthdayToday": [
+  "Birthday today"
+ ],
+ "ProfileBirthdayTodayValueYear": [
+  "",
+  "🎂 %2$s (%1$d years old)"
+ ],
+ "ProfileBotOpenApp": [
+  "Open App"
+ ],
+ "ProfileBotOpenAppInfo": [
+  "By launching this mini app, you agree to the **Terms of Service for Mini Apps**."
+ ],
  "ProfilePopupNotification": [
   "Popup notifications"
  ],
@@ -3378,6 +3660,9 @@
  ],
  "RecoveryEmail": [
   "Recovery email"
+ ],
+ "RecoveryEmailSubtitle": [
+  "You can set a recovery email to be able to reset your password and restore access to your Telegram account."
  ],
  "RecoveryEmailTitle": [
   "Recovery Email"
@@ -3466,6 +3751,9 @@
  "ResetNotificationsAlert": [
   "Are you sure you want to reset all notification settings to default?"
  ],
+ "ResetNotificationsAlertTitle": [
+  "Reset all notifications"
+ ],
  "ResetNotificationsText": [
   "All notification settings reset to default"
  ],
@@ -3486,6 +3774,9 @@
  ],
  "Restore": [
   "Restore"
+ ],
+ "RestoreEmailTroubleText2": [
+  "If you don’t have access to your recovery email, your remaining options are either to remember your password or wait 7 days until your password is reset."
  ],
  "RestorePasswordNoEmailText2": [
   "Since you didn’t provide a recovery email when setting up your password, your remaining options are either to remember your password or wait 7 days until your password is reset."
@@ -3610,6 +3901,9 @@
  "SearchByColor": [
   "Search by color"
  ],
+ "SearchChats": [
+  "Search Chats"
+ ],
  "SearchEngine": [
   "Search Engine"
  ],
@@ -3643,6 +3937,9 @@
  "SelectChats": [
   "Select Chats"
  ],
+ "SelectChatsForAutoDelete": [
+  "to apply the self-destruct timer"
+ ],
  "SelectColor": [
   "Select color"
  ],
@@ -3670,6 +3967,9 @@
  "SessionsSelfDestruct": [
   "Sessions self-destruct"
  ],
+ "SessionsSettingsInfo": [
+  "Review the list of devices where you are logged in to your Telegram account."
+ ],
  "SessionsTitle": [
   "Devices"
  ],
@@ -3690,6 +3990,9 @@
  ],
  "SetColor": [
   "Set a color"
+ ],
+ "SetNewPassword": [
+  "Set a new password"
  ],
  "SetPasscode": [
   "Set a Passcode"
@@ -3729,6 +4032,9 @@
  ],
  "SetUrlPlaceholder": [
   "Link"
+ ],
+ "SetUsernameHeader": [
+  "Set username"
  ],
  "Settings": [
   "Settings"
@@ -3829,6 +4135,12 @@
  "ShareQrCode": [
   "Share QR Code"
  ],
+ "SharedFilesTab2": [
+  "Files"
+ ],
+ "Short": [
+  "Short"
+ ],
  "ShowAllThemes": [
   "Show all Themes"
  ],
@@ -3877,6 +4189,15 @@
  "SmartNotificationsInfo": [
   "%1$d / %2$s"
  ],
+ "SortBy": [
+  "Sort By"
+ ],
+ "SortFirstName": [
+  "First name"
+ ],
+ "SortLastName": [
+  "Last name"
+ ],
  "Sound": [
   "Sound"
  ],
@@ -3892,6 +4213,12 @@
  ],
  "StatisticsAndBoosts": [
   "Statistics"
+ ],
+ "StealthModeConfirmMessage": [
+  "If you send a reply or reaction, the creator of the story will see you in the list of viewers."
+ ],
+ "StealthModeConfirmTitle": [
+  "You are in Stealth Mode now"
  ],
  "StickerSets": [
   "%1$s sticker set",
@@ -3982,11 +4309,20 @@
  "StorageUsageTelegramLess": [
   "Telegram uses %s of your device storage."
  ],
+ "StoriesPremiumHint2": [
+  "Posting stories is currently available only to subscribers of **Telegram Premium**."
+ ],
  "StoryAutoExceptions": [
   "Automatic Exceptions"
  ],
  "StoryAutoExceptionsInfo": [
   "Automatically enable story notifications from the 5 users you contact most frequently."
+ ],
+ "StoryRestrictions": [
+  "Privacy Restrictions"
+ ],
+ "StoryRestrictionsInfo": [
+  "The privacy settings of your story will prevent some users you tagged (%s) from viewing it."
  ],
  "Streaming": [
   "Streaming"
@@ -4006,6 +4342,15 @@
  "SubscribeToPremiumOfficialAppNeededDescription": [
   "You need an official Telegram app to subscribe to **Telegram Premium**.Once subscribed, you will be able to use the benefits of Telegram Premium in any apps that support it, including unofficial ones."
  ],
+ "SubscribeToPremiumPerYear": [
+  "Subscribe for %s per year"
+ ],
+ "SuggestAnimatedEmoji": [
+  "Suggest Animated Emoji"
+ ],
+ "SuggestAnimatedEmojiInfo": [
+  "Each time you enter an emoji you can replace it with an animated emoji."
+ ],
  "SuggestContacts": [
   "Suggest Frequent Contacts"
  ],
@@ -4014,6 +4359,9 @@
  ],
  "SuggestContactsInfo": [
   "Display people you message frequently at the top of the search section for quick access."
+ ],
+ "SuggestContactsTitle": [
+  "Disable suggestions"
  ],
  "SuggestStickers": [
   "Suggest stickers by emoji"
@@ -4075,6 +4423,9 @@
  "Teal": [
   "Teal"
  ],
+ "TelegramBusiness": [
+  "Telegram Business"
+ ],
  "TelegramCacheSize": [
   "%s Telegram Cache"
  ],
@@ -4087,6 +4438,9 @@
  "TelegramFaqUrl": [
   "https://telegram.org/faq"
  ],
+ "TelegramFeatures": [
+  "Telegram Features"
+ ],
  "TelegramPassport": [
   "Telegram Passport"
  ],
@@ -4095,6 +4449,9 @@
  ],
  "TelegramPremiumSubscribedSubtitle": [
   "Thank you for subscribing to **Telegram Premium**.Here’s what is now unlocked."
+ ],
+ "TelegramPremiumSubscribedTitle": [
+  "You are all set!"
  ],
  "TelegramPremiumSubtitle": [
   "Go **beyond the limits** and **unlock dozens of exclusive** features by subscribing to **Telegram Premium**."
@@ -4152,6 +4509,9 @@
  ],
  "ThemeClassic": [
   "Classic"
+ ],
+ "ThemeCreateHelp": [
+  "Anyone can install your theme using this link. When you change the theme, it will be updated for all users who installed it.The theme will be based on your currently selected theme and wallpaper."
  ],
  "ThemeCreateHelp2": [
   "You can change the link of your theme.Theme links must be longer than 5 characters and can use a-z, 0-9 and underscores."
@@ -4275,6 +4635,15 @@
   "%1$d time",
   "%1$d times"
  ],
+ "TodayAtFormatted": [
+  "at %1$s"
+ ],
+ "TosAgeText": [
+  "Tap Agree to confirm that you are %1$s or older."
+ ],
+ "TosAgeTitle": [
+  "Age Verification"
+ ],
  "TotalDataUsage": [
   "Total"
  ],
@@ -4286,6 +4655,9 @@
  ],
  "TotalNetworkUsage": [
   "Total network usage"
+ ],
+ "TranslateLanguageEN": [
+  "English"
  ],
  "TranslateMessages": [
   "Translate Messages"
@@ -4308,6 +4680,9 @@
  "TwoStepVerification": [
   "Two-Step Verification"
  ],
+ "TwoStepVerificationPasswordReturnPassport": [
+  "Return to Passport"
+ ],
  "TwoStepVerificationPasswordReturnSettings": [
   "Return to Settings"
  ],
@@ -4316,6 +4691,9 @@
  ],
  "TwoStepVerificationPasswordSetInfo": [
   "This password will be required when you log in on a new device in addition to the code you get in the SMS."
+ ],
+ "TwoStepVerificationSetPassword": [
+  "Set Password"
  ],
  "TwoStepVerificationTitle": [
   "Two-Step Verification"
@@ -4334,6 +4712,12 @@
  ],
  "UndoAllCustom": [
   "Undo all custom notification settings for your contacts, groups and channels."
+ ],
+ "UndoNoCaps": [
+  "Undo"
+ ],
+ "Unlock": [
+  "Unlock"
  ],
  "UnlockFingerprint": [
   "Unlock with Fingerprint"
@@ -4356,8 +4740,20 @@
  "UpdatePhotoForRest": [
   "Update Public Photo"
  ],
+ "UpgradePremiumPerYear": [
+  "Upgrade for %s per year"
+ ],
+ "UpgradedStories": [
+  "Stories"
+ ],
  "UploadSound": [
   "Upload sound"
+ ],
+ "UseDifferentTheme": [
+  "Use a different theme"
+ ],
+ "UseDifferentThemeInfo": [
+  "You can also use an existing custom theme as a foundation for your theme."
  ],
  "UseLessDataAlways": [
   "Always"
@@ -4512,6 +4908,9 @@
  "UsernameInUse": [
   "This username is already taken."
  ],
+ "UsernameInUsePurchase": [
+  "This link is already taken.However, it is currently available for purchase. **Learn more…**"
+ ],
  "UsernameInvalid": [
   "This username is invalid."
  ],
@@ -4521,11 +4920,29 @@
  "UsernameInvalidShort": [
   "Usernames must have at least 5 characters."
  ],
+ "UsernameInvalidShortPurchase": [
+  "A basic username must have at least 5 characters.However, short collectible usernames including this one are available for purchase. **Learn more…**"
+ ],
  "UsernameInvalidStartNumber": [
   "Usernames can't start with a number."
  ],
  "UsernamePlaceholder": [
   "Your Username"
+ ],
+ "UsernameProfileLinkActive": [
+  "active"
+ ],
+ "UsernameProfileLinkEditable": [
+  "tap to edit"
+ ],
+ "UsernameProfileLinkInactive": [
+  "not active"
+ ],
+ "UsernamesProfileHeader": [
+  "Username order"
+ ],
+ "UsernamesProfileHelp": [
+  "Drag and drop links to change the order in which they will be displayed on your info page."
  ],
  "Users": [
   "%1$d user",
@@ -4533,6 +4950,9 @@
  ],
  "VerificationCode": [
   "Verification Code"
+ ],
+ "VerificationCodeSubtitle": [
+  "Please check your email %1$s (don't forget the spam folder) and enter the code we just sent you."
  ],
  "Vibrate": [
   "Vibrate"
@@ -4584,6 +5004,9 @@
  ],
  "WalletLockInfo": [
   "Required when sending funds or confirming other sensitive actions."
+ ],
+ "WalletOnchainGiftTitle": [
+  "Gift Market"
  ],
  "WebBookmark": [
   "Bookmark"

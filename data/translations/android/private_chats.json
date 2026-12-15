@@ -171,6 +171,9 @@
  "ApplyTheme": [
   "Apply"
  ],
+ "ApplyWallpaper": [
+  "Set Background"
+ ],
  "ApplyWallpaperForMe": [
   "Apply for Me"
  ],
@@ -255,8 +258,20 @@
  "AuthorHiddenDescription": [
   "Senders of these messages restricted to link their name when forwarding."
  ],
+ "AutoDeleteAfter1Day": [
+  "After 1 day"
+ ],
+ "AutoDeleteAfter1Month": [
+  "After 1 month"
+ ],
+ "AutoDeleteAfter1Week": [
+  "After 1 week"
+ ],
  "AutoDeleteConfirm": [
   "Confirm"
+ ],
+ "AutoDeleteMessages": [
+  "Auto-Delete Messages"
  ],
  "AwaitingEncryption": [
   "Waiting for %s to come online..."
@@ -284,6 +299,9 @@
  ],
  "BackgroundPreview": [
   "Wallpaper Preview"
+ ],
+ "BackgroundPreviewLine1": [
+  "Hint: some wallpaper images look better with the blur effect."
  ],
  "BackgroundPreviewLine2": [
   "Woo-hoo! Thanks"
@@ -386,6 +404,9 @@
  ],
  "ChangeColors": [
   "Change colors"
+ ],
+ "ChannelMuteNoCaps": [
+  "Mute"
  ],
  "ChatBackgroundHint": [
   "%s will be able to apply this wallpaper"
@@ -491,6 +512,9 @@
  "ContactShare": [
   "SHARE CONTACT"
  ],
+ "Continue": [
+  "Continue"
+ ],
  "ConvertGroupAlert": [
   "This action is irreversible. It is not possible to downgrade a supergroup to a regular group."
  ],
@@ -524,6 +548,10 @@
  "DayAgo": [
   "a day ago"
  ],
+ "DaysAgo": [
+  "%d day ago",
+  "%d days ago"
+ ],
  "Delete": [
   "Delete"
  ],
@@ -550,6 +578,9 @@
  ],
  "DeleteMessagesOptionAlso": [
   "Also delete for %1$s"
+ ],
+ "DeleteMessagesTextGroupPart": [
+  "You can also delete the %1$s from the inboxes of other group members by checking \"Delete for all members\"."
  ],
  "DeleteMessagesTitle": [
   "Delete %1$s"
@@ -683,6 +714,9 @@
  "EnjoyngAnimations": [
   "**oo** watching %1$s"
  ],
+ "FilterAllChats": [
+  "All Chats"
+ ],
  "FilterInviteGroupToast": [
   "You don’t have the admin rights to share invite links to this group."
  ],
@@ -730,6 +764,9 @@
  ],
  "From": [
   "From"
+ ],
+ "FromYou": [
+  "You"
  ],
  "Gallery": [
   "Gallery"
@@ -796,6 +833,25 @@
   "%1$d of %2$s left",
   "%1$d of %2$s left"
  ],
+ "Gift2ButtonSell": [
+  "sell for %d Star",
+  "sell for %d Stars"
+ ],
+ "Gift2ButtonSendGift": [
+  "send a gift"
+ ],
+ "Gift2BuyDoPrice2TON": [
+  "Buy for ⭐️%s"
+ ],
+ "Gift2BuyPriceOnlyTON": [
+  "The seller only accepts Grams as payment."
+ ],
+ "Gift2BuyPriceTextTON": [
+  "Do you want to buy **%2$s** for **%1$s Grams** and gift it to **%3$s**?"
+ ],
+ "Gift2ChannelProfileVisible3": [
+  "This gift is visible on your channel's profile. **Hide >**"
+ ],
  "Gift2ConvertButton": [
   "Convert"
  ],
@@ -830,12 +886,25 @@
   "You can add this gift to your profile or convert it to **%d** Star.",
   "You can add this gift to your profile or convert it to **%d** Stars."
  ],
+ "Gift2Info2BotKeep": [
+  "You can add this gift to your profile or hide it."
+ ],
+ "Gift2Info2ChannelRemove": [
+  "Your channel can hide this gift from its profile."
+ ],
  "Gift2Info2OutExpired": [
   "%1$s can add this gift to their Profile."
+ ],
+ "Gift2Info3": [
+  "You can add this gift to your profile or convert it to **%1$d** Star.",
+  "You can add this gift to your profile or convert it to **%1$d** Stars."
  ],
  "Gift2InfoConverted": [
   "You converted this gift to **%d** Star.",
   "You converted this gift to **%d** Stars."
+ ],
+ "Gift2InfoFreeUpgrade": [
+  "%s can turn this gift into a unique collectible."
  ],
  "Gift2InfoInFreeUpgrade": [
   "Upgrade this gift for free to turn it into a unique collectible."
@@ -856,11 +925,23 @@
  "Gift2MadePublicTitle": [
   "Gift Shown"
  ],
+ "Gift2MessageStarsInfo": [
+  "Your balance is ⭐️%s."
+ ],
+ "Gift2MessageStarsInfoLink": [
+  "**Get More Stars >**"
+ ],
+ "Gift2MessageStarsInfoTON": [
+  "Your balance is ⭐️**%s**"
+ ],
  "Gift2More": [
   "**More about Stars >**"
  ],
  "Gift2OwnerChange": [
   "change"
+ ],
+ "Gift2ProfileInvisible4": [
+  "This gift is hidden. **Show on Profile >**"
  ],
  "Gift2ProfileMakeInvisible": [
   "Hide from my profile"
@@ -871,12 +952,19 @@
  "Gift2ProfileVisible": [
   "This gift is visible on your profile."
  ],
+ "Gift2ProfileVisible4": [
+  "This gift is visible. **Hide from profile >**"
+ ],
  "Gift2SelfInfoConvert": [
   "Add this gift to your profile or convert it to **%d Star**.",
   "Add this gift to your profile or convert it to **%d Stars**."
  ],
  "Gift2SenderHidden": [
   "Only you can see the sender's name and message."
+ ],
+ "Gift2StarsCount": [
+  "%d Star",
+  "%d Stars"
  ],
  "Gift2Status": [
   "Status"
@@ -886,6 +974,9 @@
  ],
  "Gift2StatusUpgrade": [
   "upgrade"
+ ],
+ "Gift2TitleProfile": [
+  "Gift"
  ],
  "Gift2TitleReceived": [
   "Received Gift"
@@ -906,12 +997,18 @@
  "Gift2Transfer": [
   "Transfer %s"
  ],
+ "Gift2TransferDo": [
+  "Transfer"
+ ],
  "Gift2TransferDoPrice": [
   "Transfer for ⭐️%d"
  ],
  "Gift2TransferPriceText": [
   "Do you want to transfer ownership of **%2$s** to **%3$s** for **%1$d Star**?",
   "Do you want to transfer ownership of **%2$s** to **%3$s** for **%1$d Stars**?"
+ ],
+ "Gift2TransferText": [
+  "Do you want to transfer ownership of **%1$s** to **%2$s**?"
  ],
  "Gift2TransferredText": [
   "You have successfully transferred **%1$s** to **%2$s**."
@@ -967,6 +1064,9 @@
  "Gift2UpgradedTitle": [
   "Gift Upgraded"
  ],
+ "Gift2Value": [
+  "Value"
+ ],
  "GiftOfferAccept": [
   "Accept"
  ],
@@ -1003,14 +1103,80 @@
  "GiftOfferStatusRejected": [
   "This offer was rejected."
  ],
+ "GiftOnchainBuyConfirmButton": [
+  "Buy"
+ ],
+ "GiftOnchainBuyConfirmText": [
+  "Buy **%1$s** for **%2$s**?"
+ ],
+ "GiftOnchainBuyConfirmTextFixed": [
+  "Buy **%1$s** for **%2$s**?"
+ ],
+ "GiftOnchainBuyConfirmTitle": [
+  "Confirm Purchase"
+ ],
+ "GiftOnchainGramAmount": [
+  "%s Gram"
+ ],
+ "GiftOnchainOfferRowPlatformFee": [
+  "Platform fee"
+ ],
+ "GiftOnchainRowContractFee": [
+  "Contract fee"
+ ],
+ "GiftOnchainRowPrice": [
+  "Price"
+ ],
+ "GiftOnchainRowYouReceive": [
+  "You receive"
+ ],
+ "GiftOnchainSellButton": [
+  "List for Sale"
+ ],
+ "GiftOnchainSellConfirmText": [
+  "Put **%1$s** on sale on Fragment for **%2$s**?"
+ ],
+ "GiftOnchainSellFixed": [
+  "Sell at Fixed Price"
+ ],
+ "GiftOnchainSellFixedConfirmText": [
+  "Put **%1$s** on sale at a fixed price for **%2$s**?"
+ ],
+ "GiftOnchainSellTitle": [
+  "Sell on Fragment"
+ ],
+ "GiftStarsLotConfirmText": [
+  "Buy **%1$s** for **%2$s**, paying **%3$s** from your wallet?"
+ ],
+ "GiftStarsLotConfirmTextTo": [
+  "Buy **%1$s** for **%2$s** as a gift to **%4$s**, paying **%3$s** from your wallet?"
+ ],
+ "GiftStarsLotConfirmTitle": [
+  "Pay with Gram"
+ ],
+ "GiftStarsLotNote": [
+  "Your payment is credited as %1$s, which buy the gift right away. If someone buys it first, the Stars stay on your balance."
+ ],
+ "GiftStarsLotPayButton": [
+  "Pay %s"
+ ],
+ "GiftStarsLotRowPay": [
+  "You pay"
+ ],
  "GiftStarsSubtitleLinkName": [
   "**See Examples >**"
+ ],
+ "GiftStarsTitle": [
+  "Gift Stars"
  ],
  "GiftThemesSetInReuseConfirm": [
   "Yes"
  ],
  "GiftThemesSetInReuseInfo": [
   "This gift is already your theme in the chat with **%s**. Remove it there and use it here instead?"
+ ],
+ "GlobalAutoDeleteInfo": [
+  "If enabled, all new messages in chats you start will be automatically deleted for everyone at some point after they are sent. You can also **apply this setting for your existing chats**."
  ],
  "GotAQuestion": [
   "Have a questionabout Telegram?"
@@ -1124,6 +1290,13 @@
  "Lately": [
   "last seen recently"
  ],
+ "LiveStoryTopPanelWatching": [
+  "%d watching",
+  "%d watching"
+ ],
+ "LoadingFullImage": [
+  "loading full image..."
+ ],
  "LocationNotifiation": [
   "Proximity alert"
  ],
@@ -1132,6 +1305,13 @@
  ],
  "Map": [
   "Map"
+ ],
+ "May": [
+  "May"
+ ],
+ "Members": [
+  "%1$d member",
+  "%1$d members"
  ],
  "Message": [
   "Message"
@@ -1202,6 +1382,13 @@
  ],
  "MilesFromYou": [
   "%1$s mi from you"
+ ],
+ "MilesShort": [
+  "%1$s mi"
+ ],
+ "Months": [
+  "%1$d month",
+  "%1$d months"
  ],
  "MoreAboutThisBot": [
   "More about this bot"
@@ -1379,6 +1566,9 @@
  "PremiumReadText2": [
   "Subscribing will let you see **%s’s** read time without showing yours."
  ],
+ "PreviewWallpaperDay": [
+  "Preview this wallpaper in day mode."
+ ],
  "PreviewWallpaperNight": [
   "Preview this wallpaper in night mode."
  ],
@@ -1424,6 +1614,12 @@
  "RecentFiles": [
   "Recent files"
  ],
+ "RecorderNewStory": [
+  "New Story"
+ ],
+ "RecorderRepost": [
+  "Repost"
+ ],
  "RecordingAudio": [
   "recording voice..."
  ],
@@ -1445,6 +1641,9 @@
  "Reminders": [
   "Reminders"
  ],
+ "Remove": [
+  "Remove"
+ ],
  "RemoveMessageFeeMessage": [
   "Are you sure you want to allow **%s** to message you for free?"
  ],
@@ -1463,6 +1662,9 @@
  ],
  "RemoveWallpaperTitle": [
   "Remove wallpaper"
+ ],
+ "Reply": [
+  "Reply"
  ],
  "ReplyTo": [
   "Reply to %s"
@@ -1523,6 +1725,9 @@
  "SavedOpenChat": [
   "OPEN CHAT"
  ],
+ "SavedOpenChatNoCaps": [
+  "Open Chat"
+ ],
  "SavedTagFilterByTag": [
   "Filter by Tag"
  ],
@@ -1540,6 +1745,10 @@
  ],
  "SavedTagMessageTagged": [
   "Message tagged with"
+ ],
+ "SavedTagMessagesTagged": [
+  "",
+  "Messages tagged with"
  ],
  "SavedTagReactionsHint": [
   "You can add a tag to the message"
@@ -1695,6 +1904,9 @@
  "SetColorAsBackground": [
   "Set a Color as Wallpaper"
  ],
+ "SetCustomTime": [
+  "Set Custom Time"
+ ],
  "SetReminder": [
   "Set a Reminder"
  ],
@@ -1728,8 +1940,17 @@
  "SharedContactMessage": [
   "MESSAGE"
  ],
+ "SharedFilesTab2": [
+  "Files"
+ ],
+ "SharedLinksTab2": [
+  "Links"
+ ],
  "SharedMedia": [
   "Shared Media"
+ ],
+ "SharedMediaTab2": [
+  "Media"
  ],
  "SharingOfferEnable1": [
   "\\> forwarding messages"
@@ -1758,6 +1979,10 @@
  "SlideUpToLock": [
   "Slide up to lock recording"
  ],
+ "Stars": [
+  "%d Star",
+  "%d Stars"
+ ],
  "StarsGiftCompleted": [
   "Gift sent!"
  ],
@@ -1771,17 +1996,51 @@
  "StarsGiftSent": [
   "Sent Gift"
  ],
+ "StarsPending": [
+  "Pending"
+ ],
+ "StarsRefunded": [
+  "Refund"
+ ],
  "StarsTransactionDate": [
   "Date"
+ ],
+ "StarsTransactionFloodskip": [
+  "Paid Broadcast"
+ ],
+ "StarsTransactionFloodskipNumberName": [
+  "Messages"
+ ],
+ "StarsTransactionHidden": [
+  "Hidden User"
  ],
  "StarsTransactionID": [
   "Transaction ID"
  ],
+ "StarsTransactionMessageFee": [
+  "Fee for %d Message",
+  "Fee for %d Messages"
+ ],
+ "StarsTransactionPremiumGift": [
+  "Telegram Premium"
+ ],
+ "StarsTransactionPremiumGiftDuration": [
+  "Duration"
+ ],
  "StarsTransactionRecipient": [
   "From"
  ],
+ "StarsTransactionTONDate": [
+  "Gram Transaction Date"
+ ],
+ "StarsTransactionTONFromFragment": [
+  "Fragment"
+ ],
  "StarsTransactionTOS": [
   "Review the **Terms of Service** for Stars."
+ ],
+ "StarsTransactionViewInBlockchainExplorer": [
+  "View in Explorer"
  ],
  "StatusHiddenShow": [
   "when?"
@@ -1791,6 +2050,21 @@
  ],
  "StickersRemove": [
   "Remove"
+ ],
+ "StoryPrivacyAlertExcludeFromEveryoneSubtitle": [
+  "Exclude contacts"
+ ],
+ "StoryPrivacyAlertExcludeFromEveryoneTitle": [
+  "Everyone except..."
+ ],
+ "StoryPrivacyAlertExcludedContactsSubtitle": [
+  "Exclude contacts"
+ ],
+ "StoryPrivacyAlertExcludedContactsTitle": [
+  "Excluded Contacts"
+ ],
+ "StoryPrivacyButtonSave": [
+  "Save Settings"
  ],
  "SuggestedDateOfBirthView": [
   "View"
@@ -1816,6 +2090,9 @@
  ],
  "TimeToEditExpired": [
   "Sorry, editing time expired."
+ ],
+ "TodayAtFormatted": [
+  "at %1$s"
  ],
  "TopicsPanelAllMessages": [
   "All Messages"
@@ -1858,6 +2135,9 @@
  ],
  "VideoSetOnceHintEnabled": [
   "The recipient will be able to play it only once."
+ ],
+ "ViewAction": [
+  "View"
  ],
  "ViewChatList": [
   "View Chat List"
@@ -1943,9 +2223,6 @@
  "VoipOutgoingCall": [
   "Ongoing Telegram call"
  ],
- "VoipPeerIncompatible": [
-  "**%1$s**'s app is using an incompatible protocol. They need to update their app before you can call them."
- ],
  "VoipPeerOutdated": [
   "**%1$s**'s app does not support calls. They need to update their app before you can call them."
  ],
@@ -1985,6 +2262,12 @@
  "WalletDate": [
   "Date"
  ],
+ "WalletDomain": [
+  "Domain"
+ ],
+ "WalletFailed": [
+  "Failed"
+ ],
  "WalletFee": [
   "Fee"
  ],
@@ -2000,11 +2283,23 @@
  "WalletSend": [
   "Send"
  ],
+ "WalletStakingReasonDeposit": [
+  "Staking Deposit"
+ ],
+ "WalletStakingReasonWithdrawal": [
+  "Staking Withdrawal"
+ ],
+ "WalletStakingRowReason": [
+  "Reason"
+ ],
  "WalletTonConnectRequestAppDeclined": [
   "%s's transaction request declined"
  ],
  "WalletTonConnectRequestAppProcessed": [
   "%s's transaction request processed"
+ ],
+ "WalletTransactionAmountStatus": [
+  "%1$s · %2$s"
  ],
  "WalletTransferStatusReceived": [
   "received"
