@@ -182,6 +182,7 @@
 (max=
 (measured)
 (plus
+(recheck of
 (recoverable)
 (route
 (sequence number
@@ -1325,6 +1326,7 @@
 , uid=
 , unread_count =
 , unread_mentions =
+, unsure
 , upStream=
 , updated=
 , uptimeMillis=
@@ -2785,6 +2787,8 @@ Dancing Script
 Dark Blue
 Dark Green
 Dark Lilac
+Dark Red
+Dark Teal
 Data buffers cannot be null.
 Data buffers must be direct byte buffers.
 Data bytes does not match offset
@@ -2820,7 +2824,9 @@ Decoder failed:
 Decoder format changed:
 Decoder init failed:
 Decoder init failed: [
+Deep Blue
 Deep Cyan
+Deep Violet
 Default FirebaseApp failed to initialize because no default options were found. This usually means that com.google.gms:google-services was not applied to your gradle project.
 Default FirebaseApp has not been initialized. Skip logging event to GA.
 Default FirebaseApp is not initialized in this process
@@ -2875,7 +2881,13 @@ Dictation: audio capture
 Dictation: audio read
 Dictation: captions:
 Dictation: captions: can't hear the video
+Dictation: captions: can't look for speech
+Dictation: captions: chunk
+Dictation: captions: heard before,
+Dictation: captions: no Silero VAD to look for speech with
+Dictation: captions: no speech from
 Dictation: captions: player video
+Dictation: captions: speech at
 Dictation: commit morph from circle
 Dictation: finish error=
 Dictation: live captions
@@ -2893,8 +2905,9 @@ Dictation: stop requested (session
 Dictation: stopped with error:
 Dictation: style request failed (no error from the server)
 Dictation: tinyasr route:
-Dictation: tinyasr stop: tinylid
+Dictation: tinyasr stop
 Dictation: tinyasr:
+Dictation: tinyasr: Auto-Detect picked, tinylid on (route
 Dictation: tinyasr: can't decode
 Dictation: tinyasr: can't transcribe
 Dictation: tinyasr: cancelled,
@@ -2902,6 +2915,7 @@ Dictation: tinyasr: decode failed
 Dictation: tinyasr: decodeAudio returned null (not ogg, exists=
 Dictation: tinyasr: file
 Dictation: tinyasr: file pass in
+Dictation: tinyasr: file, first words in
 Dictation: tinyasr: finished,
 Dictation: tinyasr: isOgg io error:
 Dictation: tinyasr: isOgg=false read=
@@ -2919,7 +2933,10 @@ Dictation: tinyasr: transcription failed
 Dictation: tinyasr: unreadable events (
 Dictation: tinyasr: unreadable words (
 Dictation: tinyasr: waiting for tinylid before downloading
+Dictation: tinylid:
+Dictation: tinylid: Silero VAD
 Dictation: tinylid: a newer model on the server, updating
+Dictation: tinylid: can't read Silero VAD
 Dictation: tinylid: download failed
 Dictation: tinylid: file,
 Dictation: tinylid: load failed
@@ -4367,6 +4384,7 @@ Lifecycle is not at least created when dispatching
 LifecycleCallback with tag
 LifecycleOwner
 LifecycleOwner of this LifecycleRegistry is already garbage collected. It is too late to change lifecycle state.
+Light Green
 Light Olive
 LightSettings is invalid:
 Limited range
@@ -5116,6 +5134,7 @@ PRAGMA user_version = 183
 PRAGMA user_version = 184
 PRAGMA user_version = 185
 PRAGMA user_version = 186
+PRAGMA user_version = 187
 PRAGMA user_version = 19
 PRAGMA user_version = 2
 PRAGMA user_version = 20
@@ -6867,8 +6886,12 @@ VoiceLive: field: recogniser ended by itself error=
 VoiceLive: field: resumed after a trim
 VoiceLive: field: resumed at
 VoiceLive: field: send
+VoiceLive: field: sent voice's last words in
+VoiceLive: field: sent while listening, waiting for the last words
 VoiceLive: field: style
 VoiceLive: field: style failed
+VoiceLive: field: the last words didn't come in time, sent with what was heard
+VoiceLive: field: the voice goes with its text (
 VoiceLive: field: trim
 VoiceLive: field: trim applied,
 VoiceLive: locked → live: buffered
@@ -7107,6 +7130,7 @@ already exists for appId
 already exists!
 already registered.
 already removed from appId
+among
 amount=
 analytics event: %s
 anchor
@@ -7486,6 +7510,7 @@ chars → field
 chars)
 chars) from
 chars):
+chars,
 chars, recording
 chars=
 chars>
@@ -7506,6 +7531,7 @@ checkLastDialogMessage for
 checkMediaExistance size=
 childAtomSize must be positive
 chunk_size=
+chunks kept, read in
 chunks=
 class="
 classGuid =
@@ -7851,6 +7877,8 @@ draw=
 drop frame startTime =
 dropped after document change
 dropped for untrusted document
+dropped while decoding
+dropped, the video is in
 dropped: on-device now
 droppedBuffers=
 droppedInputBuffers=
@@ -8320,6 +8348,7 @@ has_phone_number = ?
 hashed PRF value with wrong length
 hdrl expected, found:
 heard from
+heard in
 heartbeat timed out
 height =
 height must be positive or -1
@@ -8894,7 +8923,9 @@ moveto RESTORE_VIEW_STATE:
 moveto RESUMED:
 moveto STARTED:
 ms
+ms (
 ms (JavaScript
+ms (decoded in
 ms (requested up to
 ms [
 ms after scheduled time)
@@ -8907,8 +8938,11 @@ ms in
 ms in all
 ms in process
 ms of audio (peak
+ms of audio decoded in
 ms of audio in
 ms of audio,
+ms of it), found by
+ms of speech heard in
 ms since start)
 ms speech in
 ms to
@@ -8916,6 +8950,7 @@ ms to fit to
 ms to its start)
 ms)
 ms),
+ms):
 ms,
 ms, attempts before =
 ms, buffer
@@ -9028,6 +9063,7 @@ no fonts in this process (
 no hardware decoder for
 no included points
 no match
+no model
 no parent
 no pass style
 no pass.json
@@ -9038,6 +9074,7 @@ no seccomp filter in this kernel (errno
 no single file
 no space left on device
 no transaction
+no verdict
 nonce =
 none
 northeast must not be null.
@@ -9413,6 +9450,8 @@ preview surface size changed: view=
 priority
 priority=
 probably forgot to put setCallback
+probes from
+probes in
 process
 process load media messagesCount
 process participant
@@ -10128,6 +10167,7 @@ times new roman
 timestamp
 timestamp =
 timestamp_ms < ?
+timestamps)
 timezoneOffsetSeconds
 tint=
 tinylid:
@@ -10136,7 +10176,7 @@ title=? AND account_type=? AND account_name=?
 tlang=
 tmpDetached
 to
-to 186, db size
+to 187, db size
 to Long
 to a ByteString threw an IOException (should never happen).
 to a byte array threw an IOException (should never happen).
