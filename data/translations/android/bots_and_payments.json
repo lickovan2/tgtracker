@@ -1,4 +1,10 @@
 {
+ "ALongTimeAgo": [
+  "last seen a long time ago"
+ ],
+ "AccDescrGroup": [
+  "Group"
+ ],
  "ActionBotAllowed": [
   "You allowed this bot to message you when you logged in on %1$s"
  ],
@@ -10,6 +16,9 @@
  ],
  "ActionManagedBotCreated": [
   "You created un1 bot for un2 to manage"
+ ],
+ "ActionRefunded": [
+  "un1 refunded %1$s"
  ],
  "ActionRequestedPeer": [
   "You shared un1 with un2"
@@ -26,8 +35,17 @@
  "AddAsAdmin": [
   "Add as admin"
  ],
+ "AddBot": [
+  "Add Bot"
+ ],
  "AddBotAdmin": [
   "Add bot as admin"
+ ],
+ "AddBotAdminAlert": [
+  "Add bot as admin?"
+ ],
+ "AddBotAsAdmin": [
+  "Bots can only be added to channels as admins."
  ],
  "AddBotButton": [
   "Add bot"
@@ -40,6 +58,13 @@
  ],
  "AddBotMessageAdminGroup": [
   "Are you sure you want to add this bot as an admin to the group **%1$s**? It will have access to the list of anonymous admins."
+ ],
+ "AddManyStickersCount": [
+  "Add sticker",
+  "Add %1$d stickers"
+ ],
+ "AddMembersAlertNamesText": [
+  "Are you sure you want to add %1$s to **%2$s**?"
  ],
  "AddShortcut": [
   "Add to Home Screen"
@@ -149,6 +174,21 @@
  "AffiliateProgramUpdateInfoLink": [
   "https://telegram.org/tos/affiliate-program"
  ],
+ "AgeVerificationNeedCameraPermission": [
+  "Telegram needs access to your camera so that you can confirm your age."
+ ],
+ "AgentProviderConnected": [
+  "%1$s connected!"
+ ],
+ "AgentStart": [
+  "Start"
+ ],
+ "AlsoTerminateChatbot": [
+  "Also terminate %s"
+ ],
+ "AppName": [
+  "Telegram"
+ ],
  "AreYouSureDeleteThisChatWithBotWithCheckmark": [
   "Are you sure you want to delete the chat with **%1$s**?"
  ],
@@ -173,14 +213,36 @@
  "AreYouSureSessionTitle": [
   "Terminate session"
  ],
+ "AreYouSureSessions": [
+  "Are you sure you want to terminate all other sessions?"
+ ],
+ "AreYouSureSessionsTitle": [
+  "Terminate sessions"
+ ],
  "AreYouSureShareMyContactInfoBot": [
   "The bot will know your phone number. This can be useful for integration with other services.⚠️ Warning! Never enter your Telegram login codes in mini apps."
+ ],
+ "AreYouSureShareMyContactInfoBotUnblock": [
+  "This will also unblock the bot."
+ ],
+ "AreYouSureShareMyContactInfoWebapp": [
+  "**%s** will know your phone number. This can be useful for integration with other services."
+ ],
+ "AttachDocument": [
+  "File"
+ ],
+ "AttachGame": [
+  "Game"
  ],
  "AutoDeletePopupTitle": [
   "Auto-Delete"
  ],
  "BlockBot": [
   "Block bot"
+ ],
+ "BoostingBoostsGroupByUserServiceMsgCount": [
+  "",
+  "%2$s boosted the group %1$d times"
  ],
  "BoostingReduceQuantity": [
   "Reduce Quantity"
@@ -244,6 +306,9 @@
  "BotAuthAllowMessagesInfo": [
   "This will allow %s to message you."
  ],
+ "BotAuthAppSubtitle": [
+  "This app will receive your **name**,**username** and **profile photo**."
+ ],
  "BotAuthBasedOnIP": [
   "Based on the IP (%s)"
  ],
@@ -252,6 +317,9 @@
  ],
  "BotAuthInfo": [
   "This login attempt came from the device above."
+ ],
+ "BotAuthLoggedInFail": [
+  "Please try logging in to **%s** again."
  ],
  "BotAuthLoggedInFailNoDomain": [
   "Link has expired."
@@ -264,6 +332,9 @@
  ],
  "BotAuthLoggedInSuccessTitle": [
   "Login successful"
+ ],
+ "BotAuthLoggedInSuccessWithoutPhoneNumber": [
+  "You're now logged in to **%s**, but you didn't grant access to your phone number."
  ],
  "BotAuthLogin": [
   "Log In"
@@ -283,6 +354,9 @@
  "BotAuthPhoneNumberText": [
   "**%1$s** wants to access your phone number **%2$s**.Allow access?"
  ],
+ "BotAuthSelectCode": [
+  "Tap the code shownon your login screen"
+ ],
  "BotAuthSelectEmoji": [
   "Tap the emoji shownon your login screen"
  ],
@@ -294,6 +368,12 @@
  ],
  "BotBalance": [
   "Balance"
+ ],
+ "BotBalanceStars": [
+  "Stars"
+ ],
+ "BotBalanceTON": [
+  "Gram"
  ],
  "BotCantAddToAttachMenu": [
   "This bot can't be added to the attachment menu."
@@ -345,6 +425,14 @@
  ],
  "BotEmojiStatusSetRequestFor": [
   "Do you want to set this emoji status suggested by **%1$s** for **%2$s**?"
+ ],
+ "BotEmojiStatusSetRequestForDay": [
+  "%d day",
+  "%d days"
+ ],
+ "BotEmojiStatusSetRequestForHour": [
+  "%d hour",
+  "%d hours"
  ],
  "BotEmojiStatusSetRequestForMinute": [
   "%d minute",
@@ -444,6 +532,9 @@
  "BotPrivacyPolicy": [
   "Privacy Policy"
  ],
+ "BotProfileOpenChat": [
+  "Open Chat"
+ ],
  "BotProfilePermissionBiometry": [
   "Biometrics"
  ],
@@ -455,6 +546,9 @@
  ],
  "BotProfilePermissions": [
   "Allow access to"
+ ],
+ "BotProfileStopBot": [
+  "Stop Bot"
  ],
  "BotPublicLink": [
   "Public Link"
@@ -470,6 +564,9 @@
  ],
  "BotRemoveFromMenuTitle": [
   "Remove bot"
+ ],
+ "BotRemoveInlineFromMenu": [
+  "Remove **%1$s** from suggestions?"
  ],
  "BotRequestAttachPermission": [
   "**%1$s** requests to be added as an option to your attachment menu so you can access it from any chat."
@@ -522,6 +619,9 @@
  "BotStart": [
   "START"
  ],
+ "BotStart2": [
+  "Start Bot"
+ ],
  "BotStatsStars": [
   "Stars"
  ],
@@ -549,6 +649,9 @@
  "BotTypeNonBinary": [
   "Non-binary"
  ],
+ "BotUnblockNoCaps": [
+  "Restart"
+ ],
  "BotUsernameHelp": [
   "This link cannot be edited. You can acquire additional usernames on *Fragment*."
  ],
@@ -558,6 +661,9 @@
  "BotUsers": [
   "%d monthly user",
   "%d monthly users"
+ ],
+ "BotVerifyAccounts": [
+  "Verify Accounts"
  ],
  "BotWebAppDisclaimerCheck": [
   "I agree to the **Terms of Use**"
@@ -586,6 +692,12 @@
  "BotWebViewRequestAllow": [
   "Allow"
  ],
+ "BotWebViewRequestCameraMicPermission": [
+  "Allow **%1$s** to access your camera and microphone?The developer of **%1$s** will be able to access your camera and microphone when this web app is open."
+ ],
+ "BotWebViewRequestCameraMicPermissionWithHint": [
+  "Allow **%1$s** to access your camera and microphone?The developer of **%1$s** will be able to access your camera and microphone when this web app is open.Enable camera access in Settings > Permissions > Camera."
+ ],
  "BotWebViewRequestCameraPermission": [
   "Allow **%1$s** to access your camera?The developer of **%1$s** will be able to access your camera when this web app is open."
  ],
@@ -607,6 +719,12 @@
  "BotWebViewRequestMicrophonePermissionWithHint": [
   "Allow **%1$s** to access your microphone?The developer of **%1$s** will be able to access your microphone when this web app is open.Enable microphone access in Settings > Permissions > Microphone."
  ],
+ "BotWebViewRequestWriteMessage": [
+  "Allow this bot to send you messages?"
+ ],
+ "BotWebViewRequestWriteTitle": [
+  "Allow messaging"
+ ],
  "BotWebViewSettings": [
   "Settings"
  ],
@@ -618,6 +736,9 @@
  ],
  "BotWebViewToSLink": [
   "https://telegram.org/tos/mini-apps"
+ ],
+ "BotsMenuTitle": [
+  "Menu"
  ],
  "BusinessBotChats2": [
   "Chats the bot can access"
@@ -640,6 +761,66 @@
  "BusinessBotNoAddedTitle": [
   "No Bot Added"
  ],
+ "BusinessBotPermissions": [
+  "Bot permissions"
+ ],
+ "BusinessBotPermissionsGiftsSection": [
+  "Manage Gifts and Stars"
+ ],
+ "BusinessBotPermissionsGiftsSell": [
+  "Convert Gifts to Stars"
+ ],
+ "BusinessBotPermissionsGiftsSettings": [
+  "Change Gift Settings"
+ ],
+ "BusinessBotPermissionsGiftsTransfer": [
+  "Transfer and Upgrade Gifts"
+ ],
+ "BusinessBotPermissionsGiftsTransferStars": [
+  "Transfer Stars"
+ ],
+ "BusinessBotPermissionsGiftsView": [
+  "View Gifts and Stars"
+ ],
+ "BusinessBotPermissionsMessagesDeleteReceived": [
+  "Delete Received Messages"
+ ],
+ "BusinessBotPermissionsMessagesDeleteSent": [
+  "Delete Sent Messages"
+ ],
+ "BusinessBotPermissionsMessagesMarkAsRead": [
+  "Mark Messages As Read"
+ ],
+ "BusinessBotPermissionsMessagesRead": [
+  "Read Messages"
+ ],
+ "BusinessBotPermissionsMessagesReply": [
+  "Reply to Messages"
+ ],
+ "BusinessBotPermissionsMessagesSection": [
+  "Manage Messages"
+ ],
+ "BusinessBotPermissionsProfileBio": [
+  "Edit Bio"
+ ],
+ "BusinessBotPermissionsProfileName": [
+  "Edit Name"
+ ],
+ "BusinessBotPermissionsProfilePicture": [
+  "Edit Profile Photo"
+ ],
+ "BusinessBotPermissionsProfileSection": [
+  "Manage Profile"
+ ],
+ "BusinessBotPermissionsProfileUsername": [
+  "Edit Username"
+ ],
+ "BusinessBotPermissionsStories": [
+  "Manage Stories"
+ ],
+ "BusinessBotUpdate": [
+  "Update"
+ ],
  "BusinessBots2": [
   "Chat Automation"
  ],
@@ -649,8 +830,14 @@
  "BusinessChatsAllPrivateExcept2": [
   "All private chats except…"
  ],
+ "BusinessChatsExcluded": [
+  "Excluded chats"
+ ],
  "BusinessChatsExcludedAdd2": [
   "Add"
+ ],
+ "BusinessChatsIncluded": [
+  "Included chats"
  ],
  "BusinessChatsIncludedAdd2": [
   "Add"
@@ -660,6 +847,9 @@
  ],
  "Cancel": [
   "Cancel"
+ ],
+ "CantAddBotAsAdmin": [
+  "Bots can only be added to channels as admins."
  ],
  "ChangeEmail": [
   "Change Email"
@@ -781,14 +971,38 @@
  "ChannelMuteNoCaps": [
   "Mute"
  ],
+ "ChannelPrivate": [
+  "Private Channel"
+ ],
  "ChannelPublic": [
   "Public Channel"
+ ],
+ "ChannelTooMuch": [
+  "Sorry, you are a member of too many groups and channels. Please leave some before creating a new one."
+ ],
+ "ChannelTooMuchTitle": [
+  "Too many communities"
+ ],
+ "ChartInUSD": [
+  "%s in USD"
+ ],
+ "ChartInXTR": [
+  "%s in Stars"
  ],
  "ChatSetPhotoOrVideo": [
   "Set Photo"
  ],
+ "ChatsLeaveAlert": [
+  "<![CDATA[Are you sure you want to leave the selected chats?]]>"
+ ],
+ "CheckPhoneNumberYes": [
+  "Yes"
+ ],
  "ChooseBot": [
   "Choose a Bot"
+ ],
+ "ChooseBots": [
+  "Choose Bots"
  ],
  "ChooseChannel": [
   "Choose a Channel"
@@ -799,11 +1013,23 @@
  "ChooseUser": [
   "Choose a User"
  ],
+ "ChromeCrashMessage": [
+  "Something went wrong while displaying this webpage.If it occurs frequently, consider updating **Android WebView**."
+ ],
+ "ChromeCrashTitle": [
+  "Aw, Snap!"
+ ],
  "Clear": [
   "Clear"
  ],
  "ClearAllHistory": [
   "Clear All History"
+ ],
+ "ClearRecentEmojiStatusesText": [
+  "Do you want to clear your recent emoji statuses and reset suggestions?"
+ ],
+ "ClearRecentEmojiStatusesTitle": [
+  "Clear recent statuses"
  ],
  "ClearSearchAlertPartial": [
   "Do you want to remove this chat from your search history?",
@@ -818,8 +1044,18 @@
  "CommunityAddBotToCommunityInfo": [
   "Make your bot part of a community with multiple related chats."
  ],
+ "CommunityRemoveBotFromCommunity": [
+  "Remove Bot from Community"
+ ],
+ "CommunityWithChats": [
+  "Community with %1$d chat",
+  "Community with %1$d chats"
+ ],
  "Confirm": [
   "Confirm"
+ ],
+ "Contacts": [
+  "Contacts"
  ],
  "Continue": [
   "Continue"
@@ -842,6 +1078,18 @@
  "CreateManagedBotCreatedTitle": [
   "%s created!"
  ],
+ "CreateManagedBotLimitText": [
+  "You can create up to %d bots, or delete your current ones via @BotFather"
+ ],
+ "CreateManagedBotLimitTextPremium": [
+  "Subscribe to **Premium** to create up to %1$d bots, or delete one of your %2$d bots via @BotFather"
+ ],
+ "CreateManagedBotLimitTextTime": [
+  "You can create another bot in %s."
+ ],
+ "CreateManagedBotLimitTitle": [
+  "Bot Limit Exceeded"
+ ],
  "CreateManagedBotName": [
   "Bot Name"
  ],
@@ -860,11 +1108,26 @@
  "CreateManagedBotUsername": [
   "Username"
  ],
+ "CreateManagedBotUsernameBotLimit": [
+  "This bot already has a Premium username. Remove it before adding another."
+ ],
+ "CreateManagedBotUsernameCheckFailed": [
+  "Couldn't check this username. Please try again."
+ ],
+ "CreateManagedBotUsernameInfo": [
+  "Tap to edit bot username."
+ ],
  "CreateManagedBotUsernameOwnerLimit": [
   "You can only have %1$d usernames ending in %2$s across all your bots."
  ],
  "CreateManagedBotUsernamePremiumRequired": [
   "Usernames ending in '%1$s' require Telegram Premium. **Subscribe ›**"
+ ],
+ "CreateManagedBotUsernamePremiumRequiredGeneric": [
+  "This username requires Telegram Premium. **Subscribe ›**"
+ ],
+ "CreateManagedBotUsernameSuffixMissing": [
+  "The username must end in %1$s."
  ],
  "CreateManagedBotUsernameSuffixesComma": [
   "%1$s, %2$s"
@@ -878,11 +1141,24 @@
  "Crop": [
   "CROP"
  ],
+ "Decline": [
+  "Decline"
+ ],
  "Delete": [
   "Delete"
  ],
+ "DeleteAllRevokedLinkHelp": [
+  "This will delete all revoked links."
+ ],
+ "DeleteAllRevokedLinks": [
+  "Delete All Revoked Links"
+ ],
  "DeleteAndBlock": [
   "Delete and Block"
+ ],
+ "DeleteBackground": [
+  "Delete wallpaper",
+  "Delete %1$d wallpapers"
  ],
  "DeleteBotPreviewSubtitle": [
   "Are you sure you want to delete this preview?"
@@ -896,6 +1172,18 @@
  ],
  "DeleteBotPreviewsTitle": [
   "Delete Previews"
+ ],
+ "DeleteChatBackgroundsAlert": [
+  "Are you sure you want to delete the selected wallpapers?"
+ ],
+ "DeleteChatUser": [
+  "Delete Chat"
+ ],
+ "DeleteLocalizationText": [
+  "Are you sure you want to delete **%1$s** language pack?"
+ ],
+ "DeleteLocalizationTitle": [
+  "Delete language pack"
  ],
  "DeleteSelectedTopic": [
   "Are you sure you want to delete %s?"
@@ -920,14 +1208,53 @@
   "Delete topic",
   "Delete topics"
  ],
+ "DescriptionMore": [
+  "more"
+ ],
  "DescriptionOptionalPlaceholder": [
   "Description (optional)"
+ ],
+ "DiscardPollOptionWithMediaAlertTitle": [
+  "Delete Poll Option?"
+ ],
+ "DiscardPollOptionWithMediaMessage": [
+  "This poll option has a media attachment. Do you want to delete it?"
+ ],
+ "DiscardQuizOptionWithMediaAlertTitle": [
+  "Delete Quiz Answer?"
+ ],
+ "DiscardQuizOptionWithMediaMessage": [
+  "This quiz answer has a media attachment. Do you want to delete it?"
+ ],
+ "DiscussChannel": [
+  "channel"
+ ],
+ "DualErrorMessage": [
+  "Unfortunately, the Dual Camera mode is not supported on your device."
+ ],
+ "DualErrorTitle": [
+  ":("
+ ],
+ "EditAdminAddAdmins": [
+  "Add New Admins"
  ],
  "EditAdminAddUsers": [
   "Add Users"
  ],
+ "EditAdminBanUsers": [
+  "Ban Users"
+ ],
+ "EditAdminChangeGroupInfo": [
+  "Change Group Info"
+ ],
+ "EditAdminDeleteMessages": [
+  "Delete Messages of Others"
+ ],
  "EditAdminGroupDeleteMessages": [
   "Delete Messages"
+ ],
+ "EditAdminPinMessages": [
+  "Pin Messages"
  ],
  "EditAdminPostMessages": [
   "Post Messages"
@@ -941,20 +1268,95 @@
  "ErrorSendRestrictedDocuments": [
   "Sorry, the admins of this group have restricted you from sending documents."
  ],
+ "ErrorSendRestrictedDocumentsAll": [
+  "Sorry, sending documents is not allowed in this group."
+ ],
+ "ErrorSendRestrictedMedia": [
+  "The admins of this group have restricted your ability to send media."
+ ],
+ "ErrorSendRestrictedMusic": [
+  "Sorry, the admins of this group have restricted you from sending music."
+ ],
+ "ErrorSendRestrictedMusicAll": [
+  "Sorry, sending music is not allowed in this group."
+ ],
  "ErrorSendRestrictedPhoto": [
   "Sorry, the admins of this group have restricted you from sending photos."
+ ],
+ "ErrorSendRestrictedPhotoAll": [
+  "Sorry, sending photos is not allowed in this group."
+ ],
+ "ErrorSendRestrictedPrivacyVideoMessages": [
+  "Sorry, you can't send video messages to this user because of their privacy settings."
+ ],
+ "ErrorSendRestrictedPrivacyVoiceMessages": [
+  "Sorry, you can't send voice messages to this user because of their privacy settings."
  ],
  "ErrorSendRestrictedRound": [
   "Sorry, the admins of this group have restricted you from sending video messages."
  ],
+ "ErrorSendRestrictedRoundAll": [
+  "Sorry, sending video messages is not allowed in this group."
+ ],
  "ErrorSendRestrictedTodo": [
   "Sorry, the admins of this group have restricted you from sending checklists."
+ ],
+ "ErrorSendRestrictedTodoAll": [
+  "Sorry, sending checklists is not allowed in this group."
+ ],
+ "ErrorSendRestrictedVideo": [
+  "Sorry, the admins of this group have restricted you from sending videos."
+ ],
+ "ErrorSendRestrictedVideoAll": [
+  "Sorry, sending videos is not allowed in this group."
  ],
  "ErrorSendRestrictedVoice": [
   "Sorry, the admins of this group have restricted you from sending voice messages."
  ],
+ "ErrorSendRestrictedVoiceAll": [
+  "Sorry, sending voice messages is not allowed in this group."
+ ],
+ "FilterAddToAlertFullText": [
+  "Sorry, you can't exclude more than 100 chats from a folder."
+ ],
+ "FilterAddToAlertFullTitle": [
+  "Limit reached"
+ ],
+ "FilterDelete": [
+  "Remove Folder"
+ ],
+ "FilterDeleteAlert": [
+  "Are you sure you want to remove this folder? Your chats will not be deleted."
+ ],
+ "FilterGroups": [
+  "Groups"
+ ],
  "ForwardTo": [
   "Forward to..."
+ ],
+ "FpnvConsentCarrier": [
+  "Carrier"
+ ],
+ "FpnvConsentContinue": [
+  "Continue"
+ ],
+ "FpnvConsentPhoneNumber": [
+  "Phone Number"
+ ],
+ "FpnvConsentSimSlot": [
+  "SIM Slot"
+ ],
+ "FpnvConsentSimSlotValue": [
+  "SIM %1$d"
+ ],
+ "FpnvConsentText": [
+  "Telegram can confirm the phone number of this SIM card with your carrier and log you in without a code."
+ ],
+ "FpnvConsentTitle": [
+  "Log In with SIM Card"
+ ],
+ "Fragment": [
+  "Fragment"
  ],
  "Gift2ChangePrice": [
   "Change Price"
@@ -1005,6 +1407,9 @@
  "GiftOnchainErrorBuyForSelfOnly": [
   "A gift listed on Fragment can only be bought for yourself."
  ],
+ "GiftOnchainErrorBuyRecipient": [
+  "This gift can’t be bought for this recipient."
+ ],
  "GiftOnchainErrorNotForSale": [
   "This gift is no longer for sale on Fragment."
  ],
@@ -1020,11 +1425,17 @@
  "GiftOnchainErrorNotOwner": [
   "This gift is not in your wallet."
  ],
+ "GiftOnchainErrorNotOwnerFixed": [
+  "This sale was started from another wallet."
+ ],
  "GiftOnchainErrorPriceChanged": [
   "The price of this gift on Fragment has changed. Please check the new price and try again."
  ],
  "GiftOnchainErrorPriceChangedFixed": [
   "The price of this gift has changed. Please check the new price and try again."
+ ],
+ "GiftOnchainErrorPriceInvalid": [
+  "This price is outside the allowed range."
  ],
  "GiftOnchainErrorPriceInvalidRange": [
   "The price must be between %1$s and %2$s."
@@ -1146,18 +1557,46 @@
  "GiftOnchainWalletTitle": [
   "Money"
  ],
+ "GoToSettings": [
+  "GO TO SETTINGS"
+ ],
+ "GpsDisabledAlertText": [
+  "Please enable your GPS to access location-based features."
+ ],
+ "GuardBotTimeout": [
+  "The admin bot cannot process the join request now. Try again later."
+ ],
+ "GuardBotTimeoutTitle": [
+  "Join Request"
+ ],
  "Hide": [
   "Hide"
+ ],
+ "HideNewChatsAlertText": [
+  "You are receiving many new chats from users who are not in your Contact List. Do you want to have such chats **automatically muted** and **archived**?"
+ ],
+ "HideNewChatsAlertTitle": [
+  "Hide new chats?"
+ ],
+ "Hours": [
+  "%1$d hour",
+  "%1$d hours"
  ],
  "Images": [
   "%d image",
   "%d images"
+ ],
+ "Infinity": [
+  "∞"
  ],
  "InvoiceCantForwardSecretChat": [
   "Sorry, invoices can’t be forwarded to secret chats."
  ],
  "InvoiceCantSendSecretChat": [
   "Sorry, invoices can’t be sent to secret chats."
+ ],
+ "Lately": [
+  "last seen recently"
  ],
  "LeaveAffiliateLink": [
   "Revoke Link"
@@ -1168,11 +1607,33 @@
  "LeaveAffiliateLinkButton": [
   "Leave"
  ],
+ "LeaveCommunities": [
+  "Leave community",
+  "Leave %d communities"
+ ],
  "Lifetime": [
   "Lifetime"
  ],
+ "LiveStoryAlreadyStreaming": [
+  "You already have an active live stream."
+ ],
+ "LiveStoryAlreadyStreamingTitle": [
+  "Already Live"
+ ],
  "LoginPassword": [
   "Password"
+ ],
+ "LowDiskSpaceButton": [
+  "Manage Cache"
+ ],
+ "LowDiskSpaceMessage2": [
+  "Your device is almost out of disk space. You can use cache settings to remove unnecessary media — and re-download files if you need them again."
+ ],
+ "LowDiskSpaceTitle": [
+  "Attention"
+ ],
+ "MainTabsCalls": [
+  "Calls"
  ],
  "MainTabsChats": [
   "Chats"
@@ -1182,6 +1643,9 @@
  ],
  "MainTabsProfile": [
   "Profile"
+ ],
+ "ManageTopicsPermission": [
+  "Manage topics"
  ],
  "ManagedBotChatInfo": [
   "**%1$s** is ready!Tap **Start** below to test your new chatbot. Its behavior is defined by **%2$s**."
@@ -1193,6 +1657,9 @@
   "%1$d member",
   "%1$d members"
  ],
+ "MonetizationTransactionDetailRefund": [
+  "Refunded back"
+ ],
  "MonetizationTransactionDetailWithdraw": [
   "Collecting rewards"
  ],
@@ -1202,15 +1669,31 @@
  "MonoforumSpan": [
   "DIRECT"
  ],
+ "Months": [
+  "%1$d month",
+  "%1$d months"
+ ],
  "MonthsShort": [
   "%1$dm",
   "%1$dm"
+ ],
+ "MoreAboutThisBot": [
+  "More about this bot"
+ ],
+ "Mute": [
+  "Mute"
  ],
  "MyChannels": [
   "My Channels"
  ],
  "MyGroups": [
   "My Groups"
+ ],
+ "NoSuchChannels": [
+  "No such channels"
+ ],
+ "NoSuchChannelsInfo": [
+  "You don't have channels that meet the requirements for this bot"
  ],
  "NoSuchGroups": [
   "No such groups"
@@ -1226,6 +1709,9 @@
  ],
  "OK": [
   "OK"
+ ],
+ "Online": [
+  "online"
  ],
  "OpenUrlAlert": [
   "Open this link: %1$s?"
@@ -1313,9 +1799,6 @@
  ],
  "PaymentEmailToProvider": [
   "Email address will be passed to %1$s as billing info."
- ],
- "PaymentFailed": [
-  "Sorry, the payment was declined."
  ],
  "PaymentInfoHint": [
   "You paid **%1$s** for **%2$s**."
@@ -1408,6 +1891,9 @@
  "PaymentSuccessfullyPaid": [
   "You successfully transferred %1$s to %2$s for %3$s"
  ],
+ "PaymentSuccessfullyPaidNoItem": [
+  "You successfully transferred %1$s to %2$s"
+ ],
  "PaymentSuccessfullyPaidNoItemRecurrent": [
   "You successfully transferred %1$s to %2$s and allowed future recurring payments"
  ],
@@ -1438,8 +1924,14 @@
  "PaymentWarningText": [
   "Neither Telegram, nor %1$s will have access to your credit card information. Credit card details will be handled only by the payment system, %2$s.Payments will go directly to the developer of %1$s. Telegram cannot provide any guarantees, so proceed at your own risk. In case of problems, please contact the developer of %1$s or your bank."
  ],
+ "PeerRequirementChannelBotParticipant": [
+  "The bot must be in the channel."
+ ],
  "PeerRequirementChannelCreatorTrue": [
   "You must be the owner of the channel."
+ ],
+ "PeerRequirementChannelPublicFalse": [
+  "The channel must be private."
  ],
  "PeerRequirementChannelPublicTrue": [
   "The channel must be public."
@@ -1456,8 +1948,14 @@
  "PeerRequirementGroupCreatorTrue": [
   "You must be the owner of the group."
  ],
+ "PeerRequirementGroupPublicFalse": [
+  "The group must be private."
+ ],
  "PeerRequirementGroupPublicTrue": [
   "The group must be public."
+ ],
+ "PeerRequirementPremiumFalse": [
+  "The user must not have a Premium subscription."
  ],
  "PeerRequirementPremiumTrue": [
   "The user must have a Premium subscription."
@@ -1465,15 +1963,23 @@
  "PeerRequirementUserRight": [
   "You must have admin rights to"
  ],
+ "PeerRequirementUserRights": [
+  "You must have these admin rights:"
+ ],
  "PeerRequirements": [
   "Requirements"
+ ],
+ "PermissionNoBluetoothWithHint": [
+  "**Telegram** needs bluetooth access to record audio from your headset microphone. Tap Settings > Permissions, and turn **Bluetooth** on."
  ],
  "PermissionOpenSettings": [
   "Settings"
  ],
- "Points": [
-  "%1$d",
-  "%1$d"
+ "PremiumNeeded": [
+  "Premium needed"
+ ],
+ "PremiumNeededForBoostingGroup": [
+  "Only **Telegram Premium** subscribers can boost groups. Do you want to subscribe to **Telegram Premium**?"
  ],
  "PrivacyClearPayment": [
   "Payment Info"
@@ -1513,6 +2019,12 @@
  ],
  "ProfileBotAffiliateProgramInfoOwner": [
   "Share a link to %1$s with other users and earn %2$s of their spending there."
+ ],
+ "ProfileBotCurrentOwner": [
+  "Current bot owner: **%s**"
+ ],
+ "ProfileBotInvitedBy": [
+  "Invited by: **%s**"
  ],
  "ProfileBotLanguageAdd": [
   "Add Translation"
@@ -1581,8 +2093,29 @@
  "ProfileButtonMute": [
   "Mute"
  ],
+ "ProfileGifts": [
+  "Gifts"
+ ],
+ "ProfileNotesRemoveText": [
+  "Are you sure you want to remove the note?"
+ ],
+ "ProfileNotesRemoveTitle": [
+  "Delete Note"
+ ],
+ "PsaHide": [
+  "Hide"
+ ],
+ "PsaHideChatAlertText": [
+  "Are you sure you want to hide this chat?"
+ ],
+ "PsaHideChatAlertTitle": [
+  "Hide chat"
+ ],
  "Reduce": [
   "Reduce"
+ ],
+ "ReplaceBoostChannelDescription": [
+  "You currently boost **%1$s**. Do you want to boost **%2$s** instead?"
  ],
  "ReportBot": [
   "Report"
@@ -1599,6 +2132,9 @@
  "Search": [
   "Search"
  ],
+ "SearchApps": [
+  "Bots"
+ ],
  "SearchChats": [
   "Search Chats"
  ],
@@ -1607,6 +2143,9 @@
  ],
  "SecretChatContextBotAlert": [
   "Please note that inline bots are provided by third-party developers. For the bot to work, the symbols you type after the bot's username are sent to its respective developer."
+ ],
+ "SelectChat": [
+  "Select Chat"
  ],
  "Send": [
   "Send"
@@ -1620,11 +2159,35 @@
  "SendGameToGroup": [
   "Share game to %1$s?"
  ],
+ "SendMessageTitle": [
+  "Send message"
+ ],
+ "SessionBot": [
+  "Chat Automation Bot"
+ ],
+ "SessionBotConnectedFrom": [
+  "Connected from"
+ ],
+ "SessionBotDate": [
+  "Date"
+ ],
+ "SessionBotDevice": [
+  "Device"
+ ],
+ "SessionBotLocation": [
+  "Location"
+ ],
+ "SetProfilePhoto": [
+  "Set Profile Photo"
+ ],
  "Settings": [
   "Settings"
  ],
  "ShareComment": [
   "Add a comment..."
+ ],
+ "ShareContact": [
+  "Share contact"
  ],
  "ShareMyContactInfo": [
   "Share My Contact"
@@ -1652,6 +2215,27 @@
  ],
  "SharedMediaTab2": [
   "Media"
+ ],
+ "SharingOfferCancelYes": [
+  "Yes"
+ ],
+ "SharingOfferDisableCancelText": [
+  "Are you sure you want to keep sharing disabled?"
+ ],
+ "SharingOfferDisableCancelTitle": [
+  "Disable Sharing"
+ ],
+ "SharingOfferDisableConfirmText": [
+  "Are you sure you want to disable sharing?"
+ ],
+ "SharingOfferEnableCancelText": [
+  "Are you sure you want to keep sharing enabled?"
+ ],
+ "SharingOfferEnableCancelTitle": [
+  "Enable Sharing"
+ ],
+ "SharingOfferEnableConfirmText": [
+  "Are you sure you want to enable sharing?"
  ],
  "Show": [
   "Show"
@@ -1727,6 +2311,12 @@
   "%d Star Needed",
   "%d Stars Needed"
  ],
+ "StarsNotAvailableText": [
+  "Sorry, purchasing Stars is not available in your country."
+ ],
+ "StarsNotAvailableTitle": [
+  "Not Available"
+ ],
  "StarsPurchaseCompleted": [
   "Purchase Completed!"
  ],
@@ -1773,6 +2363,9 @@
  "StarsTransactionViewInBlockchainExplorer": [
   "View in Explorer"
  ],
+ "StarsTransactionWithdrawFragment": [
+  "Withdraw to Fragment"
+ ],
  "StarsTransactionsAll": [
   "All Transactions"
  ],
@@ -1781,6 +2374,21 @@
  ],
  "StarsTransactionsOutgoing": [
   "Outgoing"
+ ],
+ "Start": [
+  "Start"
+ ],
+ "StartVoipChatPermission": [
+  "Manage Live Streams"
+ ],
+ "StickersCheckStickersBotForMoreOptions": [
+  "Check the **@stickers** bot for more options"
+ ],
+ "StickersReorder": [
+  "Reorder"
+ ],
+ "StickersShare": [
+  "Share"
  ],
  "StoreCollageRetake": [
   "Retake"
@@ -1830,6 +2438,21 @@
  "SuggestVideoAlertMessage": [
   "Do you want to suggest this photo for **%s's** Telegram profile?"
  ],
+ "SuggestionStarsWillBeLost": [
+  "Stars will be lost"
+ ],
+ "SuggestionStarsWillBeLostDelete": [
+  "Delete Anyway"
+ ],
+ "SuggestionStarsWillBeLostInfo": [
+  "You won’t receive Stars for this post if you delete it now. The post must remain visible for at least **%d hours** after it was published."
+ ],
+ "SuggestionTONWillBeLost": [
+  "Grams Will Be Lost"
+ ],
+ "SuggestionTONWillBeLostInfo": [
+  "You won’t receive Grams for this post if you delete it now. The post must remain visible for at least **%d hours** after it was published."
+ ],
  "SyncContactsDeleteText": [
   "This will remove your contacts from the Telegram servers.If '**Sync Contacts**' is enabled, your current phonebook will be re-synced."
  ],
@@ -1845,17 +2468,35 @@
  "Terminate": [
   "Terminate"
  ],
+ "TerminateSession": [
+  "Terminate Session"
+ ],
  "TerminateSessionText": [
   "Are you sure you want to terminate this session?"
  ],
  "TermsOfUse": [
   "Terms of Use"
  ],
+ "TranslateCopy": [
+  "Copy Translation"
+ ],
+ "TranslateEntireChat": [
+  "Translate Entire Chat"
+ ],
+ "TypeMessage": [
+  "Message"
+ ],
  "UnableForward": [
   "Unable to forward"
  ],
+ "Unmute": [
+  "Unmute"
+ ],
  "UnsavedChanges": [
   "Unsaved Changes"
+ ],
+ "UnverifiedApp": [
+  "Unverified App"
  ],
  "UploadBotPreview": [
   "Add"
@@ -1866,20 +2507,41 @@
  "UserBio": [
   "Bio"
  ],
+ "UserChannelTooMuchJoin": [
+  "Sorry, the target user is a member of too many groups and channels. Please ask them to leave some first."
+ ],
  "Username": [
   "Username"
+ ],
+ "UsernameActivateErrorMessage": [
+  "Sorry, you have too many active public links already. Please hide one of your active public links first."
+ ],
+ "UsernameActivateErrorTitle": [
+  "Too many active links"
  ],
  "UsernameActivateLink": [
   "Activate link"
  ],
+ "UsernameActivateLinkChannelMessage": [
+  "Do you want to show this link on the channel info page?"
+ ],
  "UsernameActivateLinkProfileMessage": [
   "Do you want to show this link on your info page?"
+ ],
+ "UsernameChecking": [
+  "Checking username..."
  ],
  "UsernameDeactivateLink": [
   "Deactivate link"
  ],
+ "UsernameDeactivateLinkChannelMessage": [
+  "Do you want to hide this link from the channel info page?"
+ ],
  "UsernameDeactivateLinkProfileMessage": [
   "Do you want to hide this link from your info page?"
+ ],
+ "UsernameInUse": [
+  "This username is already taken."
  ],
  "UsernameProfileLinkActive": [
   "active"
@@ -1896,6 +2558,27 @@
  "ViaBot": [
   "via"
  ],
+ "VideoShareAddTimestamp": [
+  "Start at %s"
+ ],
+ "VoipChannelJoinAnonymouseAlert": [
+  "Are sure you want to appear in this live stream as your personal account?"
+ ],
+ "VoipChannelVoiceChat": [
+  "Live Stream"
+ ],
+ "WalletAppRequestsSignature": [
+  "%1$s requests your signature"
+ ],
+ "WalletBinaryData": [
+  "Binary Data"
+ ],
+ "WalletBinaryDataWarning": [
+  "You are signing blindly. Sign only from trusted sources."
+ ],
+ "WalletEnterSecretPhraseInfo": [
+  "Since you disabled backups for your wallet, you have to manually enter your Secret Phrase in every new Telegram session."
+ ],
  "WalletReviewSigningData": [
   "Carefully review the message, and if you agree, sign data."
  ],
@@ -1911,12 +2594,52 @@
  "WalletSigningDataCopied": [
   "Data copied to clipboard"
  ],
+ "WalletWrongSecretPhrase": [
+  "Wrong Secret Phrase"
+ ],
+ "WalletWrongSecretPhraseInfo": [
+  "The words you entered don't match the wallet."
+ ],
  "WebAppDisclaimerUrl": [
   "https://telegram.org/tos/mini-apps"
+ ],
+ "WebViewRequestCameraMicPermission": [
+  "Allow **%1$s** to access your camera and microphone?**%1$s** will be able to access your camera and microphone when this website is open."
+ ],
+ "WebViewRequestCameraMicPermissionWithHint": [
+  "Allow **%1$s** to access your camera and microphone?**%1$s** will be able to access your camera and microphone when this website is open.Enable camera access in Settings > Permissions > Camera."
+ ],
+ "WebViewRequestCameraPermission": [
+  "Allow **%1$s** to access your camera?**%1$s** will be able to access your camera when this website is open."
+ ],
+ "WebViewRequestCameraPermissionWithHint": [
+  "Allow **%1$s** to access your camera?**%1$s** will be able to access your camera when this website is open.Enable camera access in Settings > Permissions > Camera."
+ ],
+ "WebViewRequestGeolocationPermission": [
+  "Allow **%1$s** to access your location?**%1$s** will be able to access your location when this website is open."
+ ],
+ "WebViewRequestGeolocationPermissionWithHint": [
+  "Allow **%1$s** to access your location?**%1$s** will be able to access your location when this website is open.Go to Settings > Permissions and turn **Location** on to share location data."
+ ],
+ "WebViewRequestMicrophonePermission": [
+  "Allow **%1$s** to access your microphone?**%1$s** will be able to access your microphone when this website is open."
+ ],
+ "WebViewRequestMicrophonePermissionWithHint": [
+  "Allow **%1$s** to access your microphone?**%1$s** will be able to access your microphone when this website is open.Enable microphone access in Settings > Permissions > Microphone."
+ ],
+ "WebsiteSays": [
+  "%s says"
+ ],
+ "Years": [
+  "%1$d year",
+  "%1$d years"
  ],
  "YearsShort": [
   "%1$dy",
   "%1$dy"
+ ],
+ "YourPasswordChangedSuccessText": [
+  "Your password for Two-Step Verification has been changed."
  ],
  "formatDateAtTime": [
   "%1$s at %2$s"

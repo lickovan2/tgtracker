@@ -50,11 +50,20 @@
  "AuthAnotherClientInfo3": [
   "Scan the QR code to connect your account."
  ],
+ "AuthAnotherClientInfo5": [
+  "Go to *getdesktop.telegram.org* or *web.telegram.org* to get a QR code"
+ ],
  "AuthAnotherClientScan": [
   "Scan QR Code"
  ],
  "Back": [
   "Back"
+ ],
+ "BackEnteringPhrase": [
+  "< Back to entering the phrase"
+ ],
+ "BackEnteringWord": [
+  "< Back to entering the word"
  ],
  "BannedPhoneNumber": [
   "This phone number is banned."
@@ -92,6 +101,12 @@
  "CancelLinkSuccessTitle": [
   "Success!"
  ],
+ "CancelRegistration": [
+  "Cancel registration"
+ ],
+ "CheckPhoneNumberYes": [
+  "Yes"
+ ],
  "CheckYourEmail": [
   "Check Your Email"
  ],
@@ -106,12 +121,6 @@
  ],
  "ChooseTakePhoto": [
   "Take photo"
- ],
- "ChooseYourLanguage": [
-  "Choose your language"
- ],
- "ChooseYourLanguageOther": [
-  "Other"
  ],
  "Close": [
   "Close"
@@ -172,20 +181,32 @@
  "DidNotGetTheCodeEditNumberButton": [
   "Edit number"
  ],
+ "DidNotGetTheCodeFragment": [
+  "Get a code via Fragment"
+ ],
  "DidNotGetTheCodeHelpButton": [
   "Help"
  ],
  "DidNotGetTheCodeInfo": [
   "If you didn't get the code by SMS or call, please check your **cellular data settings** and phone number:**%1$s**Your remaining options are to try another number or to contact Telegram Support. Tap **Help** to send us the technical details so that we can identify the problem."
  ],
+ "DidNotGetTheCodePhone": [
+  "Get code on this phone"
+ ],
  "DidNotGetTheCodeSms": [
   "Tap to get a code via SMS"
+ ],
+ "Edit": [
+  "Edit"
  ],
  "EditNumber": [
   "Edit number"
  ],
  "EditNumberInfo": [
   "Do you want to edit your number?**%1$s**If the number above is correct, please wait for the verification code."
+ ],
+ "EmailAddressInvalid": [
+  "Invalid email address."
  ],
  "EnterCode": [
   "Enter code"
@@ -198,6 +219,9 @@
  ],
  "EnterYourPasscode": [
   "Enter your passcode"
+ ],
+ "EnterYourPasscodeInfo": [
+  "Please enter your current Telegram passcode to manage this setting."
  ],
  "EnterYourTelegramPasscode": [
   "Enter your Telegram passcode"
@@ -220,11 +244,17 @@
  "FloodWaitTime": [
   "Too many attempts, please try again in %1$s"
  ],
+ "ForgotPasscode": [
+  "Forgot passcode?"
+ ],
  "ForgotPassword": [
   "Forgot password?"
  ],
  "FreshChangePhoneForbidden": [
   "For security reasons, you can't change your phone number from a device that you've just connected. Please use an earlier connection or wait for a few hours."
+ ],
+ "FreshChangePhoneForbiddenTitle": [
+  "Unable to terminate"
  ],
  "GotIt": [
   "Got it"
@@ -260,6 +290,9 @@
  "LoginEmailResetButton": [
   "Reset Login Email"
  ],
+ "LoginEmailResetInTime": [
+  "Email will be reset in %1$s.*Reset now via SMS*"
+ ],
  "LoginEmailResetMessage": [
   "You can change your login email if you are logged into Telegram from another device. Otherwise, if you don't have access to email %1$s, you can reset this email with an **SMS** code in **%2$s**."
  ],
@@ -268,6 +301,9 @@
  ],
  "LoginEmailResetTitle": [
   "Reset Email"
+ ],
+ "LoginOrSingInWithGoogle": [
+  "or"
  ],
  "LoginPassword": [
   "Password"
@@ -369,6 +405,15 @@
  "RegistrationProfileInfo": [
   "Profile info"
  ],
+ "RequestCallButton": [
+  "Call me to dictate the code"
+ ],
+ "RequestSmsButton": [
+  "Get the code via SMS"
+ ],
+ "ResendSmsAvailableIn": [
+  "You can request a new SMS in %1$d:%2$02d"
+ ],
  "ResetAccount": [
   "Reset account"
  ],
@@ -392,6 +437,9 @@
  ],
  "ResetMyAccountWarningText": [
   "This action can't be undone. You will lose all your Telegram chats, messages, media and files if you proceed with resetting your account."
+ ],
+ "RestoreEmailNoAccess": [
+  "Unable to access %1$s?"
  ],
  "RestoreEmailSent": [
   "We've sent a recovery code to the email you provided:%1$s"
@@ -445,6 +493,9 @@
   "**%1$d** second",
   "**%1$d** seconds"
  ],
+ "SendingSms": [
+  "Sending SMS..."
+ ],
  "SentAppCode": [
   "We've sent the code to the **Telegram** app on your other device."
  ],
@@ -469,11 +520,17 @@
  "SentSmsCodeTitle": [
   "Enter code"
  ],
+ "ShortNumberInfo": [
+  "The number you provided is too short for **%1$s**:**%2$s**Please enter the correct number including your country code."
+ ],
  "SignInWithGoogle": [
   "Sign in with Google"
  ],
  "SignUp": [
   "Sign Up"
+ ],
+ "SmsAvailableIn": [
+  "You can request an SMS in %1$d:%2$02d"
  ],
  "SmsText": [
   "Sending you an SMS in %1$d:%2$02d"
@@ -526,6 +583,9 @@
  "UnconfirmedAuthConfirmedMessage": [
   "You can check the list of your active logins in **Settings > Devices**."
  ],
+ "UnconfirmedAuthDeniedMessageMultiple": [
+  "We have terminated the login attempts from: %s"
+ ],
  "UnconfirmedAuthDeniedMessageSingle": [
   "We have terminated the login attempt from %s."
  ],
@@ -554,8 +614,17 @@
  "UpdateTelegram": [
   "Update Telegram"
  ],
+ "VerificationCode": [
+  "Verification Code"
+ ],
  "WaitingForNetwork": [
   "Waiting for network..."
+ ],
+ "WalletAuthorizeTransactionPasscode": [
+  "Enter your current Telegram passcode to authorize transaction."
+ ],
+ "Warning": [
+  "Warning"
  ],
  "WearAuthIntroQrButton": [
   "Login via QR instead"
@@ -577,6 +646,9 @@
  ],
  "WrongNumber": [
   "Wrong number?"
+ ],
+ "WrongNumberFormat": [
+  "Wrong format"
  ],
  "YourCode": [
   "Phone Verification"

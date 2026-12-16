@@ -1,4 +1,7 @@
 {
+ "AIEditorHint": [
+  "Rewrite, translate and correct your text using AI."
+ ],
  "ALongTimeAgo": [
   "last seen a long time ago"
  ],
@@ -92,6 +95,12 @@
  "ActionSuggestVideoShort": [
   "Suggested profile photo"
  ],
+ "ActionTTLDisabled": [
+  "un1 disabled the auto-delete timer"
+ ],
+ "ActionTTLYouChanged": [
+  "You set messages to auto-delete in %1$s"
+ ],
  "ActionTakeScreenshoot": [
   "un1 took a screenshot!"
  ],
@@ -101,8 +110,41 @@
  "ActionYouAddUser": [
   "You added un2"
  ],
+ "AdReported": [
+  "We will review this ad to ensure it matches our **Ad Policies and Guidelines**."
+ ],
  "Add": [
   "Add"
+ ],
+ "AddAsAdmin": [
+  "Add as admin"
+ ],
+ "AddBotAdmin": [
+  "Add bot as admin"
+ ],
+ "AddBotMessageAdminChannel": [
+  "Do you want to add this bot as an admin to the channel **%1$s**? It will have access to lists of channel admins and subscribers."
+ ],
+ "AddCaption": [
+  "Add a caption..."
+ ],
+ "AddContactShareNumber": [
+  "Share My Phone Number"
+ ],
+ "AddContactShareNumberInfo": [
+  "Turn this off to prevent %s from seeing your phone number."
+ ],
+ "AddNotes": [
+  "Add Notes..."
+ ],
+ "AddNotesInfo": [
+  "Notes are only visible to you."
+ ],
+ "AddToTheGroupForwardCount": [
+  "Number of previous messages to forward:"
+ ],
+ "AddUserErrorBlacklisted": [
+  "Sorry, you can't add this user because they are on the list of Removed Users and you can't unban them."
  ],
  "AgeVerificationFailedText": [
   "Sorry, you can't view 18+ content."
@@ -125,6 +167,9 @@
  "ApplyTheme": [
   "Apply"
  ],
+ "AppointNewOwner": [
+  "Appoint Another Owner"
+ ],
  "AppsTab": [
   "Apps"
  ],
@@ -143,11 +188,17 @@
  "ArchiveHintHeader2": [
   "Muted chats"
  ],
+ "ArchiveHintHeader3": [
+  "Pinned chats"
+ ],
  "ArchiveHintText1": [
   "Chats with enabled notifications getunarchived when new messages arrive."
  ],
  "ArchiveHintText2": [
   "Chats with disabled notifications stayarchived when new messages arrive."
+ ],
+ "ArchiveHintText3": [
+  "You can pin an unlimited number of archived chats to the top."
  ],
  "ArchivePinned": [
   "Archive pinned"
@@ -164,8 +215,17 @@
  "AreYouSureClearHistoryCacheFewChats": [
   "Delete all cached text and media from selected chats?"
  ],
+ "AreYouSureClearHistoryChannel": [
+  "Delete all cached text and media from this channel?"
+ ],
  "AreYouSureClearHistoryFewChats": [
   "Are you sure you want to clear history in these chats?"
+ ],
+ "AreYouSureClearHistoryGroup": [
+  "Delete all cached text and media from this group?"
+ ],
+ "AreYouSureClearHistoryWithChannel": [
+  "Do you want to clear the channel history in **%1$s**?"
  ],
  "AreYouSureClearHistoryWithChat": [
   "Are you sure you want to clear the chat history in **%1$s**?"
@@ -194,11 +254,17 @@
  "AreYouSureDeleteThisChatWithUser": [
   "Permanently delete the chat with **%1$s**?"
  ],
+ "AreYouSureUnblockContact": [
+  "Are you sure you want to unblock this user?"
+ ],
  "AttachAudio": [
   "Voice message"
  ],
  "AttachContactsSlowMode": [
   "Slow Mode is active. You can't send more than 1 contact."
+ ],
+ "AttachLiveLocation": [
+  "Live Location"
  ],
  "AttachLiveLocationIsSharingChat": [
   "%1$s sharing with %2$s"
@@ -206,14 +272,23 @@
  "AttachLiveLocationIsSharingChats": [
   "%1$s sharing with %2$s"
  ],
+ "AttachLocation": [
+  "Location"
+ ],
  "AttachOnceAudio": [
   "One-time Voice Message"
  ],
  "AttachOnceRound": [
   "One-time Video Message"
  ],
+ "AttachPaidMedia": [
+  "⭐️ %s"
+ ],
  "AttachPhoto": [
   "Photo"
+ ],
+ "AttachPlainRestrictedForever": [
+  "The admins of this group have restricted you from sending text messages."
  ],
  "AttachRound": [
   "Video message"
@@ -224,6 +299,9 @@
  "AttachVideo": [
   "Video"
  ],
+ "AudioSpeedFast": [
+  "Audio will play two times faster."
+ ],
  "AudiosSavedHint": [
   "File saved to music.",
   "%1$d files saved to music."
@@ -233,6 +311,33 @@
  ],
  "AuthorHiddenDescription": [
   "Senders of these messages restricted to link their name when forwarding."
+ ],
+ "AutoDeleteAfter": [
+  "auto-delete after %s"
+ ],
+ "AutoDeleteAfter1Day": [
+  "After 1 day"
+ ],
+ "AutoDeleteAfter1Month": [
+  "After 1 month"
+ ],
+ "AutoDeleteAfter1Week": [
+  "After 1 week"
+ ],
+ "AutoDeleteDisabled": [
+  "auto-delete disabled"
+ ],
+ "AutoDeleteMessages": [
+  "Auto-Delete Messages"
+ ],
+ "AutodeleteTimerDisabledForChats": [
+  "Self-destruct timer disabled in %s."
+ ],
+ "AvatarPreviewSearchMessages": [
+  "Search Messages"
+ ],
+ "AwaitingEncryption": [
+  "Waiting for %s to come online..."
  ],
  "BackgroundChoosePattern": [
   "Choose pattern"
@@ -270,12 +375,18 @@
  "BirthdayTodayMultipleMessage": [
   "Gift them Telegram Premium."
  ],
+ "BirthdayTodayMultipleMessage2": [
+  "Send them a Gift."
+ ],
  "BirthdayTodayMultipleTitle": [
   "",
   "%d contacts have **birthdays** today! 🎂"
  ],
  "BirthdayTodaySingleMessage2": [
   "Send them a Gift."
+ ],
+ "BirthdayTodaySingleTitle": [
+  "It’s %s’s **birthday** today! 🎂"
  ],
  "BlockUser": [
   "Block user"
@@ -291,6 +402,12 @@
  ],
  "BlockUsersMessage": [
   "Do you want to block **%1$s** from messaging and calling you on Telegram?"
+ ],
+ "Bold": [
+  "Bold"
+ ],
+ "BoostingGiftLinkForwardedToSavedMsg": [
+  "Gift link forwarded to **Saved Messages**."
  ],
  "BoostingGiveawayChannelStarted": [
   "Channel started a giveaway"
@@ -310,15 +427,44 @@
  "BoostingPremiumChristmasToast": [
   "You can send gifts to friends later from Settings"
  ],
+ "Bot": [
+  "bot"
+ ],
+ "BotCantOpenAttachMenuChannel": [
+  "This bot can't be opened in channels."
+ ],
+ "BotChooseChatToVerify": [
+  "Choose Chat To Verify"
+ ],
  "BotMoreTabs": [
   "%2$s & %1$d Other",
   "%2$s & %1$d Others"
+ ],
+ "BotMultiContactsSelectorLimit": [
+  "You can select maximum %1$d user.",
+  "You can select maximum %1$d users."
+ ],
+ "BotSetAttachLinkNotBot": [
+  "This link does not lead to a bot."
+ ],
+ "BotUsersShort": [
+  "%d user",
+  "%d users"
  ],
  "CallMessageWithDuration": [
   "%1$s (%2$s)"
  ],
  "Cancel": [
   "Cancel"
+ ],
+ "CancelTodoAlertText": [
+  "Are you sure you want to discard this Checklist?"
+ ],
+ "CancelTodoAlertTitle": [
+  "Discard Checklist"
+ ],
+ "ChannelAddToNews": [
+  "Add to News"
  ],
  "ChannelAddedBy": [
   "un1 added you to this channel"
@@ -328,6 +474,12 @@
  ],
  "ChannelAddedToNews": [
   "Added to News"
+ ],
+ "ChannelAddedToNewsToast": [
+  "Channel added to **News**."
+ ],
+ "ChannelArchivedBulletin": [
+  "**%1$s** archived."
  ],
  "ChannelCantOpenNa": [
   "Sorry, this chat doesn't seem to exist."
@@ -344,6 +496,15 @@
  "ChannelDeletedUndo": [
   "Channel deleted."
  ],
+ "ChannelDoNotNotifyBulletin": [
+  "Notifications disabled for **%1$s**."
+ ],
+ "ChannelJoinRequestNoCaps": [
+  "Apply to join channel"
+ ],
+ "ChannelJoinRequestSentNoCaps": [
+  "Join request sent"
+ ],
  "ChannelLeaveAlertWithName": [
   "Are you sure you want to leave **%1$s**?"
  ],
@@ -356,6 +517,12 @@
  "ChannelPostDeleted": [
   "Sorry, this post has been removed from the discussion group."
  ],
+ "ChannelPrivate": [
+  "Private Channel"
+ ],
+ "ChannelPublic": [
+  "Public Channel"
+ ],
  "ChannelRemovedFromChatsToast": [
   "Channel removed from **Chats**."
  ],
@@ -364,6 +531,9 @@
  ],
  "ChannelUnarchivedBulletin": [
   "**%1$s** unarchived."
+ ],
+ "ChannelsTab": [
+  "Channels"
  ],
  "ChatArchived": [
   "Chat archived."
@@ -380,6 +550,9 @@
  "ChatHintsDeleteAlertTitle": [
   "Remove suggestion"
  ],
+ "ChatThemeChangedTo": [
+  "%1$s changed the chat theme to %2$s"
+ ],
  "Chats": [
   "%1$d chat",
   "%1$d chats"
@@ -394,6 +567,19 @@
  "ChatsSelectedClear": [
   "%1$d chat",
   "%1$d chats"
+ ],
+ "ChatsSelectedClearCache": [
+  "%1$d chat",
+  "%1$d chats"
+ ],
+ "ChooseCover": [
+  "Choose a frame for your profile photo"
+ ],
+ "ChooseUsers": [
+  "Choose Users"
+ ],
+ "ChromecastStarted": [
+  "Started streaming media to Chromecast."
  ],
  "ClearButton": [
   "Clear All"
@@ -419,6 +605,18 @@
  "ClearHistoryOptionAlso": [
   "Also clear history for %1$s"
  ],
+ "ClearRecentEmojiText": [
+  "Do you want to clear all your recent emoji?"
+ ],
+ "ClearRecentEmojiTitle": [
+  "Clear recent emoji"
+ ],
+ "ClearRecentReactionsAlertMessage": [
+  "Do you want to clear your recent reaction emoji from suggestions?"
+ ],
+ "ClearRecentReactionsAlertTitle": [
+  "Clear recent emoji"
+ ],
  "ClearSearch": [
   "Clear search history?"
  ],
@@ -437,6 +635,9 @@
  "ClearSearchSingleChatAlertText": [
   "Do you want to remove \"%1$s\" from your search history?"
  ],
+ "ClearSearchSingleHashtagAlertText": [
+  "Do you want to remove %1$s from your search history?"
+ ],
  "ClearSearchSingleUserAlertText": [
   "Do you want to remove \"%1$s\" from your search history?"
  ],
@@ -446,8 +647,17 @@
  "ClearStorageHintTitle": [
   "Free up to **%s**"
  ],
+ "Close": [
+  "Close"
+ ],
+ "CloseTopics": [
+  "Close topics"
+ ],
  "Community": [
   "Community"
+ ],
+ "CommunityCommunityJoinedChannel": [
+  "You added this channel to a community!"
  ],
  "CommunityDelete": [
   "Delete Community"
@@ -485,6 +695,10 @@
  "DateOfBirthHideYear": [
   "Hide Year"
  ],
+ "Days": [
+  "%1$d day",
+  "%1$d days"
+ ],
  "December": [
   "December"
  ],
@@ -493,6 +707,9 @@
  ],
  "DeleteAll": [
   "Delete All"
+ ],
+ "DeleteAllMessagesChannelAlert": [
+  "Warning! This will **delete all messages** in this channel."
  ],
  "DeleteAllMessagesSavedAlert": [
   "Warning! This will **delete all messages** in this chat."
@@ -511,6 +728,9 @@
  ],
  "DeleteFewChatsTitle": [
   "Delete %1$s"
+ ],
+ "DeleteGroupForAll": [
+  "Delete the group for all members"
  ],
  "DeleteMegaMenu": [
   "Delete group"
@@ -535,6 +755,10 @@
  ],
  "DeleteThisChatBothSides": [
   "Delete this chat"
+ ],
+ "DeleteTopics": [
+  "Delete topic",
+  "Delete topics"
  ],
  "DeselectAll": [
   "Deselect All"
@@ -572,11 +796,20 @@
  "EditProfileBirthdayTitle": [
   "Birthday"
  ],
+ "EditTopic": [
+  "Edit topic"
+ ],
+ "EmailNotAllowed": [
+  "This email can't be used."
+ ],
  "EmailTokenInvalid": [
   "Invalid email token."
  ],
  "Emoji": [
   "Emoji"
+ ],
+ "EmojiLongtapHint": [
+  "Hold an emoji to set a timer"
  ],
  "EncryptedChatStartedIncoming": [
   "You joined the secret chat"
@@ -590,6 +823,9 @@
  "ErrorOccurred": [
   "An error occurred."
  ],
+ "FactCheckToast": [
+  "This clarification was provided by Telegram."
+ ],
  "FavoriteStickers": [
   "Favorites"
  ],
@@ -602,8 +838,14 @@
  "FilterAllChats": [
   "All Chats"
  ],
+ "FilterAllChatsShort": [
+  "All"
+ ],
  "FilterAlwaysShow": [
   "Include Chats"
+ ],
+ "FilterArchived": [
+  "Archived"
  ],
  "FilterBots": [
   "Bots"
@@ -650,6 +892,15 @@
  "FilterDiscardAlert": [
   "You have edited this folder. Apply changes?"
  ],
+ "FilterDiscardNewAlert": [
+  "You have not finished creating the folder yet. Create now?"
+ ],
+ "FilterDiscardNewSave": [
+  "Create"
+ ],
+ "FilterDiscardNewTitle": [
+  "Create Folder"
+ ],
  "FilterDiscardTitle": [
   "Unsaved Changes"
  ],
@@ -668,6 +919,9 @@
  "FilterExcludeInfo": [
   "Choose chats or types of chats that will not appear in this folder."
  ],
+ "FilterExistingChats": [
+  "Existing chats"
+ ],
  "FilterFinishCreating": [
   "Please finish creating this folder to share it."
  ],
@@ -684,6 +938,21 @@
   "Includes %d chat",
   "Includes %d chats"
  ],
+ "FilterInviteErrorEmpty": [
+  "You can’t share empty folders."
+ ],
+ "FilterInviteErrorEmptyName": [
+  "You can’t share folders without a name."
+ ],
+ "FilterInviteErrorExcluded": [
+  "You can’t share folders that exclude chats."
+ ],
+ "FilterInviteErrorTypes": [
+  "You can’t share folders which include or exclude specific chat types like 'Groups', 'Contacts', etc."
+ ],
+ "FilterInviteErrorTypesExcluded": [
+  "Folders that filter by chat type or exclude chats can't be shared."
+ ],
  "FilterInviteLinks": [
   "Invite Links"
  ],
@@ -698,6 +967,9 @@
  ],
  "FilterMuted": [
   "Muted"
+ ],
+ "FilterNameAnimationsDisable": [
+  "Disable Animations"
  ],
  "FilterNameAnimationsEnable": [
   "Enable Animations"
@@ -714,14 +986,26 @@
  "FilterNameUnread": [
   "Unread"
  ],
+ "FilterNeverShow": [
+  "Exclude Chats"
+ ],
  "FilterNew": [
   "New Folder"
+ ],
+ "FilterNewChats": [
+  "New chats"
  ],
  "FilterNoChatsToDisplay": [
   "Folder is empty"
  ],
  "FilterNoChatsToDisplayInfo": [
   "No chats currently belong to this folder."
+ ],
+ "FilterNoUnreadChats": [
+  "No unread chats"
+ ],
+ "FilterNoUnreadChatsInfo": [
+  "You have read all chats here."
  ],
  "FilterNonContact": [
   "Non-Contact"
@@ -742,6 +1026,9 @@
   "Remove from folder"
  ],
  "FilterRemoveInclusionChatText": [
+  "Are you sure you want to remove \"%1$s\" from the always included list?"
+ ],
+ "FilterRemoveInclusionText": [
   "Are you sure you want to remove \"%1$s\" from the always included list?"
  ],
  "FilterRemoveInclusionTitle": [
@@ -772,6 +1059,9 @@
  "FilterUnmuteAll": [
   "Unmute All"
  ],
+ "FilterUnreadOnlyShown": [
+  "only unread chats shown"
+ ],
  "FilterUserAddedToExisting": [
   "**%1$s** added to **%2$s**."
  ],
@@ -784,12 +1074,22 @@
  "FiltersSetupPinAlert": [
   "Set Up Folders"
  ],
+ "FolderLinkAddedChats": [
+  "Chat added to folder",
+  "%d chats added to folder"
+ ],
  "FolderLinkAddedSubtitle": [
   "You also joined %d chat.",
   "You also joined %d chats."
  ],
  "FolderLinkAddedTitle": [
   "Folder **%s** Added"
+ ],
+ "FolderLinkAlreadySubscribed": [
+  "You are already subscribed to this channel."
+ ],
+ "FolderLinkButtonAdd": [
+  "Add %s"
  ],
  "FolderLinkButtonJoin": [
   "Join chats"
@@ -806,6 +1106,9 @@
  ],
  "FolderLinkButtonRemoveChats": [
   "Remove Folder and Chats"
+ ],
+ "FolderLinkChatlistUpdate": [
+  "This will not affect the chat list of the links of this folder."
  ],
  "FolderLinkDeleted": [
   "Folder **%s** deleted."
@@ -837,11 +1140,18 @@
  "FolderLinkNoChatsError": [
   "You don’t have access to share any of these chats."
  ],
+ "FolderLinkOtherAdminLimitError": [
+  "One of the groups in this folder can’t be added because one of its admins has too many groups and channels."
+ ],
  "FolderLinkPreviewLeft": [
   "All chats"
  ],
  "FolderLinkPreviewRight": [
   "Personal"
+ ],
+ "FolderLinkRemovedChats": [
+  "Chat removed from folder",
+  "%d chats removed from folder"
  ],
  "FolderLinkShareButton": [
   "Create Invite Link"
@@ -855,12 +1165,21 @@
  "FolderLinkShareTitle": [
   "Share Folder %s"
  ],
+ "FolderLinkShareTitle2": [
+  "Share Folder %1$s"
+ ],
+ "FolderLinkSubtitle": [
+  "Do you want to add the chat folder **%s** and join its groups and channels?"
+ ],
  "FolderLinkSubtitleChats": [
   "Do you want to join **%1$d chat** and add it to the folder **%2$s**?",
   "Do you want to join **%1$d chats** and add them to the folder **%2$s**?"
  ],
  "FolderLinkSubtitleRemove": [
   "Do you also want to leave the chats included in this folder?"
+ ],
+ "FolderLinkTitleAdd": [
+  "Add Folder"
  ],
  "FolderLinkTitleAddChats": [
   "Add Chats to Folder"
@@ -874,6 +1193,12 @@
  ],
  "FolderLinkUpdatedTitle": [
   "Folder **%s** Updated"
+ ],
+ "FolderShowTags": [
+  "Show Folder Tags"
+ ],
+ "FolderShowTagsInfoPremium": [
+  "Subscribe to **Telegram Premium** to display folder names for each chat in the chat list."
  ],
  "FolderTagColor": [
   "Folder color in chat list"
@@ -904,6 +1229,28 @@
  "GifSavedHint": [
   "Added to Favorite GIFs."
  ],
+ "Gift2ActiveAuctionsActiveAuctionTitle": [
+  "Active Auction"
+ ],
+ "Gift2ActiveAuctionsActiveStatusWinningOne": [
+  "You are winning (%s)."
+ ],
+ "Gift2ActiveAuctionsActiveStatusWinningOtherNd": [
+  "%dnd place"
+ ],
+ "Gift2ActiveAuctionsActiveStatusWinningOtherRd": [
+  "%drd place"
+ ],
+ "Gift2ActiveAuctionsActiveStatusWinningOtherSt": [
+  "%dst place"
+ ],
+ "Gift2ExportTONUnlocksIn": [
+  "unlocks in %d day",
+  "unlocks in %d days"
+ ],
+ "Gift2SendViaFragment": [
+  "Send via Fragment"
+ ],
  "GiftAuctionNotFound": [
   "Gift auction was not found"
  ],
@@ -913,11 +1260,59 @@
  "GiftOnchainErrorWalletCreating": [
   "Your wallet is still being created. Please try again in a moment."
  ],
+ "GiftOnchainGramAmount": [
+  "%s Gram"
+ ],
  "GiftOnchainOfferErrorAlreadyActive": [
   "You already have an active offer for this gift. To change it, withdraw it first."
  ],
  "GiftOnchainOfferErrorTryAgain": [
   "Couldn’t prepare the offer. Please try again."
+ ],
+ "GiftOnchainOfferExpiresIn": [
+  "The offer expires in**%s**"
+ ],
+ "GiftOnchainOfferIn": [
+  "You were offered **%1$s** (%2$s) for **%3$s**."
+ ],
+ "GiftOnchainOfferNoteAccepted": [
+  "Your offer of **%1$s** for **%2$s** was accepted"
+ ],
+ "GiftOnchainOfferNoteDeclined": [
+  "Your offer of **%1$s** for **%2$s** was declined"
+ ],
+ "GiftOnchainOfferNoteFine": [
+  "The early withdrawal fee was **%s**"
+ ],
+ "GiftOnchainOfferNoteRefunded": [
+  "**%s** was returned to your wallet"
+ ],
+ "GiftOnchainOfferNoteWithdrawn": [
+  "You withdrew your offer of **%1$s** for **%2$s**"
+ ],
+ "GiftOnchainOfferOut": [
+  "You offered **%1$s** for **%2$s**."
+ ],
+ "GiftOnchainOfferRibbonSold": [
+  "sold"
+ ],
+ "GiftOnchainOfferStatusSettled": [
+  "The sale is being completed…"
+ ],
+ "GiftOnchainOfferStatusWithdrawn": [
+  "The offer was withdrawn."
+ ],
+ "GiftOnchainOfferSummaryYourExpired": [
+  "Your offer of **%1$s** for **%2$s** has expired"
+ ],
+ "GiftOnchainOfferUnlistFirst": [
+  "This gift is on sale. Remove it from sale first to accept the offer."
+ ],
+ "GiftOnchainOfferWithdraw": [
+  "Withdraw"
+ ],
+ "GiftPremiumFrequentContacts": [
+  "Frequent Contacts"
  ],
  "GiftStarsLotErrorDisabled": [
   "Paying for gifts with Gram is not available for your account yet."
@@ -928,8 +1323,23 @@
  "GiftStarsLotErrorGone": [
   "This gift is no longer for sale."
  ],
+ "GiftStarsLotErrorInProgress": [
+  "A payment for this gift has just been sent. Wait for it to complete before paying again."
+ ],
+ "GiftStarsLotErrorMessage": [
+  "This message can't be sent with the gift."
+ ],
  "GiftStarsLotErrorPriceChanged": [
   "The amount in Gram has changed. Please check the new amount."
+ ],
+ "GiftStarsLotErrorRecipient": [
+  "This gift can't be bought for this recipient."
+ ],
+ "GlobalAttachEmojiRestricted": [
+  "Text messages aren't allowed in this group."
+ ],
+ "GlobalAutoDeleteInfo": [
+  "If enabled, all new messages in chats you start will be automatically deleted for everyone at some point after they are sent. You can also **apply this setting for your existing chats**."
  ],
  "GlobalSearch": [
   "Global search"
@@ -945,6 +1355,9 @@
  ],
  "Hashtags": [
   "HASHTAGS"
+ ],
+ "HiddenName": [
+  "Deleted Account"
  ],
  "HideAboveTheList": [
   "Hide from Chat List"
@@ -976,11 +1389,20 @@
  "InviteToCommunityError": [
   "Sorry, you can't add this user to the community because of their privacy settings."
  ],
+ "InviteToGroupError": [
+  "Sorry, you can't add this user to groups because of their privacy settings."
+ ],
+ "January": [
+  "January"
+ ],
  "July": [
   "July"
  ],
  "June": [
   "June"
+ ],
+ "KMetersShort": [
+  "%1$s km"
  ],
  "Km": [
   "km"
@@ -997,11 +1419,23 @@
  "LeaveChannelMenu": [
   "Leave Channel"
  ],
+ "LeaveChannelNewOwnerText": [
+  "If you leave, **%1$s** will become the new owner of **%2$s** in **1 week**."
+ ],
+ "LeaveChannelTitle": [
+  "Leave Channel?"
+ ],
+ "LeaveConversationMenu": [
+  "Leave Conversation"
+ ],
  "LeaveMega": [
   "Leave Group"
  ],
  "LeaveMegaMenu": [
   "Leave Group"
+ ],
+ "LimitReached": [
+  "Limit Reached"
  ],
  "LimitReachedChatInFoldersLocked": [
   "Sorry, you can't add more than **%1$d** chats to a folder. Please create a new one. We are working to let you increase this limit in the future."
@@ -1015,8 +1449,14 @@
  "LimitReachedPinDialogsLocked": [
   "Sorry, you can't pin more than %1$d chats to the top. Unpin some that are currently pinned. We are working to let you increase this limit in the future."
  ],
+ "LimitReachedReorderFolder": [
+  "Subscribe to **Telegram Premium** to move the \"%1$s\" folder."
+ ],
  "LinkActionShare": [
   "Share"
+ ],
+ "LiveLocationContext": [
+  "Live Location"
  ],
  "LiveStoryTopPanelWatching": [
   "%d watching",
@@ -1073,9 +1513,16 @@
  "MegaLeaveAlertWithName": [
   "Are you sure you want to leave **%1$s**?"
  ],
+ "MegaPublic": [
+  "Public Group"
+ ],
  "Members": [
   "%1$d member",
   "%1$d members"
+ ],
+ "MembersCountSelected": [
+  "%1$d of %2$d selected",
+  "%1$d of %2$d selected"
  ],
  "MembersCountZero": [
   "up to %1$s"
@@ -1085,6 +1532,12 @@
  ],
  "MenuProxyTitle": [
   "Proxy"
+ ],
+ "MessageLifetime": [
+  "Self-Destruct Timer"
+ ],
+ "MessageLockedStarsRemoveFeeShort": [
+  "%1$s pays ⭐️ %2$s for each message to you.**Remove Fee**"
  ],
  "MessagePinnedHint": [
   "Message pinned."
@@ -1105,11 +1558,32 @@
  "Mi": [
   "mi"
  ],
+ "MobileVisibleInfo": [
+  "When you tap **DONE**, your phone number will become visible to %1$s."
+ ],
  "MonoforumDeletedUndo": [
   "Removed from your chat list."
  ],
  "MonoforumSpan": [
   "DIRECT"
+ ],
+ "MonoforumTitle": [
+  "%1$s Messages"
+ ],
+ "Mute": [
+  "Mute"
+ ],
+ "MyStory": [
+  "My Story"
+ ],
+ "NeedAdminRightForSetAutoDeleteTimer": [
+  "You must be an admin to enable auto-delete in this chat."
+ ],
+ "NeverShareWithTitle": [
+  "Never Share"
+ ],
+ "NewBroadcastList": [
+  "New Broadcast List"
  ],
  "NewChannel": [
   "New Channel"
@@ -1123,6 +1597,15 @@
  "NewSecretChat": [
   "New Secret Chat"
  ],
+ "NewsSettingsHidden": [
+  "Hidden Channels"
+ ],
+ "NewsSettingsHiddenInfo": [
+  "Channels you marked as not interesting."
+ ],
+ "NewsSettingsUnhidden": [
+  "**%1$s** will appear in For you again."
+ ],
  "NewsTitle": [
   "News"
  ],
@@ -1131,6 +1614,9 @@
  ],
  "NoChatsHelp": [
   "Start messaging by tapping the chat bubble icon in the bottom right."
+ ],
+ "NoFolderFound": [
+  "No chat folder found."
  ],
  "NoHandleAppInstalled": [
   "You don't have applications that can handle the file type '%1$s', please install one to continue"
@@ -1205,6 +1691,9 @@
   "Notifications muted for %d chat",
   "Notifications muted for %d chats"
  ],
+ "NotificationsStoryUnmutedHint": [
+  "You will receive a notification whenever **%s** posts a new story."
+ ],
  "NotificationsUnmutedHintChats": [
   "Notifications unmuted for %d chat",
   "Notifications unmuted for %d chats"
@@ -1218,11 +1707,44 @@
  "October": [
   "October"
  ],
+ "OnlineCount": [
+  "%1$d online",
+  "%1$d online"
+ ],
+ "Open": [
+  "Open"
+ ],
+ "OpenChannel2": [
+  "Open Channel"
+ ],
+ "PaidMessagesPriceUpdated": [
+  "un1 changed price to %1$d Star per message",
+  "un1 changed price to %1$d Stars per message"
+ ],
  "PassportDiscard": [
   "Discard"
  ],
  "PauseAll": [
   "Pause all"
+ ],
+ "PaymentConfirmationError": [
+  "There was an error during payment confirmation."
+ ],
+ "PermissionNoAudioVideoWithHint": [
+  "**Telegram** needs microphone access so that you can send voice messages. Tap Settings > Permissions, and turn **Microphone** on."
+ ],
+ "PhoneMobile": [
+  "Mobile"
+ ],
+ "PhoneWork": [
+  "Work"
+ ],
+ "Photos": [
+  "%1$d photo",
+  "%1$d photos"
+ ],
+ "PinFolderLimitReached": [
+  "Sorry, you can't pin any more chats to the top."
  ],
  "PinInTheList": [
   "Pin in Chat List"
@@ -1246,14 +1768,41 @@
  "PinnedMessagesHiddenInfo": [
   "Pinned messages will be shown again if a new message is pinned."
  ],
+ "PlainTextRestrictedHint": [
+  "Text not allowed"
+ ],
+ "PmReadDateTimeAt": [
+  "read %1$s at %2$s"
+ ],
+ "PmReadUnknown": [
+  "read time unknown"
+ ],
  "PollCantForwardSecretChat": [
   "Sorry, polls can't be forwarded to secret chats."
+ ],
+ "PollStatsWillLater": [
+  "Poll stats are not available now"
+ ],
+ "PremiumMore": [
+  "More"
  ],
  "PreviousPinnedMessage": [
   "Previous Message"
  ],
+ "PrivacyPremium": [
+  "Premium Users"
+ ],
+ "PrivacyUserTypes": [
+  "User Types"
+ ],
+ "ProximityTooltioUser": [
+  "Alert when %1$s is close"
+ ],
  "PsaMessageInfoDefault": [
   "This is an important notification."
+ ],
+ "Quote": [
+  "Quote"
  ],
  "QuoteTo": [
   "Quote to..."
@@ -1287,6 +1836,9 @@
  "ReportSpamUser": [
   "BLOCK USER"
  ],
+ "RestartTopic": [
+  "Reopen topic"
+ ],
  "RestorePremiumHintMessage": [
   "Your Telegram Premium has recently expired. Tap here to extend it."
  ],
@@ -1298,6 +1850,9 @@
  ],
  "SafetyNetErrorOccurred": [
   "An internal error occurred. Please try again later."
+ ],
+ "Save": [
+  "Save"
  ],
  "SavedMessages": [
   "Saved Messages"
@@ -1314,6 +1869,9 @@
  "SearchAllChatsShort": [
   "Chats"
  ],
+ "SearchChannels": [
+  "Channels"
+ ],
  "SearchChats": [
   "Search Chats"
  ],
@@ -1326,17 +1884,47 @@
  "SearchEmptyViewTitle2": [
   "No Results"
  ],
+ "SearchForChats": [
+  "Search for chats..."
+ ],
  "SearchForPeopleAndGroups": [
   "Search for users and groups..."
  ],
  "SearchMessages": [
   "Messages"
  ],
+ "SearchMyChannels": [
+  "Channels you joined"
+ ],
  "SearchPosts": [
   "Posts"
  ],
+ "SearchRecommendedChannels": [
+  "Similar Channels"
+ ],
+ "SelectAll": [
+  "Select All"
+ ],
  "SelectChat": [
   "Select Chat"
+ ],
+ "SelectChats": [
+  "Select Chats"
+ ],
+ "SelectChatsForAutoDelete": [
+  "to apply the self-destruct timer"
+ ],
+ "SelectChatsForAutoDelete2": [
+  "will have the self-destruct timer"
+ ],
+ "SelectChatsForDisableAutoDelete": [
+  "to disable the self-destruct timer"
+ ],
+ "SelectChatsForDisableAutoDelete2": [
+  "will disable the self-destruct timer"
+ ],
+ "Send": [
+  "Send"
  ],
  "SendContactTo": [
   "Send contact to %1$s?"
@@ -1347,6 +1935,9 @@
  "SendMessageRestrictedForever": [
   "The admins of this group have restricted your ability to send messages."
  ],
+ "SendMessageTitle": [
+  "Send message"
+ ],
  "SendMessageTo": [
   "Who would you like to add?"
  ],
@@ -1356,8 +1947,32 @@
  "SendMessagesToGroup": [
   "Send to %1$s?"
  ],
+ "September": [
+  "September"
+ ],
+ "SetCustomTime": [
+  "Set Custom Time"
+ ],
+ "SetEmojiStatusUntilOther": [
+  "Other…"
+ ],
  "Settings": [
   "Settings"
+ ],
+ "ShareContactTitle": [
+  "Share Contact"
+ ],
+ "ShareSendItems": [
+  "Send %1$d media",
+  "Send %1$d media"
+ ],
+ "ShareSendToMany": [
+  "To %1$d chat",
+  "To %1$d chats"
+ ],
+ "ShareSendVideos": [
+  "Send %1$d video",
+  "Send %1$d videos"
  ],
  "ShareYouLocationUnable": [
   "App was unable to determine your current location"
@@ -1377,6 +1992,9 @@
  "SharingLiveLocationTitle": [
   "You are sharing your Live Location with %1$s"
  ],
+ "ShortMessageLifetimeForever": [
+  "Off"
+ ],
  "ShowLess": [
   "Show less"
  ],
@@ -1386,8 +2004,32 @@
  "SortedByLastSeen": [
   "Sorted by last seen time"
  ],
+ "SpeechToTextApplyingStyle": [
+  "%1$s…"
+ ],
+ "SpeechToTextDetecting": [
+  "Detecting…"
+ ],
+ "SpeechToTextEnhancing": [
+  "Enhancing…"
+ ],
+ "SpeechToTextListening": [
+  "Listening…"
+ ],
+ "SpeechToTextNoText": [
+  "No speech detected"
+ ],
+ "Spoiler": [
+  "Spoiler"
+ ],
+ "SponsoredMessage2": [
+  "Ad"
+ ],
  "StickersRemove": [
   "Remove"
+ ],
+ "StickersStickerEditedInSetToast": [
+  "Sticker edited in %1$s sticker set."
  ],
  "StopAllLocationSharings": [
   "STOP ALL"
@@ -1398,11 +2040,27 @@
  "StorageUsage": [
   "Storage Usage"
  ],
+ "Stories": [
+  "%d Story",
+  "%d Stories"
+ ],
  "StoriesForwardText": [
   "Forward to Stories"
  ],
  "StoriesForwardTitle": [
   "Your Stories"
+ ],
+ "StoryMentionInDialog": [
+  "Mentioned you in a story"
+ ],
+ "StoryPrivacyAlertSelectContactsSubtitle": [
+  "Choose contacts"
+ ],
+ "StoryPrivacyAlertSelectContactsTitle": [
+  "Select Contacts"
+ ],
+ "StoryShowBackTo": [
+  "Do Not Hide My Stories From %s"
  ],
  "StoryWidgetAudio": [
   "Audio"
@@ -1418,6 +2076,9 @@
  ],
  "StoryWidgetPhoto": [
   "Photo"
+ ],
+ "StoryYouMentionInDialog": [
+  "You mentioned %s"
  ],
  "Subscribers": [
   "%1$d subscriber",
@@ -1453,6 +2114,9 @@
  "SwitchThemeToDay": [
   "Day Mode"
  ],
+ "SwitchThemeToNight": [
+  "Night Mode"
+ ],
  "TapOnThePencil": [
   "Tap on the pencil to start a new chat"
  ],
@@ -1477,11 +2141,20 @@
  "TypeMessage": [
   "Message"
  ],
+ "TypeMessageForStars": [
+  "Message for ⭐️%s"
+ ],
  "Typing": [
   "typing..."
  ],
  "Unarchive": [
   "Unarchive"
+ ],
+ "UnbanUserMonoforum": [
+  "Unban User From Channel"
+ ],
+ "Unblock": [
+  "Unblock user"
  ],
  "UnconfirmedAuthConfirm": [
   "Yes, it's me"
@@ -1489,8 +2162,22 @@
  "UnconfirmedAuthDeny": [
   "No, it’s not me!"
  ],
+ "UnconfirmedAuthMultiple": [
+  "We detected %d new login to your account. Is it you?",
+  "We detected %d new logins to your account. Is it you?"
+ ],
+ "UnconfirmedAuthMultipleFrom": [
+  "We detected %d new login to your account from %s. Is it you?",
+  "We detected %d new logins to your account from %s. Is it you?"
+ ],
+ "UnconfirmedAuthSingle": [
+  "We detected a new login to your account from %s. Is it you?"
+ ],
  "UnconfirmedAuthSingleBot": [
   "%1$s connected to your account from %2$s. Was this you?"
+ ],
+ "UnconfirmedAuthTitle": [
+  "Someone just got access to your messages!"
  ],
  "UnconfirmedAuthTitleBot": [
   "A bot just got access to your messages!"
@@ -1504,8 +2191,17 @@
  "UnhideFromTop": [
   "Pin"
  ],
+ "UnlockPremiumEmojiHint2": [
+  "Try sending these emoji in **Saved Messages** for free to test."
+ ],
+ "Unmute": [
+  "Unmute"
+ ],
  "UnpinAllMessages": [
   "UNPIN ALL MESSAGES"
+ ],
+ "UnpinAllMessagesNoCaps": [
+  "Unpin all Messages"
  ],
  "UnpinFromTop": [
   "Unpin from top"
@@ -1527,23 +2223,56 @@
  "VoipAnswerCall": [
   "Answer"
  ],
+ "VoipChannelJoinAs": [
+  "Join Live Stream as..."
+ ],
  "VoipDeclineCall": [
   "Decline"
+ ],
+ "VoipGroupContinueAs": [
+  "Continue as %1$s"
+ ],
+ "VoipGroupCopyInviteLink": [
+  "Copy Invite Link"
+ ],
+ "VoipGroupJoinAs": [
+  "Join Video Chat as..."
+ ],
+ "VoipGroupPersonalAccount": [
+  "personal account"
+ ],
+ "VoipGroupSearchMembers": [
+  "Search members to invite..."
+ ],
+ "VoipGroupStartAsInfo": [
+  "Choose whether you want to be displayed as your personal account or as your channel."
  ],
  "WalletActionReceivedGramsSomeone": [
   "Someone sent you **%1$s**"
  ],
+ "WalletAttachMoney": [
+  "Money"
+ ],
  "WalletErrorUnlockFailed": [
   "Couldn’t unlock your wallet. Please try again."
  ],
+ "WebEmpty": [
+  "Webpage"
+ ],
  "WithinAWeek": [
   "last seen within a week"
+ ],
+ "YesterdayAtFormatted": [
+  "yesterday at %1$s"
  ],
  "YouJoinedChannel": [
   "You joined channel %s"
  ],
  "YourContacts": [
   "Your contacts on Telegram"
+ ],
+ "YourContactsToInvite": [
+  "Your contacts"
  ],
  "YourPasswordReset": [
   "Your password was successfully deactivated"

@@ -1,4 +1,7 @@
 {
+ "ALongTimeAgo": [
+  "last seen a long time ago"
+ ],
  "AccDescrCaptureStory": [
   "Capture story"
  ],
@@ -16,9 +19,6 @@
  ],
  "AddStory": [
   "Add Story"
- ],
- "AllViewers": [
-  "All viewers"
  ],
  "AppUpdate": [
   "Update Telegram"
@@ -75,6 +75,10 @@
  "Back": [
   "Back"
  ],
+ "Bans": [
+  "%1$d restriction",
+  "%1$d restrictions"
+ ],
  "BoostBtn": [
   "Boost"
  ],
@@ -83,6 +87,20 @@
  ],
  "BoostExpireOn": [
   "boost expires on %s"
+ ],
+ "BoostFeatureBackground": [
+  "%d Channel Background",
+  "%d Channel Backgrounds"
+ ],
+ "BoostFeatureCustomBackground": [
+  "Custom Channel Background"
+ ],
+ "BoostFeatureCustomBackgroundGroup": [
+  "Custom Group Background"
+ ],
+ "BoostLevelUnlocks": [
+  "",
+  "Level %d Unlocks:"
  ],
  "BoostLinkButton": [
   "BOOST"
@@ -100,6 +118,9 @@
  "BoostersInfoGroupDescription": [
   "Your group is currently boosted by these users."
  ],
+ "BoostingAwardsCreated": [
+  "Premium Subscriptions Gifted"
+ ],
  "BoostingBoostAgain": [
   "Boost Again"
  ],
@@ -113,6 +134,15 @@
   "%1$d Boost",
   "%1$d Boosts"
  ],
+ "BoostingCheckGiftsStatistic": [
+  "Check your channel's **Statistics** to see how the gifts boosted your channel."
+ ],
+ "BoostingCheckGiftsStatisticGroup": [
+  "Check your groups’ **Statistics** to see how gifts boosted your group."
+ ],
+ "BoostingCheckStatistic": [
+  "Check your channels’ **Statistics** to see how this giveaway boosted your channel."
+ ],
  "BoostingEnableStories": [
   "Enable Stories"
  ],
@@ -124,6 +154,10 @@
  ],
  "BoostingExpires": [
   "boost expires on %s"
+ ],
+ "BoostingFromOtherChannel": [
+  "%d other chat",
+  "%d other chats"
  ],
  "BoostingGetMoreBoostByGifting": [
   "To boost **%1$s**, get more boosts by gifting **Telegram Premium** to a friend."
@@ -140,6 +174,19 @@
  "BoostingMoreBoostsNeeded": [
   "More Boosts Needed"
  ],
+ "BoostingPreparedGiveaways": [
+  "Prepaid giveaways"
+ ],
+ "BoostingReassignedFromPlural": [
+  "%1$d boost reassigned from %2$s",
+  "%1$d boosts reassigned from %2$s"
+ ],
+ "BoostingStoriesByGiftingChannel2": [
+  "Boost your channel by giving away prizes to your subscribers."
+ ],
+ "BoostingStoriesByGiftingLink": [
+  "Get boosts >"
+ ],
  "Boosts": [
   "Boosts"
  ],
@@ -154,6 +201,9 @@
  ],
  "BoostsLevel2": [
   "Level"
+ ],
+ "BoostsMaxLevelReached": [
+  "Maximum Level Reached"
  ],
  "BoostsToLevel": [
   "Boosts to level up"
@@ -192,6 +242,9 @@
  "ChannelNeedBoostsDescription": [
   "Your channel needs %s to enable posting stories.Ask your Premium subscribers to boost your channel with this link:"
  ],
+ "ChannelNeedBoostsDescriptionForNewFeatures": [
+  "**%1$s** needs %2$s to unlock new features."
+ ],
  "ChannelNeedBoostsDescriptionLevel1": [
   "This channel needs %s to enable stories. Help make it possible!"
  ],
@@ -201,11 +254,23 @@
  "ChannelNeedBoostsDescriptionNextLevel": [
   "Your channel needs %1$s to post %2$s per day.Ask your Premium subscribers to boost your channel with this link:"
  ],
+ "ChannelNeedBoostsForSwitchOffAdsDescription": [
+  "Your channel needs to reach **Level %d** to switch off ads.Ask your **Premium** subscribers to boost your channel with this link:"
+ ],
+ "CheckPhoneNumberYes": [
+  "Yes"
+ ],
+ "ChoosePhotoOrVideo": [
+  "Choose photo or video"
+ ],
  "Comment": [
   "Comment"
  ],
  "CommentFor": [
   "Comment for ⭐️%s"
+ ],
+ "Copy": [
+  "Copy"
  ],
  "CopyLink": [
   "Copy Link"
@@ -231,6 +296,10 @@
  ],
  "DeletedFromYourContacts": [
   "%s deleted from your contacts"
+ ],
+ "Deletions": [
+  "%1$d deletion",
+  "%1$d deletions"
  ],
  "Discard": [
   "Discard"
@@ -258,15 +327,6 @@
  ],
  "EnableStealthModeAndOpenStory": [
   "Enable and open the story"
- ],
- "ExpiredStory": [
-  "Expired story"
- ],
- "ExpiredStoryMention": [
-  "The story you were mentioned in is no longer available"
- ],
- "ExpiredStoryMentioned": [
-  "The story where you mentioned %s is no longer available"
  ],
  "ExpiredViewsStub": [
   "List of viewers becomes unavailable **24 hours** after the story expires."
@@ -305,6 +365,24 @@
  "FwdMyStory": [
   "RepostStory"
  ],
+ "Gift2MessageStarsInfo": [
+  "Your balance is ⭐️%s."
+ ],
+ "Gift2MessageStarsInfoLink": [
+  "**Get More Stars >**"
+ ],
+ "GiftPremiumActivateErrorTitle": [
+  "You already have Telegram Premium"
+ ],
+ "GiveawayBtn": [
+  "Giveaway"
+ ],
+ "GroupBoostsJustReachedLevel1": [
+  "This group reached **Level 1** and can now post stories."
+ ],
+ "GroupBoostsJustReachedLevelNext": [
+  "This group reached **Level %1$d** and can now post **%2$s** per day."
+ ],
  "GroupTooLarge": [
   "Group Too Large"
  ],
@@ -336,6 +414,9 @@
  "HideRecentViewsDescription": [
   "Hide my views from the past 5 minutes."
  ],
+ "HideTranslation": [
+  "Hide Translation"
+ ],
  "HintViewStoriesMultiple": [
   "Tap here to view your %d story",
   "Tap here to view your %d stories"
@@ -345,6 +426,13 @@
  ],
  "IncreaseLimit": [
   "Increase Limit"
+ ],
+ "Invitations": [
+  "%1$d invitation",
+  "%1$d invitations"
+ ],
+ "LastSeenDateFormatted": [
+  "last seen %1$s"
  ],
  "LastSeenFormatted": [
   "last seen %1$s"
@@ -366,15 +454,6 @@
  ],
  "LimitReachedStoriesMonthly": [
   "You can post **%1$d** stories per month.Subscribe to **Telegram Premium** to increase this limit to **%2$d**."
- ],
- "LimitReachedStoriesMonthlyPremium": [
-  "Sorry, you can't post more than **%1$d** stories per month."
- ],
- "LimitReachedStoriesWeekly": [
-  "You can post **%1$d** stories per week.Subscribe to **Telegram Premium** to increase this limit to **%2$d**."
- ],
- "LimitReachedStoriesWeeklyPremium": [
-  "Sorry, you can't post more than **%1$d** stories per week."
  ],
  "LinkActionCopy": [
   "Copy"
@@ -399,6 +478,9 @@
  ],
  "LiveStoryAdminRole": [
   "admin"
+ ],
+ "LiveStoryAlreadyStreaming": [
+  "You already have an active live stream."
  ],
  "LiveStoryAlreadyStreamingTitle": [
   "Already Live"
@@ -450,6 +532,9 @@
  ],
  "LiveStoryMessageEditStars": [
   "Edit Stars"
+ ],
+ "LiveStoryMessageRemoveStars": [
+  "Remove Stars"
  ],
  "LiveStoryMessageSent": [
   "Sent %s"
@@ -565,8 +650,8 @@
  "NoBoostersHint": [
   "No users currently boost your channel"
  ],
- "NoContactsViewed": [
-  "None of your contacts viewed this story."
+ "NoHashtagStoriesTitle": [
+  "No stories found"
  ],
  "NoPublicStoriesTitle": [
   "No public stories"
@@ -609,9 +694,6 @@
  ],
  "NotificationStory": [
   "%s shared a story with you"
- ],
- "NotificationsSoundStories": [
-  "Story Sound"
  ],
  "NotificationsStories": [
   "Stories"
@@ -762,6 +844,9 @@
   "%d archived story",
   "%d archived stories"
  ],
+ "ProfileStoriesArchiveGroupHint": [
+  "Only admins of the group can see archived stories unless they are posted to the group page."
+ ],
  "ProfileStoriesArchiveHint": [
   "Only you can see archived stories unless you choose to post them to your profile."
  ],
@@ -780,6 +865,9 @@
  ],
  "Reactions": [
   "Reactions"
+ ],
+ "RecentPostsCapitalize": [
+  "Recent Posts"
  ],
  "RecorderEditCover": [
   "Story Cover"
@@ -814,6 +902,10 @@
  "ReportStory": [
   "Report Story"
  ],
+ "Restrictions": [
+  "%1$d ban",
+  "%1$d bans"
+ ],
  "RevokeButton": [
   "Revoke"
  ],
@@ -841,6 +933,9 @@
  "Search": [
   "Search"
  ],
+ "SearchChats": [
+  "Search Chats"
+ ],
  "SearchImagesType": [
   "Type to search."
  ],
@@ -865,6 +960,12 @@
  "ServerErrorViewersTitle": [
   "Oops"
  ],
+ "ShareComment": [
+  "Add a comment..."
+ ],
+ "ShareSendTo": [
+  "Send to..."
+ ],
  "ShortHoursAgo": [
   "%dh",
   "%dh"
@@ -885,8 +986,15 @@
  "ShowMore": [
   "Show more"
  ],
+ "ShowVotes": [
+  "Show More (%1$d)",
+  "Show More (%1$d)"
+ ],
  "SlideToCancel2": [
   "Slide to cancel"
+ ],
+ "SlowmodeMinutes": [
+  "%1$dm"
  ],
  "SortByReactions": [
   "Reactions First"
@@ -912,6 +1020,9 @@
  ],
  "StarsReactionSend": [
   "Send ⭐️%s"
+ ],
+ "StarsReactionTerms": [
+  "By sending Stars you agree to the **Terms of Service**."
  ],
  "StarsTransactionAds": [
   "Ads"
@@ -1051,9 +1162,6 @@
   "Story unpinned.",
   "%d stories unpinned."
  ],
- "Story": [
-  "Story"
- ],
  "StoryAddCaption": [
   "Add a caption…"
  ],
@@ -1092,17 +1200,11 @@
  "StoryBlockListEmpty": [
   "**Select people** who will never see your stories."
  ],
- "StoryCameraDualHint": [
-  "Turn on both cameras at once"
- ],
  "StoryCameraHint": [
   "Tap on %s to post a story for your contacts."
  ],
  "StoryCameraHint2": [
   "Take photos or videos to share with all your contacts or close friends at once."
- ],
- "StoryCameraSavedDualBackHint": [
-  "Tap here to disable the second camera"
  ],
  "StoryCameraSavedDualFrontHint": [
   "Tap here to disable the selfie camera"
@@ -1191,6 +1293,9 @@
  ],
  "StoryEditWaitUpload": [
   "Wait until current upload is complete"
+ ],
+ "StoryEditing": [
+  "Uploading edit…"
  ],
  "StoryEnableKeep": [
   "Users allowed to view your story will see it on your profile even after it expires."
@@ -1320,9 +1425,6 @@
  "StoryLivePrivacyWhoCanView": [
   "Who can view this Live Story"
  ],
- "StoryMentionInDialog": [
-  "Mentioned you in a story"
- ],
  "StoryMentionedAction": [
   "View Story"
  ],
@@ -1349,9 +1451,6 @@
  ],
  "StoryNoSound": [
   "This video has no sound"
- ],
- "StoryNotFound": [
-  "This story is no longer available"
  ],
  "StoryNotification1": [
   "posted a story",
@@ -1385,9 +1484,6 @@
  ],
  "StoryOriginalSoundNotMuted": [
   "Original audio will be preserved."
- ],
- "StoryPeriodHint": [
-  "Choose how long the story will be visible."
  ],
  "StoryPeriodKeep": [
   "Keep Always"
@@ -1542,6 +1638,9 @@
   "%d recipient",
   "%d recipients"
  ],
+ "StoryPrivacyWhoCanView": [
+  "Who can view your story"
+ ],
  "StoryQualityDecrease": [
   "Lower Quality"
  ],
@@ -1638,12 +1737,6 @@
  "StoryShownBackToToast": [
   "%s will be able to see your stories again."
  ],
- "StorySoundMuted": [
-  "This story will have no sound."
- ],
- "StorySoundNotMuted": [
-  "This story will have sound."
- ],
  "StoryTimeline": [
   "Timeline"
  ],
@@ -1652,9 +1745,6 @@
  ],
  "StoryUnsupported": [
   "This story is not supported by your version of Telegram."
- ],
- "StoryUploadError": [
-  "Error uploading story"
  ],
  "StoryUploading": [
   "Uploading story…"
@@ -1680,6 +1770,9 @@
  "StoryWidgetAudio": [
   "Audio"
  ],
+ "StoryWidgetCaptions": [
+  "Captions"
+ ],
  "StoryWidgetLink": [
   "Link"
  ],
@@ -1691,9 +1784,6 @@
  ],
  "StoryYouMentionInDialog": [
   "You mentioned %s"
- ],
- "StoryYouMentionedTitle": [
-  "**You** mentioned %s in a story."
  ],
  "Streaming": [
   "Streaming"
@@ -1707,6 +1797,12 @@
  ],
  "TodayAtFormattedWithToday": [
   "today at %1$s"
+ ],
+ "TopAdmins": [
+  "Top admins"
+ ],
+ "TopInviters": [
+  "Top inviters"
  ],
  "TryAgain": [
   "Try Again"
@@ -1741,14 +1837,26 @@
  "UsersDeselectAll": [
   "Deselect All"
  ],
+ "VideoShareAddTimestamp": [
+  "Start at %s"
+ ],
  "VideoSpeedCustom": [
   "Custom %s"
+ ],
+ "VideoSpeedFast": [
+  "Fast"
  ],
  "VideoSpeedNormal": [
   "Normal"
  ],
  "VideoSpeedSlow": [
   "Slow"
+ ],
+ "VideoSpeedVeryFast": [
+  "Very fast"
+ ],
+ "VideoSpeedVerySlow": [
+  "Very slow"
  ],
  "ViewAnonymously": [
   "ViewAnonymously"
@@ -1783,6 +1891,9 @@
  ],
  "WhoCanSee": [
   "Who can see"
+ ],
+ "WithinAWeek": [
+  "last seen within a week"
  ],
  "YouBoostedChannel": [
   "You boosted the channel"
