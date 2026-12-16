@@ -71,6 +71,9 @@
  "ActionMigrateFromGroup": [
   "This group was upgraded to a supergroup"
  ],
+ "ActionPinnedText": [
+  "un1 pinned \"%1$s\""
+ ],
  "ActionPrepaidGiftInbound": [
   "un1 sent an upgrade worth **un2** for your gift"
  ],
@@ -115,6 +118,9 @@
  ],
  "ActionSuggestVideoToYouDescription": [
   "%s suggests this photo for your Telegram profile"
+ ],
+ "ActionTTLDisabled": [
+  "un1 disabled the auto-delete timer"
  ],
  "ActionTTLYouChanged": [
   "You set messages to auto-delete in %1$s"
@@ -552,6 +558,9 @@
  ],
  "ChatMessageSuggestions": [
   "Direct Messages"
+ ],
+ "ChatThemeChangedTo": [
+  "%1$s changed the chat theme to %2$s"
  ],
  "ChatThemeChangedYou": [
   "You changed the chat theme to %1$s"
@@ -1554,6 +1563,9 @@
  "GiftThemesSetInReuseInfo": [
   "This gift is already your theme in the chat with **%s**. Remove it there and use it here instead?"
  ],
+ "GlobalAttachEmojiRestricted": [
+  "Text messages aren't allowed in this group."
+ ],
  "GlobalAutoDeleteInfo": [
   "If enabled, all new messages in chats you start will be automatically deleted for everyone at some point after they are sent. You can also **apply this setting for your existing chats**."
  ],
@@ -1949,6 +1961,10 @@
   "un1 paid %1$d Star to send a message",
   "un1 paid %1$d Stars to send a message"
  ],
+ "PaidMessagesPriceUpdated": [
+  "un1 changed price to %1$d Star per message",
+  "un1 changed price to %1$d Stars per message"
+ ],
  "PaidMessagesRefunded": [
   "un1 refunded %1$d Star to you",
   "un1 refunded %1$d Stars to you"
@@ -1981,6 +1997,9 @@
  ],
  "PinnedMessage": [
   "Pinned Message"
+ ],
+ "PlainTextRestrictedHint": [
+  "Text not allowed"
  ],
  "PmRead": [
   "read"
@@ -2336,6 +2355,9 @@
  ],
  "ScheduleWhenOnline": [
   "Send when %1$s comes online"
+ ],
+ "ScheduledHint": [
+  "Long tap to send your message later."
  ],
  "Search": [
   "Search"
@@ -2968,6 +2990,9 @@
  ],
  "WalletOpenMyWallet": [
   "Open My Money"
+ ],
+ "WalletOptionalComment": [
+  "Optional comment"
  ],
  "WalletRecipient": [
   "Recipient"

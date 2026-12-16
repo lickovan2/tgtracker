@@ -424,6 +424,9 @@
  "ActionChangeCreator": [
   "un1 has transferred ownership of the group to un2."
  ],
+ "ActionChannelCallEnded": [
+  "Live stream ended (%s)"
+ ],
  "ActionForwardsRestrictedGroup": [
   "un1 restricted forwarding from this group"
  ],
@@ -601,6 +604,10 @@
  "AddFactCheck": [
   "Add Fact Check"
  ],
+ "AddManyStickersCount": [
+  "Add sticker",
+  "Add %1$d stickers"
+ ],
  "AddMember": [
   "Add Members"
  ],
@@ -697,6 +704,10 @@
  ],
  "AnonymousQuizPoll": [
   "Anonymous Quiz"
+ ],
+ "Answer": [
+  "%1$d answer",
+  "%1$d answers"
  ],
  "AnswerOptions2": [
   "Options"
@@ -1139,6 +1150,9 @@
  "AutoplayVideoInfo": [
   "Press the volume buttons to turn sound on."
  ],
+ "AvatarPreviewSearchMessages": [
+  "Search Messages"
+ ],
  "AwaitingEncryption": [
   "Waiting for %s to come online..."
  ],
@@ -1171,6 +1185,9 @@
  ],
  "BackgroundToUser": [
   "Wallpaper shared with **%1$s**."
+ ],
+ "Ban": [
+  "Ban"
  ],
  "BioCopied": [
   "Bio copied to clipboard."
@@ -1594,6 +1611,9 @@
  "BoostingReceivedPrizeFrom": [
   "You won a prize in a giveaway organized by **%s**."
  ],
+ "BoostingRecipientWillBeSelected": [
+  "The recipient will be selected when the giveaway ends."
+ ],
  "BoostingSaveRecipients": [
   "Save Recipients"
  ],
@@ -1605,6 +1625,10 @@
  ],
  "BoostingSelectRecipients": [
   "select recipients"
+ ],
+ "BoostingSelectUpToCountriesPlural": [
+  "Select up to %1$d country",
+  "Select up to %1$d countries"
  ],
  "BoostingSelectUpToPlural": [
   "Select up to %1$d channel",
@@ -1662,6 +1686,12 @@
  ],
  "BoostingStarsOptionsInfo": [
   "Choose how many stars to give away and how many boosts to receive for 1 year."
+ ],
+ "BoostingStarsQuantityPrizes": [
+  "Number of winners"
+ ],
+ "BoostingStarsQuantityPrizesInfo": [
+  "Choose how many winners you want to distribute stars among."
  ],
  "BoostingStartGiveaway": [
   "Start Giveaway"
@@ -1816,6 +1846,9 @@
  ],
  "BotOpen": [
   "Open"
+ ],
+ "BotSentRevokeVerifyRequest": [
+  "**%s**'s verification has been revoked."
  ],
  "BotSetAttachLinkNotBot": [
   "This link does not lead to a bot."
@@ -3173,6 +3206,9 @@
   "Community with %1$d chat",
   "Community with %1$d chats"
  ],
+ "CompactMode": [
+  "Compact Mode"
+ ],
  "ConferenceCallIncoming": [
   "Incoming Group Call"
  ],
@@ -3363,6 +3399,9 @@
  "DebugMenuEnableWebViewDebug": [
   "Enable WebView debug"
  ],
+ "DebugMenuUseSystemBoldFont": [
+  "Use Bold Font from System"
+ ],
  "December": [
   "December"
  ],
@@ -3530,6 +3569,12 @@
  ],
  "Draft": [
   "Draft"
+ ],
+ "DynamicPackOrderOff": [
+  "Dynamic Order off"
+ ],
+ "DynamicPackOrderOffInfo": [
+  "Sticker sets will no longer be rearranged when you send a sticker."
  ],
  "Edit": [
   "Edit"
@@ -4949,11 +4994,18 @@
  "Gift2TransactionUpgraded": [
   "Collectible Upgrade"
  ],
+ "Gift2TransferDoPrice": [
+  "Transfer for ⭐️%d"
+ ],
  "Gift2TransferMine": [
   "Transfer"
  ],
  "Gift2TransferOption": [
   "Transfer"
+ ],
+ "Gift2TransferPriceText": [
+  "Do you want to transfer ownership of **%2$s** to **%3$s** for **%1$d Star**?",
+  "Do you want to transfer ownership of **%2$s** to **%3$s** for **%1$d Stars**?"
  ],
  "Gift2TransferShort": [
   "Transfer Gift"
@@ -6352,6 +6404,12 @@
  "LinkAbove": [
   "Move Up"
  ],
+ "LinkActionCopy": [
+  "Copy"
+ ],
+ "LinkActionShare": [
+  "Share"
+ ],
  "LinkBelow": [
   "Move Down"
  ],
@@ -6515,6 +6573,10 @@
  "Members": [
   "%1$d member",
   "%1$d members"
+ ],
+ "MembersAreSpeakingToast": [
+  "un1 is speaking",
+  "un1 are speaking"
  ],
  "MembersCountZero": [
   "up to %1$s"
@@ -6805,6 +6867,10 @@
   "%1$d minute ago",
   "%1$d minutes ago"
  ],
+ "MinutesSchedule": [
+  "%1$d minute",
+  "%1$d minutes"
+ ],
  "MissedCallDescriptionSubtitle": [
   "In a few seconds you should receive a short call from:"
  ],
@@ -6976,6 +7042,9 @@
  ],
  "NearbyVenue": [
   "Or choose a venue"
+ ],
+ "NewBroadcastList": [
+  "New Broadcast List"
  ],
  "NewCall": [
   "New Call"
@@ -7439,6 +7508,9 @@
  "OpenBackground": [
   "VIEW WALLPAPER"
  ],
+ "OpenChannel2": [
+  "Open Channel"
+ ],
  "OpenChannelArchiveStories": [
   "Archived Stories"
  ],
@@ -7875,6 +7947,9 @@
  "PinnedCall": [
   "Pinned Call"
  ],
+ "PinnedMessage": [
+  "Pinned Message"
+ ],
  "PinnedMessagesCount": [
   "Pinned Message",
   "%1$d Pinned Messages"
@@ -8206,6 +8281,12 @@
  "PremiumPreviewEffectsDescription": [
   "Add over 500 animated effects to private messages."
  ],
+ "PremiumPreviewEmojiStatus": [
+  "Emoji Statuses"
+ ],
+ "PremiumPreviewEmojiStatusDescription": [
+  "Choose from thousands of emoji to display current activity next to your name."
+ ],
  "PremiumPreviewFolderTags": [
   "Tag Your Chats"
  ],
@@ -8286,6 +8367,9 @@
  ],
  "PremiumPreviewUploads": [
   "Unlimited Cloud Storage"
+ ],
+ "PremiumPreviewUploadsDescription": [
+  "4 GB per each document, unlimited storage for your chats and media overall."
  ],
  "PremiumPreviewWallpaper": [
   "Wallpaper for Both Sides"
@@ -8799,6 +8883,9 @@
  ],
  "ReportChatViolence": [
   "Violence"
+ ],
+ "ReportFalsePositive": [
+  "Report False Positive"
  ],
  "ReportHint": [
   "Additional details..."
@@ -9377,6 +9464,10 @@
   "%1$d second",
   "%1$d seconds"
  ],
+ "SecondsSchedule": [
+  "%1$d second",
+  "%1$d seconds"
+ ],
  "SecretChatName": [
   "Telegram"
  ],
@@ -9527,6 +9618,9 @@
  ],
  "SendMessageTitle": [
   "Send message"
+ ],
+ "SendMessageTo": [
+  "Who would you like to add?"
  ],
  "SendMessagesToGroupText": [
   "Do you want to send this message to **%1$s**?"
@@ -9699,6 +9793,12 @@
  ],
  "SharingLiveLocationAdd": [
   "tap to add more time"
+ ],
+ "SharingOfferDisableHeaderShortOther": [
+  "**%s** would like to disable sharing in this chat"
+ ],
+ "SharingOfferDisableHeaderShortYou": [
+  "You suggested to disable sharing in this chat"
  ],
  "SharingYouAndOtherName": [
   "You and %1$s"
@@ -9895,6 +9995,9 @@
  ],
  "SortedByName": [
   "Sorted by name"
+ ],
+ "Speaking": [
+  "speaking"
  ],
  "SpeechToTextAllStyles": [
   "All Styles"
@@ -10839,6 +10942,9 @@
  "ThemeNotSupported": [
   "Sorry, this color theme doesn’t support your device yet."
  ],
+ "ThisIsYou": [
+  "this is you"
+ ],
  "TimeToEdit": [
   "%1$s"
  ],
@@ -11087,6 +11193,9 @@
  ],
  "TranslateLanguageEN": [
   "English"
+ ],
+ "TranslateLanguageEO": [
+  "Esperanto"
  ],
  "TranslateLanguageES": [
   "Spanish"
@@ -11414,6 +11523,12 @@
  "VoicePauseHint": [
   "Pause to trim or replay"
  ],
+ "VoipAddBio": [
+  "Add Bio"
+ ],
+ "VoipAddPhoto": [
+  "Change Photo"
+ ],
  "VoipAnsweringAsAccount": [
   "answering as %s"
  ],
@@ -11522,6 +11637,9 @@
  "VoipChatRecentCalls": [
   "Recent calls"
  ],
+ "VoipChatUserJoined": [
+  "**%1$s** joined the video chat."
+ ],
  "VoipConferenceAddPeople": [
   "Add Member"
  ],
@@ -11533,6 +11651,9 @@
  ],
  "VoipConferenceShareLink": [
   "Invite via Link"
+ ],
+ "VoipEditName": [
+  "Edit Name"
  ],
  "VoipEndCall2": [
   "End Call"
@@ -11560,6 +11681,9 @@
  ],
  "VoipGroupAllowToSpeak": [
   "Allow to speak"
+ ],
+ "VoipGroupAudioRecordSaved": [
+  "Audio saved to **Saved Messages**."
  ],
  "VoipGroupCancelReminderShort": [
   "Don't Remind"
@@ -11618,6 +11742,9 @@
  "VoipGroupOffline": [
   "You're currently offline. Please connect to the Internet to join video chats."
  ],
+ "VoipGroupOpenChannel": [
+  "Open Channel"
+ ],
  "VoipGroupOpenProfile": [
   "Open Profile"
  ],
@@ -11638,6 +11765,12 @@
  ],
  "VoipGroupSaveFileHint": [
   "Recording Title"
+ ],
+ "VoipGroupScheduleInfo": [
+  "Members of the group will be notified that the video chat starts in %1$s."
+ ],
+ "VoipGroupScheduleVoiceChat": [
+  "Schedule Video Chat"
  ],
  "VoipGroupSearchMembers": [
   "Search members to invite..."
@@ -11666,11 +11799,17 @@
  "VoipGroupUnmute": [
   "Unmute"
  ],
+ "VoipGroupUnmuteForMe": [
+  "Unmute for me"
+ ],
  "VoipGroupUnmuteShort": [
   "Unmute"
  ],
  "VoipGroupUserCanNowSpeak": [
   "**%1$s** can now speak."
+ ],
+ "VoipGroupUserCanNowSpeakForYou": [
+  "**%1$s** is now unmuted for you."
  ],
  "VoipGroupUserCantNowSpeak": [
   "**%1$s** is now muted in this chat."
@@ -11689,6 +11828,9 @@
  ],
  "VoipGroupVoiceChat": [
   "Video Chat"
+ ],
+ "VoipGroupYouCanNowSpeak": [
+  "You can now speak."
  ],
  "VoipHoldAndTalk": [
   "or hold and speak"

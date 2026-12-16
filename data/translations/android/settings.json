@@ -705,6 +705,9 @@
  "BotAlreadyAddedToAttachMenu": [
   "This bot is already added to your attachment menu."
  ],
+ "BotCantAddToAttachMenu": [
+  "This bot can't be added to the attachment menu."
+ ],
  "BotProfilePermissionBiometry": [
   "Biometrics"
  ],
@@ -1093,6 +1096,10 @@
   "The chat was moved to your main list."
  ],
  "ChatsException": [
+  "%1$d chat",
+  "%1$d chats"
+ ],
+ "ChatsSelected": [
   "%1$d chat",
   "%1$d chats"
  ],
@@ -1678,6 +1685,9 @@
  "EditProfileBioInfoContactsExtra": [
   "Your contacts (%s) can see your bio. **Change >**"
  ],
+ "EditProfileBioInfoEveryoneExcept": [
+  "Everyone (except %d) can see your bio. **Change >**"
+ ],
  "EditProfileBioInfoUnknown": [
   "Choose who can see your bio in **Settings**."
  ],
@@ -1839,11 +1849,17 @@
  "FilterAllChats": [
   "All Chats"
  ],
+ "FilterAllChatsShort": [
+  "All"
+ ],
  "FilterChatRemovedFrom": [
   "**%1$s** removed from **%2$s**."
  ],
  "FilterChats": [
   "Chats"
+ ],
+ "FilterChatsRemovedFrom": [
+  "**%1$s** removed from **%2$s**."
  ],
  "FilterFinishCreating": [
   "Please finish creating this folder to share it."
@@ -3098,6 +3114,10 @@
  "NotificationsMutedHint": [
   "Notifications muted."
  ],
+ "NotificationsMutedHintChats": [
+  "Notifications muted for %d chat",
+  "Notifications muted for %d chats"
+ ],
  "NotificationsNewException": [
   "New Exception"
  ],
@@ -4166,6 +4186,12 @@
  "Proceed": [
   "Proceed"
  ],
+ "ProfileActionsEditInfo": [
+  "Edit Info"
+ ],
+ "ProfileActionsEditPhoto2": [
+  "Set Photo"
+ ],
  "ProfileActionsMessage": [
   "Message"
  ],
@@ -4181,6 +4207,9 @@
  ],
  "ProfileBotOpenAppInfo": [
   "By launching this mini app, you agree to the **Terms of Service for Mini Apps**."
+ ],
+ "ProfileChannel": [
+  "Channel"
  ],
  "ProfilePopupNotification": [
   "Popup notifications"
@@ -4833,6 +4862,12 @@
  "SoundNameEmpty": [
   "Message dated %s"
  ],
+ "SpeechToTextDictationRowSubtitle": [
+  "Dictation and captions"
+ ],
+ "SpeechToTextPageTitle": [
+  "Transcription"
+ ],
  "Stars": [
   "%d Star",
   "%d Stars"
@@ -5032,6 +5067,9 @@
  ],
  "Support": [
   "Support"
+ ],
+ "SwipeDeleteChat": [
+  "Delete"
  ],
  "SwipeSettingsArchive": [
   "Archive"
@@ -5611,6 +5649,9 @@
  ],
  "UserColorUnsavedMessage": [
   "You have changed your color or icon settings. Apply changes?"
+ ],
+ "UserProfileColorEmojiApplied": [
+  "Your profile logo has been set!"
  ],
  "UserReplyIcon": [
   "Add Icons to Replies"
