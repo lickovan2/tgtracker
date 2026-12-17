@@ -107,6 +107,12 @@
  "ActionGiftStarsView": [
   "View"
  ],
+ "ActionGiftTonInbound": [
+  "sent you a gift for **un2**"
+ ],
+ "ActionGiftTonTitle": [
+  "Someone"
+ ],
  "ActionGroupCallEndedBy": [
   "un1 ended the video chat (%s)"
  ],
@@ -412,6 +418,9 @@
  ],
  "AdminWillBeRemoved": [
   "%1$s will be removed from admins if you restrict them."
+ ],
+ "AffiliateProgramBotOff": [
+  "Off"
  ],
  "AgeVerificationFailedText": [
   "Sorry, you can't view 18+ content."
@@ -1334,6 +1343,9 @@
  "BoostingPreparedGiveaways": [
   "Prepaid giveaways"
  ],
+ "BoostingQuantityPrizes": [
+  "Quantity of prizes"
+ ],
  "BoostingReassignBoost": [
   "Reassign Boosts"
  ],
@@ -1617,6 +1629,9 @@
  "BotCantOpenAttachMenuUser": [
   "This bot can't be opened in chats with users."
  ],
+ "BotManageInfo": [
+  "Use @BotFather to manage this bot."
+ ],
  "BotPrivacyPolicy": [
   "Privacy Policy"
  ],
@@ -1625,6 +1640,12 @@
  ],
  "BotProfileStopBot": [
   "Stop Bot"
+ ],
+ "BotPublicLink": [
+  "Public Link"
+ ],
+ "BotPublicLinksCount": [
+  "%1$s/%2$s"
  ],
  "BotRestart": [
   "Restart Bot"
@@ -2502,6 +2523,9 @@
  "CommentsTitle": [
   "Comments"
  ],
+ "CommunityAddBotToCommunityInfo": [
+  "Make your bot part of a community with multiple related chats."
+ ],
  "CommunityAddChannelToCommunity": [
   "Add Channel to a Community"
  ],
@@ -2690,6 +2714,9 @@
  ],
  "DeleteAllRevokedLinks": [
   "Delete All Revoked Links"
+ ],
+ "DeleteAndBlock": [
+  "Delete and Block"
  ],
  "DeleteAndExit": [
   "Delete and Leave Group"
@@ -3665,6 +3692,9 @@
  "ExpiredLink": [
   "Expired Link"
  ],
+ "ExpiredStory": [
+  "Expired story"
+ ],
  "ExpiredStoryMention": [
   "The story you were mentioned in is no longer available"
  ],
@@ -3736,8 +3766,14 @@
  "FilterInviteHeaderChatsEmpty": [
   "No chats selected"
  ],
+ "FilterInviteHeaderChatsNo": [
+  "These chats cannot be shared"
+ ],
  "FilterInviteHint": [
   "Everyone who adds the folder via this link will be able to join the chats you select."
+ ],
+ "FilterInviteHintNo": [
+  "You can only share groups and channels in which you are allowed to create invite links."
  ],
  "FilterInviteNameEdited": [
   "Link Name saved."
@@ -3823,6 +3859,9 @@
  ],
  "FragmentChannelUsername": [
   "The **%1$s** username was acquired on **Fragment** on %2$s for **%3$s** %4$s."
+ ],
+ "FromFormatted": [
+  "From %1$s"
  ],
  "FromYou": [
   "You"
@@ -4630,6 +4669,10 @@
  "InviteChannelRestrictedUsers": [
   "**%d user** restricts adding them to channels. You can send them an invite link instead.",
   "**%d users** restrict adding them to channels. You can send them an invite link instead."
+ ],
+ "InviteChannelRestrictedUsers2": [
+  "**%d user** can only be invited via link, but you don't have permission to share invite links to this channel.",
+  "**%d users** can only be invited via link, but you don't have permission to share invite links to this channel."
  ],
  "InviteChannelRestrictedUsersOne": [
   "**%s** restricts adding them to channels. You can send them an invite link instead."
@@ -5790,6 +5833,9 @@
  "PeerRequirementPremiumFalse": [
   "The user must not have a Premium subscription."
  ],
+ "PeerRequirementPremiumTrue": [
+  "The user must have a Premium subscription."
+ ],
  "PeerRequirementUserRights": [
   "You must have these admin rights:"
  ],
@@ -6892,6 +6938,9 @@
  "SetPhotoFor": [
   "Set photo for %s"
  ],
+ "SetProfilePhoto": [
+  "Set Profile Photo"
+ ],
  "SetTimeLimit": [
   "Set Time Limit"
  ],
@@ -6989,6 +7038,9 @@
   "%dm",
   "%dm"
  ],
+ "ShowOriginalButton": [
+  "Show Original"
+ ],
  "ShowOriginalButtonLanguage": [
   "Show Original (%s)"
  ],
@@ -7072,6 +7124,9 @@
  ],
  "SpeakingWithVolume": [
   "%1$d%% speaking"
+ ],
+ "SpeechToTextAutoDetect": [
+  "Auto-Detect"
  ],
  "SpeechToTextDeleteTranscriptions": [
   "Delete all local transcriptions"
@@ -8761,6 +8816,9 @@
  ],
  "VoipGroupScheduledVoiceChat": [
   "Scheduled Video Chat"
+ ],
+ "VoipGroupSearchMembers": [
+  "Search members to invite..."
  ],
  "VoipGroupSetReminder": [
   "Set Reminder"

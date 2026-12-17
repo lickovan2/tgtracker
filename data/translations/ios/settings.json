@@ -29,6 +29,12 @@
  "AgeVerification.Title": [
   "Age Verification"
  ],
+ "AgeVerification.Unavailable.Text": [
+  "This media may contain sensitive content suitable only for adults."
+ ],
+ "AgeVerification.Unavailable.Title": [
+  "18+"
+ ],
  "AgeVerification.Verify": [
   "Verify My Age"
  ],
@@ -301,6 +307,15 @@
  ],
  "ApplyLanguage.LanguageNotSupportedError": [
   "Sorry, this language doesn't seem to exist."
+ ],
+ "Attachment.CancelSelectionAlertNo": [
+  "No"
+ ],
+ "Attachment.CancelSelectionAlertYes": [
+  "Yes"
+ ],
+ "Attachment.DiscardPasteboardAlertText": [
+  "Discard pasted items?"
  ],
  "AuthSessions.AddDevice": [
   "Scan QR Code"
@@ -721,6 +736,9 @@
  ],
  "Cache.KeepMediaHelp": [
   "Photos, videos and other files from cloud chats that you have **not accessed** during this period will be removed from this device to save disk space."
+ ],
+ "Cache.LowDiskSpaceText": [
+  "Your phone has run out of available storage. Please free some space to download or upload media."
  ],
  "Cache.MaximumCacheSize": [
   "Maximum Cache Size"
@@ -1569,6 +1587,9 @@
  "EditTheme.Expand.TopInfo": [
   "The theme will be based on your currently selected colors and wallpaper."
  ],
+ "EditTheme.FileReadError": [
+  "Invalid theme file"
+ ],
  "EditTheme.Preview": [
   "CHAT PREVIEW"
  ],
@@ -1620,6 +1641,9 @@
  ],
  "EnterPasscode.EnterNewPasscodeNew": [
   "Enter a passcode"
+ ],
+ "EnterPasscode.EnterPasscode": [
+  "Enter your Telegram Passcode"
  ],
  "EnterPasscode.RepeatNewPasscode": [
   "Re-enter your new passcode"
@@ -1796,6 +1820,19 @@
  "ForcedPasswordSetup.Intro.Action": [
   "Set a Password"
  ],
+ "ForcedPasswordSetup.Intro.DismissActionCancel": [
+  "No, let me set a password"
+ ],
+ "ForcedPasswordSetup.Intro.DismissActionOK": [
+  "Yes, I'm sure"
+ ],
+ "ForcedPasswordSetup.Intro.DismissText": [
+  "Proceed without a password? If you do not set a password, you will only be able to log into your account via SMS once every **day**.",
+  "Proceed without a password? If you do not set a password, you will only be able to log into your account via SMS once every **%@ days**."
+ ],
+ "ForcedPasswordSetup.Intro.DismissTitle": [
+  "Warning"
+ ],
  "ForcedPasswordSetup.Intro.Text": [
   "If you want to log into your account frequently, please choose a password."
  ],
@@ -1812,6 +1849,15 @@
  "GlobalAutodeleteSettings.ApplyChatsToast": [
   "You applied the %1$@ self-destruct timer to %2$@."
  ],
+ "GlobalAutodeleteSettings.AttemptDisabledChannelSelection": [
+  "You need admin rights in this channel to enable auto-delete."
+ ],
+ "GlobalAutodeleteSettings.AttemptDisabledGenericSelection": [
+  "You can't enable auto-delete in this chat."
+ ],
+ "GlobalAutodeleteSettings.AttemptDisabledGroupSelection": [
+  "You must be an admin to enable auto-delete in this group."
+ ],
  "GlobalAutodeleteSettings.InfoDisabled": [
   "If enabled, all new messages in chats you start will be automatically deleted for everyone at some point after they have been sent. This will not affect your existing chats."
  ],
@@ -1823,6 +1869,15 @@
  ],
  "GlobalAutodeleteSettings.OptionsHeader": [
   "SELF-DESTRUCT TIMER"
+ ],
+ "GlobalAutodeleteSettings.SetConfirmAction": [
+  "Enable Auto-Deletion"
+ ],
+ "GlobalAutodeleteSettings.SetConfirmText": [
+  "Are you sure you want all messages in your new private chats and in new groups you create to be automatically deleted for everyone %@ after they are sent?"
+ ],
+ "GlobalAutodeleteSettings.SetConfirmTitle": [
+  "Self-Destruct Timer"
  ],
  "GlobalAutodeleteSettings.SetConfirmToastDisabled": [
   "Messages in all new chats you start will not be automatically deleted."
@@ -2110,6 +2165,9 @@
  "Month.GenOctober": [
   "October"
  ],
+ "NameColor.AddRepliesIcons": [
+  "Add Icons To Replies"
+ ],
  "NameColor.ApplyColor": [
   "Apply Color"
  ],
@@ -2148,6 +2206,9 @@
  ],
  "NameColor.ChatPreview.ReplyText.Channel": [
   "Reply to your channel message"
+ ],
+ "NameColor.GiftTitle": [
+  "USE A GIFT"
  ],
  "NameColor.Title.Account": [
   "Your Name Color"
@@ -2790,6 +2851,12 @@
  "PasscodeSettings.UnlockWithTouchId": [
   "Unlock with Touch ID"
  ],
+ "PasscodeSettings.UpdateError": [
+  "Couldn't update the passcode. Unlock again and try once more."
+ ],
+ "PasscodeSettings.VerificationError": [
+  "Couldn't verify the passcode. Please try again."
+ ],
  "PasscodeSettings.WalletConfirmWithFaceId": [
   "Confirm with Face ID"
  ],
@@ -2798,6 +2865,9 @@
  ],
  "PasscodeSettings.WalletConfirmWithTouchId": [
   "Confirm with Touch ID"
+ ],
+ "PasscodeSettings.WalletProtectionError": [
+  "Couldn't update wallet protection. Please try again."
  ],
  "PasscodeSettings.WalletProtectionInfo": [
   "Required when sending funds or confirming other sensitive actions."
@@ -3560,6 +3630,9 @@
  "Privacy.GroupsAndChannels.CustomHelp": [
   "You can restrict who can add you to groups and channels with granular precision."
  ],
+ "Privacy.GroupsAndChannels.InviteToCommunityError": [
+  "Sorry, you cannot add %@ to the community because of %@'s privacy settings."
+ ],
  "Privacy.GroupsAndChannels.NeverAllow": [
   "Never Allow"
  ],
@@ -4009,6 +4082,12 @@
  "PrivateDataSettings.Title": [
   "Data Settings"
  ],
+ "ProfileColorSetup.ApplyStyle": [
+  "Apply Style"
+ ],
+ "ProfileColorSetup.TitleProfile": [
+  "Profile"
+ ],
  "ProfileColorSetup.ToastAccountColorUpdated": [
   "Your color has been updated."
  ],
@@ -4026,6 +4105,9 @@
  ],
  "RecentSessions.ConnectedBot.ConnectedTime": [
   "connected %@"
+ ],
+ "RecentSessions.ConnectedBot.TerminateCheckbox": [
+  "Also terminate %@"
  ],
  "ReportPeer.ReasonOther.Placeholder": [
   "Description"
@@ -4123,6 +4205,9 @@
  "Settings.CallSettings": [
   "Calls"
  ],
+ "Settings.CancelUpload": [
+  "Cancel Upload"
+ ],
  "Settings.ChangePhoneNumber": [
   "Change Number"
  ],
@@ -4215,6 +4300,9 @@
  ],
  "Settings.MyTon": [
   "Gram Earnings"
+ ],
+ "Settings.New": [
+  "NEW"
  ],
  "Settings.NotificationsAndSounds": [
   "Notifications and Sounds"
@@ -4428,6 +4516,9 @@
  ],
  "SharedMedia.TitleAll": [
   "Shared Media"
+ ],
+ "SharedMedia.ViewInChat": [
+  "Show in Chat"
  ],
  "SocksProxySetup.AdNoticeHelp": [
   "This proxy may display a sponsored channel in your chat list. This doesn't reveal your Telegram traffic."
@@ -4695,6 +4786,9 @@
  "Stickers.Install": [
   "ADD"
  ],
+ "Stickers.Installed": [
+  "ADDED"
+ ],
  "Stickers.ShowMore": [
   "Show More"
  ],
@@ -4830,8 +4924,20 @@
  "Theme.Colors.Accent": [
   "Accent"
  ],
+ "Theme.Colors.Background": [
+  "Background"
+ ],
+ "Theme.Colors.ColorWallpaperWarning": [
+  "Are you sure you want to change your chat wallpaper to a color?"
+ ],
+ "Theme.Colors.ColorWallpaperWarningProceed": [
+  "Proceed"
+ ],
  "Theme.Colors.Messages": [
   "Messages"
+ ],
+ "Theme.Colors.Proceed": [
+  "Proceed"
  ],
  "Theme.Context.ChangeColors": [
   "Change Colors"
@@ -5119,6 +5225,9 @@
  "TwoStepAuth.EmailChangeSuccess": [
   "Your recovery emailhas been changed."
  ],
+ "TwoStepAuth.EmailCodeExpired": [
+  "This confirmation code has expired. Please try again."
+ ],
  "TwoStepAuth.EmailHelp": [
   "Please add your valid email. It is the only way to recover a forgotten password."
  ],
@@ -5172,6 +5281,9 @@
  ],
  "TwoStepAuth.PasswordRemoveConfirmation": [
   "Are you sure you want to disable your password?"
+ ],
+ "TwoStepAuth.PasswordRemovePassportConfirmation": [
+  "Are you sure you want to disable your password?All data saved in your Telegram Passport will be lost."
  ],
  "TwoStepAuth.PasswordSet": [
   "Your password for Two-Step Verification is now active."
@@ -5420,6 +5532,12 @@
  ],
  "WallpaperPreview.PatternIntensity": [
   "Pattern Intensity"
+ ],
+ "WallpaperPreview.PatternPaternApply": [
+  "Apply"
+ ],
+ "WallpaperPreview.PatternPaternDiscard": [
+  "Discard"
  ],
  "WallpaperPreview.PatternTitle": [
   "Choose Pattern"

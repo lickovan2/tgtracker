@@ -242,6 +242,12 @@
  "Common.Search": [
   "Search"
  ],
+ "Contacts.PermissionsText": [
+  "Please allow Telegram access to your phonebook to seamlessly find all your friends."
+ ],
+ "Contacts.PermissionsTitle": [
+  "Access to Contacts"
+ ],
  "Contacts.Title": [
   "Contacts"
  ],
@@ -1111,6 +1117,15 @@
  "Gift.Setup.PlaceBid": [
   "Place a Bid"
  ],
+ "Gift.Store.AllListings": [
+  "All Listings"
+ ],
+ "Gift.Store.Balance.MyStars": [
+  "My Stars"
+ ],
+ "Gift.Store.Balance.MyTon": [
+  "My Grams"
+ ],
  "Gift.Store.ClearFilters": [
   "Clear Filters"
  ],
@@ -1175,6 +1190,9 @@
  "Gift.Store.SortByPrice": [
   "Sort By Price"
  ],
+ "Gift.Store.StarsOnlyListings": [
+  "For Stars Only"
+ ],
  "Gift.Transfer.Confirmation.Text": [
   "Do you want to transfer ownership of **%1$@** to **%2$@** for **%3$@**?"
  ],
@@ -1194,8 +1212,21 @@
  "Gift.Transfer.Confirmation.TransferFree": [
   "Transfer"
  ],
+ "Gift.Transfer.SendUnlocks": [
+  "unlocks in %@"
+ ],
+ "Gift.Transfer.SendUnlocks.Days": [
+  "%@ day",
+  "%@ days"
+ ],
+ "Gift.Transfer.SendViaBlockchain": [
+  "Send via Blockchain"
+ ],
  "Gift.Transfer.Success": [
   "You have successfully gifted **%1$@** to **%2$@**."
+ ],
+ "Gift.Transfer.Title": [
+  "Transfer"
  ],
  "Gift.Transfer.Unavailable.Text": [
   "You will be able to transfer this gift on %@."
@@ -1302,6 +1333,12 @@
  "Gift.Upgrade.IncludeTitle": [
   "Make Unique"
  ],
+ "Gift.Upgrade.PriceWillDecrease": [
+  "Price decreases in {m}:{s}"
+ ],
+ "Gift.Upgrade.SeePriceDecrease": [
+  "See how this price will decrease >"
+ ],
  "Gift.Upgrade.Succeed.Text": [
   "You have received a unique number, model, backdrop and symbol for your gift."
  ],
@@ -1337,6 +1374,9 @@
  ],
  "Gift.Upgrade.Upgrade": [
   "Upgrade"
+ ],
+ "Gift.Upgrade.UpgradeFor": [
+  "Upgrade for %@"
  ],
  "Gift.Upgrade.ViewAllVariants": [
   "View all variants"
@@ -1871,6 +1911,10 @@
  "GiftLink.UsedTitle": [
   "Used Gift Link"
  ],
+ "LastSeen.MinutesAgo": [
+  "last seen 1 minute ago",
+  "last seen %@ minutes ago"
+ ],
  "MessageTimer.Months": [
   "%@ month",
   "%@ months"
@@ -2143,6 +2187,21 @@
  "PeerInfo.PaneGifts": [
   "Gifts"
  ],
+ "Permissions.ContactsAllowInSettings.v0": [
+  "Allow in Settings"
+ ],
+ "Premium.Gift.ContactSelection.BirthdayToday": [
+  "🎂 BIRTHDAY TODAY"
+ ],
+ "Premium.Gift.ContactSelection.BirthdayTomorrow": [
+  "BIRTHDAY TOMORROW"
+ ],
+ "Premium.Gift.ContactSelection.BirthdayYesterday": [
+  "BIRTHDAY YESTERDAY"
+ ],
+ "Premium.Gift.ContactSelection.ThisIsYou": [
+  "THIS IS YOU"
+ ],
  "SendStarReactions.Balance": [
   "Balance"
  ],
@@ -2397,6 +2456,9 @@
  ],
  "Stars.Intro.Transaction.Gift.Title": [
   "Received Gift"
+ ],
+ "Stars.Intro.Transaction.Gift.UnknownUser": [
+  "Unknown User"
  ],
  "Stars.Intro.Transaction.GiftAuctionBid": [
   "Gift Auction Bid"
@@ -2840,6 +2902,9 @@
  "Stars.Transaction.Subscription.PerMonth": [
   "%@ / month"
  ],
+ "Stars.Transaction.Subscription.PerMonthUsd": [
+  "appx. %@ per month"
+ ],
  "Stars.Transaction.Subscription.Renew": [
   "Renew Subscription"
  ],
@@ -2860,6 +2925,9 @@
  ],
  "Stars.Transaction.Subscription.Status.Subscribed": [
   "Subscribed"
+ ],
+ "Stars.Transaction.Subscription.Subscriber": [
+  "Subscriber"
  ],
  "Stars.Transaction.Subscription.Subscription": [
   "Subscription"
@@ -3067,6 +3135,9 @@
  ],
  "Wallet.Collectibles": [
   "Collectibles"
+ ],
+ "Wallet.Send.NetworkFee": [
+  "Network fee:"
  ],
  "Wallet.Sticker.AddToCard": [
   "Add to Card"

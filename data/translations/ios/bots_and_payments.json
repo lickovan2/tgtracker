@@ -227,6 +227,18 @@
  "AffiliateSetup.UpdateTitle": [
   "Update Affiliate Program"
  ],
+ "Agent.AddAnotherProvider": [
+  "Add Another Provider"
+ ],
+ "Agent.Connect.ProviderHeader": [
+  "Provider"
+ ],
+ "Agent.Connect.ProviderInfo": [
+  "Select the AI provider you have an account with."
+ ],
+ "Agent.Connect.Title": [
+  "Connect API Key"
+ ],
  "Agent.Connected.Start": [
   "Start"
  ],
@@ -241,6 +253,27 @@
  ],
  "Agent.InputPlaceholder": [
   "Ask Agent anything"
+ ],
+ "Agent.Key.Connect": [
+  "Connect %@"
+ ],
+ "Agent.Key.Header": [
+  "API Key"
+ ],
+ "Agent.Key.Info": [
+  "Get your API key or API token in your [AI provider's settings]()."
+ ],
+ "Agent.Key.Invalid": [
+  "Invalid API Key"
+ ],
+ "Agent.Key.Placeholder": [
+  "Paste your %@ API key"
+ ],
+ "Agent.Key.Title": [
+  "API Key"
+ ],
+ "Agent.ProvidersInfo": [
+  "Tap and hold to delete."
  ],
  "AuthConfirmation.AllowMessages": [
   "Allow Messages"
@@ -311,6 +344,12 @@
  "Bot.AccepRecurrentInfo": [
   "I accept the [Terms of Service]() of **%1$@**"
  ],
+ "Bot.AcceptTermsInfo": [
+  "I accept the [Terms of Service]() of **%1$@**"
+ ],
+ "Bot.AddToChannel.Title": [
+  "Add to Channel"
+ ],
  "Bot.AddToChat": [
   "Add to Group or Channel"
  ],
@@ -329,6 +368,18 @@
  "Bot.AddToChat.Add.AdminRights": [
   "Admin Rights"
  ],
+ "Bot.AddToChat.Add.MemberAlertAdd": [
+  "Add as Member"
+ ],
+ "Bot.AddToChat.Add.MemberAlertTextChannel": [
+  "Are you sure you want to add the bot as a subscriber in **%@**?"
+ ],
+ "Bot.AddToChat.Add.MemberAlertTextGroup": [
+  "Are you sure you want to add the bot as a member in **%@**?"
+ ],
+ "Bot.AddToChat.Add.MemberAlertTitle": [
+  "Add Bot as Member?"
+ ],
  "Bot.AddToChat.Add.Title": [
   "Add Bot"
  ],
@@ -337,6 +388,9 @@
  ],
  "Bot.AddToChatInfo": [
   "This bot is able to manage a group or channel."
+ ],
+ "Bot.AddToGroup.Title": [
+  "Add to Group"
  ],
  "Bot.AlertCanNotCreateBots": [
   "%@ can't manage other bots."
@@ -702,11 +756,17 @@
  "Checkout.PaymentLiabilityAlert": [
   "Neither Telegram, nor {target} will have access to your credit card information. Credit card details will be handled only by the payment system, {payment_system}.Payments will go directly to the developer of {target}. Telegram cannot provide any guarantees, so proceed at your own risk. In case of problems, please contact the developer of {target} or your bank."
  ],
+ "Checkout.PaymentLiabilityBothAlert": [
+  "Telegram will not have access to your credit card information. Credit card details will be handled only by the payment system, {target}.Payments will go directly to the developer of {target}. Telegram cannot provide any guarantees, so proceed at your own risk. In case of problems, please contact the developer of {target} or your bank."
+ ],
  "Checkout.PaymentMethod": [
   "Payment Method"
  ],
  "Checkout.PaymentMethod.New": [
   "Add Bank Card..."
+ ],
+ "Checkout.PaymentMethod.Proceed": [
+  "Proceed"
  ],
  "Checkout.PaymentMethod.Title": [
   "Payment Method"
@@ -731,6 +791,9 @@
  ],
  "Checkout.ShippingMethod": [
   "Shipping Method"
+ ],
+ "Checkout.ShippingMethod.Proceed": [
+  "Proceed"
  ],
  "Checkout.ShippingOption.Title": [
   "Shipping Method"
@@ -855,11 +918,45 @@
  "Common.Edit": [
   "Edit"
  ],
+ "Common.No": [
+  "No"
+ ],
+ "Common.NotNow": [
+  "Not Now"
+ ],
  "Common.OK": [
   "OK"
  ],
  "Common.Search": [
   "Search"
+ ],
+ "Common.Yes": [
+  "Yes"
+ ],
+ "Community.Edit.AddChat": [
+  "Add Chat to Community"
+ ],
+ "Community.Edit.Administrators": [
+  "Administrators"
+ ],
+ "Community.Edit.ChatsHeader": [
+  "%@ CHAT",
+  "%@ CHATS"
+ ],
+ "Community.Edit.DeleteCommunity": [
+  "Delete Community"
+ ],
+ "Community.Edit.PendingRequests": [
+  "Pending Requests"
+ ],
+ "Community.Edit.RemovedUsers": [
+  "Removed Users"
+ ],
+ "Contacts.PermissionsText": [
+  "Please allow Telegram access to your phonebook to seamlessly find all your friends."
+ ],
+ "Contacts.PermissionsTitle": [
+  "Access to Contacts"
  ],
  "Conversation.BotInteractiveUrlAlert": [
   "Allow %@ to pass your Telegram name and id (not your phone number) to pages you open with this bot?"
@@ -887,6 +984,9 @@
  ],
  "Conversation.InviteRequestAdminChannel": [
   "%1$@ is an admin of %2$@, a channel you requested to join."
+ ],
+ "Conversation.MessageViaUser": [
+  "via %@"
  ],
  "Conversation.Search": [
   "Search"
@@ -945,6 +1045,9 @@
  ],
  "CreateBot.UsernameEnding": [
   "'%@'"
+ ],
+ "CreateBot.UsernameEndingDelimiter": [
+  ", "
  ],
  "CreateBot.UsernameEndingFinalDelimiter": [
   " or "
@@ -1030,11 +1133,32 @@
  "GroupInfo.Sound": [
   "Sound"
  ],
+ "LastSeen.HoursAgo": [
+  "last seen 1 hour ago",
+  "last seen %@ hours ago"
+ ],
+ "LastSeen.Lately": [
+  "last seen recently"
+ ],
+ "LastSeen.MinutesAgo": [
+  "last seen 1 minute ago",
+  "last seen %@ minutes ago"
+ ],
+ "Message.FakeAccount": [
+  "Fake"
+ ],
  "Message.InvoiceLabel": [
   "INVOICE"
  ],
  "Message.ReplyActionButtonShowReceipt": [
   "Show Receipt"
+ ],
+ "Message.ScamAccount": [
+  "Scam"
+ ],
+ "MessageTimer.Hours": [
+  "%@ hour",
+  "%@ hours"
  ],
  "MessageTimer.Months": [
   "%@ month",
@@ -1042,6 +1166,18 @@
  ],
  "Month.GenOctober": [
   "October"
+ ],
+ "News.Segment.Added": [
+  "Added"
+ ],
+ "News.Time.Minutes": [
+  "%@m"
+ ],
+ "News.Time.Now": [
+  "now"
+ ],
+ "News.Time.Seconds": [
+  "%@s"
  ],
  "Notification.BotWriteAllowedMenu": [
   "You allowed this bot to message you when you added it to your attachment menu."
@@ -1170,8 +1306,14 @@
  "PeerInfo.VerifyAccounts": [
   "Verify Accounts"
  ],
+ "Permissions.ContactsAllowInSettings.v0": [
+  "Allow in Settings"
+ ],
  "Premium.EmojiStatus.Proceed": [
   "Unlock Emoji Statuses"
+ ],
+ "Premium.Gift.ContactSelection.Proceed": [
+  "Proceed"
  ],
  "Profile.BotInfo": [
   "about"
@@ -1323,6 +1465,12 @@
  ],
  "RequestPeer.Requirements": [
   "Requirements:"
+ ],
+ "RequestPeer.SelectUsers": [
+  "Select Users"
+ ],
+ "RequestPeer.SelectUsers.SearchPlaceholder": [
+  "Search"
  ],
  "RequestPeer.SelectionConfirmationInviteAdminText": [
   "This will also add %1$@ to %2$@ as an admin."
@@ -1575,8 +1723,14 @@
  "WebApp.AddToAttachmentAdd": [
   "Add"
  ],
+ "WebApp.AddToAttachmentAllowMessages": [
+  "Allow **%@** to send me messages"
+ ],
  "WebApp.AddToAttachmentText": [
   "%@ requests your permission to be added as an option to your attachment menu, so you can access it from any chat."
+ ],
+ "WebApp.AddToAttachmentTitle": [
+  "Add to Attachment Menu"
  ],
  "WebApp.AddToAttachmentUnavailableError": [
   "This bot can't be added to the attachment menu."
@@ -1586,6 +1740,18 @@
  ],
  "WebApp.AlertBiometryAccessText": [
   "Do you want to allow %@ to use Face ID?"
+ ],
+ "WebApp.AllowWriteConfirmation": [
+  "This will allow the bot **%@** to message you on Telegram."
+ ],
+ "WebApp.AllowWriteTitle": [
+  "Allow Sending Messages?"
+ ],
+ "WebApp.CameraMicrophonePermission.Text": [
+  "**%1$@** has requested access to your **camera** and **microphone**. You can manage its access via the profile of **%2$@**."
+ ],
+ "WebApp.CameraPermission.Text": [
+  "**%1$@** has requested access to your **camera**. You can manage its access via the profile of **%2$@**."
  ],
  "WebApp.CloseAnyway": [
   "Close Anyway"
@@ -1671,6 +1837,9 @@
  "WebApp.LaunchConfirmation": [
   "To launch this web app, you will connect to its website."
  ],
+ "WebApp.LaunchMoreInfo": [
+  "More about this bot"
+ ],
  "WebApp.LaunchOpenApp": [
   "Launch"
  ],
@@ -1685,6 +1854,9 @@
  ],
  "WebApp.LocationPermission.Text": [
   "**%1$@** requests access to your **location**. You can revoke this access anytime on the profile page of **%2$@**."
+ ],
+ "WebApp.MicrophonePermission.Text": [
+  "**%1$@** has requested access to your **microphone**. You can manage its access via the profile of **%2$@**."
  ],
  "WebApp.Miniapp": [
   "mini app"
@@ -1737,6 +1909,15 @@
  "WebApp.ShareMessage.Title": [
   "Share Message"
  ],
+ "WebApp.SharePhoneConfirmation": [
+  "**%@** will know your phone number. This can be useful for integration with other services."
+ ],
+ "WebApp.SharePhoneConfirmationUnblock": [
+  "**%@** will know your phone number. This can be useful for integration with other services.This will also unblock the bot."
+ ],
+ "WebApp.SharePhoneTitle": [
+  "Share Phone Number?"
+ ],
  "WebApp.ShortcutsSettingsAdded": [
   "**%@** shortcuts added in attachment menu and Settings."
  ],
@@ -1746,8 +1927,50 @@
  "WebApp.TermsOfUse_URL": [
   "https://telegram.org/tos/mini-apps"
  ],
+ "WebBrowser.AddressBar.Bookmarks": [
+  "BOOKMARKS"
+ ],
+ "WebBrowser.AddressBar.RecentlyVisited": [
+  "RECENTLY VISITED"
+ ],
+ "WebBrowser.AddressBar.RecentlyVisited.Clear": [
+  "Clear"
+ ],
+ "WebBrowser.AddressBar.ShowMore": [
+  "Show More"
+ ],
+ "WebBrowser.AuthChallenge.Text": [
+  "Your login information will be sent securely."
+ ],
+ "WebBrowser.AuthChallenge.Title": [
+  "Sign in to %@"
+ ],
+ "WebBrowser.ClearCache.ClearConfirmation.Clear": [
+  "Clear"
+ ],
+ "WebBrowser.ClearCache.ClearConfirmation.Text": [
+  "Are you sure you want to clear cache?"
+ ],
  "WebBrowser.ClearCache.Succeed": [
   "Cache cleared."
+ ],
+ "WebBrowser.Download.Confirmation": [
+  "Do you want to download \"%@\"?"
+ ],
+ "WebBrowser.Download.Download": [
+  "Download"
+ ],
+ "WebBrowser.FileForwardTooltip.Chat.One": [
+  "Document forwarded to **%@**"
+ ],
+ "WebBrowser.FileForwardTooltip.ManyChats.One": [
+  "Document forwarded to **%@** and %@ others"
+ ],
+ "WebBrowser.FileForwardTooltip.TwoChats.One": [
+  "Document forwarded to **%@** and **%@**"
+ ],
+ "WebBrowser.PassExistsError": [
+  "This pass is already added to Wallet."
  ],
  "Your_card_has_expired": [
   "Your card has expired."

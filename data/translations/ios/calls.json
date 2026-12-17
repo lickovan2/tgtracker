@@ -5,8 +5,23 @@
  "AuthSessions.TerminateOtherSessions": [
   "Terminate all other sessions"
  ],
+ "Call.AddMemberTitle": [
+  "Add Member"
+ ],
  "Call.AlertMoveToConference": [
   "End current call and start a group call?"
+ ],
+ "Call.Audio": [
+  "audio"
+ ],
+ "Call.AudioRouteHeadphones": [
+  "Headphones"
+ ],
+ "Call.AudioRouteSpeaker": [
+  "Speaker"
+ ],
+ "Call.BatteryLow": [
+  "%@'s battery level is low"
  ],
  "Call.CallInProgressLiveStreamMessage": [
   "End call with %1$@ and start a live stream in %2$@?"
@@ -19,6 +34,21 @@
  ],
  "Call.CallInProgressVoiceChatMessage": [
   "End call with %1$@ and start a video chat in %2$@?"
+ ],
+ "Call.CameraTooltip": [
+  "Tap here to turn on your camera"
+ ],
+ "Call.EncryptedAlertText": [
+  "If the emoji on %@'s screen are the same, this call is 100% secure."
+ ],
+ "Call.EncryptedAlertTitle": [
+  "This call is end-to-end encrypted"
+ ],
+ "Call.EncryptionKeyTooltip": [
+  "Encryption key of this call"
+ ],
+ "Call.End": [
+  "end"
  ],
  "Call.ExternalCallInProgressMessage": [
   "Please finish the current call first."
@@ -35,8 +65,23 @@
  "Call.LiveStreamInProgressTitle": [
   "Live Stream in Progress"
  ],
+ "Call.MicrophoneOff": [
+  "%@'s microphone is off"
+ ],
+ "Call.Mute": [
+  "mute"
+ ],
+ "Call.PrivacyErrorMessage": [
+  "Sorry, you cannot call %@ because of their privacy settings. You can ask them to modify their setting or to call you instead."
+ ],
+ "Call.PrivacyErrorMessageMultiple": [
+  "Sorry, %@ don't accept calls."
+ ],
  "Call.RecordingDisabledMessage": [
   "Please end your call before recording a voice message."
+ ],
+ "Call.ShareLink": [
+  "Share Call Link"
  ],
  "Call.ShortMinutes": [
   "%@ min",
@@ -45,6 +90,33 @@
  "Call.ShortSeconds": [
   "%@ sec",
   "%@ sec"
+ ],
+ "Call.Speaker": [
+  "speaker"
+ ],
+ "Call.StatusBusy": [
+  "Busy"
+ ],
+ "Call.StatusDeclined": [
+  "Call Declined"
+ ],
+ "Call.StatusEnded": [
+  "Call Ended"
+ ],
+ "Call.StatusFailed": [
+  "Call Failed"
+ ],
+ "Call.StatusMissed": [
+  "Call Missed"
+ ],
+ "Call.StatusWeakSignal": [
+  "Weak network signal"
+ ],
+ "Call.SystemStartErrorMessage": [
+  "An error occurred"
+ ],
+ "Call.Video": [
+  "video"
  ],
  "Call.VoiceChatInProgressCallMessage": [
   "Leave video chat in %1$@ and call %2$@?"
@@ -57,6 +129,69 @@
  ],
  "Call.VoiceChatInProgressTitle": [
   "Video Chat in Progress"
+ ],
+ "Call.WaitingStatusConnecting": [
+  "Connecting"
+ ],
+ "Call.WaitingStatusReconnecting": [
+  "Reconnecting"
+ ],
+ "Call.WaitingStatusRequesting": [
+  "Requesting"
+ ],
+ "Call.WaitingStatusRinging": [
+  "Ringing"
+ ],
+ "Call.YourMicrophoneOff": [
+  "Your microphone is off"
+ ],
+ "CallFeedback.AddComment": [
+  "Add an optional comment"
+ ],
+ "CallFeedback.IncludeLogs": [
+  "Include technical information"
+ ],
+ "CallFeedback.IncludeLogsInfo": [
+  "Doesn't reveal chat contents and helps us fix the issue sooner."
+ ],
+ "CallFeedback.ReasonDistortedSpeech": [
+  "Speech was distorted"
+ ],
+ "CallFeedback.ReasonDropped": [
+  "Call ended unexpectedly"
+ ],
+ "CallFeedback.ReasonEcho": [
+  "I heard my own voice"
+ ],
+ "CallFeedback.ReasonInterruption": [
+  "The other side kept disappearing"
+ ],
+ "CallFeedback.ReasonNoise": [
+  "I heard background noise"
+ ],
+ "CallFeedback.ReasonSilentLocal": [
+  "I couldn't hear the other side"
+ ],
+ "CallFeedback.ReasonSilentRemote": [
+  "The other side couldn't hear me"
+ ],
+ "CallFeedback.Send": [
+  "Send"
+ ],
+ "CallFeedback.Success": [
+  "Thanks foryour feedback"
+ ],
+ "CallFeedback.Title": [
+  "Call Feedback"
+ ],
+ "CallFeedback.VideoReasonDistorted": [
+  "Video was distorted"
+ ],
+ "CallFeedback.VideoReasonLowQuality": [
+  "Video was pixelated"
+ ],
+ "CallFeedback.WhatWentWrong": [
+  "WHAT WENT WRONG?"
  ],
  "CallList.DeleteAll": [
   "Delete All"
@@ -106,8 +241,17 @@
  "CallSettings.UseLessDataLongDescription": [
   "Using less data may improve your experience on bad networks, but will slightly decrease audio and video quality."
  ],
+ "Calls.AddTab": [
+  "Add Tab"
+ ],
  "Calls.All": [
   "All"
+ ],
+ "Calls.CallTabDescription": [
+  "You can add a Calls tab to the tab bar."
+ ],
+ "Calls.CallTabTitle": [
+  "Calls Tab"
  ],
  "Calls.HideCallsTab": [
   "Hide Calls Tab"
@@ -127,6 +271,9 @@
  "Calls.NotNow": [
   "Not Now"
  ],
+ "Calls.RatingTitle": [
+  "Please rate the qualityof your Telegram call"
+ ],
  "Calls.StartNewCall": [
   "Start New Call"
  ],
@@ -136,8 +283,14 @@
  "Channel.Status": [
   "channel"
  ],
+ "ChatList.ArchivedChatsTitle": [
+  "Archived Chats"
+ ],
  "ChatListFolderSettings.NewFolder": [
   "Create New Folder"
+ ],
+ "Common.Back": [
+  "Back"
  ],
  "Common.Cancel": [
   "Cancel"
@@ -145,8 +298,14 @@
  "Common.Close": [
   "Close"
  ],
+ "Common.Done": [
+  "Done"
+ ],
  "Common.Edit": [
   "Edit"
+ ],
+ "Common.NotNow": [
+  "Not Now"
  ],
  "Common.OK": [
   "OK"
@@ -162,6 +321,19 @@
  ],
  "Contacts.Title": [
   "Contacts"
+ ],
+ "Conversation.ContextMenuOpenChannelProfile": [
+  "Open Profile"
+ ],
+ "Conversation.ContextMenuOpenProfile": [
+  "Open Profile"
+ ],
+ "Conversation.ContextMenuSendMessage": [
+  "Send Message"
+ ],
+ "Conversation.StatusMembers": [
+  "1 member",
+  "%@ members"
  ],
  "Conversation.StatusSubscribers": [
   "%@ subscriber",
@@ -196,6 +368,9 @@
  ],
  "CreateExternalStream.Title": [
   "Stream With..."
+ ],
+ "DialogList.SavedMessages": [
+  "Saved Messages"
  ],
  "DialogList.Title": [
   "Chats"
@@ -232,11 +407,80 @@
  "LiveStream.AnonymousDisabledAlertText": [
   "Sorry, you can't join live streams as an anonymous admin."
  ],
+ "LiveStream.CancelConfirmationText": [
+  "Do you want to abort the scheduled live stream?"
+ ],
+ "LiveStream.CancelConfirmationTitle": [
+  "Abort Live Stream"
+ ],
+ "LiveStream.ChatFullAlertText": [
+  "Sorry, this live stream has too many participants at the moment."
+ ],
  "LiveStream.CreateNewVoiceChatText": [
   "Live stream ended. Start a new one?"
  ],
+ "LiveStream.DisplayAsSuccess": [
+  "Participants of this live stream will now see you as **%@**."
+ ],
+ "LiveStream.EditTitle": [
+  "Edit Live Stream Title"
+ ],
+ "LiveStream.EditTitleRemoveSuccess": [
+  "Live Stream title removed."
+ ],
+ "LiveStream.EditTitleSuccess": [
+  "Live stream title changed to **%@**."
+ ],
+ "LiveStream.EditTitleText": [
+  "Discussion topics, notable guests, etc."
+ ],
+ "LiveStream.EndConfirmationText": [
+  "Are you sure you want to end this live stream?"
+ ],
+ "LiveStream.EndConfirmationTitle": [
+  "End live stream"
+ ],
+ "LiveStream.InvitedPeerText": [
+  "You invited %@ to the live stream"
+ ],
+ "LiveStream.LeaveAndCancelVoiceChat": [
+  "Abort Live Stream"
+ ],
+ "LiveStream.LeaveAndEndVoiceChat": [
+  "End Live Stream"
+ ],
+ "LiveStream.LeaveConfirmation": [
+  "Are you sure you want to leave this live stream?"
+ ],
+ "LiveStream.LeaveVoiceChat": [
+  "Leave Live Stream"
+ ],
+ "LiveStream.RecordTitle": [
+  "Record Live Stream"
+ ],
+ "LiveStream.RecordingInProgress": [
+  "Live stream is being recorded"
+ ],
+ "LiveStream.RecordingSaved": [
+  "Live stream recording saved to **Saved Messages**."
+ ],
+ "LiveStream.RecordingStarted": [
+  "Live stream recording started."
+ ],
  "LiveStream.RemoveAndBanPeerConfirmation": [
   "Do you want to remove %1$@ from the live stream and ban them in %2$@?"
+ ],
+ "LiveStream.StartRecording": [
+  "Start Recording"
+ ],
+ "LiveStream.StartRecordingText": [
+  "Do you want to start recording this live stream and save the result into an audio file?Participants will see that the chat is being recorded."
+ ],
+ "LiveStream.StartRecordingTextVideo": [
+  "Do you want to start recording this live stream and save the result into a video file?Other participants will see that the chat is being recorded."
+ ],
+ "LiveStream.StartRecordingTitle": [
+  "Start Recording"
  ],
  "LiveStreamSettings.AllowComments": [
   "Allow Comments"
@@ -275,6 +519,9 @@
  "LiveStreamSettings.WhoCanViewInfo": [
   "[Select people]() who will never see your Live Stories."
  ],
+ "Message.ScamAccount": [
+  "Scam"
+ ],
  "NewCall.ActionCallMultiple": [
   "Call"
  ],
@@ -311,6 +558,26 @@
  "Presence.online": [
   "online"
  ],
+ "ScheduleVoiceChat.GroupText": [
+  "Members of the group will be notified that the video chat starts in %@."
+ ],
+ "ScheduleVoiceChat.ScheduleOn": [
+  "Start on %@ at %@"
+ ],
+ "ScheduleVoiceChat.ScheduleToday": [
+  "Start today at %@"
+ ],
+ "ScheduleVoiceChat.ScheduleTomorrow": [
+  "Start tomorrow at %@"
+ ],
+ "ScheduledIn.Days": [
+  "%@ day",
+  "%@ days"
+ ],
+ "ScheduledIn.Hours": [
+  "%@ hour",
+  "%@ hours"
+ ],
  "Settings.ChatFolders": [
   "Chat Folders"
  ],
@@ -325,6 +592,12 @@
  ],
  "Settings.Title": [
   "Settings"
+ ],
+ "ShareMenu.SelectChats": [
+  "Select chats"
+ ],
+ "ShareScreen.Title": [
+  "Share with"
  ],
  "Story.Privacy.CategoryCloseFriends": [
   "Close Friends"
@@ -342,8 +615,89 @@
  "Story.Privacy.StartLiveAs": [
   "Start Live Story As"
  ],
+ "Time.TodayAt": [
+  "today at %@"
+ ],
+ "VideoChat.EncryptionKeyLabel": [
+  "End-to-end encrypted"
+ ],
+ "VideoChat.GroupCallTitle": [
+  "Group Call"
+ ],
+ "VideoChat.IncomingVideoQuality.AudioOnly": [
+  "Audio Only"
+ ],
+ "VideoChat.IncomingVideoQuality.Title": [
+  "Receive Video Quality"
+ ],
+ "VideoChat.InviteMember": [
+  "Add Member"
+ ],
+ "VideoChat.RecordingSaved": [
+  "Video chat recording saved to **Saved Messages**."
+ ],
+ "VideoChat.ScheduleButtonTitle": [
+  "Schedule Video Chat"
+ ],
+ "VideoChat.StatusPeerJoined": [
+  "%@ joined"
+ ],
+ "VideoChat.StatusPeerLeft": [
+  "%@ left"
+ ],
+ "VoiceChat.AddBio": [
+  "Add Bio"
+ ],
+ "VoiceChat.AddPhoto": [
+  "Add Photo"
+ ],
  "VoiceChat.AnonymousDisabledAlertText": [
   "Sorry, you can't join video chats as an anonymous admin."
+ ],
+ "VoiceChat.AskedToSpeak": [
+  "You Asked To Speak"
+ ],
+ "VoiceChat.CancelConfirmationEnd": [
+  "Abort"
+ ],
+ "VoiceChat.CancelConfirmationText": [
+  "Do you want to abort the scheduled video chat?"
+ ],
+ "VoiceChat.CancelConfirmationTitle": [
+  "Abort Video Chat"
+ ],
+ "VoiceChat.CancelReminder": [
+  "Cancel Reminder"
+ ],
+ "VoiceChat.CancelSpeakRequest": [
+  "Cancel Request to Speak"
+ ],
+ "VoiceChat.ChangeName": [
+  "Change Name"
+ ],
+ "VoiceChat.ChangeNameTitle": [
+  "Change Name"
+ ],
+ "VoiceChat.ChangePhoto": [
+  "Change Photo"
+ ],
+ "VoiceChat.ChatFullAlertText": [
+  "Sorry, this video chat has too many participants at the moment."
+ ],
+ "VoiceChat.Connecting": [
+  "Connecting..."
+ ],
+ "VoiceChat.ContextAudio": [
+  "Audio"
+ ],
+ "VoiceChat.ContextDisableMessages": [
+  "Disable Messages"
+ ],
+ "VoiceChat.ContextEnableMessages": [
+  "Enable Messages"
+ ],
+ "VoiceChat.CopyInviteLink": [
+  "Copy Invite Link"
  ],
  "VoiceChat.CreateNewVoiceChatSchedule": [
   "Schedule"
@@ -354,14 +708,326 @@
  "VoiceChat.CreateNewVoiceChatText": [
   "Video chat ended. Start a new one?"
  ],
+ "VoiceChat.DisplayAs": [
+  "Display Me As..."
+ ],
+ "VoiceChat.DisplayAsInfoGroup": [
+  "Choose whether you want to be displayed as your personal account or as your group."
+ ],
+ "VoiceChat.DisplayAsSuccess": [
+  "Participants of this video chat will now see you as **%@**."
+ ],
+ "VoiceChat.EditBio": [
+  "Edit Bio"
+ ],
+ "VoiceChat.EditBioPlaceholder": [
+  "Bio"
+ ],
+ "VoiceChat.EditBioSave": [
+  "Save"
+ ],
+ "VoiceChat.EditBioSuccess": [
+  "Your bio was updated."
+ ],
+ "VoiceChat.EditBioText": [
+  "Any details such as age, occupation or city."
+ ],
+ "VoiceChat.EditBioTitle": [
+  "Bio"
+ ],
+ "VoiceChat.EditNameSuccess": [
+  "Your name was updated."
+ ],
+ "VoiceChat.EditPermissions": [
+  "Edit Permissions"
+ ],
+ "VoiceChat.EditTitle": [
+  "Edit Video Chat Title"
+ ],
+ "VoiceChat.EditTitleRemoveSuccess": [
+  "Video chat title removed."
+ ],
+ "VoiceChat.EditTitleSuccess": [
+  "Video chat title changed to **%@**."
+ ],
+ "VoiceChat.EditTitleText": [
+  "Discussion topics, notable guests, etc."
+ ],
+ "VoiceChat.EndConfirmationEnd": [
+  "End"
+ ],
+ "VoiceChat.EndConfirmationText": [
+  "Are you sure you want to end this video chat?"
+ ],
+ "VoiceChat.EndConfirmationTitle": [
+  "End video chat"
+ ],
+ "VoiceChat.EndLiveStream": [
+  "End Live Stream"
+ ],
+ "VoiceChat.EndVoiceChat": [
+  "End Video Chat"
+ ],
+ "VoiceChat.ForwardTooltip.Chat": [
+  "Invite link sent to **%@**."
+ ],
+ "VoiceChat.ForwardTooltip.ManyChats": [
+  "Invite link sent to **%@** and %@ other chats."
+ ],
+ "VoiceChat.ForwardTooltip.TwoChats": [
+  "Invite link sent to **%@** and **%@**."
+ ],
+ "VoiceChat.ImproveYourProfileText": [
+  "You can improve your profile by adding missing information."
+ ],
+ "VoiceChat.InviteLink.CopySpeakerLink": [
+  "Copy Speaker Link"
+ ],
+ "VoiceChat.InviteLink.Listener": [
+  "Listener"
+ ],
+ "VoiceChat.InviteLink.Speaker": [
+  "Speaker"
+ ],
+ "VoiceChat.InviteLinkCopiedText": [
+  "Invite link copied to clipboard."
+ ],
+ "VoiceChat.InvitedPeerText": [
+  "You invited %@ to the video chat"
+ ],
+ "VoiceChat.Leave": [
+  "leave"
+ ],
+ "VoiceChat.LeaveAndCancelVoiceChat": [
+  "Abort Video Chat"
+ ],
+ "VoiceChat.LeaveAndEndVoiceChat": [
+  "End Video Chat"
+ ],
+ "VoiceChat.LeaveConfirmation": [
+  "Are you sure you want to leave this video chat?"
+ ],
+ "VoiceChat.LeaveVoiceChat": [
+  "Leave Video Chat"
+ ],
+ "VoiceChat.Message": [
+  "message"
+ ],
+ "VoiceChat.MessagePlaceholder": [
+  "Message"
+ ],
+ "VoiceChat.MicrophoneModes": [
+  "Microphone Modes"
+ ],
+ "VoiceChat.MutePeer": [
+  "Mute"
+ ],
+ "VoiceChat.MuteShort": [
+  "mute"
+ ],
+ "VoiceChat.MutedByAdmin": [
+  "Muted by Admin"
+ ],
+ "VoiceChat.OpenChannel": [
+  "Open Channel"
+ ],
+ "VoiceChat.OpenGroup": [
+  "Open Group"
+ ],
+ "VoiceChat.ParticipantIsSpeaking": [
+  "%1$@ is speaking"
+ ],
+ "VoiceChat.PeerJoinedText": [
+  "%@ joined the video chat"
+ ],
  "VoiceChat.PersonalAccount": [
   "personal account"
+ ],
+ "VoiceChat.RecordLandscape": [
+  "Landscape"
+ ],
+ "VoiceChat.RecordOnlyAudio": [
+  "Only Audio"
+ ],
+ "VoiceChat.RecordPortrait": [
+  "Portrait"
+ ],
+ "VoiceChat.RecordStartRecording": [
+  "Start Recording"
+ ],
+ "VoiceChat.RecordTitle": [
+  "Record Video Chat"
+ ],
+ "VoiceChat.RecordVideoAndAudio": [
+  "Video and Audio"
+ ],
+ "VoiceChat.RecordingInProgress": [
+  "Video chat is being recorded"
+ ],
+ "VoiceChat.RecordingStarted": [
+  "Audio recording started."
+ ],
+ "VoiceChat.RecordingTitlePlaceholder": [
+  "Audio Title (Optional)"
+ ],
+ "VoiceChat.RecordingTitlePlaceholderVideo": [
+  "Video Title (Optional)"
  ],
  "VoiceChat.RemoveAndBanPeerConfirmation": [
   "Do you want to remove %1$@ from the video chat and ban them in %2$@?"
  ],
+ "VoiceChat.RemoveConferencePeerConfirmation": [
+  "Are you sure you want to remove %@ from this call?"
+ ],
+ "VoiceChat.RemovePeer": [
+  "Remove"
+ ],
  "VoiceChat.RemovePeerRemove": [
   "Remove"
+ ],
+ "VoiceChat.RemovedConferencePeerText": [
+  "You removed %@ from this call. They will no longer be able to join using the invite link."
+ ],
+ "VoiceChat.RemovedPeerText": [
+  "You removed %@ from the group"
+ ],
+ "VoiceChat.Rotate": [
+  "rotate"
+ ],
+ "VoiceChat.Scheduled": [
+  "Scheduled"
+ ],
+ "VoiceChat.SelectAccount": [
+  "Select Account"
+ ],
+ "VoiceChat.SetReminder": [
+  "Set Reminder"
+ ],
+ "VoiceChat.Share": [
+  "Share Invite Link"
+ ],
+ "VoiceChat.ShareButton": [
+  "share"
+ ],
+ "VoiceChat.ShareScreen": [
+  "Share Screen"
+ ],
+ "VoiceChat.SpeakPermissionAdmin": [
+  "New Participants Are Muted"
+ ],
+ "VoiceChat.SpeakPermissionEveryone": [
+  "New Participants Can Speak"
+ ],
+ "VoiceChat.StartNow": [
+  "Start Now"
+ ],
+ "VoiceChat.StartRecording": [
+  "Start Recording"
+ ],
+ "VoiceChat.StartRecordingText": [
+  "Record this chat and save the result into an audio file?Participants will see that the chat is being recorded."
+ ],
+ "VoiceChat.StartRecordingTextVideo": [
+  "Do you want to start recording this chat and save it as a file?Other participants will see that the chat is being recorded."
+ ],
+ "VoiceChat.StartRecordingTitle": [
+  "Start Recording"
+ ],
+ "VoiceChat.StartsIn": [
+  "Starts in"
+ ],
+ "VoiceChat.Status.Members": [
+  "[%@]participant",
+  "[%@]participants"
+ ],
+ "VoiceChat.StatusInvited": [
+  "invited"
+ ],
+ "VoiceChat.StatusLateBy": [
+  "late by %@"
+ ],
+ "VoiceChat.StatusListening": [
+  "listening"
+ ],
+ "VoiceChat.StatusMutedForYou": [
+  "muted for you"
+ ],
+ "VoiceChat.StatusSpeaking": [
+  "speaking"
+ ],
+ "VoiceChat.StatusSpeakingVolume": [
+  "%@ speaking"
+ ],
+ "VoiceChat.StatusStartsIn": [
+  "starts in %@"
+ ],
+ "VoiceChat.StopRecording": [
+  "Stop Recording"
+ ],
+ "VoiceChat.StopRecordingStop": [
+  "Stop"
+ ],
+ "VoiceChat.StopRecordingTitle": [
+  "Stop Recording?"
+ ],
+ "VoiceChat.StopScreenSharing": [
+  "Stop Sharing Screen"
+ ],
+ "VoiceChat.SubtitleInvited": [
+  " invited",
+  " invited"
+ ],
+ "VoiceChat.SubtitleParticipants": [
+  " participant",
+  " participants"
+ ],
+ "VoiceChat.ToastMessagesDisabled": [
+  "Messages disabled"
+ ],
+ "VoiceChat.ToastMessagesEnabled": [
+  "Messages enabled"
+ ],
+ "VoiceChat.Unmute": [
+  "Unmute"
+ ],
+ "VoiceChat.UnmutePeer": [
+  "Allow to Speak"
+ ],
+ "VoiceChat.Unpin": [
+  "Unpin"
+ ],
+ "VoiceChat.UserCanNowSpeak": [
+  "**%@** can now speak."
+ ],
+ "VoiceChat.Video": [
+  "video"
+ ],
+ "VoiceChat.VideoPaused": [
+  "Video is paused"
+ ],
+ "VoiceChat.VideoPreviewBackCamera": [
+  "Back Camera"
+ ],
+ "VoiceChat.VideoPreviewContinue": [
+  "Continue"
+ ],
+ "VoiceChat.VideoPreviewFrontCamera": [
+  "Front Camera"
+ ],
+ "VoiceChat.VideoPreviewPhoneScreen": [
+  "Phone Screen"
+ ],
+ "VoiceChat.VideoPreviewShareScreenInfo": [
+  "Everything on your screenwill be shared"
+ ],
+ "VoiceChat.VideoPreviewTitle": [
+  "Video Preview"
+ ],
+ "VoiceChat.You": [
+  "this is you"
+ ],
+ "VoiceChat.YouAreSharingScreen": [
+  "You are sharing your screen"
  ],
  "Weekday.ShortFriday": [
   "Fri"

@@ -234,6 +234,9 @@
  "AttachGame": [
   "Game"
  ],
+ "AttachGif": [
+  "GIF"
+ ],
  "AutoDeletePopupTitle": [
   "Auto-Delete"
  ],
@@ -965,6 +968,12 @@
  "ChannelAffiliatePrograms": [
   "Affiliate Programs"
  ],
+ "ChannelAntiSpam": [
+  "Aggressive Anti-Spam"
+ ],
+ "ChannelAntiSpamInfo": [
+  "Telegram will filter more spam, but may occasionally affect ordinary messages. You can report False Positives in Recent Actions."
+ ],
  "ChannelEdit": [
   "Edit"
  ],
@@ -991,6 +1000,10 @@
  ],
  "ChatSetPhotoOrVideo": [
   "Set Photo"
+ ],
+ "Chats": [
+  "%1$d chat",
+  "%1$d chats"
  ],
  "ChatsLeaveAlert": [
   "<![CDATA[Are you sure you want to leave the selected chats?]]>"
@@ -1262,6 +1275,9 @@
  "EditBotPreview": [
   "Edit Preview"
  ],
+ "EditStickers": [
+  "Edit Stickers"
+ ],
  "EmailLoginChangeMessage": [
   "This email address will be used every time you log in to your Telegram account from a new device."
  ],
@@ -1322,14 +1338,32 @@
  "FilterAddToAlertFullTitle": [
   "Limit reached"
  ],
+ "FilterContact": [
+  "Contact"
+ ],
  "FilterDelete": [
   "Remove Folder"
  ],
  "FilterDeleteAlert": [
   "Are you sure you want to remove this folder? Your chats will not be deleted."
  ],
+ "FilterExcludeInfo": [
+  "Choose chats or types of chats that will not appear in this folder."
+ ],
  "FilterGroups": [
   "Groups"
+ ],
+ "FilterInviteLinksHintNew": [
+  "Share access to some of this folder’s groups and channels with others."
+ ],
+ "FilterNonContact": [
+  "Non-Contact"
+ ],
+ "FilterShareFolder": [
+  "Share folder"
+ ],
+ "FilterShareFolderButton": [
+  "Create an Invite Link"
  ],
  "ForwardTo": [
   "Forward to..."
@@ -1652,6 +1686,9 @@
  ],
  "ManagedBotChatInfo": [
   "**%1$s** is ready!Tap **Start** below to test your new chatbot. Its behavior is defined by **%2$s**."
+ ],
+ "MegaAdminsInfo": [
+  "You can add admins to help you manage your group. Press and hold to remove them."
  ],
  "MegaPrivate": [
   "Private Group"

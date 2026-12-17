@@ -69,6 +69,9 @@
   "%@ video unselected.",
   "%@ videos unselected."
  ],
+ "Attachment.DiscardPasteboardAlertText": [
+  "Discard pasted items?"
+ ],
  "Attachment.DiscardTodoAlertText": [
   "Discard checklist items?"
  ],
@@ -528,11 +531,17 @@
  "Channel.About.Title": [
   "Description"
  ],
+ "Channel.AddAdminKickedError": [
+  "Sorry, you can't add this user as an admin because they are in the Removed Users list and you can't unban them."
+ ],
  "Channel.AddBotAsAdmin": [
   "Make Admin"
  ],
  "Channel.AddBotErrorHaveRights": [
   "Bots can only be added to channels as admins."
+ ],
+ "Channel.AddUserKickedError": [
+  "Sorry, you can't add this user because they are on the list of Removed Users and you can't unban them."
  ],
  "Channel.AddUserLeftError": [
   "If a person has left a channel in the past, you need to be in their Telegram contacts to add them back.They can still join via an invite link as long as they are not on the Removed Users list."
@@ -1289,6 +1298,9 @@
  "Channel.BlackList.Title": [
   "Banned"
  ],
+ "Channel.BotDoesntSupportGroups": [
+  "Sorry, this bot is telling us it doesn't want to be added to groups. You can't add this bot unless its developers change their mind."
+ ],
  "Channel.ChannelSubscribersHeader": [
   "CHANNEL SUBSCRIBERS"
  ],
@@ -1355,6 +1367,9 @@
  "Channel.DiscussionMessageUnavailable": [
   "Sorry, this post has been removed from the discussion group."
  ],
+ "Channel.DoNotNotify": [
+  "Do Not Notify"
+ ],
  "Channel.Edit.AboutItem": [
   "Description"
  ],
@@ -1420,6 +1435,9 @@
  ],
  "Channel.EditAdmin.PermissionEditStoriesOfOthers": [
   "Edit Stories of Others"
+ ],
+ "Channel.EditAdmin.PermissionEnabledByDefault": [
+  "This option is permitted for all members in Group Permissions."
  ],
  "Channel.EditAdmin.PermissionInviteMembers": [
   "Add Members"
@@ -1646,11 +1664,35 @@
  "Channel.RemoveFeeAlert.Text": [
   "Do you want to allow **%@** to message your channel for free?"
  ],
+ "Channel.RemoveFromChats": [
+  "Remove from Chats"
+ ],
+ "Channel.Setup.ActivateAlertShow": [
+  "Show"
+ ],
+ "Channel.Setup.ActivateAlertText": [
+  "Do you want to show this link on the channel info page?"
+ ],
+ "Channel.Setup.ActivateAlertTitle": [
+  "Activate Link"
+ ],
+ "Channel.Setup.ActiveLimitReachedError": [
+  "Sorry, you have too many active public links already. Please hide one of your active public links first."
+ ],
  "Channel.Setup.ApproveNewSubscribers": [
   "Approve New Subscribers"
  ],
  "Channel.Setup.ApproveNewSubscribersInfo": [
   "Turn this on if you want users to join only after they are approved by an admin."
+ ],
+ "Channel.Setup.DeactivateAlertHide": [
+  "Hide"
+ ],
+ "Channel.Setup.DeactivateAlertText": [
+  "Do you want to hide this link from the channel info page?"
+ ],
+ "Channel.Setup.DeactivateAlertTitle": [
+  "Deactivate Link"
  ],
  "Channel.Setup.LinkTypePrivate": [
   "Private"
@@ -1747,6 +1789,9 @@
  ],
  "Channel.Toast.Unarchived": [
   "**%@** unarchived."
+ ],
+ "Channel.TooMuchBots": [
+  "There are too many bots in this group. Please remove some of the bots you're not using first."
  ],
  "Channel.TypeSetup.Title": [
   "Channel Type"
@@ -2396,6 +2441,9 @@
  "Chat.Giveaway.Info.Title": [
   "About This Giveaway"
  ],
+ "Chat.Giveaway.Message.CountriesDelimiter": [
+  ", "
+ ],
  "Chat.Giveaway.Message.CountriesFrom": [
   "from %@"
  ],
@@ -2423,6 +2471,9 @@
  ],
  "Chat.Giveaway.Message.ParticipantsNew": [
   "All users who join this channel after this announcement:"
+ ],
+ "Chat.Giveaway.Message.ParticipantsNewMany": [
+  "All users who join the channels below after this announcement:"
  ],
  "Chat.Giveaway.Message.ParticipantsTitle": [
   "Participants"
@@ -2504,6 +2555,9 @@
  ],
  "Chat.Giveaway.Toast.Participating": [
   "You are participating in this giveaway."
+ ],
+ "Chat.GramTransfer.Sent": [
+  "sent"
  ],
  "Chat.HashtagSuggestion.UseGeneric.Text": [
   "searches posts from all channels"
@@ -2605,6 +2659,12 @@
  ],
  "Chat.PanelForumModeReplyText": [
   "Swipe left on a message to reply"
+ ],
+ "Chat.PanelFrozenAccount.Text": [
+  "Tap to view details"
+ ],
+ "Chat.PanelFrozenAccount.Title": [
+  "Your account is frozen"
  ],
  "Chat.PanelHidePinnedMessages": [
   "Hide Pinned Messages"
@@ -3068,6 +3128,9 @@
  "ChatList.Context.Delete": [
   "Delete"
  ],
+ "ChatList.Context.Unarchive": [
+  "Unarchive"
+ ],
  "ChatList.DeleteForCurrentUser": [
   "Delete just for me"
  ],
@@ -3098,6 +3161,21 @@
  "ChatSearch.SearchPlaceholder": [
   "Search"
  ],
+ "Checkout.NewCard.SaveInfoEnableHelp": [
+  "You can save your payment information for future use.Please [turn on Two-Step Verification] to enable this."
+ ],
+ "Checkout.NewCard.SaveInfoHelp": [
+  "You can save your payment info for future use. It will be stored directly with the payment provider. Telegram has no access to your credit card data."
+ ],
+ "Checkout.SavePasswordTimeout": [
+  "Would you like to save your password for %@?"
+ ],
+ "Checkout.SavePasswordTimeoutAndFaceId": [
+  "Would you like to save your password for %@ and use Face ID instead?"
+ ],
+ "Checkout.SavePasswordTimeoutAndTouchId": [
+  "Would you like to save your password for %@ and use Touch ID instead?"
+ ],
  "ClearCache.FreeSpace": [
   "Free Space"
  ],
@@ -3115,6 +3193,9 @@
  ],
  "Common.Cancel": [
   "Cancel"
+ ],
+ "Common.Close": [
+  "Close"
  ],
  "Common.Create": [
   "Create"
@@ -3151,6 +3232,18 @@
  ],
  "Community.Add.ActionAddToCommunity": [
   "Add to Community"
+ ],
+ "Community.Add.Confirm.Add": [
+  "Add"
+ ],
+ "Community.Add.Confirm.TextBot": [
+  "If this bot is approved by a community admin, community members will be able to see and use it."
+ ],
+ "Community.Add.Confirm.TextChannel": [
+  "If this channel is approved by a community admin, its subscribers will be able to join or request to join other chats in the community."
+ ],
+ "Community.Add.Confirm.TextGroup": [
+  "If this group is approved by a community admin, its members will be able to join or request to join other chats in the community."
  ],
  "Community.Add.Title": [
   "Add Chat"
@@ -3233,11 +3326,17 @@
   "%@ CHAT",
   "%@ CHATS"
  ],
+ "Community.Edit.ChatsLimitReached": [
+  "Sorry, this community has reached the maximum number of chats."
+ ],
  "Community.Edit.CommunityNamePlaceholder": [
   "Community Name"
  ],
  "Community.Edit.DeleteCommunity": [
   "Delete Community"
+ ],
+ "Community.Edit.DeleteConfirmationText": [
+  "Are you sure you want to delete this community?"
  ],
  "Community.Edit.PendingRequests": [
   "Pending Requests"
@@ -3296,6 +3395,9 @@
  "Community.Request.PrivateStatus": [
   "visible only to its members"
  ],
+ "Community.Request.RequesterSuggestsBot": [
+  "%@ suggests this bot:"
+ ],
  "Community.Request.RequesterSuggestsChannel": [
   "%@ suggests this channel:"
  ],
@@ -3309,8 +3411,14 @@
  "Community.Request.Title": [
   "Pending Requests"
  ],
+ "Community.Request.UnknownRequester": [
+  "Someone"
+ ],
  "Community.View.AddChatButton": [
   "Add a Chat to Community"
+ ],
+ "Community.View.ChatsLimitReached": [
+  "Sorry, this community has reached the maximum number of chats."
  ],
  "Community.View.PendingRequestApprovedToast": [
   "You've added the group to the community."
@@ -3365,6 +3473,9 @@
  ],
  "Contacts.PermissionsTitle": [
   "Access to Contacts"
+ ],
+ "Contacts.SearchUsersAndGroupsLabel": [
+  "Search for users and groups"
  ],
  "Contacts.Title": [
   "Contacts"
@@ -4018,8 +4129,26 @@
  "CreatePoll.DiscardPoll": [
   "Discard Poll?"
  ],
+ "CreateTopic.CreateTitle": [
+  "New Topic"
+ ],
  "CreateTopic.EditTitle": [
   "Edit Topic"
+ ],
+ "CreateTopic.EnterTopicTitle": [
+  "ENTER TOPIC NAME"
+ ],
+ "CreateTopic.EnterTopicTitlePlaceholder": [
+  "What do you want to discuss?"
+ ],
+ "CreateTopic.SelectTopicIcon": [
+  "SELECT TOPIC ICON"
+ ],
+ "CreateTopic.ShowGeneral": [
+  "Show in Topics"
+ ],
+ "CreateTopic.ShowGeneralInfo": [
+  "If the \"General\" topic is hidden, group members can pull down in the topic list to view it."
  ],
  "Currency.Grams": [
   "%@ Gram",
@@ -4435,8 +4564,14 @@
  "Group.ErrorAddTooMuchBots": [
   "Sorry, you've reached the maximum number of bots for this group."
  ],
+ "Group.ErrorAdminsTooMuch": [
+  "Sorry, too many administrators in this group."
+ ],
  "Group.ErrorNotMutualContact": [
   "Sorry, you can only add mutual contacts to groups at the moment."
+ ],
+ "Group.ErrorSendRestrictedMedia": [
+  "The admins of this group have restricted your ability to send media."
  ],
  "Group.ErrorSendRestrictedStickers": [
   "The admins of this group have restricted your ability to send stickers."
@@ -4543,6 +4678,18 @@
  "Group.RequestToJoinSentDescriptionGroup": [
   "You will be able to send messages once the admins approve your request."
  ],
+ "Group.Setup.ActivateAlertShow": [
+  "Show"
+ ],
+ "Group.Setup.ActivateAlertText": [
+  "Do you want to show this link on the group info page?"
+ ],
+ "Group.Setup.ActivateAlertTitle": [
+  "Activate Link"
+ ],
+ "Group.Setup.ActiveLimitReachedError": [
+  "Sorry, you have too many active public links already. Please hide one of your active public links first."
+ ],
  "Group.Setup.ApproveNewMembers": [
   "Approve New Members"
  ],
@@ -4588,6 +4735,15 @@
  ],
  "Group.Setup.BasicHistoryHiddenHelp": [
   "New members won't see more than 100 previous messages."
+ ],
+ "Group.Setup.DeactivateAlertHide": [
+  "Hide"
+ ],
+ "Group.Setup.DeactivateAlertText": [
+  "Do you want to hide this link from the group info page?"
+ ],
+ "Group.Setup.DeactivateAlertTitle": [
+  "Deactivate Link"
  ],
  "Group.Setup.ForwardingChannelInfo": [
   "Subscribers will be able to copy, save and forward content from this channel."
@@ -4699,6 +4855,9 @@
  ],
  "Group.Username.RemoveExistingUsernamesInfo": [
   "You have reserved too many public links. Try revoking the link from an older group or channel, or create a private one instead."
+ ],
+ "Group.Username.RemoveExistingUsernamesNoPremiumInfo": [
+  "You have reserved too many public links. Try revoking the link from an older group or channel. We are working to let you increase this limit in the future."
  ],
  "GroupBoost.AdditionalFeatures": [
   "Additional Features"
@@ -4943,6 +5102,9 @@
  "GroupInfo.Permissions.DontRestrictBoostersInfo": [
   "Choose how many boosts a user must give to the group to bypass restrictions on sending messages."
  ],
+ "GroupInfo.Permissions.EditingDisabled": [
+  "You cannot change this permission."
+ ],
  "GroupInfo.Permissions.Exceptions": [
   "EXCEPTIONS"
  ],
@@ -5009,6 +5171,9 @@
  "GroupPermission.AddException": [
   "Add Exception"
  ],
+ "GroupPermission.AddMembersNotAvailable": [
+  "You don't have permission to add members."
+ ],
  "GroupPermission.AddSuccess": [
   "Exception Added"
  ],
@@ -5026,6 +5191,9 @@
  ],
  "GroupPermission.Duration": [
   "Duration"
+ ],
+ "GroupPermission.EditingDisabled": [
+  "You cannot edit restrictions of this user."
  ],
  "GroupPermission.Member": [
   "Member"
@@ -5084,8 +5252,20 @@
  "GroupPermission.NoSendVoiceMessage": [
   "no voice messages"
  ],
+ "GroupPermission.NotAvailableInDiscussionGroups": [
+  "This permission is not available in discussion groups."
+ ],
+ "GroupPermission.NotAvailableInGeoGroups": [
+  "This permission is not available in location-based groups."
+ ],
  "GroupPermission.NotAvailableInPublicGroups": [
   "This permission is not available in public groups."
+ ],
+ "GroupPermission.PermissionDisabledByDefault": [
+  "This option is disabled for all members in Group Permissions."
+ ],
+ "GroupPermission.PermissionGloballyDisabled": [
+  "This permission is disabled in this group."
  ],
  "GroupPermission.SaveChanges": [
   "Save Changes"
@@ -5587,6 +5767,9 @@
  "Media.LimitedAccessManage": [
   "Manage"
  ],
+ "MediaPicker.Recents": [
+  "Recents"
+ ],
  "MediaPicker.SetNewChannelPhoto": [
   "Set new channel photo"
  ],
@@ -5670,6 +5853,9 @@
  "Message.AuthorPinnedGame": [
   "%@ pinned a game"
  ],
+ "Message.FakeAccount": [
+  "Fake"
+ ],
  "Message.FullDateFormat": [
   "%1$@, %2$@"
  ],
@@ -5678,6 +5864,9 @@
  ],
  "Message.ImageExpired": [
   "Expired photo"
+ ],
+ "Message.ScamAccount": [
+  "Scam"
  ],
  "Message.Story": [
   "Story"
@@ -5974,6 +6163,21 @@
  "NewContact.Title": [
   "New Contact"
  ],
+ "News.Error.Retry": [
+  "Retry"
+ ],
+ "News.Error.Text": [
+  "Couldn't load posts"
+ ],
+ "News.Segment.ForYou": [
+  "For you"
+ ],
+ "News.Time.Days": [
+  "%@d"
+ ],
+ "News.Time.Hours": [
+  "%@h"
+ ],
  "Notification.Boost.Multiple": [
   "%1$@ boosted the group %2$@"
  ],
@@ -6201,6 +6405,9 @@
  "Notification.PassportValuesSentMessage": [
   "%1$@ received the following documents: %2$@"
  ],
+ "Notification.PaymentSentNoTitle": [
+  "You successfully transferred {amount} to {name}"
+ ],
  "Notification.PinnedAnimationMessage": [
   "%@ pinned a GIF"
  ],
@@ -6246,6 +6453,9 @@
  "Notification.PollDeletedOption": [
   "%1$@ deleted the option \"%2$@\" from the poll"
  ],
+ "Notification.PremiumGift.More": [
+  "more"
+ ],
  "Notification.PremiumGift.SubscriptionDescription": [
   "Subscription for exclusive Telegram features."
  ],
@@ -6258,6 +6468,15 @@
  "Notification.PremiumGift.YearsTitle": [
   "%@ Year Premium",
   "%@ Years Premium"
+ ],
+ "Notification.PremiumPrize.GiveawayText": [
+  "You won a prize in a giveaway organized by **%1$@**.Your prize is a **Telegram Premium** subscription for %2$@."
+ ],
+ "Notification.PremiumPrize.Title": [
+  "Congratulations!"
+ ],
+ "Notification.PremiumPrize.View": [
+  "Open Gift Link"
  ],
  "Notification.ProximityReached": [
   "%1$@ is now within %2$@ from %3$@"
@@ -6569,6 +6788,9 @@
  "PeerInfo.AutoDeleteSettingOther": [
   "Other..."
  ],
+ "PeerInfo.BioExpand": [
+  "more"
+ ],
  "PeerInfo.Bot.Balance": [
   "Balance"
  ],
@@ -6698,6 +6920,9 @@
  ],
  "PeerInfo.Gifts.OneOf": [
   "1 of %@"
+ ],
+ "PeerInfo.Gifts.Sale": [
+  "on sale"
  ],
  "PeerInfo.Gifts.SortByDate": [
   "Sort by Date"
@@ -6908,6 +7133,9 @@
  "Premium.IncreaseLimit": [
   "Increase Limit"
  ],
+ "Premium.LimitReached": [
+  "Limit Reached"
+ ],
  "Premium.MaxFavedStickersFinalText": [
   "An older sticker was replaced with this one."
  ],
@@ -6953,6 +7181,9 @@
  "Privacy.Messages.Stars": [
   "%@ Star",
   "%@ Stars"
+ ],
+ "PrivacyLastSeenSettings.EmpryUsersPlaceholder": [
+  "Add Users"
  ],
  "Profile.AdditionalUsernames": [
   "also %@"
@@ -7069,6 +7300,9 @@
  ],
  "ReportPeer.ReasonCopyright": [
   "Copyright"
+ ],
+ "ReportPeer.ReasonFake": [
+  "Fake Account"
  ],
  "ReportPeer.ReasonIllegalDrugs": [
   "Illegal Drugs"
@@ -7336,6 +7570,14 @@
   "%@ gift",
   "%@ gifts"
  ],
+ "SharedMedia.MusicCount": [
+  "1 music file",
+  "%@ music files"
+ ],
+ "SharedMedia.PhotoCount": [
+  "1 photo",
+  "%@ photos"
+ ],
  "SharedMedia.ShowCalendar": [
   "Show Calendar"
  ],
@@ -7352,6 +7594,10 @@
  "SharedMedia.SimilarChannelCount": [
   "%@ channel",
   "%@ channels"
+ ],
+ "SharedMedia.VideoCount": [
+  "1 video",
+  "%@ videos"
  ],
  "SharedMedia.ViewInChat": [
   "Show in Chat"
@@ -7725,6 +7971,14 @@
  ],
  "Stats.GroupPosters": [
   "Posting Members"
+ ],
+ "Stats.GroupShowMoreTopAdmins": [
+  "Show %@ More",
+  "Show %@ More"
+ ],
+ "Stats.GroupShowMoreTopInviters": [
+  "Show %@ More",
+  "Show %@ More"
  ],
  "Stats.GroupShowMoreTopPosters": [
   "Show %@ More",
@@ -8270,6 +8524,12 @@
  "VoiceChat.Message": [
   "message"
  ],
+ "VoiceChat.MuteForMe": [
+  "Mute for Me"
+ ],
+ "VoiceChat.MutePeer": [
+  "Mute"
+ ],
  "VoiceChat.MutedByAdmin": [
   "Muted by Admin"
  ],
@@ -8439,6 +8699,9 @@
  "VoiceChat.Unmute": [
   "Unmute"
  ],
+ "VoiceChat.UnmuteForMe": [
+  "Unmute for Me"
+ ],
  "VoiceChat.UnmuteHelp": [
   "or hold and speak"
  ],
@@ -8537,6 +8800,9 @@
  ],
  "Watch.UserInfo.MuteTitle": [
   "Mute"
+ ],
+ "WebApp.Emoji.DurationSucceed": [
+  "Emoji status set for %@."
  ],
  "Weekday.Saturday": [
   "Saturday"

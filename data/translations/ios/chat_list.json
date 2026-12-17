@@ -196,6 +196,36 @@
  "Chat.PinnedListPreview.UnpinAllMessages": [
   "Unpin All Messages"
  ],
+ "Chat.PostSuggestion.Suggest.AdminMinAmountStars.Text": [
+  "You cannot request less than %@ Stars."
+ ],
+ "Chat.PostSuggestion.Suggest.EditDateDescription": [
+  "Select the date and time you want to publish the post."
+ ],
+ "Chat.PostSuggestion.Suggest.PriceSectionStars": [
+  "ENTER A PRICE IN STARS"
+ ],
+ "Chat.PostSuggestion.Suggest.RequestDescriptionStars": [
+  "Choose how many Stars you charge for the message."
+ ],
+ "Chat.PostSuggestion.Suggest.RequestStars": [
+  "Request Stars"
+ ],
+ "Chat.PostSuggestion.Suggest.RequestTon": [
+  "Request Grams"
+ ],
+ "Chat.PostSuggestion.Suggest.TitleEdit": [
+  "Suggest Changes"
+ ],
+ "Chat.PostSuggestion.Suggest.UpdateButton": [
+  "Update Terms"
+ ],
+ "Chat.SendNotAllowedPhoto": [
+  "Sending photos is not allowed in this group"
+ ],
+ "Chat.SendNotAllowedVideo": [
+  "Sending videos is not allowed in this group"
+ ],
  "ChatList.AddBirthdayText": [
   "Let your contacts know when to celebrate."
  ],
@@ -223,6 +253,15 @@
  "ChatList.AlertDeleteFolderTitle": [
   "Delete Folder"
  ],
+ "ChatList.AlertResumeLiveStreamAction": [
+  "Resume"
+ ],
+ "ChatList.AlertResumeLiveStreamText": [
+  "Do you want to resume an existing Live Stream?"
+ ],
+ "ChatList.AlertResumeLiveStreamTitle": [
+  "Resume Live Stream"
+ ],
  "ChatList.ArchiveAction": [
   "Archive"
  ],
@@ -233,8 +272,58 @@
  "ChatList.ArchivedChatsTitle": [
   "Archived Chats"
  ],
+ "ChatList.Auctions.ActiveAuction": [
+  "Active Auction",
+  "%@ Active Auctions"
+ ],
+ "ChatList.Auctions.Status.Many.Outbid": [
+  "You've been outbid in %@ of them.",
+  "You've been outbid in %@ of them."
+ ],
+ "ChatList.Auctions.Status.Many.OutbidAll": [
+  "You've been outbid in all of them."
+ ],
+ "ChatList.Auctions.Status.Many.WinningAll": [
+  "You're winning all of them."
+ ],
+ "ChatList.Auctions.Status.Single.Outbid": [
+  "You've been outbid."
+ ],
+ "ChatList.Auctions.Status.Single.PlaceFirst": [
+  "%@st"
+ ],
+ "ChatList.Auctions.Status.Single.PlaceNTh": [
+  "%@th"
+ ],
+ "ChatList.Auctions.Status.Single.PlaceSecond": [
+  "%@nd"
+ ],
+ "ChatList.Auctions.Status.Single.PlaceThird": [
+  "%@rd"
+ ],
+ "ChatList.Auctions.Status.Single.Winning": [
+  "You're winning (%@ place)."
+ ],
+ "ChatList.Auctions.Status.UpcomingBid": [
+  "You've placed an early bid."
+ ],
+ "ChatList.Auctions.UpcomingAuction": [
+  "Upcoming Auction"
+ ],
+ "ChatList.Auctions.View": [
+  "View"
+ ],
  "ChatList.AuthorHidden": [
   "Author Hidden"
+ ],
+ "ChatList.AutoarchiveSuggestion.OpenSettings": [
+  "Go to Settings"
+ ],
+ "ChatList.AutoarchiveSuggestion.Text": [
+  "You are receiving many new chats from users who are not in your Contact List. Do you want to have such chats **automatically muted** and **archived**?"
+ ],
+ "ChatList.AutoarchiveSuggestion.Title": [
+  "Hide new chats?"
  ],
  "ChatList.BirthdayInSettingsInfo": [
   "You can always set your birthday in **Settings**."
@@ -412,6 +501,12 @@
  "ChatList.DeleteSecretChatConfirmation": [
   "Are you sure you want to delete the secret chatwith %@?"
  ],
+ "ChatList.DeleteTopicConfirmationAction": [
+  "Delete Topic"
+ ],
+ "ChatList.DeleteTopicConfirmationText": [
+  "This will delete the topic and all its messages"
+ ],
  "ChatList.DeletedChats": [
   "Deleted 1 chat",
   "Deleted %@ chats"
@@ -555,6 +650,10 @@
  "ChatList.LeaveGroupConfirmation": [
   "Are you sure you want to leave %@?"
  ],
+ "ChatList.MaxThreadPinsFinalText": [
+  "Sorry, you can't pin more than **%@** topic to the top. Unpin some that are currently pinned.",
+  "Sorry, you can't pin more than **%@** topics to the top. Unpin some that are currently pinned."
+ ],
  "ChatList.MessageFiles": [
   "%@ File",
   "%@ Files"
@@ -570,6 +669,9 @@
  "ChatList.MessageVideos": [
   "1 Video",
   "%@ Videos"
+ ],
+ "ChatList.MonoforumEmptyText": [
+  "No messages here yet..."
  ],
  "ChatList.MonoforumLabel": [
   "DIRECT"
@@ -794,6 +896,9 @@
  "ChatList.TabIconFoldersTooltipNonEmptyFolders": [
   "Hold on 'Chats' to edit folders and switch between views."
  ],
+ "ChatList.Tabs.All": [
+  "All"
+ ],
  "ChatList.Tabs.AllChats": [
   "All Chats"
  ],
@@ -862,6 +967,12 @@
  ],
  "ChatListFilter.AddChatsTitle": [
   "Add Chats..."
+ ],
+ "ChatListFilter.CreateLinkErrorSomeoneHasChannelLimit": [
+  "One of the groups in this folder can’t be added because one of its admins has too many groups and channels."
+ ],
+ "ChatListFilter.CreateLinkUnknownError": [
+  "An error occurred while creating the invite link"
  ],
  "ChatListFilter.ExcludeChatsAction": [
   "Add Chats to Exclude"
@@ -1110,6 +1221,9 @@
  "Conversation.ForwardContacts": [
   "Contacts"
  ],
+ "Conversation.ForwardOptions.SendMessage": [
+  "Send Message"
+ ],
  "Conversation.ForwardTitle": [
   "Forward"
  ],
@@ -1146,6 +1260,9 @@
  ],
  "Conversation.SearchNoResults": [
   "No Results"
+ ],
+ "Conversation.SendMessage.SendSilently": [
+  "Send Without Sound"
  ],
  "Conversation.StatusBotSubscribers": [
   "1 monthly user",
@@ -1531,6 +1648,19 @@
  "Gallery.SaveVideo": [
   "Save Video"
  ],
+ "Gift.ActiveAuctions.RaiseBid": [
+  "Raise Bid"
+ ],
+ "Gift.ActiveAuctions.Round": [
+  "Round %@ of %@"
+ ],
+ "Gift.ActiveAuctions.Title": [
+  "%@ Active Auction",
+  "%@ Active Auctions"
+ ],
+ "Gift.ActiveAuctions.Winning": [
+  "Your bid of **%@** is ranked **#%@**"
+ ],
  "Gift.Delete.Success": [
   "Gift Deleted"
  ],
@@ -1597,6 +1727,15 @@
  "MaskPackActionInfo.RemovedTitle": [
   "Masks Removed"
  ],
+ "MediaPicker.ConvertToJpeg": [
+  "Convert to JPEG"
+ ],
+ "MediaPicker.JpegConversionText": [
+  "Do you want to convert photos to JPEG?"
+ ],
+ "MediaPicker.KeepHeic": [
+  "Keep HEIC"
+ ],
  "MemberSearch.BotSection": [
   "BOTS"
  ],
@@ -1612,8 +1751,14 @@
  "Message.Contact": [
   "Contact"
  ],
+ "Message.FakeAccount": [
+  "Fake"
+ ],
  "Message.File": [
   "File"
+ ],
+ "Message.Giveaway": [
+  "Giveaway"
  ],
  "Message.GiveawayEndedNoWinners": [
   "Due to the giveaway terms, no winners could be selected by Telegram"
@@ -1679,11 +1824,17 @@
  "Message.PinnedVideoMessage": [
   "pinned video"
  ],
+ "Message.ScamAccount": [
+  "Scam"
+ ],
  "Message.Sticker": [
   "Sticker"
  ],
  "Message.StickerText": [
   "%@ Sticker"
+ ],
+ "Message.Story": [
+  "Story"
  ],
  "Message.Video": [
   "Video"
@@ -1732,6 +1883,9 @@
  ],
  "NewContact.Title": [
   "New Contact"
+ ],
+ "News.Segment.Added": [
+  "Added"
  ],
  "Notification.CallCanceled": [
   "Canceled Call"
@@ -1908,6 +2062,9 @@
  "RequestPeer.SelectionConfirmationSend": [
   "Send"
  ],
+ "Resolve.ErrorNotFound": [
+  "Sorry, this user doesn't seem to exist."
+ ],
  "RichText.ButtonRowAlignCenter": [
   "Center"
  ],
@@ -1983,6 +2140,27 @@
  "ShareScreen.Title": [
   "Share with"
  ],
+ "SocksProxySetup.CheckStatus": [
+  "Check Status"
+ ],
+ "SocksProxySetup.ConnectAndSave": [
+  "Connect Proxy"
+ ],
+ "SocksProxySetup.Hostname": [
+  "Server"
+ ],
+ "SocksProxySetup.Port": [
+  "Port"
+ ],
+ "SocksProxySetup.Secret": [
+  "Secret"
+ ],
+ "SocksProxySetup.Status": [
+  "Status"
+ ],
+ "SocksProxySetup.Title": [
+  "Proxy"
+ ],
  "State.Connecting": [
   "Connecting..."
  ],
@@ -2001,11 +2179,23 @@
  "StickerPackActionInfo.RemovedTitle": [
   "Stickers Removed"
  ],
+ "Story.Editor.VideoTooShort": [
+  "A video must be at least 1 second long."
+ ],
  "StoryFeed.AddStory": [
   "Add Story"
  ],
  "StoryFeed.TooltipPremiumPostingLimited": [
   "Posting stories is currently only available to subscribers of [Telegram Premium]()."
+ ],
+ "SuggestPost.SetTime.Label": [
+  "Time"
+ ],
+ "SuggestPost.SetTimeFormat.Any": [
+  "Anytime"
+ ],
+ "SuggestPost.SetTimeFormat.Date": [
+  "%@"
  ],
  "Target.ShareGameConfirmationGroup": [
   "Share the game with \"%@\"?"
@@ -2039,6 +2229,9 @@
  ],
  "TextProcessing.Translate.ToLanguage": [
   "To {}"
+ ],
+ "Time.MediumDate": [
+  "%1$@ at %2$@"
  ],
  "Time.MonthOfYear_m9": [
   "September %@"
@@ -2115,6 +2308,9 @@
  ],
  "User.DeletedAccount": [
   "Deleted Account"
+ ],
+ "Wallet.Transaction.Date": [
+  "Date"
  ],
  "Wallpaper.ApplyForAll": [
   "Apply For All Chats"

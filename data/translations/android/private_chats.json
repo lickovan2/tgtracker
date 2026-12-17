@@ -1,4 +1,7 @@
 {
+ "AIRewriteWithAI": [
+  "Rewrite with AI"
+ ],
  "ALongTimeAgo": [
   "last seen a long time ago"
  ],
@@ -151,6 +154,9 @@
  "ActionUniqueGiftTransferService": [
   "**un1** transferred a gift to **un2**!"
  ],
+ "ActionUniqueGiftUpgradeInbound": [
+  "**un1** turned the gift from you into a unique collectible"
+ ],
  "ActionUniqueGiftUpgradeOutbound": [
   "You turned the gift from **un1** into a unique collectible"
  ],
@@ -228,6 +234,9 @@
  ],
  "AnonymousForward": [
   "Author Hidden"
+ ],
+ "AnonymousPoll": [
+  "Anonymous Poll"
  ],
  "AppFolderInfo": [
   "Browse the app's folder"
@@ -507,6 +516,9 @@
  "CallMessageVideoIncoming": [
   "Incoming Video Call"
  ],
+ "CallMessageVideoOutgoing": [
+  "Outgoing Video Call"
+ ],
  "CallReportHint": [
   "What went wrong?"
  ],
@@ -579,6 +591,10 @@
  ],
  "ChatYourSelfTitle": [
   "Your cloud storage"
+ ],
+ "Chats": [
+  "%1$d chat",
+  "%1$d chats"
  ],
  "ChooseANewWallpaper": [
   "Choose a New Wallpaper"
@@ -973,6 +989,9 @@
  "FolderLinkTitleAlready": [
   "Folder already added"
  ],
+ "ForumReplyToMessagesInTopic": [
+  "Swipe left on a message to reply"
+ ],
  "ForwardTo": [
   "Forward to..."
  ],
@@ -1090,6 +1109,9 @@
  ],
  "Gift2AttributeModel": [
   "Model"
+ ],
+ "Gift2AttributeOriginalDetailsComment": [
+  "Gifted by %1$s to %2$s on %3$s with the comment: \"%4$s\""
  ],
  "Gift2AttributeSymbol": [
   "Symbol"
@@ -1407,6 +1429,9 @@
  "GiftOfferAccept": [
   "Accept"
  ],
+ "GiftOfferAmountHigherHint2": [
+  "The price of this offer is **%1$s** higherthan the average price for %2$s"
+ ],
  "GiftOfferAmountLowerHint2": [
   "The price of this offer is **%1$s** lowerthan the average price for %2$s"
  ],
@@ -1557,11 +1582,17 @@
  "GiftStarsTitle": [
   "Gift Stars"
  ],
+ "GiftThemesSetByOther": [
+  "**%1$s** set **%2$s** as a new theme for this chat."
+ ],
  "GiftThemesSetInReuseConfirm": [
   "Yes"
  ],
  "GiftThemesSetInReuseInfo": [
   "This gift is already your theme in the chat with **%s**. Remove it there and use it here instead?"
+ ],
+ "GiftValue2": [
+  "Value"
  ],
  "GlobalAttachEmojiRestricted": [
   "Text messages aren't allowed in this group."
@@ -1672,6 +1703,9 @@
  ],
  "Italic": [
   "Italic"
+ ],
+ "January": [
+  "January"
  ],
  "JoinCall": [
   "Join Call"
@@ -1813,6 +1847,9 @@
  "MessagePremiumUnlock": [
   "Get Premium"
  ],
+ "MessageScheduledOn": [
+  "Scheduled for %1$s"
+ ],
  "MessageScheduledUntilOnline": [
   "Scheduled until online"
  ],
@@ -1945,6 +1982,9 @@
  "October": [
   "October"
  ],
+ "Of": [
+  "%1$d of %2$d"
+ ],
  "Online": [
   "online"
  ],
@@ -1956,6 +1996,9 @@
  ],
  "OpenBackground": [
   "VIEW WALLPAPER"
+ ],
+ "OpenUniqueGift": [
+  "VIEW COLLECTIBLE"
  ],
  "PaidMessageActionIn": [
   "un1 paid %1$d Star to send a message",
@@ -2540,6 +2583,9 @@
  "SharingOfferDisableHeaderOther": [
   "**%s** would like to disable sharing in this chat, which includes:"
  ],
+ "SharingOfferDisableHeaderShortOther": [
+  "**%s** would like to disable sharing in this chat"
+ ],
  "SharingOfferEnable1": [
   "\\> forwarding messages"
  ],
@@ -2580,6 +2626,9 @@
  ],
  "SpamAutoMarkedHint": [
   "This message was automatically marked as spam."
+ ],
+ "SpeechToTextDetecting": [
+  "Detecting…"
  ],
  "Spoiler": [
   "Spoiler"
@@ -2732,6 +2781,9 @@
  "SuggestionAgreementNotEnoughStars": [
   "⚠️ **Transaction failed** because **%s** didn’t have enough Stars."
  ],
+ "SuggestionAgreementReachedUser3Stars": [
+  "⏳ **%s** will receive your **Stars** once the post has been live for **%d** hours."
+ ],
  "SupportStatus": [
   "support"
  ],
@@ -2792,6 +2844,9 @@
  ],
  "UndoNoCaps": [
   "Undo"
+ ],
+ "UniqueGiftFrom": [
+  "From **%s**"
  ],
  "UniqueGiftNotFoundBurned": [
   "Gift has already been burned."
@@ -2934,6 +2989,9 @@
  "VoipInCallBranding": [
   "Telegram Call"
  ],
+ "VoipMute": [
+  "Mute"
+ ],
  "VoipOutgoingCall": [
   "Ongoing Telegram call"
  ],
@@ -2955,11 +3013,18 @@
  "VoipRinging": [
   "Ringing"
  ],
+ "VoipStartVideo": [
+  "Start Video"
+ ],
  "VoipWaiting": [
   "Waiting"
  ],
  "VoipWeakNetwork": [
   "Weak network signal"
+ ],
+ "Vote": [
+  "%1$d vote",
+  "%1$d votes"
  ],
  "WalletActionReceivedGrams": [
   "un1 sent you **%1$s**"

@@ -32,6 +32,9 @@
  "ArchiveInfo.TextKeepArchivedDefault": [
   "When you receive a new message, muted chats will remain in the Archive, while unmuted chats will be moved to Chats. [Tap to change >]()"
  ],
+ "ArchiveInfo.TextKeepArchivedUnmuted": [
+  "Archived chats will remain in the Archive when you receive a new message. [Tap to change >]()"
+ ],
  "ArchiveInfo.Title": [
   "This is Your Archive"
  ],
@@ -88,6 +91,9 @@
  ],
  "AutoDownloadSettings.StoriesTitle": [
   "Stories"
+ ],
+ "BotPreviews.MenuReorder": [
+  "Reorder"
  ],
  "Calls.TabTitle": [
   "Calls"
@@ -268,6 +274,9 @@
  "Common.Cancel": [
   "Cancel"
  ],
+ "Common.Close": [
+  "Close"
+ ],
  "Common.Delete": [
   "Delete"
  ],
@@ -285,6 +294,9 @@
  ],
  "Common.Search": [
   "Search"
+ ],
+ "Common.Select": [
+  "Select"
  ],
  "Contacts.DeselectAll": [
   "Deselect All"
@@ -392,6 +404,12 @@
  "LiveStream.EndConfirmationTitle": [
   "End live stream"
  ],
+ "LiveStream.InputPlaceholder": [
+  "Comment"
+ ],
+ "LiveStream.LoadingStatus": [
+  "loading..."
+ ],
  "LiveStream.StoryViewerCount": [
   "1 watching",
   "%@ watching"
@@ -401,6 +419,9 @@
  ],
  "LiveStreamSettings.ConnectStream": [
   "Connect Stream"
+ ],
+ "LiveStreamSettings.ConnectStreamInfo": [
+  "Stream with a different app."
  ],
  "LiveStreamSettings.PricePerComment": [
   "PRICE PER COMMENT"
@@ -517,12 +538,27 @@
  "MediaPicker.CombineIntoCollage": [
   "Combine into Collage"
  ],
+ "MediaPicker.CreateSticker": [
+  "Create a sticker from a photo"
+ ],
  "MediaPicker.CreateStory": [
   "Create %@ Story",
   "Create %@ Stories"
  ],
+ "MediaPicker.PollSubtitle.Description": [
+  "Add media to the poll description"
+ ],
+ "MediaPicker.PollSubtitle.Explanation": [
+  "Add media to the quiz explanation"
+ ],
+ "MediaPicker.PollSubtitle.PollOption": [
+  "Add media to this option"
+ ],
  "MediaPicker.Recents": [
   "Recents"
+ ],
+ "MediaPicker.SetNewCommunityPhoto": [
+  "Set new community photo"
  ],
  "MediaPlayer.AudioForwardedToSavedMesagesTooltip": [
   "Audio forwarded to Saved Messages."
@@ -539,12 +575,36 @@
  "Message.ForwardedStoryShort": [
   "Forwarded StoryFrom: %@"
  ],
+ "Message.Giveaway": [
+  "Giveaway"
+ ],
+ "Message.Photo": [
+  "Photo"
+ ],
+ "Message.Story": [
+  "Story"
+ ],
  "MessageTimer.Minutes": [
   "%@ minute",
   "%@ minutes"
  ],
+ "Monetization.AdRevenueTitle": [
+  "AD REWARDS"
+ ],
+ "Monetization.StarsProceeds.Title": [
+  "REWARDS OVERVIEW"
+ ],
+ "Monetization.StarsRevenueTitle": [
+  "REVENUE"
+ ],
  "Month.GenAugust": [
   "August"
+ ],
+ "Month.ShortSeptember": [
+  "Sep"
+ ],
+ "News.Segment.Added": [
+  "Added"
  ],
  "Notification.Exceptions.AddException": [
   "Add Exception"
@@ -626,6 +686,15 @@
  ],
  "PUSH_STORY_NOTEXT": [
   "%1$@|posted a story"
+ ],
+ "Paint.Delete": [
+  "Delete"
+ ],
+ "Paint.Edit": [
+  "Edit"
+ ],
+ "Paint.Flip": [
+  "Flip"
  ],
  "PeerInfo.Channel.ArchivedStories": [
   "Archived Stories"
@@ -1163,9 +1232,6 @@
  ],
  "Story.Editor.Uploading": [
   "Uploading..."
- ],
- "Story.Editor.VideoTooShort": [
-  "A video must be at least 1 second long."
  ],
  "Story.Footer.NoViews": [
   "No views yet"
@@ -1923,6 +1989,10 @@
  "Time.HoursAgo": [
   "%@ hour ago",
   "%@ hours ago"
+ ],
+ "Time.MinutesAgo": [
+  "%@ minute ago",
+  "%@ minutes ago"
  ],
  "Undo.Undo": [
   "Undo"

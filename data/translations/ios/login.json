@@ -1,4 +1,7 @@
 {
+ "AuthCode.Alert": [
+  "Your login code is %@. Enter it in the Telegram app where you are trying to log in.Do not give this code to anyone."
+ ],
  "AuthConfirmation.LoginFail.TextUnknown": [
   "Please try logging in again."
  ],
@@ -122,6 +125,15 @@
  "Login.CallRequestState2": [
   "Requesting a call from Telegram…"
  ],
+ "Login.CancelEmailVerification": [
+  "Do you want to stop the email verification process?"
+ ],
+ "Login.CancelEmailVerificationContinue": [
+  "Continue"
+ ],
+ "Login.CancelEmailVerificationStop": [
+  "Stop"
+ ],
  "Login.CancelPhoneVerification": [
   "Do you want to stop the verification process?"
  ],
@@ -139,6 +151,9 @@
  ],
  "Login.Code": [
   "Code"
+ ],
+ "Login.CodeExpired": [
+  "Code expired, please login again."
  ],
  "Login.CodeExpiredError": [
   "Code expired, please start over."
@@ -206,6 +221,9 @@
  "Login.EmailChanged": [
   "Your email has been changed."
  ],
+ "Login.EmailNotAllowedError": [
+  "Sorry, this email can't be used."
+ ],
  "Login.EmailNotConfiguredError": [
   "An email account is required so that you can send us details about the error.Please go to your device‘s settings > Mail, then tap Accounts > Add account and set up an email account."
  ],
@@ -271,6 +289,9 @@
  ],
  "Login.EnterWordTitle": [
   "Enter Word"
+ ],
+ "Login.ErrorAppOutdated": [
+  "Please update Telegram to the latest version to log in."
  ],
  "Login.Fee.GetPremiumForAWeek": [
   "Get Telegram Premium for 1 week"
@@ -351,6 +372,15 @@
  ],
  "Login.InvalidCountryCode": [
   "Invalid Country Code"
+ ],
+ "Login.InvalidEmailAddressError": [
+  "An error occurred. Please try again."
+ ],
+ "Login.InvalidEmailError": [
+  "Please enter a valid email address."
+ ],
+ "Login.InvalidEmailTokenError": [
+  "An error occurred. Please try again."
  ],
  "Login.InvalidFirstNameError": [
   "This first name is not allowed, please try another."
@@ -544,6 +574,14 @@
  "MuteExpires.Days": [
   "in 1 day",
   "in %@ days"
+ ],
+ "MuteExpires.Hours": [
+  "in 1 hour",
+  "in %@ hours"
+ ],
+ "MuteExpires.Minutes": [
+  "in 1 minute",
+  "in %@ minutes"
  ],
  "Notifications.PermissionsAllow": [
   "Turn Notifications ON"
