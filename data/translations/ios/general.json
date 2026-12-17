@@ -194,6 +194,9 @@
  "Application.Name": [
   "Telegram"
  ],
+ "Application.Update": [
+  "Update"
+ ],
  "ApplyLanguage.ApplyLanguageAction": [
   "Apply Language"
  ],
@@ -2633,6 +2636,9 @@
  ],
  "Common.Search": [
   "Search"
+ ],
+ "Common.Select": [
+  "Select"
  ],
  "Common.TakePhoto": [
   "Take Photo"
@@ -5799,6 +5805,12 @@
  "Map.GetDirections": [
   "Get Directions"
  ],
+ "Map.HomeAndWorkInfo": [
+  "Telegram uses the Home and Work addresses from your Contact Card.Keep your Contact Card up to date for quick access to sending Home and Work addresses."
+ ],
+ "Map.HomeAndWorkTitle": [
+  "Home & Work Addresses"
+ ],
  "Map.Hybrid": [
   "Hybrid"
  ],
@@ -6119,6 +6131,9 @@
  "Message.LiveLocation": [
   "Live Location"
  ],
+ "Message.Photo": [
+  "Photo"
+ ],
  "Message.PinnedGenericMessage": [
   "%@ pinned a message"
  ],
@@ -6367,11 +6382,56 @@
  "NewContact.Title": [
   "New Contact"
  ],
+ "News.Display.Compact": [
+  "Compact"
+ ],
+ "News.Display.Expanded": [
+  "Expanded"
+ ],
+ "News.Empty.Added": [
+  "Posts from your channels appear here"
+ ],
+ "News.Empty.ForYou": [
+  "No posts for you yet"
+ ],
+ "News.Feedback.FewerLikeThis": [
+  "Don't show posts like this"
+ ],
+ "News.Feedback.Hidden": [
+  "Post hidden. Tell us more?"
+ ],
+ "News.Feedback.HideChannel": [
+  "Don't show posts from %@"
+ ],
+ "News.Interests.Title": [
+  "What are you interested in?"
+ ],
+ "News.MarkAllAsRead": [
+  "Mark All as Read"
+ ],
+ "News.Refresh": [
+  "Refresh"
+ ],
+ "News.ReloadFeed": [
+  "Reload Feed"
+ ],
+ "News.Segment.Added": [
+  "Added"
+ ],
+ "News.Segment.ForYou": [
+  "For you"
+ ],
  "News.Swipe.Interesting": [
   "Interesting"
  ],
  "News.Swipe.NotInterested": [
   "Not Interested"
+ ],
+ "News.Time.Days": [
+  "%@d"
+ ],
+ "News.Time.Hours": [
+  "%@h"
  ],
  "Notification.CallBack": [
   "Call Back"
@@ -6396,6 +6456,9 @@
  ],
  "Notification.ChangedTheme": [
   "%1$@ changed the chat theme to %2$@"
+ ],
+ "Notification.ChangedThemeGift": [
+  "%1$@ changed chat theme to %2$@"
  ],
  "Notification.ChannelMessagePriceChanged": [
   "{name} set the private message price to %d Star",
@@ -6619,6 +6682,9 @@
  ],
  "Notification.YouChangedTheme": [
   "You changed the chat theme to %@"
+ ],
+ "Notification.YouChangedThemeGift": [
+  "You changed chat theme to %@"
  ],
  "Notification.YouDisabledTheme": [
   "You disabled the chat theme"
@@ -7718,8 +7784,17 @@
  "ReportPeer.Report": [
   "Report"
  ],
+ "Resolve.ChannelErrorNotFound": [
+  "Sorry, this channel doesn't seem to exist."
+ ],
  "Resolve.ErrorNotFound": [
   "Sorry, this user doesn't seem to exist."
+ ],
+ "Resolve.GiftErrorBurned": [
+  "Sorry, this gift has already been burned."
+ ],
+ "Resolve.GiftErrorNotFound": [
+  "Sorry, this gift doesn't seem to exist."
  ],
  "RichText.AddMediaTitle": [
   "Add Media"
@@ -9205,6 +9280,10 @@
  "Theme.Unsupported": [
   "Sorry, this color theme doesn't support your device yet."
  ],
+ "Time.HoursAgo": [
+  "%@ hour ago",
+  "%@ hours ago"
+ ],
  "Time.MediumDate": [
   "%1$@ at %2$@"
  ],
@@ -9243,6 +9322,9 @@
  ],
  "Time.MonthOfYear_m9": [
   "September %@"
+ ],
+ "Time.PreciseDate_m10": [
+  "Oct %1$@, %2$@ at %3$@"
  ],
  "Time.PreciseDate_m11": [
   "Nov %1$@, %2$@ at %3$@"
@@ -9300,6 +9382,9 @@
  ],
  "TwoFactorSetup.Done.Title": [
   "Password Set!"
+ ],
+ "Undo.Undo": [
+  "Undo"
  ],
  "Update.AppVersion": [
   "Telegram %@"
@@ -10424,6 +10509,39 @@
  ],
  "WebApp.AddToAttachmentAlreadyAddedError": [
   "This bot is already added to your attachment menu."
+ ],
+ "WebApp.AlertBiometryAccessTouchIDText": [
+  "Do you want to allow %@ to use Touch ID?"
+ ],
+ "WebApp.AllowWriteConfirmation": [
+  "This will allow the bot **%@** to message you on Telegram."
+ ],
+ "WebApp.AllowWriteTitle": [
+  "Allow Sending Messages?"
+ ],
+ "WebApp.ImportData.AccountHeader": [
+  "ACCOUNT TO IMPORT DATA FROM"
+ ],
+ "WebApp.ImportData.CreatedOn": [
+  "created on %@"
+ ],
+ "WebApp.ImportData.Description": [
+  "**%@** is requesting permission to import data from a previous Telegram account used on this device."
+ ],
+ "WebApp.ImportData.Import": [
+  "Import"
+ ],
+ "WebApp.ImportData.Title": [
+  "Import Data"
+ ],
+ "WebApp.SharePhoneConfirmation": [
+  "**%@** will know your phone number. This can be useful for integration with other services."
+ ],
+ "WebApp.SharePhoneConfirmationUnblock": [
+  "**%@** will know your phone number. This can be useful for integration with other services.This will also unblock the bot."
+ ],
+ "WebApp.SharePhoneTitle": [
+  "Share Phone Number?"
  ],
  "WebApp.ShortcutsAdded": [
   "**%@** shortcut added in attachment menu."

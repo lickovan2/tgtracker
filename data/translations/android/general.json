@@ -808,6 +808,9 @@
  "AreYouSureDeleteFewMessagesMega": [
   "Are you sure you want to delete these messages for everyone?"
  ],
+ "AreYouSureDeleteSingleMessage": [
+  "Are you sure you want to delete this message?"
+ ],
  "AreYouSureDeleteSingleMessageMega": [
   "Are you sure you want to delete this message for everyone?"
  ],
@@ -1377,6 +1380,9 @@
  "BoostingGetMoreBoosts": [
   "Get more boosts for your channel by gifting Premium to your subscribers."
  ],
+ "BoostingGetMoreBoosts2": [
+  "Get more boosts and subscribers for your channel by giving away prizes."
+ ],
  "BoostingGift": [
   "Gift"
  ],
@@ -1623,6 +1629,9 @@
  "BoostingSelectDateTime": [
   "Select Date and Time"
  ],
+ "BoostingSelectPaidGiveaway": [
+  "Select a giveaway you already paid for to set it up."
+ ],
  "BoostingSelectRecipients": [
   "select recipients"
  ],
@@ -1647,12 +1656,19 @@
  "BoostingSendLinkToFriends": [
   "You can also **send this link** to a friend as a gift."
  ],
+ "BoostingShareThisLink": [
+  "Share this link with your subsсribers to get more boosts."
+ ],
  "BoostingShortMonths": [
   "%1$dm"
  ],
  "BoostingShowMoreBoosts": [
   "Show %1$d More Boost",
   "Show %1$d More Boosts"
+ ],
+ "BoostingShowMoreGifts": [
+  "Show %1$d More Gifted Boost",
+  "Show %1$d More Gifted Boosts"
  ],
  "BoostingStars": [
   "Telegram Stars"
@@ -2539,6 +2555,9 @@
  ],
  "ChannelPrivate": [
   "Private Channel"
+ ],
+ "ChannelPrivateInfo": [
+  "Private channels can only be joined via invite link."
  ],
  "ChannelPublic": [
   "Public Channel"
@@ -3588,6 +3607,15 @@
  "EditAdminAddAdmins": [
   "Add New Admins"
  ],
+ "EditAdminAddUsers": [
+  "Add Users"
+ ],
+ "EditAdminBanUsers": [
+  "Ban Users"
+ ],
+ "EditAdminPinMessages": [
+  "Pin Messages"
+ ],
  "EditAdminRemoveAdmin": [
   "Dismiss Admin"
  ],
@@ -4014,6 +4042,9 @@
  "ForwardedSticker": [
   "Forwarded sticker",
   "%1$d forwarded stickers"
+ ],
+ "ForwardedStory": [
+  "Forwarded Story"
  ],
  "ForwardedVideo": [
   "Forwarded video",
@@ -6381,6 +6412,9 @@
   "Leave community",
   "Leave %d communities"
  ],
+ "LeaveConversationMenu": [
+  "Leave Conversation"
+ ],
  "LeaveGroupAndAppoint": [
   "Appoint %s and Leave Group"
  ],
@@ -7095,11 +7129,20 @@
  "NewThemePreviewLine1": [
   "Do you know what time it is?"
  ],
+ "NewThemePreviewLine3": [
+  "It's morning in *Tokyo* 😎"
+ ],
  "NewThemePreviewName": [
   "Bob Harris"
  ],
+ "NewThemePreviewReply": [
+  "Good morning! 👋"
+ ],
  "NewThemePreviewReply2": [
   "Good morning"
+ ],
+ "NewThemeTitle": [
+  "New Theme"
  ],
  "NewTopic": [
   "New Topic"
@@ -7480,6 +7523,9 @@
  "NumberNotOnTelegram": [
   "This number is not on Telegram"
  ],
+ "NumberUnknown": [
+  "Unknown"
+ ],
  "OK": [
   "OK"
  ],
@@ -7840,6 +7886,18 @@
  ],
  "PaymentPasswordTitle": [
   "Password"
+ ],
+ "PeerRequirementForumTrue": [
+  "The group must have topics turned on."
+ ],
+ "PeerRequirementGroupBotParticipant": [
+  "The bot must be in the group."
+ ],
+ "PeerRequirementGroupCreatorTrue": [
+  "You must be the owner of the group."
+ ],
+ "PeerRequirementUserRights": [
+  "You must have these admin rights:"
  ],
  "PeopleNearby": [
   "People Nearby"
@@ -8536,6 +8594,9 @@
  "ProxyStatus": [
   "Status"
  ],
+ "PublicPoll": [
+  "Poll"
+ ],
  "PublicPollCantForward": [
   "Sorry, polls with visible votes can’t be forwarded to channels."
  ],
@@ -8691,6 +8752,9 @@
  ],
  "RecentStickersShort": [
   "Recent"
+ ],
+ "RecentlyDownloaded": [
+  "Recently downloaded"
  ],
  "RecentlyViewed": [
   "Recently viewed"
@@ -9286,6 +9350,9 @@
  ],
  "SearchAsChat": [
   "Show as Chat"
+ ],
+ "SearchAsList": [
+  "Show as List"
  ],
  "SearchChannels": [
   "Channels"
@@ -10836,6 +10903,9 @@
  "TapHereGifs": [
   "Tap here to access saved GIFs"
  ],
+ "TapOnThePencilButton": [
+  "Tap on the button to start a new chat"
+ ],
  "TapToAddPhoto": [
   "tap to add photo"
  ],
@@ -10932,6 +11002,9 @@
  ],
  "ThemeAlsoAppliedForHint": [
   "Theme will be also applied for **%s**."
+ ],
+ "ThemeCreateHelp": [
+  "Anyone can install your theme using this link. When you change the theme, it will be updated for all users who installed it.The theme will be based on your currently selected theme and wallpaper."
  ],
  "ThemeNameInvalid": [
   "Sorry, theme name is invalid."
@@ -11227,6 +11300,9 @@
  "TranslationBarHiddenForChat": [
   "Translation bar hidden for this chat."
  ],
+ "TranslationFailedAlert1": [
+  "Translation failed. Try again later."
+ ],
  "TranslationFailedAlert2": [
   "Translation failed."
  ],
@@ -11372,6 +11448,12 @@
  ],
  "UsbActive": [
   "USB transfer active"
+ ],
+ "UseDifferentTheme": [
+  "Use a different theme"
+ ],
+ "UseDifferentThemeInfo": [
+  "You can also use an existing custom theme as a foundation for your theme."
  ],
  "UseEmoji": [
   "Use an emoji"
@@ -11604,6 +11686,9 @@
  "VoipChannelLeaveConferenceAlertTitle": [
   "Leave group call"
  ],
+ "VoipChannelRecording": [
+  "Live stream is being recorded"
+ ],
  "VoipChannelSoundMuted": [
   "Live stream sound muted."
  ],
@@ -11708,6 +11793,9 @@
  ],
  "VoipGroupInviteAlreadyParticipant": [
   "The selected user is already in this video chat."
+ ],
+ "VoipGroupInviteCanSpeak": [
+  "Can speak"
  ],
  "VoipGroupInviteListenOnly": [
   "Listen only"
@@ -12893,6 +12981,9 @@
  "Weeks": [
   "%1$d week",
   "%1$d weeks"
+ ],
+ "WelcomeMessageEnter": [
+  "Add a message"
  ],
  "WidgetChats": [
   "Chats"
