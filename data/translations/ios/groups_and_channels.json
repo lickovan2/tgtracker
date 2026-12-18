@@ -2284,6 +2284,9 @@
   "1 person",
   "%d people"
  ],
+ "Chat.CallMessage.MissedGroupCall": [
+  "Missed Group Call"
+ ],
  "Chat.CallMessage.OutgoingGroupCall": [
   "Outgoing Group Call"
  ],
@@ -5871,6 +5874,9 @@
  "Message.ImageExpired": [
   "Expired photo"
  ],
+ "Message.PinnedGenericMessage": [
+  "%@ pinned a message"
+ ],
  "Message.ScamAccount": [
   "Scam"
  ],
@@ -5900,6 +5906,10 @@
  ],
  "MessagePoll.NoVotes": [
   "No votes"
+ ],
+ "MessagePoll.QuizCount": [
+  "1 answered",
+  "%@ answered"
  ],
  "MessagePoll.SubmitVote": [
   "Vote"
@@ -6344,6 +6354,9 @@
  "Notification.JoinedChannel": [
   "%@ joined the channel"
  ],
+ "Notification.JoinedChannelByRequestYou": [
+  "Your request to join the channel was approved"
+ ],
  "Notification.JoinedChat": [
   "%@ joined the group"
  ],
@@ -6441,6 +6454,9 @@
  "Notification.PinnedPollMessage": [
   "%@ pinned a poll"
  ],
+ "Notification.PinnedQuizMessage": [
+  "%@ pinned a quiz"
+ ],
  "Notification.PinnedRoundMessage": [
   "%@ pinned a video message"
  ],
@@ -6456,8 +6472,14 @@
  "Notification.PollAddedOption": [
   "%1$@ added the option \"%2$@\" to the poll"
  ],
+ "Notification.PollAddedOptionYou": [
+  "You added the option \"%1$@\" to the poll"
+ ],
  "Notification.PollDeletedOption": [
   "%1$@ deleted the option \"%2$@\" from the poll"
+ ],
+ "Notification.PollDeletedOptionYou": [
+  "You deleted the option \"%1$@\" from the poll"
  ],
  "Notification.PremiumGift.More": [
   "more"
@@ -6478,6 +6500,10 @@
  "Notification.PremiumPrize.GiveawayText": [
   "You won a prize in a giveaway organized by **%1$@**.Your prize is a **Telegram Premium** subscription for %2$@."
  ],
+ "Notification.PremiumPrize.Months": [
+  "**%@** month",
+  "**%@** months"
+ ],
  "Notification.PremiumPrize.Title": [
   "Congratulations!"
  ],
@@ -6486,6 +6512,9 @@
  ],
  "Notification.ProximityReached": [
   "%1$@ is now within %2$@ from %3$@"
+ ],
+ "Notification.Refund": [
+  "You received a refund of {amount} from {name}"
  ],
  "Notification.RemovedGroupPhoto": [
   "%@ removed group photo"

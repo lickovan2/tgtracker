@@ -341,6 +341,9 @@
  "AuthSessions.Message": [
   "You allowed this bot to message you when you logged in on %@."
  ],
+ "AuthSessions.MessageApp": [
+  "You allowed this bot to message you when you opened %@."
+ ],
  "Bot.AccepRecurrentInfo": [
   "I accept the [Terms of Service]() of **%1$@**"
  ],
@@ -566,6 +569,9 @@
  ],
  "Chat.NonContactUser.Disclaimer": [
   "Not an official account"
+ ],
+ "Chat.NonContactUser.Registration": [
+  "Registration"
  ],
  "Chat.PanelSetBotPhoto": [
   "Set Profile Photo"
@@ -1164,8 +1170,14 @@
   "%@ month",
   "%@ months"
  ],
+ "Month.GenAugust": [
+  "August"
+ ],
  "Month.GenOctober": [
   "October"
+ ],
+ "Month.GenSeptember": [
+  "September"
  ],
  "Month.ShortOctober": [
   "Oct"
@@ -1185,11 +1197,32 @@
  "Notification.BotWriteAllowedMenu": [
   "You allowed this bot to message you when you added it to your attachment menu."
  ],
+ "Notification.BotWriteAllowedRequest": [
+  "You allowed this bot to message you in its web-app."
+ ],
+ "Notification.CopyProtection.Enabled": [
+  "%1$@ disabled sharing in this chat"
+ ],
+ "Notification.PassportValueEmail": [
+  "email address"
+ ],
+ "Notification.PassportValuePersonalDetails": [
+  "personal details"
+ ],
+ "Notification.PassportValueProofOfIdentity": [
+  "proof of identity"
+ ],
+ "Notification.PassportValuesSentMessage": [
+  "%1$@ received the following documents: %2$@"
+ ],
  "Notification.PaymentSent": [
   "You successfully transferred {amount} to {name} for {title}"
  ],
  "Notification.PaymentSentRecurringInitNoTitle": [
   "You successfully transferred {amount} to {name} and allowed future recurring payments"
+ ],
+ "Notification.ProximityReachedYou": [
+  "%1$@ is now within %2$@ from you"
  ],
  "Notification.RequestedPeer": [
   "You shared %1$@ with %2$@."
@@ -1680,6 +1713,9 @@
  ],
  "Time.MediumDate": [
   "%1$@ at %2$@"
+ ],
+ "Time.MonthOfYear_m11": [
+  "November %@"
  ],
  "UserInfo.BotHelp": [
   "Help"
