@@ -1112,6 +1112,9 @@
  "Chat.PostApproval.Message.UserAgreementPriceTon": [
   "💰 You have been charged %1$@.⌛ **%2$@** will receive the Grams once the post has been live for 24 hours.🔄 If admins remove the post before it has been live for 24 hours, your Grams will be refunded."
  ],
+ "Chat.PostApproval.Message.UserTitleFailedFunds": [
+  "⚠️ **Transaction failed** because you didn't have enough Stars."
+ ],
  "Chat.PostApproval.Message.UserTitleRejected": [
   "❌ **%@** rejected your post."
  ],
@@ -2628,6 +2631,9 @@
  "Conversation.Translation.TranslateToOther": [
   "Translate to %@"
  ],
+ "Conversation.Translation.TranslationBarHiddenChannelText": [
+  "The translation bar is now hidden for this channel."
+ ],
  "Conversation.Translation.TranslationBarHiddenChatText": [
   "Translation bar hidden for this chat."
  ],
@@ -2757,6 +2763,10 @@
  "CreatePoll.MultiAnswerInfo": [
   "Voters can select more than one option"
  ],
+ "CreatePoll.OptionCountFooterFormat": [
+  "You can add {count} more option.",
+  "You can add {count} more options."
+ ],
  "CreatePoll.QuizTitle": [
   "New Quiz"
  ],
@@ -2771,6 +2781,9 @@
  ],
  "CreatePoll.RevotingInfo": [
   "Voters can change their vote"
+ ],
+ "CreatePoll.SettingsTitle": [
+  "SETTINGS"
  ],
  "CreatePoll.ShowWhoVoted": [
   "Show Who Voted"
@@ -3854,6 +3867,9 @@
  "Notification.JoinedGroupViaCommunityYou": [
   "You joined the group via community"
  ],
+ "Notification.LeftChat": [
+  "%@ left the group"
+ ],
  "Notification.LiveStreamEnded": [
   "Live stream ended (%@)"
  ],
@@ -4066,6 +4082,9 @@
  ],
  "Notification.PremiumPrize.View": [
   "Open Gift Link"
+ ],
+ "Notification.ProximityReached": [
+  "%1$@ is now within %2$@ from %3$@"
  ],
  "Notification.ProximityReachedYou": [
   "%1$@ is now within %2$@ from you"
@@ -5106,6 +5125,9 @@
  ],
  "TextProcessingStyle.Neutral": [
   "Neutral"
+ ],
+ "TextSelection.SelectAll": [
+  "Select All"
  ],
  "Time.HoursAgo": [
   "%@ hour ago",

@@ -149,11 +149,17 @@
  "BusinessMessageSetup.Recipients.CategoryContacts": [
   "Contacts"
  ],
+ "BusinessMessageSetup.Recipients.CategoryExistingChats": [
+  "Existing Chats"
+ ],
  "BusinessMessageSetup.Recipients.CategoryNewChats": [
   "New Chats"
  ],
  "BusinessMessageSetup.Recipients.CategoryNonContacts": [
   "Non-Contacts"
+ ],
+ "BusinessMessageSetup.Recipients.ExcludeSearchTitle": [
+  "Exclude Chats"
  ],
  "BusinessMessageSetup.Recipients.IncludeSearchTitle": [
   "Include Chats"
@@ -180,6 +186,9 @@
  ],
  "Channel.Setup.Title": [
   "Channel"
+ ],
+ "Channel.Status": [
+  "channel"
  ],
  "ChannelInfo.DeleteChannelConfirmation": [
   "Deleting this channel will remove all subscribers and all posts will be lost. Delete the channel anyway?"
@@ -261,6 +270,9 @@
  ],
  "ChatList.AlertResumeLiveStreamTitle": [
   "Resume Live Stream"
+ ],
+ "ChatList.Archive": [
+  "Archive"
  ],
  "ChatList.ArchiveAction": [
   "Archive"
@@ -797,6 +809,18 @@
  "ChatList.Search.Messages.GroupChats": [
   "From Group Chats"
  ],
+ "ChatList.Search.Messages.Menu.AllChats": [
+  "All Chats"
+ ],
+ "ChatList.Search.Messages.Menu.Channels": [
+  "Channels"
+ ],
+ "ChatList.Search.Messages.Menu.GroupChats": [
+  "Group Chats"
+ ],
+ "ChatList.Search.Messages.Menu.PrivateChats": [
+  "Private Chats"
+ ],
  "ChatList.Search.Messages.PrivateChats": [
   "From Private Chats"
  ],
@@ -821,8 +845,14 @@
  "ChatList.Search.SectionActionShowLess": [
   "Show Less"
  ],
+ "ChatList.Search.SectionActionShowMore": [
+  "Show More"
+ ],
  "ChatList.Search.SectionApps": [
   "APPS"
+ ],
+ "ChatList.Search.SectionLocalChannels": [
+  "CHANNELS YOU JOINED"
  ],
  "ChatList.Search.SectionPopularApps": [
   "GROSSING APPS"
@@ -1272,6 +1302,10 @@
   "1 member",
   "%@ members"
  ],
+ "Conversation.StatusSubscribers": [
+  "%@ subscriber",
+  "%@ subscribers"
+ ],
  "Conversation.Theme.NoTheme": [
   "NoTheme"
  ],
@@ -1393,6 +1427,9 @@
  ],
  "DialogList.SearchLabel": [
   "Search chats"
+ ],
+ "DialogList.SearchSectionDialogs": [
+  "Chats and Contacts"
  ],
  "DialogList.SearchSectionGlobal": [
   "Global Search"
@@ -1700,6 +1737,18 @@
  ],
  "InviteLink.Create": [
   "Create a New Link"
+ ],
+ "InviteLink.QRCode.Info": [
+  "Everyone on Telegram can scan this code to join your group."
+ ],
+ "InviteLink.QRCode.InfoChannel": [
+  "Everyone on Telegram can scan this code to join your channel."
+ ],
+ "InviteLink.QRCode.Share": [
+  "Share QR Code"
+ ],
+ "InviteLink.QRCode.Title": [
+  "Invite by QR Code"
  ],
  "LastSeen.HoursAgo": [
   "last seen 1 hour ago",
@@ -2337,6 +2386,18 @@
  ],
  "Weekday.Monday": [
   "Monday"
+ ],
+ "Weekday.ShortFriday": [
+  "Fri"
+ ],
+ "Weekday.ShortSaturday": [
+  "Sat"
+ ],
+ "Weekday.ShortSunday": [
+  "Sun"
+ ],
+ "Weekday.ShortThursday": [
+  "Thu"
  ],
  "Weekday.Tuesday": [
   "Tuesday"
