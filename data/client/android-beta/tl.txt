@@ -337,6 +337,7 @@ TL_botAppNotModified
 TL_botCommand
 TL_botCommand_layer227
 TL_botInlineMediaResult
+TL_botInlineMediaResult_layer239
 TL_botInlineMessageMediaAuto
 TL_botInlineMessageMediaAuto_layer74
 TL_botInlineMessageMediaContact
@@ -872,6 +873,7 @@ TL_documentAttributeVideo
 TL_documentAttributeVideo_layer159
 TL_documentAttributeVideo_layer184
 TL_documentAttributeVideo_layer187
+TL_documentAttributeVideo_layer238
 TL_documentAttributeVideo_layer65
 TL_documentEmpty
 TL_documentEncrypted
@@ -942,6 +944,7 @@ TL_ephemeral.TL_editMessage
 TL_ephemeral.TL_ephemeralMessage
 TL_ephemeral.TL_ephemeralMessage_layer228
 TL_ephemeral.TL_ephemeralMessage_layer229_old
+TL_ephemeral.TL_ephemeralMessage_layer239
 TL_ephemeral.TL_getCallbackAnswer
 TL_ephemeral.TL_getWelcomeMessages
 TL_ephemeral.TL_reportMessage
@@ -1016,7 +1019,11 @@ TL_forumTopic_layer147
 TL_forumTopic_layer215
 TL_forumTopic_layer223
 TL_fragment
+TL_fragment.AssignUsernameResult
 TL_fragment.InputCollectible
+TL_fragment.TL_assignUsername
+TL_fragment.TL_assignUsernameResultAssigned
+TL_fragment.TL_assignUsernameResultWallet
 TL_fragment.TL_collectibleInfo
 TL_fragment.TL_getCollectibleInfo
 TL_fragment.TL_inputCollectiblePhone
@@ -1549,6 +1556,10 @@ TL_langpack_getLangPack
 TL_langpack_getLanguage
 TL_langpack_getLanguages
 TL_langpack_getStrings
+TL_map
+TL_map.getMapIndex
+TL_map.getMapPacks
+TL_map.mapIndex
 TL_maskCoords
 TL_message
 TL_messageActionAttachMenuBotAllowed
@@ -2626,6 +2637,7 @@ TL_stars.TL_starGiftUnique_layer219
 TL_stars.TL_starGiftUnique_layer221
 TL_stars.TL_starGiftUnique_layer233
 TL_stars.TL_starGiftUnique_layer234_old
+TL_stars.TL_starGiftUnique_layer238
 TL_stars.TL_starGift_layer190
 TL_stars.TL_starGift_layer195
 TL_stars.TL_starGift_layer202
@@ -2694,6 +2706,7 @@ TL_stars.getStarGiftWithdrawalUrl
 TL_stars.getStarGifts
 TL_stars.getUniqueStarGift
 TL_stars.getUniqueStarGiftValueInfo
+TL_stars.getUnlistedStarGifts
 TL_stars.paidReactionPrivacyAnonymous
 TL_stars.paidReactionPrivacyDefault
 TL_stars.paidReactionPrivacyPeer
@@ -2721,6 +2734,7 @@ TL_stars.starGiftWithdrawalUrl
 TL_stars.toggleChatStarGiftNotifications
 TL_stars.toggleStarGiftsPinnedToTop
 TL_stars.transferStarGift
+TL_stars.unlistedStarGifts
 TL_stars.updatePaidMessagesPrice
 TL_stars.updateStarGiftCollection
 TL_stars.updateStarGiftOnchainPrice
@@ -3249,6 +3263,22 @@ TL_video_layer45
 TL_video_old
 TL_video_old2
 TL_video_old3
+TL_videomessage
+TL_videomessage.TL_rect
+TL_videomessage.TL_videoMessageDisplayMetadata
+TL_videomessage.TL_videoMessageMappedTrack
+TL_videomessage.TL_videoMessageShapeCircle
+TL_videomessage.TL_videoMessageShapeHeart
+TL_videomessage.TL_videoMessageShapeHexagon
+TL_videomessage.TL_videoMessageShapeSquircle
+TL_videomessage.TL_videoMessageTrackEvent
+TL_videomessage.TL_videoMessageTrackEventDataLayout
+TL_videomessage.TL_videoMessageTrackEventDataPipCorner
+TL_videomessage.TL_videoMessageTrackEventDataPipMove
+TL_videomessage.TL_videoMessageTrackEventDataShape
+TL_videomessage.TL_videoMessageTrackEventDataTrackMap
+TL_videomessage.VideoMessageShape
+TL_videomessage.VideoMessageTrackEventData
 TL_voipModel
 TL_wallPaper
 TL_wallPaperNoFile
@@ -3268,6 +3298,7 @@ TL_wallet.WalletState
 TL_wallet.WalletTransactionPeer
 TL_wallet.card
 TL_wallet.cardSticker
+TL_wallet.card_layer239
 TL_wallet.currencyRate
 TL_wallet.currencyRates
 TL_wallet.disableBackup
