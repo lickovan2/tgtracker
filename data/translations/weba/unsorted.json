@@ -1447,6 +1447,9 @@
  "AutoDeleteSettingsInfo": [
   "Automatically delete messages for everyone after a period of time in all new chats you start."
  ],
+ "AutoSpamInfo": [
+  "This message was automatically marked as spam."
+ ],
  "AutomaticTranslation": [
   "Automatic Translation"
  ],
@@ -2155,6 +2158,12 @@
  ],
  "CallMicrophoneAccessNeeded": [
   "Telegram needs access to your microphone to make calls"
+ ],
+ "CallStatusConnecting": [
+  "connecting..."
+ ],
+ "CallStatusReconnecting": [
+  "reconnecting..."
  ],
  "Calls": [
   "Calls"
@@ -3553,6 +3562,9 @@
  "ErrorNewSaltInvalid": [
   "Error validating password, please try again"
  ],
+ "ErrorNewsHiddenChannelsLimit": [
+  "You can't hide more channels. Unhide a channel in News Settings first."
+ ],
  "ErrorPaidMediaForbidden": [
   "You can't send paid media in this chat"
  ],
@@ -4603,6 +4615,44 @@
  "GiftMakeUniqueLink": [
   "Learn More >"
  ],
+ "GiftMarket": [
+  "Gift Market"
+ ],
+ "GiftMarketCollection": [
+  "Collection"
+ ],
+ "GiftMarketCollections": [
+  "{count} Collection",
+  "{count} Collections"
+ ],
+ "GiftMarketCollectionsLimit": [
+  "You can search up to {count} collection at once.",
+  "You can search up to {count} collections at once."
+ ],
+ "GiftMarketMyMoney": [
+  "My Money"
+ ],
+ "GiftMarketNoCollections": [
+  "No collections found."
+ ],
+ "GiftMarketRecent": [
+  "Recent"
+ ],
+ "GiftMarketSearch": [
+  "Search collectibles"
+ ],
+ "GiftMarketSortNewest": [
+  "Newest First"
+ ],
+ "GiftMarketSortNumber": [
+  "Number: Low to High"
+ ],
+ "GiftMarketSortPriceAsc": [
+  "Price: Low to High"
+ ],
+ "GiftMarketSortPriceDesc": [
+  "Price: High to Low"
+ ],
  "GiftMessageAddHint": [
   "Add message…"
  ],
@@ -5001,6 +5051,9 @@
  "GiftRibbonAuction": [
   "auction"
  ],
+ "GiftRibbonNew": [
+  "new"
+ ],
  "GiftRibbonPremium": [
   "premium"
  ],
@@ -5036,12 +5089,6 @@
  ],
  "GiftSortByDate": [
   "Sort by Date"
- ],
- "GiftSortByNumber": [
-  "Sort by Number"
- ],
- "GiftSortByPrice": [
-  "Sort by Price"
  ],
  "GiftSortByValue": [
   "Sort by Value"
@@ -6191,6 +6238,9 @@
  "NewsCaughtUpTitleScroll": [
   "Nothing left to scroll."
  ],
+ "NewsChannelHidden": [
+  "You won't see posts from **{title}** in For you."
+ ],
  "NewsDisplayCompact": [
   "Compact"
  ],
@@ -6199,6 +6249,18 @@
  ],
  "NewsForYou": [
   "For you"
+ ],
+ "NewsHiddenChannels": [
+  "Hidden Channels"
+ ],
+ "NewsHiddenChannelsAbout": [
+  "Posts from these channels don't appear in For you."
+ ],
+ "NewsHiddenChannelsUnhide": [
+  "Unhide"
+ ],
+ "NewsHideChannel": [
+  "Hide Channel"
  ],
  "NewsInteresting": [
   "Interesting"
@@ -6229,6 +6291,42 @@
  ],
  "NewsSaveInterests": [
   "Save Interests"
+ ],
+ "NewsSettings": [
+  "News Settings"
+ ],
+ "NewsSettingsArchive": [
+  "Include Archived Channels"
+ ],
+ "NewsSettingsArchiveAbout": [
+  "Show posts from your archived channels in Added."
+ ],
+ "NewsSettingsError": [
+  "Could not save News settings. Please try again."
+ ],
+ "NewsSettingsFolders": [
+  "Channels from Folders"
+ ],
+ "NewsSettingsFoldersAbout": [
+  "Select folders to see only their channels in Added. Channels you added to News always stay there."
+ ],
+ "NewsSettingsInterests": [
+  "Interests"
+ ],
+ "NewsSettingsInterestsAbout": [
+  "Posts on these topics appear in For you."
+ ],
+ "NewsSettingsSaved": [
+  "Settings saved"
+ ],
+ "NewsSettingsTranslate": [
+  "Translate Posts"
+ ],
+ "NewsSettingsTranslateAbout": [
+  "Posts in For you in other languages are translated automatically."
+ ],
+ "NewsSettingsTranslateTo": [
+  "Translate To"
  ],
  "NewsTitle": [
   "News"
@@ -6325,6 +6423,15 @@
  ],
  "NobodyViewed": [
   "Nobody viewed"
+ ],
+ "NotSpam": [
+  "Not spam"
+ ],
+ "NotSpamDoneText": [
+  "The chat was moved to your main list."
+ ],
+ "NotSpamDoneTitle": [
+  "Noted!"
  ],
  "NotificationGiftCanResellAt": [
   "You will be able to resell this gift on {date}."
@@ -8339,6 +8446,9 @@
  "ServerErrorViewers": [
   "Information about the viewers wasn't recorded."
  ],
+ "SessionSimBindPrimary": [
+  "Main device"
+ ],
  "SessionTerminate": [
   "Terminate"
  ],
@@ -8611,6 +8721,9 @@
  "SettingsTitleChatName": [
   "Show chat name"
  ],
+ "SettingsWidgetsOnClick": [
+  "Start widgets on click"
+ ],
  "SettingsWindowSystem": [
   "Window title bar"
  ],
@@ -8854,6 +8967,15 @@
   "Show More ({count})",
   "Show More ({count})"
  ],
+ "SimBindSwitchAccount": [
+  "Switch Account"
+ ],
+ "SimBindText": [
+  "Telegram is paused on this account until its SIM card is confirmed. Open Telegram on a phone with the SIM card for **{phone}** to continue."
+ ],
+ "SimBindTitle": [
+  "Confirm Your SIM"
+ ],
  "SimilarChannelsLimitSubtitle": [
   "View up to {count} similar channels"
  ],
@@ -8877,6 +8999,9 @@
  ],
  "SortByTime": [
   "Newest First"
+ ],
+ "SpamMessage": [
+  "SPAM"
  ],
  "SpeechAutoDetect": [
   "Auto-Detect"
@@ -10816,6 +10941,9 @@
  "WalletConnectAccess": [
   "Connected apps can see your wallet address, balance and activity. They can't move funds without your approval."
  ],
+ "WalletConnectActionBurn": [
+  "Burn tokens"
+ ],
  "WalletConnectActionCallContract": [
   "Call Contract"
  ],
@@ -10852,6 +10980,18 @@
  "WalletConnectAppAccess": [
   "This app can see your wallet address, balance and activity. It can't move funds without your approval."
  ],
+ "WalletConnectAssetAddress": [
+  "Asset contract"
+ ],
+ "WalletConnectAssetMissing": [
+  "Couldn't verify this asset. Reopen the request to try again."
+ ],
+ "WalletConnectAttached": [
+  "Attached to the message: {amount}"
+ ],
+ "WalletConnectBalanceNote": [
+  "The app can send this transfer later. Your balance may cover up to {amount} plus network fees."
+ ],
  "WalletConnectBinaryData": [
   "Binary Data"
  ],
@@ -10860,6 +11000,9 @@
  ],
  "WalletConnectBusyError": [
   "Another wallet request is in progress"
+ ],
+ "WalletConnectCollection": [
+  "Collection"
  ],
  "WalletConnectConfirmed": [
   "Confirmed"
@@ -10881,6 +11024,9 @@
  ],
  "WalletConnectDisconnectedAll": [
   "All apps disconnected"
+ ],
+ "WalletConnectEffects": [
+  "Estimated changes"
  ],
  "WalletConnectEmpty": [
   "No connected apps"
@@ -10922,6 +11068,12 @@
  "WalletConnectManifestInvalid": [
   "Information about this app is invalid or belongs to another domain."
  ],
+ "WalletConnectMismatch": [
+  "The simulated transfers don't match the request. You can't approve it."
+ ],
+ "WalletConnectNoMetadata": [
+  "Some asset details are unavailable. Check the contract address and amount before approving."
+ ],
  "WalletConnectPermissionInfo": [
   "The app won't be able to move funds without permission."
  ],
@@ -10930,6 +11082,10 @@
  ],
  "WalletConnectProofAccess": [
   "The app will be able to view your wallet address, balance and activity, and request a signature to sign you in. This is not a transfer."
+ ],
+ "WalletConnectRawUnits": [
+  "{amount} base unit",
+  "{amount} base units"
  ],
  "WalletConnectRecipients": [
   "{count} recipient",
@@ -10977,9 +11133,6 @@
  "WalletConnectSignData": [
   "Sign Data"
  ],
- "WalletConnectSignMessageNote": [
-  "This transfer is signed but not sent. The app can send it later, and the funds will move then."
- ],
  "WalletConnectStale": [
   "This request is out of date. Request a new one from the app."
  ],
@@ -11001,11 +11154,17 @@
  "WalletConnectUnavailable": [
   "Your wallet is not available."
  ],
+ "WalletConnectUnknownCall": [
+  "This contract call may move assets the wallet can't identify. Only approve it if you understand the call."
+ ],
  "WalletConnectUnlock": [
   "Unlock to view request"
  ],
  "WalletConnectUnsupported": [
   "This app requested a method that isn't supported. You can send a refusal."
+ ],
+ "WalletConnectUnverified": [
+  "The wallet couldn’t verify the outcome."
  ],
  "WalletConnectedApps": [
   "Connected Apps"
@@ -11970,6 +12129,12 @@
  ],
  "Widget": [
   "Widget"
+ ],
+ "WidgetPageStopped": [
+  "Telegram stopped responding while this widget was running"
+ ],
+ "WidgetStart": [
+  "Start"
  ],
  "WidgetStopped": [
   "Widget stopped"
