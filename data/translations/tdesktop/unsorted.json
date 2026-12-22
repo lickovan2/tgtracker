@@ -1142,6 +1142,9 @@
  "lng_ai_compose_rewrite_with_ai": [
   "Rewrite with AI"
  ],
+ "lng_ai_compose_send_as_written": [
+  "Send as Written"
+ ],
  "lng_ai_compose_tone_deleted": [
   "Style deleted."
  ],
@@ -2714,6 +2717,32 @@
  "lng_delete_for_other_my": [
   "Unsend my messages"
  ],
+ "lng_dialogs_block": [
+  "Block selected users"
+ ],
+ "lng_dialogs_block_sure": [
+  "Block {count} selected user? They will no longer be able to send you messages or add you to groups.",
+  "Block {count} selected users? They will no longer be able to send you messages or add you to groups."
+ ],
+ "lng_dialogs_clear_sure": [
+  "Clear the history of {count} selected chat for yourself? This cannot be undone.",
+  "Clear the history of {count} selected chats for yourself? This cannot be undone."
+ ],
+ "lng_dialogs_delete_leave_sure": [
+  "Delete and leave {count} selected chat? This cannot be undone.",
+  "Delete {count} selected chats and leave the selected groups and channels? This cannot be undone."
+ ],
+ "lng_dialogs_delete_sure": [
+  "Delete {count} selected chat for yourself? This cannot be undone.",
+  "Delete {count} selected chats for yourself? This cannot be undone."
+ ],
+ "lng_dialogs_select": [
+  "Select chats"
+ ],
+ "lng_dialogs_selected": [
+  "{count} chat selected",
+  "{count} chats selected"
+ ],
  "lng_dialogs_suggestions_credits_sub_low_about": [
   "Insufficient funds to cover your subscription."
  ],
@@ -4152,6 +4181,15 @@
  ],
  "lng_manage_peer_bot_verify": [
   "Verify Accounts"
+ ],
+ "lng_manage_peer_make_private_hide_link": [
+  "Your channel's public link {link} will be deactivated. Continue?"
+ ],
+ "lng_manage_peer_make_private_text": [
+  "Your channel's public link {link} will be removed, and this username will become available to anyone. Continue?"
+ ],
+ "lng_manage_peer_make_private_title": [
+  "Make Channel Private?"
  ],
  "lng_manage_peer_reactions_all": [
   "All reactions"
@@ -5955,6 +5993,9 @@
  "lng_settings_peer_to_peer": [
   "Peer-to-Peer"
  ],
+ "lng_settings_power_chat_userpics": [
+  "Animated profile photos"
+ ],
  "lng_settings_remove_packs_sure": [
   "Remove {count} selected set?",
   "Remove {count} selected sets?"
@@ -6636,6 +6677,12 @@
  ],
  "lng_stories_album_new_button": [
   "New Album"
+ ],
+ "lng_stories_link_view_about": [
+  "{author} will be able to see that you viewed their story."
+ ],
+ "lng_stories_link_view_as": [
+  "View as {account}?"
  ],
  "lng_stories_live_finished": [
   "The live story has ended."
@@ -7764,6 +7811,9 @@
  ],
  "lng_wallet_passcode_forgot_failed": [
   "The wallet keys could not be removed."
+ ],
+ "lng_wallet_passcode_forgot_kept": [
+  "The wallet keys were removed from this device. The passcode is still set."
  ],
  "lng_wallet_phrase_check_wait": [
   "You will be able to complete this action in {duration}."
