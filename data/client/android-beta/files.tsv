@@ -1,4 +1,4 @@
-AndroidManifest.xml	74444	6a03d4ed
+AndroidManifest.xml	74576	7118a6f9
 DebugProbesKt.bin	1728	c8e37c1f
 assets/PhoneFormats.dat	90883	531d5e75
 assets/WidgetSandbox/WidgetJS/renderer-bundle.js	48778	c03c1826
@@ -41,7 +41,7 @@ assets/fonts/username.ttf	13868	f0d0d413
 assets/grammars.dat	658301	c6f1e40d
 assets/localization_ar.bin	75448	7f3c1fa0
 assets/localization_de.bin	60988	60926594
-assets/localization_en.bin	443604	72d079a3
+assets/localization_en.bin	446504	58c487f8
 assets/localization_es.bin	56288	20d8fbc4
 assets/localization_it.bin	65180	5771ba9a
 assets/localization_ko.bin	59288	416fad87
@@ -49,7 +49,7 @@ assets/localization_nl.bin	49732	ba498c56
 assets/localization_pt_br.bin	54380	afdfb6e8
 assets/localization_ru.bin	17888	54d743bc
 assets/localization_uk.bin	18880	6dcc2e93
-assets/lottie_meta.bin	2696	21dc7bb6
+assets/lottie_meta.bin	2720	f65a8066
 assets/models/coin_border.png	4331	81c2a133
 assets/models/coin_inner.binobj	5728	4ff13ace
 assets/models/coin_logo.binobj	46948	c79f1a2f
@@ -136,7 +136,7 @@ assets/shaders/fragment3.glsl	3723	1add4c19
 assets/shaders/fragment4.glsl	5825	b9310138
 assets/shaders/vertex2.glsl	376	bfb7b69e
 assets/shapes.dat	24100	ff66120f
-assets/string_resource_ids.bin	98476	57b42d1a
+assets/string_resource_ids.bin	98836	5429ee47
 assets/tflite_langid.tflite.jpg	315520	394e5f6d
 assets/wallet_card_2d/face_0_0.webp	1730	57de1377
 assets/wallet_card_2d/face_0_1.webp	1180	703665fc
@@ -200,10 +200,10 @@ billing.properties	50	39d52e81
 build-data.properties	66	dda306d4
 builddef.lst	42148	4176063f
 car-app-api.level	2	310b5bd5
-classes.dex	11227940	43f18c0d
-classes2.dex	13649444	e9cbe48d
-classes3.dex	2631860	1a76f435
-classes4.dex	473736	7c35fc83
+classes.dex	10233928	d441d7f9
+classes2.dex	13522764	6443047d
+classes3.dex	3433828	85bd85a8
+classes4.dex	473736	61324983
 client_analytics.proto	2982	c4566455
 com/google/android/search/verification/client/R.java	51524	d00c65f3
 common.properties	52	f8d059e2
@@ -233,19 +233,19 @@ language-id-common.properties	74	5b573e75
 language-id.properties	60	0fa76e66
 lib/arm64-v8a/libdatastore_shared_counter.so	7112	4f56ac38
 lib/arm64-v8a/liblanguage_id_l2c_jni.so	1019552	b67edce7
-lib/arm64-v8a/libtmessages.49.so	25280608	27964a3f
+lib/arm64-v8a/libtmessages.49.so	25449224	2eb9f459
 lib/arm64-v8a/libtwidget.so	11463800	18870a6e
 lib/armeabi-v7a/libdatastore_shared_counter.so	4416	ffa6438b
 lib/armeabi-v7a/liblanguage_id_l2c_jni.so	609628	f594e6dd
-lib/armeabi-v7a/libtmessages.49.so	21250712	4198133a
+lib/armeabi-v7a/libtmessages.49.so	21386132	d9d9fab9
 lib/armeabi-v7a/libtwidget.so	10135360	c7e9a044
 lib/x86/libdatastore_shared_counter.so	5148	db8d550b
 lib/x86/liblanguage_id_l2c_jni.so	1359344	6bbf2cad
-lib/x86/libtmessages.49.so	29358684	91f275a1
+lib/x86/libtmessages.49.so	29532840	5e3623f3
 lib/x86/libtwidget.so	16426616	22c32b00
 lib/x86_64/libdatastore_shared_counter.so	6224	54a56b50
 lib/x86_64/liblanguage_id_l2c_jni.so	1324480	a16e565f
-lib/x86_64/libtmessages.49.so	28872752	67fe6c1d
+lib/x86_64/libtmessages.49.so	29060920	304594df
 lib/x86_64/libtwidget.so	12895776	94fe4f33
 messaging_event.proto	2381	4aba4f0f
 messaging_event_extension.proto	883	a4596641
@@ -588,7 +588,6 @@ res/1nV.webp	216	85b80675
 res/1oS.png	1569	069cad2a
 res/1pH.webp	42	62dac560
 res/1pT.webp	32	0eb09939
-res/1qr.glsl	905	bf583276
 res/1rt.webp	210	fe478042
 res/1s4.png	1424	ab83e14f
 res/1sw.xml	1948	1455844b
@@ -822,6 +821,7 @@ res/3tm.xml	1408	45f6cf41
 res/3u-.webp	372	d6eb90f8
 res/3u9.9.png	258	cff461f2
 res/3uU.webp	186	b35455e9
+res/3vf.agsl	3489	69fd46bb
 res/3ww.png	323	6bec681c
 res/3x5.png	968	d3781778
 res/3x9.png	575	06d13312
@@ -995,7 +995,6 @@ res/5S1.webp	286	02330d78
 res/5SM.png	2875	8acb627c
 res/5Sh.webp	662	647114ce
 res/5Sx.png	1645	b9782a3a
-res/5T-.glsl	3316	90c598fd
 res/5T8.xml	852	c0c0a22d
 res/5U-.png	396	be21c0b7
 res/5UT.webp	194	76f6e0fa
@@ -2277,7 +2276,6 @@ res/H3D.png	725	b40e7f6c
 res/H4m.webp	498	582b98ce
 res/H52.png	309	f77d4e89
 res/H5E.webp	290	6f40a9e2
-res/H5H.glsl	9642	75ec5709
 res/H5p.webp	658	e4b27a48
 res/H6N.xml	2076	c45b8717
 res/H6_.png	449	81bfabf6
@@ -2351,7 +2349,6 @@ res/Hih.png	331	a0c3c36c
 res/Hj5.json	18194	3ec07104
 res/Hkn.xml	376	693b3abc
 res/Hme.png	601	5bef9b3a
-res/Hnc.agsl	1954	51f13c8d
 res/Hor.png	105	c377f7c2
 res/Hoy.webp	372	4c7d0d4b
 res/Hpq.webp	126	5fdd82c3
@@ -2638,7 +2635,6 @@ res/KMd.9.png	1000	6d8f7425
 res/KMr.png	415	ec058f9b
 res/KN6.png	727	4fa48199
 res/KOB.webp	372	d590ad64
-res/KP6.glsl	6650	cfcc9beb
 res/KPF.webp	398	5e311035
 res/KPG.webp	256	9a110a80
 res/KPy.xml	9592	109f4a50
@@ -2781,6 +2777,7 @@ res/LXL.png	515	2f7618c6
 res/LXR.png	752	b9a43ee8
 res/LXm.webp	372	ddd4ae9a
 res/LYx.webp	240	2d43893c
+res/LZ3.json	16105	f565a52c
 res/LZc.webp	204	c96e8549
 res/LZt.png	529	7dcf025f
 res/LZy.png	357	da0ad65a
@@ -3036,7 +3033,6 @@ res/NjL.9.png	1922	404c2b18
 res/Nk-.webp	138	408f946d
 res/NkI.9.png	776	d0abe4f8
 res/Nlr.png	660	9ab71162
-res/NmV.glsl	13490	6b079578
 res/Nmn.webp	642	85c69222
 res/Nmt.webp	382	01c8306a
 res/No4.webp	416	7605942d
@@ -3079,6 +3075,7 @@ res/OAE.webp	128	4f80c214
 res/OCB.png	509	a41b566f
 res/OCi.glsl	551	71046852
 res/OG4.webp	302	e47e953b
+res/OGA.agsl	12663	5fbf4918
 res/OGZ.webp	302	58236371
 res/OGc.png	480	b617ee31
 res/OGv.png	452	ea289a89
@@ -3716,7 +3713,6 @@ res/UM-.png	459	566f5861
 res/UMm.webp	278	50bc7271
 res/UNx.webp	330	faef30cd
 res/UPE.png	339	c3c6c23f
-res/UQk.glsl	5305	a655f0c6
 res/UQu.webp	228	b91f2f71
 res/URI.png	422	394ef93c
 res/URW.xml	3552	a474725f
@@ -4286,7 +4282,7 @@ res/ZUh.xml	2208	a581baa6
 res/ZUp.json	14961	b4770165
 res/ZVY.png	758	89fd1fd2
 res/ZW1.webp	350	7eac8f91
-res/ZWN.xml	996	df864ec8
+res/ZWN.xml	996	0cf9773e
 res/ZWi.xml	888	415fc88f
 res/ZXV.webp	390	bf3da981
 res/ZXW.png	695	8aaf8841
@@ -4345,7 +4341,6 @@ res/_-A.png	809	3115f988
 res/_-I.webp	660	5646a6cb
 res/_-S.png	440	605d48e5
 res/_12.webp	314	29169141
-res/_1H.glsl	1110	7b29806c
 res/_1W.json	22230	544dc02b
 res/_2H.webp	288	e4040a81
 res/_33.xml	1164	31f056d0
@@ -4375,7 +4370,7 @@ res/_J4.webp	240	241c3c83
 res/_Li.json	21229	696de909
 res/_Lv.png	446	4f51907b
 res/_MR.xml	712	b467e1df
-res/_Mj.xml	992	4e1a8bcc
+res/_Mj.xml	992	da4739a8
 res/_NUl.png	665	f402a174
 res/_NX.xml	1752	c2aacf24
 res/_OR.webp	252	cac67fd4
@@ -4443,6 +4438,7 @@ res/_qh.webp	92	9869b38c
 res/_qt.png	173	0b399ef9
 res/_u9.webp	150	09093b7c
 res/_us.png	493	e345ab60
+res/_v2.json	16104	03650571
 res/_vw.webp	234	baa573f3
 res/_xf.png	833	918d475a
 res/_xx.9.png	1350	64654d49
@@ -4454,7 +4450,6 @@ res/a-t.webp	280	2896d463
 res/a0h.webp	338	a5258b12
 res/a1I.webp	78	da069b80
 res/a33.json	7046	cb903e71
-res/a3O.glsl	4404	b9d6cbf3
 res/a3l.json	78665	0d4d9a5d
 res/a55.webp	268	5c593674
 res/a59.webp	108	9bcea10f
@@ -4869,7 +4864,6 @@ res/dY6.webp	278	838b92d5
 res/dYE.webp	116	b9b2fd65
 res/dYM.png	404	13296992
 res/dZc.webp	410	346865de
-res/dZk.glsl	1000	c82563e1
 res/d_F.webp	304	a52d97f9
 res/daE.xml	460	03a2c73a
 res/db4.9.png	287	7b0b4635
@@ -5107,6 +5101,7 @@ res/fe8.json	8121	6a6e2afb
 res/feV.webp	244	db843845
 res/fef.webp	46	7397cabd
 res/ffR.webp	294	870632a3
+res/fga.json	13235	2a0b7f1a
 res/fh1.png	1075	8ba13766
 res/fhQ.webp	508	4d09e558
 res/fj2.webp	160	5b09b41e
@@ -5390,7 +5385,6 @@ res/iNC.webp	214	8c559656
 res/iOp.xml	720	1f7659fc
 res/iOt.png	228	a0cfd3d4
 res/iPJ.webp	580	bdff056f
-res/iQj.glsl	1164	8427bfd7
 res/iQj.png	489	cc7eabe9
 res/iRT.png	732	9a4513c3
 res/iRc.webp	532	50683ab7
@@ -5452,7 +5446,6 @@ res/iyp.webp	220	02f3f14e
 res/izu.webp	228	f83606e5
 res/j-b.webp	306	0a4551fa
 res/j-i.webp	108	c5660ebe
-res/j2U.glsl	12848	c77654c1
 res/j3B.xml	432	4f627ffc
 res/j3D.xml	1100	2ef7c833
 res/j3G.png	8072	214865f3
@@ -5947,7 +5940,6 @@ res/nEH.png	510	a6ce2252
 res/nEt.png	688	319a305b
 res/nHg.webp	70	726c1cc4
 res/nIJ.9.png	207	3a5ce84d
-res/nIN.glsl	1156	29394bfc
 res/nIs.json	6040	3444a8b8
 res/nIs.png	538	8962ad3e
 res/nIu.png	478	848c4468
@@ -7025,7 +7017,7 @@ res/wju.webp	86	89882db8
 res/wjw.webp	134	303dd725
 res/wlC.png	440	f8ca8b83
 res/wlI.png	545	b6eea992
-res/wlR.xml	848	974eaa61
+res/wlR.xml	848	aa7a3109
 res/wlV.png	653	8a3a792c
 res/wm8.webp	166	73745ae4
 res/wms.webp	260	b2dffd6b
@@ -7371,7 +7363,7 @@ res/zvo.webp	250	0ccbdfa8
 res/zwE.png	203	ea7a7abc
 res/zww.webp	416	303b80b7
 res/zzZ.xml	700	6e95c031
-resources.arsc	646184	383639c0
+resources.arsc	645340	df76450b
 version.txt	15	b624e30c
 vision-common.properties	64	af3e0115
 vision-interfaces.properties	72	7413473b

@@ -165,6 +165,7 @@ asr_local_premium
 asr_paragraphs
 asr_show_detected
 asr_video_captions
+asr_video_captions_explicit
 assigned_to
 atop_macro
 atopwithdelims_macro
@@ -200,6 +201,7 @@ author_id
 author_photo_id
 authorization_autoconfirm_period
 authorization_ttl_days
+auto_code_entry
 auto_delete
 auto_init
 auto_setting_from
@@ -365,6 +367,8 @@ bots_guestchat
 bots_inline
 bots_pm
 bottom_bar_bg_color
+bound_missing
+bound_ready
 brace_macro
 brack_macro
 broadcast_id
@@ -382,6 +386,7 @@ business_bot_manage_url
 business_bot_paused
 business_bots
 business_chat_links_limit
+business_connection_id
 business_greeting_message
 business_hours
 business_intro
@@ -557,6 +562,7 @@ chats_draft
 chats_message
 chats_name
 chatthemeconfig_emoji
+check_date
 check_duration_ms
 check_limit
 choose_brackets
@@ -568,6 +574,8 @@ chroma_sample_loc_type_bottom_field
 chroma_sample_loc_type_top_field
 classes_to_restore
 clear_draft
+cleared_auto
+cleared_tap
 client_data
 client_date
 client_id
@@ -639,6 +647,7 @@ community_bot_peers_limit
 community_id
 community_peers_limit
 compare_sound
+compare_stories
 completed_by
 compute_ph
 conf_win_bottom_offset
@@ -718,6 +727,7 @@ dapp_client_id
 dapp_name
 dark_accent_color
 dark_colors
+data_default
 data_gasless
 data_hash
 data_normal
@@ -820,6 +830,7 @@ dialogs_hint
 dict_glow_day2_contrast
 dict_glow_day2_preset
 diff_text
+different_subscription
 digital_credential_payload
 direct_share
 disable_sharing_learn
@@ -854,7 +865,6 @@ dotminus_macro
 double_limits
 doublebox_macro
 download_queue
-download_speed
 downloading_documents
 drag_aborted
 driver_license
@@ -964,6 +974,7 @@ exchange_id
 exclude_archive
 exclude_archived
 exclude_featured
+exclude_hosted
 exclude_muted
 exclude_new_messages
 exclude_peers
@@ -994,7 +1005,6 @@ expires_at
 expires_date
 expiry_date
 explicit_content
-export_card
 export_group_urls
 export_private_urls
 export_regex
@@ -1378,7 +1388,6 @@ inapp_exceptions
 inapp_update_check_delay
 inbox_date
 include_address_book
-include_hidden
 include_peers
 include_upgrade
 includegraphics_macro
@@ -1426,8 +1435,9 @@ invite_users
 inviter_id
 invites_count
 invoice_closed
-invoice_media
 invoice_slug
+ios_auth_status
+ios_hint
 ios_push_secret
 ios_sound
 ios_token
@@ -1529,6 +1539,7 @@ last_sale_price
 last_seen
 last_selected_mute_until_time
 last_selected_mute_until_time2
+last_seq
 last_server_outcome
 last_session_id
 last_space_check
@@ -1634,6 +1645,7 @@ mask_coords
 match_code
 match_codes
 match_codes_first
+matched_subscription_id
 mathbf_macro
 mathbin_macro
 mathclose_macro
@@ -1803,6 +1815,7 @@ need_rating
 need_remove_previous_same_chat_activity
 need_zip
 network_fee_amount
+network_mcc_mnc
 new_algo
 new_banned_rights
 new_chats
@@ -1835,6 +1848,9 @@ newcommand_macro
 newenvironment_macro
 news_expanded
 news_feed
+news_for_you_offset
+news_for_you_post
+news_for_you_viewed
 news_interests_cache
 news_pinch
 news_pinch_done
@@ -1844,6 +1860,7 @@ news_src_archive_answered
 news_src_folders_answered
 news_tr_answered
 news_translate
+next_check
 next_level_boosts
 next_level_stars
 next_media_on_tap
@@ -1867,6 +1884,7 @@ no_muted
 no_otp
 no_otp_paid
 no_pending_since
+no_subscription
 no_webpage
 noforwards_my_enabled
 noforwards_peer_enabled
@@ -1877,6 +1895,7 @@ noncontact_peers_paid_stars
 nopaid_messages_exception
 normal_macro
 nosound_video
+not_started
 notification_data
 notification_type
 notifications_disabled
@@ -1891,6 +1910,8 @@ num_positive_pics
 num_reorder_frames
 num_short_term_ref_pic_sets
 num_units_in_tick
+number_matches
+number_readable
 oauth_request
 oauth_result_confirmed
 oauth_result_failed
@@ -2047,11 +2068,13 @@ pending_reset_date
 pending_suggestions
 pending_tasks
 pending_ton
-pending_updates_count
 per_user_remains
 per_user_stars
 per_user_total
 period_options
+permission_missing
+permission_prompted
+permission_result
 personal_channel_id
 personal_channel_message
 personal_details
@@ -2168,7 +2191,6 @@ prepared_message_sent
 preparing_results
 prescript_macro
 presentation_paused
-prev_app_version
 prev_banned_rights
 prev_invite
 prev_message
@@ -2228,6 +2250,7 @@ psa_type
 pseudonymous_id
 pt_br
 pts_count
+pts_limit
 pts_total_limit
 public_data
 public_data_hash
@@ -2249,6 +2272,7 @@ qr_brush_light
 qr_emoji
 qr_login_camera
 qr_text_received
+qts_limit
 quad_macro
 quality_options
 queries_json
@@ -2334,7 +2358,6 @@ recoveryview_code
 recoveryview_params
 recoveryview_word
 recurring_init
-recurring_init_charge
 recurring_used
 reflectbox_macro
 refract_index
@@ -2651,11 +2674,29 @@ signature_profiles
 signatures_enabled
 silent_local
 silent_remote
+sim_bind
 sim_bind_diagnostics
+sim_bind_enabled
+sim_bind_native
+sim_bind_phone_prefixes
 sim_bind_primary
+sim_bind_prompt_interval
 sim_changed
+sim_check_required
 sim_present
 sim_state
+sim_status
+simb_anchor
+simb_corr
+simb_frozen
+simb_last_report
+simb_next_check_done
+simb_outbox
+simb_outcome
+simb_prompted
+simb_seq
+simb_state
+simb_state_time
 simbind_diag
 simcolon_macro
 simcoloncolon_macro
@@ -2875,6 +2916,7 @@ street_line2
 strings_count
 stripped_thumb
 strong_intra_smoothing_enabled_flag
+strong_primary
 sub_chain_id
 sub_extend
 subscribers_only
@@ -2907,7 +2949,6 @@ suggested_name
 suggested_post
 suggested_tip_amounts
 suggested_username
-suggestions_allowed
 summarize_limit
 summary_from_language
 support_context_feature_id
@@ -3103,7 +3144,6 @@ transcription_timestamps
 transfer_and_upgrade_gifts
 transfer_characteristics
 transfer_stars
-transformer_surface_asset
 translate_button
 translate_button_restricted_languages
 translate_button_restricted_languages_changed
@@ -3188,7 +3228,6 @@ upload_max_fileparts_premium
 upload_premium_speedup_download
 upload_premium_speedup_notify_period
 upload_premium_speedup_upload
-upload_speed
 uptime_ms
 url_auth_domains
 url_encoded_fmt_stream_map
@@ -3214,6 +3253,7 @@ user_phones_v7
 user_query
 user_settings
 user_state
+username_bot_payments
 username_requested
 users_data
 users_only
@@ -3241,6 +3281,7 @@ verifier_settings
 verify_age_bot_username
 verify_age_country
 verify_age_min
+verify_shown
 version_code
 vertical_accuracy
 via_bot_id
@@ -3296,8 +3337,6 @@ views_graph
 views_per_post
 views_per_story
 visibility_changed
-vm_flash_level
-vm_last_shape
 voice_field_save_text
 voice_messages_forbidden
 voice_msg_ids
