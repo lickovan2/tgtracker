@@ -29,6 +29,7 @@ actions_graph
 activate_animation
 activated_count
 active_date
+active_provider
 active_subscription_count
 active_time_in_view_ms
 active_until_date
@@ -733,6 +734,7 @@ data_hash
 data_normal
 datastore_shared_counter
 date_active
+date_connected
 date_created
 date_modified
 day_of_week
@@ -893,6 +895,7 @@ edited_at
 effect_animation
 effect_animation_id
 effect_sticker_id
+effort_supported
 email_pattern
 email_requested
 email_to_provider
@@ -1502,8 +1505,10 @@ key_from_ecdh
 key_from_public_key
 key_generate_temporary_private_key
 key_hash
+key_last4
 key_sheet_other
 key_to_public_key
+key_url
 key_use_count_in
 key_use_count_out
 kicked_by
@@ -1749,6 +1754,8 @@ missing_balance
 missing_invitees
 missing_peers
 ml_sdk_instance_id
+model_name
+models_searchable
 module_flag_control
 monoforum_peer_id
 monthly_amount
@@ -3144,6 +3151,7 @@ transcription_timestamps
 transfer_and_upgrade_gifts
 transfer_characteristics
 transfer_stars
+transformer_surface_asset
 translate_button
 translate_button_restricted_languages
 translate_button_restricted_languages_changed
@@ -3337,6 +3345,8 @@ views_graph
 views_per_post
 views_per_story
 visibility_changed
+vm_flash_level
+vm_last_shape
 voice_field_save_text
 voice_messages_forbidden
 voice_msg_ids

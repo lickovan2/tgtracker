@@ -112,6 +112,7 @@
 ', displayName='
 ', eventId=
 ', formattedPrice='
+', hdrMode=
 ', icon=
 ', icon='
 ', ipv6='
@@ -133,6 +134,7 @@
 ', title='
 ', trafficStats=
 ', type='
+', videoMimeType='
 '-value : '
 '. Assuming AES-CTR crypto mode.
 '. Use 'allowStructuredMapKeys = true' in 'Json {}' builder to convert such maps to [key1, value1, key2, value2,...] arrays.
@@ -251,6 +253,7 @@
 ) must be less than or equal to EndTimeUs(
 ) not supported.
 ) old top_message =
+) reconfiguration
 ) state=
 ) to cueText.length() (
 ) to ipaddress:
@@ -404,6 +407,8 @@
 , audioBufferSize=
 , audioBuffers=
 , audioBytes=
+, audioFormat=
+, audioMimeType='
 , audioObjectType=
 , audioProfiles=
 , audioPts=
@@ -447,6 +452,7 @@
 , bitDepthLumaMinus8=
 , bitDepthLumaMinus8PaddingBits=
 , bitrate=
+, bitrateMode=1, profile=-1, level=-1, iFrameIntervalSeconds=1.0, operatingRate=-1, priority=-1, repeatPreviousFrameIntervalUs=-1, maxBFrames=
 , bkg:
 , blocking =
 , blocking tasks =
@@ -541,6 +547,7 @@
 , component=
 , composition=
 , configDescriptorDeadBytes=
+, configurationFormat=
 , connectionState=
 , constantFrameRate=
 , container=
@@ -609,6 +616,7 @@
 , displayRotation=
 , displayVersion=
 , distance display unit:
+, distinct=
 , does not match actual size
 , dormant =
 , dpi:
@@ -645,6 +653,7 @@
 , endedAt=
 , energyIsLow:
 , erHvxcExtensionFlag=
+, error code: 0x
 , error code=
 , error message=
 , error=
@@ -967,6 +976,8 @@
 , now =
 , now=
 , numAssets=
+, numBidirectionalTemporalLayers=
+, numNonBidirectionalTemporalLayers=
 , numOfSubFrame=
 , numTemporalLayers=
 , num_nals=
@@ -1104,6 +1115,8 @@
 , remainingSamplesInChunk
 , remainingTimestampDeltaChanges
 , remote is
+, renderAvgMs=
+, renderMaxMs=
 , rendered
 , renderer=
 , replace=
@@ -1203,6 +1216,7 @@
 , sizeOfInstance=
 , sizes=
 , slConfigDescriptor=
+, source:
 , source=
 , sourceDurationMs=
 , sourceExtension=
@@ -1419,6 +1433,7 @@
 . New
 . Notification will use default color.
 . Old state removed, new added
+. Please call putChannelMixingMatrix() with the appropriate matrix.
 . Please read KDoc to 'handleFatalException' method and report this incident to maintainers
 . Please refer to 'flow' documentation or use 'flowOn' instead
 . Please update the Kotlin standard library.
@@ -1620,6 +1635,8 @@
 >-element found: attribute '
 >-element is not found!
 >>> WebRTC <<<
+@UNSET
+A 4x4 transformation matrix must have 16 elements
 A TON Connect operation is already in progress
 A TON Connect request is already open
 A capella
@@ -1633,6 +1650,7 @@ A frame has an unknown opcode: 0x
 A frame is already pending, dropping frame.
 A non-control frame was detected although the existing continuation had not been closed.
 A null value was passed to recordException. Ignoring.
+A polygon must have at least 3 vertices.
 A problem occurred while reading the Crashlytics log file.
 A required meta-data tag in your app's AndroidManifest.xml does not exist. You must have the following declaration within the <application> element: <meta-data android:name="com.google.android.gms.version" android:value="@integer/google_play_services_version" />
 A selectable list cannot be empty
@@ -1748,6 +1766,7 @@ APPLY PTS
 ATTACH DATABASE "
 AVI Header List not found
 AXON 7 mini
+Abort: no output sample written in the last
 Accept exceeded fixed size of %d
 AccessibilityActionCompat:
 Acid Jazz
@@ -1791,6 +1810,7 @@ Algorithmic Synthesis and Audio FX
 All products must have the same package name.
 All products should be of the same product type.
 All products should have same ProductType.
+All track formats have already been added.
 Already attached
 Already attached to lifecycleOwner
 Already connected or not opted into auto reconnection.
@@ -1880,6 +1900,8 @@ Arrays already allocated
 Arrow 2
 Art Rock
 Artboard Outlines
+Asset loader error
+AssetLoader instances must provide at least 1 track.
 AssistantGo app com.google.android.apps.assistant installed:
 AssistantGo signed status
 AssumedMaxChannelAdjustment:
@@ -1902,6 +1924,7 @@ Attempted to bind to a service in a STOPPED package.
 Attempted to call failure callbacks in CONNECTION_MODE_NONE. Callbacks should be disabled via GmsClientSupervisor
 Attempted to call success callbacks in CONNECTION_MODE_NONE. Callbacks should be disabled via GmsClientSupervisor
 Attempted to create decoder for unsupported MIME type:
+Attempted to load a Bitmap from unsupported MIME type:
 Attempted to switch to unknown camera device
 Attempting to add fragment
 Attempting to enable or disable nonexistent NoiseSuppressor.
@@ -1923,11 +1946,20 @@ Attributes incorrectly present on end tag
 Audio Devices:
 Audio State:
 Audio State: audio mode:
+Audio and video cannot both be removed
+Audio can not be modified to match downstream format
 Audio channel count constraints cannot be applied without reference to Context. Build the track selector instance with one of the non-deprecated constructors that take a Context argument.
 Audio codec error
 Audio configuration has not yet been verified
+Audio error:
+Audio format mismatch - channelCount:
+Audio format mismatch - initializationData.
+Audio format mismatch - sampleMimeType:
+Audio format mismatch - sampleRate:
 Audio format not supported:
 Audio input has no remaining value.
+Audio mixer already configured.
+Audio mixer is not configured.
 Audio recording permission is not granted
 Audio sample size mismatch. stsd sample size:
 Audio sink error
@@ -1935,6 +1967,7 @@ Audio theatre
 AudioAttributesCompat: audioattributes=
 AudioCapabilities from the AudioSink are null, using default stereo output layout.
 AudioDevice: type=
+AudioGraphInput (sourceId=
 AudioManager#getActiveRecordingConfigurations() requires N or higher
 AudioOutput write failed:
 AudioRecord read failed:
@@ -1995,6 +2028,8 @@ BIOMETRIC_STRONG | DEVICE_CREDENTIAL
 BIOMETRIC_WEAK | DEVICE_CREDENTIAL
 BOC integer overflow
 BRAVIA 4K 2015
+BT.2020 HLG OpenGL output isn't supported.
+BT.2020 PQ OpenGL output isn't supported.
 BUG: empty/null token!
 Back Stack Index:
 Back Stack:
@@ -2080,6 +2115,7 @@ Binding to service
 Binding to the service in the Play Store has failed. This can be due to having an old Play Store version installed on the device. Ask the user to update Play Store.
 Bitmap decoder rejected image
 Bitmap is not valid
+Bitmap queued but no timestamps provided.
 Bits size does not equal capacity
 Black Metal
 Block ID too large
@@ -2182,6 +2218,7 @@ Calling getViewModelStore() before a Fragment reaches onCreate() when using setM
 Calling onBackPressed via onBackPressed callback
 Calling play() omitted due to COMMAND_PLAY_PAUSE not being available. If this play command has started the service for instance for playback resumption, this may prevent the service from being started into the foreground.
 Calling popBackStackImmediate via onBackPressed callback
+Calling this method is not allowed when renderFramesAutomatically is enabled
 Calling updateData inside updateData on the same DataStore instance is not supported since updates made in the parent updateData call will not be visible to the nested updateData call. See https://issuetracker.google.com/issues/241760537 for details.
 Camera
 Camera access exception
@@ -2236,6 +2273,8 @@ CameraView start init gl
 CameraView stop audio encoding because of stoped video recording at
 CameraView video record not yet started
 Camo Green
+Can not add source. MixerFormat=
+Can not mix to this AudioFormat.
 Can not parse language tag: [en-Latn]
 Can not perform this action after onSaveInstanceState
 Can not readByte more then 64 bit
@@ -2276,6 +2315,7 @@ Can't find activity to handle intent; ignoring
 Can't find package
 Can't get the number of an unknown enum value.
 Can't handle drop: no activity: view=
+Can't identify Dolby vision profile
 Can't ignoreCase() since '%s' and '%s' encode different values
 Can't insert content from IME; requestPermission() failed
 Can't interpolate between two incompatible pathData
@@ -2476,13 +2516,17 @@ ClockReferenceStream - defined in ISO/IEC JTC1/SC29/WG11 - CODING OF MOVING PICT
 Closed all previously open sessions.
 Closing task for report:
 Cobalt Blue
+Codec exception:
 Codec max resolution adjusted to:
+Codec string is null for Dolby Vision format.
 CodecId is missing in TrackEntry element
 CodedInputStream encountered a malformed varint.
 CodedInputStream encountered an embedded string or message which claimed to have negative size.
 CodedOutputStream was writing to a flat byte array and ran out of space (pos
 CodedOutputStream was writing to a flat byte array and ran out of space.
 CodedOutputStream was writing to a flat byte array and ran out of space.:
+Coefficient array length is invalid.
+Coefficient at index
 Cold app start detected
 CollectForDebugParcelable[skipPersistentStorage:
 Collecting Effects
@@ -2508,6 +2552,7 @@ Completed exception processing. Invoking default exception handler.
 Completer object has been garbage collected, future will fail soon
 Components are not allowed to depend on interfaces they themselves provide.
 CompositeGoogleApiClient should not be used without any APIs that require sign-in.
+Composition must have at least one non-looping sequence.
 Conditional create failed, failure:
 Config frame generated. Offset:
 Config key
@@ -2607,10 +2652,12 @@ Could not find method setClipToScreenEnabled() on PopupWindow. Oh well.
 Could not find method setEpicenterBounds(Rect) on PopupWindow. Oh well.
 Could not find method setTouchModal() on PopupWindow. Oh well.
 Could not find package:
+Could not find required lib-effect dependencies.
 Could not find resources: %d %d %d
 Could not find the </DATA> tag. Skipping LA_URL workaround.
 Could not find the matching GroupRouteController. routeId=
 Could not find voice search activity
+Could not generate silent audio because duration is unknown.
 Could not get applicationInfo from package:
 Could not get fingerprint hash for package:
 Could not get input trace in application exit info:
@@ -2662,6 +2709,7 @@ Could not retrieve WindowInsets(Rect) constructor
 Could not retrieve WindowInsets.CONSUMED field
 Could not retrieve metadata, returning empty list of registrars.
 Could not retrieve metadata, returning empty list of transport backends.
+Could not retrieve required duration for EditedMediaItem %s
 Could not retrieve sdk flags, continuing with defaults:
 Could not retrieve value from Resources#mDrawableCache
 Could not retrieve value from Resources#mResourcesImpl
@@ -2728,6 +2776,7 @@ Crashlytics will not record uncaught exception; null thread
 Crashlytics will not record uncaught exception; null throwable
 Create Credential request is unsupported, not password or publickeycredential
 Create Result returned from framework:
+Create a OpenGL context first or run the GL methods on an OpenGL thread.
 Create a new ApplicationAnalyticsSession based on CastSession
 Create new camera1 session on camera
 Create new camera2 session on camera
@@ -2740,6 +2789,7 @@ Created class:
 Created new Crashlytics installation ID:
 Created object:
 Creating GlShader
+Creating a self loop in the chain: %s
 Creating an asynchronous MediaCodec adapter for track type
 Creating dialog for Google Play services availability issue. ConnectionResult=
 Creation or initialization of audio recorder failed.
@@ -2831,12 +2881,15 @@ Decoder failed:
 Decoder format changed:
 Decoder init failed:
 Decoder init failed: [
+Decoding 8k is not supported on this device.
+Decoding HDR is not supported on this device.
 Deep Blue
 Deep Cyan
 Deep Violet
 Default FirebaseApp failed to initialize because no default options were found. This usually means that com.google.gms:google-services was not applied to your gradle project.
 Default FirebaseApp has not been initialized. Skip logging event to GA.
 Default FirebaseApp is not initialized in this process
+Default channel mixing coefficients for
 Default instance must be immutable.
 Default value will be used.
 DefaultDrmSession accessed on the wrong thread. Current thread:
@@ -2846,6 +2899,7 @@ DefaultExecutor was shut down. This error indicates that Dispatchers.shutdown() 
 DefaultTeXFont.xml: a <Char>-element has an unknown child element '
 DefaultTeXFont.xml: the default text style mapping '
 DefaultTrackSelector is accessed on the wrong thread.
+DefaultVideoFrameProcessor only supports GlEffects
 Deferring native open session:
 Delay for:
 Deleted corrupt file:
@@ -3002,6 +3056,7 @@ Does not contain segment
 Does not support any other color space than I420 or I420mpeg2
 Does not support odd width or height
 Does not support uneven width or height
+Dolby Vision profile and level is not found.
 Don't call JavaDataStorage.edit() from within an existing edit() callback. This causes deadlocks, and is generally indicative of a code smell. Instead, either pass around the initial `MutablePreferences` instance, or don't do everything in a single callback.
 Don't know how to calculate the frame size of non-NV21 image formats.
 Don't know how to handle message:
@@ -3029,6 +3084,7 @@ Drum & Bass
 Drum Solo
 Drum fără nume
 DtvCcPacket ended prematurely; size is
+Dual camera
 Dump detailed stats
 Duplicate binding with the same ServiceConnection: %s, %s, %s.
 Duplicate character: %s
@@ -3104,6 +3160,7 @@ Enable Invoice Payment
 Enable adaptive browser colors
 Enable video qualities debug
 Encoded message contains too many code words, message too big (
+Encoding HDR is not supported on this device.
 Encoding not supported, ignored
 Encountered DTVCC_PACKET_DATA before DTVCC_PACKET_START
 Encountered WebP file with invalid chunk size
@@ -3143,7 +3200,10 @@ Error consuming purchase!
 Error copying resource contents to temp file:
 Error correction level must be between 0 and 8!
 Error creating AdBreakClipInfo:
+Error creating a new EGL Pbuffer surface
+Error creating a new EGL surface
 Error creating file in no backup dir:
+Error creating file output stream
 Error creating marker:
 Error creating remote native handle
 Error creating the temporary TeXFormula '
@@ -3151,6 +3211,8 @@ Error creating the temporary command '
 Error decoding (see logcat).
 Error deserializing rollouts state.
 Error deserializing user metadata.
+Error destroying context
+Error destroying surface
 Error during reconnection attempt:
 Error encoding AuthenticationExtensionsClientOutputs to JSON object
 Error encoding AuthenticationExtensionsCredPropsOutputs to JSON object
@@ -3173,9 +3235,10 @@ Error getting Firebase installation id.
 Error getting app version code.
 Error getting authentication token.
 Error handling uncaught exception
+Error in createEglContext
 Error in decoding CborValue from bytes
 Error in eglInitialize.
-Error in getDefaultEglDisplay, error code: 0x
+Error in getDefaultEglDisplay
 Error in getting height in \rule command !
 Error in getting kern in \kern command !
 Error in getting raise in \raisebox command !
@@ -3201,6 +3264,7 @@ Error loading optional module %s
 Error locator degree does not match number of roots
 Error logging Session Start event to DataTransport:
 Error looping video
+Error making context current
 Error making request:
 Error not sent to client. Client is not awaiting a result.
 Error not sent to client. User is confirming their device credential.
@@ -3220,7 +3284,15 @@ Error parsing vorbis codec private
 Error preloading model resource
 Error printing proto:
 Error processing scroll; pointer index for id
+Error querying decoders
 Error reading file
+Error releasing GL Program
+Error releasing GL objects
+Error releasing GL resources
+Error releasing GlObjectsProvider
+Error releasing context
+Error releasing shader program
+Error releasing thread
 Error resetting (see logcat).
 Error resolution was canceled by the user, original error message:
 Error resolving target intent service, skipping classname enforcement. Resolved service was:
@@ -3234,12 +3306,14 @@ Error sleeping during reconnection attempt:
 Error starting incall activity
 Error starting pending intent!
 Error starting permission activity
+Error terminating display
 Error transforming MediaLoadRequestData into JSONObject
 Error trying to decode SkuDetails.
 Error when communicating with the Firebase Installations server API. HTTP response: [%d %s: %s]
 Error while calling setExclusiveCheckable
 Error while checking earpiece!
 Error while closing settings cache file.
+Error while configuring mixer
 Error while creating a VideoInfo instance from JSON
 Error while creating an AdBreakClipInfo from JSON
 Error while creating an AdBreakClipInfo from JSON:
@@ -3252,6 +3326,7 @@ Error while eglMakeCurrent
 Error while parsing Base64 encoded string:
 Error while parsing timestamp in GCM event
 Error while parsing use_device_time in GCM event
+Error while registering input
 Error writing video to disk
 Error:
 Error: Final position of the spring must be set before the animation starts
@@ -3261,8 +3336,11 @@ Estrada sem nome
 Every 5 minutes
 Every message you send in this chat will be rewritten with these settings.
 Every minute
+Exactly one SampleExporter can be added for each track type.
 Exactly one of sessionCommand and playerCommand should be set
 Exceeded cutoff limit for max depth of cbor value
+Exception caught by default BaseGlShaderProgram errorListener.
+Exception caught by errorListener.
 Exception closing microphone pipe
 Exception during lenientFormat for
 Exception happened while accessing MediaSession.mCallback.
@@ -3335,6 +3413,7 @@ Expected object header. Got 0x
 Expected one JSON data parameter
 Expected one JSON transaction parameter
 Expected one root cell
+Expected only 1 byte array of initialization data for IAMF codec, but found %s.
 Expected positive parallelism level, but got
 Expected size
 Expected size must be >= 0
@@ -3343,7 +3422,9 @@ Expected theme to define listPreferredItemHeight.
 Expected thread:
 Expected to be true
 Expected valid boolean literal prefix, but had '
+Expecting 4 plane parameters
 Expecting menu, got
+Export error after export ended
 Extension bit is set in signal byte
 External offer dialog finished with resultCode:
 External offer flow finished with billing responseCode:
@@ -3394,10 +3475,11 @@ Failed to call newCastContextImpl
 Failed to call observer method
 Failed to check device credential. Client FragmentActivity not found.
 Failed to check feature availability
-Failed to check for beta update at null received:
+Failed to check for beta update at https://telegram.org/dl/android/apk-public-beta.json received:
 Failed to check if camera2 is supported
 Failed to close file output stream
 Failed to close key/value metadata file.
+Failed to close output stream
 Failed to close rollouts state file.
 Failed to close settings writer.
 Failed to close user metadata file.
@@ -3454,6 +3536,7 @@ Failed to find FourCC VC1 initialization data
 Failed to find configured root that contains
 Failed to find font-family tag
 Failed to find package
+Failed to finish writing data
 Failed to get FIS auth token
 Failed to get Google certificates from remote
 Failed to get WebRTC class loader.
@@ -3563,6 +3646,7 @@ Failed to release legacy image labeler.
 Failed to release placeholder surface
 Failed to release subject segmenter
 Failed to release thin image labeler.
+Failed to remove texture frames
 Failed to remove user route
 Failed to rename
 Failed to render output buffer to surface: decoder is not initialized.
@@ -3600,12 +3684,14 @@ Failed to start resolution intent
 Failed to start resolution intent.
 Failed to start resolution intent. This may occur when resolving Google Play services connection issues on emulators with Google APIs but not Google Play Store.
 Failed to start service while in background:
+Failed to stop the MediaMuxer
 Failed to sync file output stream
 Failed to sync topics. Won't retry sync.
 Failed to truncate counter file
 Failed to update config values:
 Failed to update the DRM session, releasing the codec instead.
 Failed to validate ID3 tag with majorVersion=
+Failed to write sample for presentationTimeUs=
 Failed to write to file
 Failed trying to get analytics data from Intent extras.
 Failed writing
@@ -3664,6 +3750,7 @@ FirebaseApp name
 FirebaseApp was deleted
 FirebaseCrashlytics component is not present.
 FirebaseInitProvider ProviderInfo cannot be null.
+First NALU in csd-0 is not the VPS.
 First frame does not start with sync code.
 First image does not contain valid size information
 First listener, subscribing to frame callbacks
@@ -3682,10 +3769,12 @@ FontRequest {mProviderAuthority:
 Force Forum Tabs
 Force TCP
 Force performance class
+Forcing EOS after missing
 Forcing passive route discovery on a low-RAM device, system performance may be affected. Please consider using CALLBACK_FLAG_REQUEST_DISCOVERY instead of CALLBACK_FLAG_FORCE_DISCOVERY.
 Forget all hints
 Forgot password
 Format /topics/topic-name is deprecated. Only 'topic-name' should be used in
+Format changes are not supported.
 Format exceeds selected codec's capabilities [
 Format:
 Format: Start, End, ReadOrder, Layer, Style, Name, MarginL, MarginR, MarginV, Effect, Text
@@ -3759,8 +3848,10 @@ GPU:
 GROUP CALL UPDATES QUEUE PROCEED - OK
 GSA app com.google.android.googlequicksearchbox installed:
 GSA signed status
+Gainmaps not supported under API 34.
 Gamma 2.2
 Gap
+Gaps can not be transmuxed.
 Garage Rock
 General MIDI
 Generate Invite Link
@@ -3815,6 +3906,7 @@ GridLayoutManager does not support stack from end. Consider using reverse layout
 Group Stickers
 Guess why Half-Life 3 was never released.
 Gunship Green
+HDR input is not supported.
 HDR source size
 HEVC Coding
 HEVC config
@@ -3892,6 +3984,7 @@ Id cannot be QueueItem.UNKNOWN_ID
 Id has changed for
 Identity credential is not supported by FingerprintManager.
 Idle worker keep alive time
+If the first item in the sequence is a Gap, then forceAudioTrack or forceVideoTrack flag must be set
 If you provide an interpolator, you must set a positive duration
 Ignore incoming command before initialization. pid=
 Ignored
@@ -4047,17 +4140,20 @@ Initializing Firebase Sessions 3.0.8.
 Initializing VoIPEglRenderer
 Initiate binding to the service.
 Input Array of elements is too big, cutting off.
+Input buffer can not be queued after the input stream has ended.
 Input buffer size:
 Input byte array has incorrect ending byte at
 Input byte array has wrong 4-byte ending unit
 Input byte[] should at least have 2 bytes for base64 bytes
 Input channel count (
+Input channel count must be positive.
 Input does not start with the #EXTM3U header.
 Input must be either a Surface or SurfaceTexture
 Input must be either a SurfaceHolder or SurfaceTexture
 Input sample rate overridden to:
 Input size update was interrupted
 Input string is empty or null
+Input type not registered: %s
 Input/Output sample rate overridden to:
 InputImage width and height should be at least 32!
 Install IDs:
@@ -4090,6 +4186,8 @@ Internal error occurred. Please see logs for detailed information
 Internal error with the back stack records
 Internal error: OnRecreation should be registered only on components that implement ViewModelStoreOwner
 Internal error: failed to encode "
+Internal thread is dead.
+Interrupted when waiting for MediaCodec frames to arrive.
 Interrupted while downloading image, showing notification without it
 Interrupted while waiting for awaitEvenIfOnMainThread task continuation executor to shut down. Requesting immediate shutdown.
 Interrupted while waiting for the write to disk to complete.
@@ -4111,6 +4209,7 @@ Invalid BOC size
 Invalid C0 command:
 Invalid C1 command:
 Invalid Car App API level received:
+Invalid Dolby Vision codec string:
 Invalid EPK3 record
 Invalid EPK3 record count
 Invalid Expiration Timestamp.
@@ -4130,6 +4229,8 @@ Invalid ID for offset-based ZoneId:
 Invalid ID for region-based ZoneId, invalid format:
 Invalid ID3 identifier:
 Invalid NAL length
+Invalid NAL units
+Invalid Nal units
 Invalid PatternItem: type=
 Invalid Publishable Key: You are using a secret key to create a token, instead of the publishable one. For more info, see https://stripe.com/docs/stripe.js
 Invalid Publishable Key: You must use a valid publishable key to create a token. For more info, see https://stripe.com/docs/stripe.js.
@@ -4211,6 +4312,7 @@ Invalid field 'InstantSeconds' for get() method, use getLong() instead
 Invalid field 'MicroOfDay' for get() method, use getLong() instead
 Invalid field 'NanoOfDay' for get() method, use getLong() instead
 Invalid field 'ProlepticMonth' for get() method, use getLong() instead
+Invalid file size = %s
 Invalid first Ifd offset:
 Invalid float size:
 Invalid font-size: '
@@ -4264,6 +4366,7 @@ Invalid pointerId=
 Invalid prepared message count
 Invalid program cache
 Invalid purchase token.
+Invalid range:
 Invalid rating style (
 Invalid recording time origin
 Invalid response to one way request
@@ -4326,6 +4429,7 @@ JNI Zero internal error: if the pointer is 0, it should be converted to null
 JNI Zero multiplexing hashes do not align. Native:
 JPEG segment:
 JSON Parse error
+JSON conversion failed.
 JSON input:
 JSON nests too deep
 Jade Green
@@ -4469,6 +4573,7 @@ MB in
 MB, over
 MB: the engine stops
 MEMORY_LEAK observer
+MIME type not supported
 MIUI: no permission to show when locked but the screen is locked. ¯\_(ツ)_/¯
 MM-dd HH:mm:ss
 MM-dd HH:mm:ss.SSS
@@ -4532,8 +4637,10 @@ Media encoder release exception
 Media encoder release failed
 Media encoder release timeout
 Media encoder stop failed
+MediaCodec error
 MediaCodecList API didn't list secure decoder for:
 MediaInfo and MediaQueueData should not be both null
+MediaItem duration required for sequence looping could not be extracted.
 MediaMetricsService unavailable.
 MediaRouteDescriptor{ id=
 MediaRouteProviderDescriptor{ routes=
@@ -4619,6 +4726,7 @@ Missing ton_addr item
 Missing wake lock permission, service start may be delayed
 Missing wallet icon texture
 Missing wallet login request data
+Mixing different ColorInfos is not supported.
 MlKitContext can not be null
 MlKitContext has been deleted
 MlKitContext has not been initialized
@@ -4675,6 +4783,7 @@ Must set unregister function
 Must specify at least one namespace
 Mutated drawable is not the same instance as the input.
 Mutating immutable message:
+Muxer error
 Mystic Pearl
 N: Name="
 NULL ROTATION
@@ -4734,6 +4843,8 @@ No EGLSurface - can't swap buffers
 No ExternalConverterFactory set !
 No IP addresses found
 No IntentSenders were started for
+No MIME type is supported by both encoder and muxer.
+No MIME type is supported by both encoder and muxer. Requested HDR colorInfo:
 No MediaStreamTrack specified for addTransceiver.
 No MediaStreamTrack specified in addTrack.
 No MediaType specified for addTransceiver.
@@ -4749,11 +4860,13 @@ No activity
 No activity found to launch app
 No adapter attached; skipping layout
 No audio frame
+No audio media codec found
 No audio track found in source
 No authority:
 No available text sizes to choose from.
 No cached result cursor holder
 No cached settings data found.
+No call to setSamplerTexId() before bind.
 No camera to switch to.
 No cameras attached.
 No cancellationSignal found
@@ -4763,6 +4876,7 @@ No crash reports are available to be sent.
 No cryptoObject found
 No data bytes provided
 No date time pattern for locale:
+No decoders for format
 No delegate creator registered.
 No encoder for
 No enum constant com.google.zxing.oned.Code128Writer.MinimalEncoder.Latch.
@@ -4790,6 +4904,7 @@ No mapping found for the symbol '
 No mapping found for the text style '
 No method
 No minidump data found for session
+No mixing matrix set for input channel count=
 No more WebSocket frame from the server.
 No native core present
 No need to notify transferred if the transfer type is unknown
@@ -4815,6 +4930,7 @@ No response set.
 No result cursor
 No rich message copied
 No seed set
+No sequence header available.
 No shared EglBase.Context. Encoders will not use texture mode.
 No start tag found
 No such camera:
@@ -4858,10 +4974,12 @@ Not a JPEG:
 Not a binary PGM (P5), got:
 Not a built-in time zone:
 Not a sign in API
+Not a video MIME type: %s
 Not active connection
 Not all bits consumed:
 Not all priorities have been configured
 Not allowed.
+Not an audio MIME type: %s
 Not bool value!
 Not completed
 Not connected to device
@@ -4996,6 +5114,8 @@ OnBackPressedCallback enabled=
 OnBackPressedCallback for FragmentManager
 One of either RECEIVER_EXPORTED or RECEIVER_NOT_EXPORTED is required
 One of the API components you attempted to connect to is not available.
+Only 32-bit composition offset is allowed
+Only 32-bit sample duration is allowed
 Only 8-bit PGM supported (maxval=255), got:
 Only Bitmap.Config.ALPHA_8 is supported
 Only String keys are currently supported in maps, got %s of type %s instead.
@@ -5010,6 +5130,7 @@ Open camera
 Open camera failed on camera index
 OpenGL ES 3
 OpenGL ES 3.
+OpenGL ES 3.0 context support is required for HDR input or output.
 OpenGL ES version
 Opening a new session with ID
 Opening camera
@@ -5024,18 +5145,21 @@ OpusDred: no weights after 2000 ms, the call starts without DRED
 OpusDred: no weights:
 OpusDred: weights saved
 Order of dexfiles in metadata did not match baseline
+Orientation=
 Out of bound index with offput: 0 and length:
 Out of limit
 Out of range: %s
 OutOfMemory error loading stream
 OutOfMemoryError occurred during a trial to allocate a memory area for a frame's payload:
 Output channel count (
+Output channel count must be positive.
 Output directory is not writable:
 Output generation is missing
 Output listener is required
 Output must be 2 or 1 channels
 Output resolution is required
 Output sample rate overridden to:
+Output surface and size not set, dropping frame.
 Output thread slow to stop delivering frames
 Overlap
 Overread allowed size end=
@@ -5050,6 +5174,7 @@ PENDING, info=[
 PIN must not be empty
 PIN must not be longer than 12 characters
 POST INIT APP
+PPS data not found in csd1 for avcC box.
 PRAGMA busy_timeout = 2000
 PRAGMA journal_mode = WAL
 PRAGMA journal_size_limit = -1
@@ -5281,6 +5406,7 @@ Pending callback not found for control request.
 Pending purchases for one-time products must be supported.
 Percentages must end with %
 Period release failed.
+Period updating end positions not supported, %s!=%s
 Permission
 Permission present on component
 Permission request for permissions
@@ -5369,6 +5495,7 @@ Preview SurfaceTexture was destroyed
 Preview file is unavailable
 Previous sessions could not be finalized.
 Previous wallet send is still unresolved
+Primary track can only be queried after all tracks are added.
 Primitive descriptor does not have elements
 PriorityMapping is missing known Priority value
 Problem closing file
@@ -5435,6 +5562,7 @@ QrShare: exportNoPaidMessagesToken
 QrShare: setShareTheme
 Query product details with developer specified account is not supported.
 Query product details with serialized docid is not supported.
+Querying codecs failed
 Querying owned items, item type:
 Querying product details is not supported.
 Queue size:
@@ -5504,8 +5632,10 @@ Refreshed FCM token:
 Regular camera fallback is unavailable
 Release
 Release on output thread done
+Release timed out. OpenGL resources may not be cleaned up properly.
 Releasing MediaCodec on output thread
 Releasing done.
+Releasing the player timed out.
 Reload app config
 Remote
 Remote account accessor probably died
@@ -5530,6 +5660,7 @@ Rename failed!
 Rendered texture metadata was null in onTextureFrameAvailable.
 Replacing existing SurfaceTextureListener.
 ReplayGain Xing/Info: peak=
+Replaying when enableReplayableCache is set to false
 ReplyQuote.checkEdit: message is null
 ReplyQuote.checkEdit: rich message is null
 ReplyQuote.checkEdit: start/end are invalid (
@@ -5659,6 +5790,7 @@ SNTP: Unsynchronized server
 SNTP: Untrusted mode:
 SNTP: Untrusted stratum:
 SNTP: Zero transmitTime
+SPS data not found in csd0 for avcC box.
 SSL PROTOCOL FAILURE:
 ST2084 PQ
 STALE final ignored (current
@@ -5673,6 +5805,7 @@ SafeAtomicHelper is broken!
 Saiz sample count
 Sample MIME type is null.
 Sample rate is set to
+Samples can not be written after writing a sample with MediaCodec.BUFFER_FLAG_END_OF_STREAM flag
 Satin Gold
 Save the ApplicationAnalyticsSession to SharedPreferences %s
 Saved state of
@@ -5765,6 +5898,7 @@ Set up output switcher flags: %b (from module), %b (from CastOptions)
 SetRouteDiscovery for
 Setting Route Discovery for appIds:
 Setting clientState from
+Setting foreground mode timed out.
 Setting listener to
 Setting the API options is required.
 Setting thumbnail attributes with offset:
@@ -5777,6 +5911,7 @@ Settings response
 Settings response code was:
 Shamrock Green
 Shape type must be in range from 0 to
+Shifting first video timestamp from
 Shortcut must have a non-empty label
 Shortcut must have an intent
 ShortcutInfoCompatSaver started with an exceptions
@@ -5797,6 +5932,7 @@ Silav li wir
 Silnice bez názvu
 Silver Blue
 Single path segment is not a resource ID:
+SingleInputVideoGraph does not use VideoCompositor, and therefore cannot apply VideoCompositorSettings
 Site key invalid
 Size read is invalid start=
 Sizes don't match
@@ -5857,6 +5993,7 @@ Sound Track
 Source error
 Source file has no required tracks
 Source file has no video track
+Source not found.
 Source subfield
 Source track disappeared
 Southern Rock
@@ -6023,6 +6160,7 @@ Switch Backend
 Switch to dark theme
 Switch to day theme
 Switching Protocols
+Switching to MUXER_MODE_APPEND will fail.
 Symphonic Rock
 Sync frame generated
 System property '
@@ -6070,6 +6208,7 @@ Texture frame captured but camera is no longer running.
 Texture height must be positive, but was
 Texture size has not been set.
 Texture width must be positive, but was
+Textures are all in use. Please release in-use textures before calling useTexture.
 ThanosEffect, compile fragment shader error:
 ThanosEffect, compile vertex shader error:
 ThanosEffect, link program error:
@@ -6091,6 +6230,7 @@ The API is not supported - this API with the specified parameters is not intende
 The Activity's LayoutInflater already has a Factory installed so we can not install AppCompat's
 The Android Credential Manager has failed unexpectedly.
 The Crashlytics build ID is missing. This occurs when the Crashlytics Gradle plugin is missing from your app's build configuration. Please review the Firebase Crashlytics onboarding instructions at https://firebase.google.com/docs/crashlytics/get-started?platform=android#add-plugin
+The EXT_YUV_target extension is required for HDR editing input.
 The Fragment
 The Google Play services resources were not found. Check your project configuration to ensure that the resources are included.
 The HOST string is present but empty
@@ -6112,6 +6252,7 @@ The accent TeXFormula represents a single symbol with the name '
 The action must not be a standard action
 The action must use a ParkedOnlyOnClickListener
 The activity must be a subclass of FragmentActivity
+The additional rotation cannot be changed after adding track formats.
 The analytics session doesn't match the application ID %s
 The analytics session doesn't match the receiver session ID %s.
 The analytics session is null when matching with application ID.
@@ -6121,6 +6262,8 @@ The android.media.metadata.DURATION key cannot be used to put a long
 The android:onClick attribute cannot be used within a restricted context
 The application is not licensed to the user.
 The application's PagerAdapter changed the adapter's contents without calling PagerAdapter#notifyDataSetChanged! Expected adapter item count:
+The asset loader has no audio or video track to output.
+The asset loader has no audio or video track to output. Try setting an image duration on input image MediaItems.
 The auto-size step granularity (
 The bytes saved do not match expectation. actual=
 The calling app UID (user id) does not match the one from Package Manager. Something is wrong (possibly an attack). Non-actionable.
@@ -6132,6 +6275,7 @@ The color definition must have four components !
 The color definition must have three components !
 The color model is incorrect !
 The completer object was garbage collected - this future would otherwise never complete. The tag was:
+The composition must contain at least one EditedMediaItemSequence.
 The connection to Google Play services was lost
 The current state of the WebSocket is not CREATED.
 The current user profile is restricted and could not use authenticated features.
@@ -6155,6 +6299,7 @@ The given timeout value is negative.
 The group ID
 The host part is empty.
 The index for Segment.onCancellation(..) is broken
+The initialization data of the newly added track format doesn't match appendVideoFormat.
 The list of SKUs can't be empty.
 The log tag cannot be null or empty.
 The macro \hline is only available in array mode !
@@ -6177,6 +6322,8 @@ The pathway ID (
 The payload length of a frame exceeds the maximum array size in Java.
 The payload length of a frame is invalid.
 The payload size of a control frame exceeds the maximum size (125 bytes):
+The preceding MediaItem does not contain any audio track. If the sequence starts with an item without audio track (like images), followed by items with audio tracks, then EditedMediaItemSequence.Builder.experimentalSetForceAudioTrack() needs to be set to true.
+The preceding MediaItem does not contain any video track. If the sequence starts with an item without video track (audio only), followed by items with video tracks, then EditedMediaItemSequence.Builder.experimentalSetForceVideoTrack() needs to be set to true.
 The prefix must not be null
 The program has been released
 The protocol contained in the Sec-WebSocket-Protocol header is not supported:
@@ -6184,10 +6331,12 @@ The provided cloud project number is invalid. Use the cloud project number which
 The provided context did not have an application context.
 The provided request hash is too long. The request hash length must be less than 500 bytes. Retry with a shorter request hash.
 The region must fit inside the matrix
+The requested video encoding format is not supported.
 The restore credential internal service had a failure.
 The restored ApplicationAnalyticsSession is not valid, create a new one.
 The scheme part is empty.
 The selected item index (
+The sequence must contain at least one EditedMediaItem.
 The service for
 The set of available pathway IDs is inconsistent among variant redundant groups
 The set of available pathway IDs of a rendition redundant group is inconsistent with variant redundant groups
@@ -6205,6 +6354,8 @@ The task was rejected, the handler underlying the dispatcher '
 The telegram.org proof domain is reserved for wallet import
 The time zone short name can not be null or empty
 The token
+The track count cannot be changed after adding track formats.
+The track count should be set before the formats are added.
 The tracks duration is bigger than Long.MAX_VALUE
 The uri must be set.
 The user must be signed in to make this API call.
@@ -6215,6 +6366,8 @@ There are more than one component
 There are multiple DataStores active for the same file:
 There is a transient error on the calling device. Retry with an exponential backoff.
 There is already a listener registered
+There is already a track of type %s
+There is already an export in progress.
 There is an unread token pending!
 There is no currently selected dynamic group route.
 There is no currently selected route. The media router has not yet been fully initialized.
@@ -6226,6 +6379,7 @@ There was an exception while unbinding service!
 There's no predefined TeXFormula with the name '
 There's no symbol with the name '
 This SubtitleParser.Factory doesn't support any formats.
+This VideoGraph supports only one input.
 This app has been built with an incorrect configuration. Please configure your build for VectorDrawableCompat.
 This call uses TCP which will degrade its quality.
 This can't happen.
@@ -6257,6 +6411,7 @@ This stopwatch is already stopped.
 This transaction is already being added to the back stack
 Thrash Metal
 Thread #
+Thread interrupted while waiting for executor service termination
 Thread:
 ThumbnailMetadata: presentationTimeUs=
 Tilt needs to be between 0 and 90 inclusive: %s
@@ -6279,6 +6434,7 @@ Timed out while trying to acquire the lock.
 Timed out while trying to open db.
 Timeout communicating with service.
 Timeout must be positive
+Timeout reached while waiting for latch to be unblocked.
 Timeout waiting for ServiceConnection callback
 Timestamp is not valid. Input seconds is too large. Seconds (%s) must be in range [-62,135,596,800, +253,402,300,799].
 Timestamp is not valid. See proto definition for valid values. Seconds (%s) must be in range [-62,135,596,800, +253,402,300,799]. Nanos (%s) must be in range [0, +999,999,999].
@@ -6296,6 +6452,8 @@ Token retrieval failed: null
 Token successfully retrieved
 TokenBindingStatus
 Toncenter returned an invalid transaction response
+Tone-mapping HDR is not supported on this device.
+Tone-mapping requested but not supported by the decoder.
 Too Many Requests
 Too large for unsigned long:
 Too many fonts
@@ -6311,6 +6469,7 @@ TopicsSyncTask's wakelock was already released due to timeout.
 Total bytes mismatch
 Total observers more than 1000, need check for memory leak.
 Track has no sample table size information
+Track id is invalid
 Trailing DEFLATE bytes
 Trailing comma before the end of JSON
 Trailing commas are non-complaint JSON and not allowed by default. Use 'allowTrailingCommas = true' in 'Json {}' builder to support them.
@@ -6319,12 +6478,14 @@ Transaction contains multiple decryptable comments
 Transaction has no encrypted comment
 Transaction hash is required
 Transaction not found
+Transcoding is required for track %s but MP4 edit list trimming is enabled. Disable mp4EditListTrimEnabled or ensure this track does not require transcoding.
 Transcription reply for msg_id=
 Transcription request sent, received final=
 Transcription update received, pending=
 Transfer amount must not be negative
 Transfer failed. requestedRoute=
 Transfer unavailable or request expired
+Transformer is accessed on the wrong thread.
 Transparent color is invalid
 Transport
 Transport backend '
@@ -6445,7 +6606,10 @@ Unable to initialize native Opus recorder
 Unable to initialize via reflection.
 Unable to instantiate fragment
 Unable to instantiate the dynamic class
+Unable to link PiP program:
 Unable to link program:
+Unable to link shader program:
+Unable to link turn program:
 Unable to load
 Unable to load image from URI:
 Unable to load image from path:
@@ -6517,6 +6681,7 @@ Uncaught exception will not be recorded by Crashlytics.
 Undefined color range
 Undefined color space
 Undefined color transfer
+Undefined timeout.
 Underrun detected! Increasing AudioTrack buffer size from
 Unexpected
 Unexpected Content-Length [
@@ -6547,12 +6712,15 @@ Unexpected character '%s' in input state [%s]
 Unexpected characters returned for
 Unexpected child seekToUs result.
 Unexpected decode error
+Unexpected duration change: old=%s, new=%s
 Unexpected encoding:
 Unexpected end
 Unexpected end of DN:
 Unexpected end of boolean literal
 Unexpected end of chunk data
 Unexpected end of document
+Unexpected end reason
+Unexpected error
 Unexpected error code
 Unexpected error creating extractor
 Unexpected error delivering message on external thread.
@@ -6591,6 +6759,7 @@ Unexpected response:
 Unexpected root reference
 Unexpected runtime error
 Unexpected saio entry count:
+Unexpected sampler type:
 Unexpected second root
 Unexpected size change. Configured
 Unexpected special floating-point value
@@ -6611,6 +6780,7 @@ Unexpected type for debug message:
 Unexpected waiter:
 Unexpected watermark atlas stride
 Unexpectedly reached end of file (EOF) in input state [%s]
+Unhandled format while adding source
 Unhandled indirect reference
 Unhandled input format:
 Unhandled video object layer shape
@@ -6627,7 +6797,9 @@ Unknown AV1 profile:
 Unknown AVC level:
 Unknown AVC profile:
 Unknown Dolby Vision level string:
+Unknown Dolby Vision level:
 Unknown Dolby Vision profile string:
+Unknown Dolby Vision profile:
 Unknown Error
 Unknown FourCC. Setting mimeType to video/x-unknown
 Unknown H263 level:
@@ -6737,11 +6909,13 @@ Unsupported
 Unsupported AC-4 DSI version:
 Unsupported BOC
 Unsupported BOC flags
+Unsupported Dolby Vision profile
 Unsupported ID3v2 version:
 Unsupported JS expression
 Unsupported MIME type:
 Unsupported Media Type
 Unsupported PCM bit depth:
+Unsupported PCM encoding:
 Unsupported URI scheme (
 Unsupported URI scheme for:
 Unsupported UTC timing scheme
@@ -6762,6 +6936,7 @@ Unsupported code set hint:
 Unsupported codec:
 Unsupported coding mode in DTS HD header:
 Unsupported color format:
+Unsupported color transfer:
 Unsupported color type:
 Unsupported colorFormat:
 Unsupported coreSbrFrameLengthIndex
@@ -6774,28 +6949,37 @@ Unsupported field: WeekBasedYear
 Unsupported field: WeekOfWeekBasedYear
 Unsupported floating point PCM bit depth:
 Unsupported form type:
+Unsupported format:
 Unsupported initial_display_delay_present_flag
 Unsupported injection:
+Unsupported input type
 Unsupported little endian PCM bit depth:
 Unsupported media rate.
 Unsupported message type:
 Unsupported meta version
+Unsupported metadata
 Unsupported obu_extension_flag
 Unsupported obu_type:
 Unsupported or damaged EPK3 header
 Unsupported or unrecognized wav file type.
+Unsupported orientation
 Unsupported package
 Unsupported primitive type:
+Unsupported profile
 Unsupported protection scheme type '
 Unsupported protocol redirect:
 Unsupported pssh version:
 Unsupported reason to unselect route
 Unsupported reduced_still_picture_header
 Unsupported reference clock code in DTS HD header:
+Unsupported sample MIME type %s
 Unsupported sampling rate
 Unsupported sampling rate index
 Unsupported scheme: %s
 Unsupported timing_info_present_flag
+Unsupported track format: %s
+Unsupported track type
+Unsupported track type:
 Unsupported type
 Unsupported unit:
 Unsupported version
@@ -6822,7 +7006,9 @@ User defined vibrateTimings is invalid:
 User messed up the notification channel; deleting it and creating a proper one
 User verification requirement
 User's name must not be empty.
+Using Kush Gauge bitrate
 Using OpenGL ES version
+Using bitrate from requested Format
 Using capture format:
 Using continuous video auto-focus.
 Using optical stabilization.
@@ -6839,6 +7025,7 @@ Valid sender address is required
 Value case is null.
 Value for
 Value is null for field:
+Value must be non-negative.
 Value must follow key in a map, index for key:
 Value not set.
 Value of type '
@@ -6864,7 +7051,12 @@ Video Track
 Video bitrate is required
 Video codec error
 Video encoder does not support
+Video format mismatch - height:
+Video format mismatch - rotationDegrees:
+Video format mismatch - sampleMimeType:
+Video format mismatch - width:
 Video format not supported:
+Video frame processing error
 Video qualities debug
 Video re-encoding failed
 Video re-encoding stalled
@@ -6876,6 +7068,7 @@ VideoCapturerDevice onDestroy: videoCapturer.stopCapture
 VideoCapturerDevice onStateChanged(
 VideoEncodingService timeout, type =
 VideoEncodingService: destroy video service
+VideoFrameProcessor configured for HDR output, but either received SDR input, or is on an API level that doesn't support gainmaps. SDR to HDR tonemapping is not supported.
 View
 View Holder 2:
 View should be fully attached to be ignored
@@ -7195,6 +7388,7 @@ appIdToRouteInfo has these appId route keys:
 appIdentifier must not be null
 appLocked =
 appQualitySessionId:
+appendVideoFormat must be present if and only if muxerMode is MUXER_MODE_MUX_PARTIAL.
 applicationId cannot be null
 applicationId:
 apply
@@ -7209,6 +7403,7 @@ approve session
 appx. %1$s per %2$s
 arch
 archive too large
+are not yet implemented.
 are required for type with serial name '
 args =
 args=
@@ -7219,6 +7414,7 @@ as
 as part of execPendingActions for actions
 as part of execSingleAction for action
 aspect=
+assetLoaderOutputFormat has to have a audio, video or image mimetype.
 at
 at a step
 at index
@@ -7374,6 +7570,7 @@ call failed
 call id
 call is null
 call pip: action
+call setBuffer before bind
 call to 'resume' before 'invoke' with coroutine
 callIShouldHavePutIntoIntent=
 callStateIsIdle=
@@ -7407,6 +7604,7 @@ camera dual-active disabled: reason=
 camera dual-active fallback: reason=
 camera dual-active fallback: reason=GL pipeline initialization failed, error=
 camera dual-active fallback: reason=standby device
+camera dual-active pair not advertised, trying: concurrentSets=
 camera error
 camera error: id=
 camera facing requested:
@@ -7614,6 +7812,7 @@ compression completed time=
 compressionsCount =
 computeExpectedState() of
 conType=
+configure must be called first
 configureDeviceForCall, route to set =
 confirmSimBindNative error
 connect error:
@@ -7692,6 +7891,21 @@ credentialJson must not be empty, and must be a valid JSON
 credentialOptions should not be empty
 cropRotate =
 cropState px =
+csd-0 and csd-1 must be present for Vorbis.
+csd-0 and/or csd-1 not found in the format for avcC box.
+csd-0 for vp9 is invalid.
+csd-0 is empty for apvC box.
+csd-0 is empty for avcC box.
+csd-0 is empty for esds box.
+csd-0 is empty for hvcC box.
+csd-0 is not found in the format for apvC box
+csd-0 is not found in the format for vpcC box
+csd-0 must be present for Opus.
+csd-0 not found in the format for dOps box.
+csd-0 not found in the format for esds box.
+csd-0 not found in the format for hvcC box.
+csd-1 is empty for avcC box.
+csdHeader is null.
 ctor name:
 current cached contacts count =
 current channel for
@@ -7705,6 +7919,7 @@ current=
 currentAccount=
 currentFile=
 custom (
+custom error code
 custom topicId
 d MMM
 d MMM yyyy
@@ -7941,6 +8156,7 @@ edit=
 editorInfo must be non-null
 eglBase detach and release.
 eglChooseConfig failed
+eglChooseConfig failed.
 eglChooseConfig failed: 0x
 eglChooseConfig failed: success=%b, numConfigs[0]=%d, configs[0]=%s
 eglChooseConfig returned null
@@ -7948,6 +8164,7 @@ eglConfig not initialized
 eglCreateContext (blur) failed
 eglCreateContext failed
 eglCreateContext failed:
+eglCreateContext() failed to create a valid context. The device may not support EGL version
 eglCreatePbufferSurface failed
 eglCreateWindowSurface failed
 eglCreateWindowSurface returned EGL10.EGL_BAD_NATIVE_WINDOW
@@ -8030,6 +8247,7 @@ error parsing project number
 error parsing sender ID
 error retrieving notification delegate for package
 error starting call
+error while closing the metrics reporter
 error, index=
 error:
 error=
@@ -8169,6 +8387,7 @@ fixed transformed w =
 fixed volume=
 flags =
 flags=0x
+flash applied: enabled=
 flash mode
 floating window added, overlay=
 floating, call
@@ -8185,6 +8404,7 @@ for destination
 for dialog
 for dialog =
 for dialogId =
+for format:
 for get() method, use getLong() instead
 for icon
 for key "
@@ -8198,6 +8418,9 @@ for:
 force import contacts
 force=
 forcing fallback to container DynamiteLoader impl
+format colorInfo must be set
+format height must be positive, but is: %s
+format width must be positive, but is: %s
 forward message user_id =
 found :(
 found intent to be delivered
@@ -8224,6 +8447,7 @@ framerate:
 framerate_fps:
 frames
 frames after this frame
+frames for
 framing bit after modes not set as expected
 framing bit expected to be set
 frma atom is mandatory
@@ -8391,6 +8615,7 @@ hdrl expected, found:
 heard from
 heard in
 heartbeat timed out
+height %s must be positive
 height =
 height must be positive or -1
 height:
@@ -8492,6 +8717,7 @@ https://telegram.org/
 https://telegram.org/blog/telegram-stars
 https://telegram.org/deactivate?phone=
 https://telegram.org/dl
+https://telegram.org/dl/android/apk-public-beta.json
 https://telegram.org/embed
 https://tgb-playground.smart-glocal.com/cds/v1/tokenize/card
 https://tgb.smart-glocal.com/cds/v1/tokenize/card
@@ -8587,8 +8813,10 @@ initital source =
 input is infinite or NaN
 input is too large to fit in a byte array
 input must not be null
+inputHeight must be positive
 inputStream cannot be null
 inputStream does not contain a valid media presentation description
+inputWidth must be positive
 inputstream shouldn't be null
 inside the buffer, continuing at
 installationUuid
@@ -8610,6 +8838,7 @@ invalid additional information
 invalid base64url value
 invalid cdn hash
 invalid count: %s
+invalid error code
 invalid major type:
 invalid metadata codepoint length
 invalid named referenece '
@@ -8652,6 +8881,7 @@ is invalid or does not match channel count
 is less than zero.
 is malformed
 is missing in the map.
+is negative.
 is not Google Play services.
 is not a character but an ECI
 is not a direct child of
@@ -8730,6 +8960,12 @@ key cannot be used to put a String
 key cannot be used to put a long
 key fingerprints don't match
 key must be repeating
+keyframe capture failed:
+keyframe readback failed:
+keyframes captured:
+keyframes unavailable:
+keyframes unavailable: framebuffer status=0x
+keyframes unavailable: readback error=0x
 keys when adding event specific keys. Maximum allowable: 1024
 keys, must be at least
 keystore key missing
@@ -8935,6 +9171,7 @@ migrate stop due to not 100 dialogs
 migrate stop due to reached loaded dialogs
 migrated contacts
 migrations are provided
+milliseconds. DebugTrace: "Tracing disabled"
 mime_type=
 mimetype=? AND data1=?
 minBufferSizeInBytes:
@@ -9015,6 +9252,7 @@ ms, layout queries
 ms, max=
 ms, target
 ms, validator
+ms, with available frame count:
 ms.
 ms. Frames received:
 ms:
@@ -9362,6 +9600,7 @@ or we're trying to assign a unique ID for an already added route
 order does not contain a valid category.
 order=
 orientation
+orientationDegrees must be 0, 90, 180, or 270
 original transformed w =
 originalBitrate =
 other updates =
@@ -9388,6 +9627,7 @@ package info is not set correctly
 package not found
 package shouldn't be null
 packageName should be nonempty
+packed frame unsupported by the encoder:
 packs
 paddingBottom=
 pageOffset=
@@ -9410,6 +9650,7 @@ path=null in
 pattern must not be null
 patterns =
 pause operation, clear requests
+pause requested while starting: state=
 pause requested: durationMs=
 paymentDataRequestJson cannot be null!
 paymentPurpose=
@@ -9503,6 +9744,7 @@ preview output finalized: size=
 preview playback state=
 preview player error: code=
 preview player prepared: durationMs=
+preview reveal started
 preview signing
 preview size =
 preview snapshot completed: durationMs=
@@ -9589,6 +9831,7 @@ radii must have 8 values: TLx,TLy, TRx,TRy, BRx,BRy, BLx,BLy
 ram
 ramUsed
 range
+range unbounded on this side
 rate=
 rating=
 ratio
@@ -9652,6 +9895,8 @@ recording segment stopped: state=
 recording started: retainedDurationMs=
 recording stop boundary: presentationTimeUs=
 recursion limit reached
+redmi 7a
+redmi 8
 reference can't update: fail operation
 reference updated resume download
 refillBuffer() called when
@@ -9660,6 +9905,7 @@ register
 register callback = %s
 registerConnectionCallbacks(): listener
 registerConnectionFailedListener(): listener
+registerInputStream must be called before registering input frames
 registered for push, push type:
 registered.
 registrationResponseJson must not be empty, and must be a valid JSON
@@ -9951,6 +10197,7 @@ sf mono
 sha256 needs to be exactly 32 bytes
 shader code:
 shape detector learning debug
+shape turn completed: elapsedMs=
 shape#
 share =
 should be 3613
@@ -10059,6 +10306,8 @@ standby capture session configured: id=
 standby open request failed
 standby request submission failed
 standby session configuration failed
+standby torch request failed:
+standby torch requested: enabled=
 starRating is out of range [0, maxStars]
 start (simulated)
 start cannot be negative
@@ -10106,6 +10355,7 @@ startedAt
 starting keep-alive job
 starting ringing for call
 starting; address=
+startup black frames skipped: count=
 state
 state =
 state changed to
@@ -10167,6 +10417,8 @@ surfaceChanged: format:
 surfaceChanged: size:
 surfaceTextureHelper not set.
 swap buffers
+swap ticks=
+switch black frames skipped: ms=
 switch to background
 switch to foreground
 switch to state
@@ -10185,6 +10437,7 @@ system: complete enter
 system: exit to app
 system: start enter, from state
 t.tag =
+t35_identifier cannot be longer than 255 bytes.
 tabsTop=
 tag "%s" is longer than the %d character maximum
 tag must not be null or empty
@@ -10267,6 +10520,7 @@ to host
 to open
 to output buffer with offset
 to reserved bits must be zero after mapping coupling steps
+to zero.
 toDelete=
 toIndex (
 toIndex < fromIndex
@@ -10299,6 +10553,7 @@ totalVideoFrameProcessingOffsetUs=
 tr =
 trace=
 track types =
+trackTypes must only contain TRACK_TYPE_AUDIO and/or TRACK_TYPE_VIDEO.
 transactions=
 transfer is sent, msg_hash=
 transfer with type = %d has timed out
@@ -10478,6 +10733,7 @@ videoplayerholderbase.start(): preparePlayer new player uri=
 view == null
 view is not a child, cannot hide
 visibility is invalid:
+vivo 1906
 voice draft is unusable: path=
 volume =
 volume_id =
@@ -10567,7 +10823,10 @@ widget preview
 widget sendTransfer
 widget sign data
 widgets are off:
+width %s must be positive
 width and height must not be negative
+width or height is greater than GL_MAX_TEXTURE_SIZE
+width or height is less than 0
 width:
 width="
 will be used. The error is:
