@@ -47,7 +47,6 @@
 %s cannot be less than %s
 %s https://
 %s is not supported byt this factory. Supported encodings are: %s.
-%s%nz %.2f %.5f, %.5f%npacks known %d, api calls %d%nrender %s%nstyle %s
 %s() -> failure result
 %s() -> success result
 %s[id=%s, bodysize=%d]
@@ -657,6 +656,7 @@
 , error code=
 , error message=
 , error=
+, error=0x
 , errorResponse=
 , event=
 , eventCleanUpAge=
@@ -1139,7 +1139,6 @@
 , reserved=
 , residentKeyRequirement=
 , responseCode=
-, restart the screen
 , restarting
 , resultMode=
 , resumes=
@@ -1242,6 +1241,7 @@
 , step estimates:
 , steps:
 , stopPresentationTimeUs=
+, stopping=
 , storyId=
 , streamDependenceFlag=
 , streamPriority=
@@ -2487,7 +2487,6 @@ Classic Rock
 Classification is not supported with contour.
 Cleaning up state of never attached fragment:
 Clear Mini Apps Permissions and Files
-Clear map cache
 Clear restore credential failed for unknown reason.
 Cleared restore credential successfully!
 Clearing non-config state for
@@ -3006,6 +3005,7 @@ Dictation: tinylid: a newer model on the server, updating
 Dictation: tinylid: can't read Silero VAD
 Dictation: tinylid: download failed
 Dictation: tinylid: file,
+Dictation: tinylid: file, unknown language: the only one picked →
 Dictation: tinylid: load failed
 Dictation: tinylid: loaded
 Dictation: tinylid: model rejected (
@@ -3475,7 +3475,7 @@ Failed to call newCastContextImpl
 Failed to call observer method
 Failed to check device credential. Client FragmentActivity not found.
 Failed to check feature availability
-Failed to check for beta update at https://telegram.org/dl/android/apk-public-beta.json received:
+Failed to check for beta update at null received:
 Failed to check if camera2 is supported
 Failed to close file output stream
 Failed to close key/value metadata file.
@@ -3867,7 +3867,6 @@ Given job ID
 Giving up on delivering
 GlTextureFrameBuffer setSize
 Go back to the chat list: the hint stays for 15 seconds
-Go to
 Google Play In-app Billing API version is less than 3
 Google Play In-app Billing API version is less than 9
 Google Play Services
@@ -4546,7 +4545,6 @@ LocaleController checkUpdateForCurrentRemoteLocale base version is out of date, 
 LocaleController checkUpdateForCurrentRemoteLocale base version is up to date (local is
 LocaleController checkUpdateForCurrentRemoteLocale version is out of date, applying (local is
 LocaleController checkUpdateForCurrentRemoteLocale version is up to date (local is
-Location preview benchmark
 Locked in release.
 Log all
 LogSite{ class=
@@ -4826,7 +4824,6 @@ New Age
 New Collection violated the Collection spec
 New Romantic
 New Wave
-New York
 Next event must be ON_CREATE
 Next event must be ON_CREATE, it was
 Nexus 4
@@ -5102,7 +5099,6 @@ Object serializing contains an array, use a list or a set instead
 ObjectContentInfoStream - defined in ISO/IEC JTC1/SC29/WG11 - CODING OF MOVING PICTURES AND AUDIO
 ObjectDescriptorStream - defined in ISO/IEC JTC1/SC29/WG11 - CODING OF MOVING PICTURES AND AUDIO
 Offline license has expired or will expire soon. Remaining seconds:
-Offline map
 Offset to encryption data was negative.
 Offset to end of mdat was negative.
 Offset: %d, tagName: %s
@@ -6124,7 +6120,6 @@ StoryViewer requestVideoPlayer(
 Strada senza nome
 Straße ohne Straßennamen
 Stream size exceeds max array size
-Street level (Berlin)
 StrictMode violation in
 Stride is not divisible by two:
 String array is empty and is ignored by put method.
@@ -6268,6 +6263,7 @@ The auto-size step granularity (
 The bytes saved do not match expectation. actual=
 The calling app UID (user id) does not match the one from Package Manager. Something is wrong (possibly an attack). Non-actionable.
 The calling app is making too many requests to the API and hence is throttled. Retry with an exponential backoff.
+The camera delivered no frames
 The carrier associated with this SIM is not supported.
 The certificate of the peer
 The character '
@@ -6444,7 +6440,6 @@ Timing out service connection.
 Title must be set and non-empty.
 Tmp detached view should be removed from RecyclerView before it can be recycled:
 To use this API you must specify a PurchasesUpdateListener when initializing a BillingClient.
-Toggle day / night style
 Token retrieval failed with SecurityException. Will retry token retrieval
 Token retrieval failed without exception message. Will retry token retrieval
 Token retrieval failed:
@@ -6619,7 +6614,6 @@ Unable to log event: analytics library is missing
 Unable to log.
 Unable to make EGL context current
 Unable to make EGL context current: 0x
-Unable to make preview EGL surface current: 0x
 Unable to move the file from back up to non back up directory
 Unable to obtain ChronoLocalDateTime from TemporalAccessor:
 Unable to obtain ChronoZonedDateTime from TemporalAccessor:
@@ -6665,7 +6659,6 @@ Unable to start authentication. Client fragment manager was null.
 Unable to stop
 Unable to stop the camera segment
 Unable to swap EGL buffers: 0x
-Unable to swap preview EGL buffers: 0x
 Unable to touch trigger file
 Unable to trim final Opus output
 Unable to use fast mode since requested sample rate is not native
@@ -7459,11 +7452,9 @@ backendName
 backend_name = ? and priority = ?
 background can not be translucent: #
 bad archive:
-bad map index
 bad part
 bad pass.json
 bad redirect response
-bad varint
 base aligned child index out of range (0,
 base fragment #
 baseAddress
@@ -7477,7 +7468,6 @@ begin
 begin convert
 behind the buffer at
 being reused. This is not safe.
-benchmark failed:
 beta
 big=
 binaries
@@ -7769,7 +7759,6 @@ cleanup: isUpdating = false
 clear history by overwrite firstLoading=
 clearCredentialStateAsync no provider dependencies found - please ensure the desired provider dependencies are added
 clearSurface in background
-cleared
 clearing request
 cleartext.*not permitted.*
 client audio source=
@@ -7926,7 +7915,6 @@ d MMM yyyy
 d MMMM
 d MMMM yyyy
 dB
-data %.0f, geom %.0f, labels %.0f ms
 data bits cannot fit in the QR Code
 data item not completed, stackSize:
 data-align="center"
@@ -8248,6 +8236,7 @@ error parsing sender ID
 error retrieving notification delegate for package
 error starting call
 error while closing the metrics reporter
+error while the failed segment stops
 error, index=
 error:
 error=
@@ -8717,7 +8706,6 @@ https://telegram.org/
 https://telegram.org/blog/telegram-stars
 https://telegram.org/deactivate?phone=
 https://telegram.org/dl
-https://telegram.org/dl/android/apk-public-beta.json
 https://telegram.org/embed
 https://tgb-playground.smart-glocal.com/cds/v1/tokenize/card
 https://tgb.smart-glocal.com/cds/v1/tokenize/card
@@ -9115,11 +9103,10 @@ mUserVisibleHint=
 mWho=
 mWorkQueue.size()=
 magic=
+make current
 mandatory:
 manufacturer
 map providers =
-map tile
-map: cdn hash mismatch doc=
 mapping type other than 0 not supported:
 mark messages
 maskPattern:
@@ -9130,6 +9117,7 @@ matrix: null
 max id =
 max value =
 maxConsecutiveDroppedBuffers=
+maxId =
 maxSize (%s) must >= 0
 maxSize <= 0
 maxStars must be a positive integer
@@ -9373,7 +9361,6 @@ none
 northeast must not be null.
 nosound_video = true
 not
-not a PMTiles v3 archive
 not a normal value
 not associated with a fragment manager.
 not attached to Activity
@@ -9592,7 +9579,6 @@ op should be remove or update.
 open menu msg_id=
 open operation=
 opened
-opening release...
 opening websocket; attempt=
 options cannot be null
 or
@@ -9628,7 +9614,6 @@ package not found
 package shouldn't be null
 packageName should be nonempty
 packed frame unsupported by the encoder:
-packs
 paddingBottom=
 pageOffset=
 palette:
@@ -9736,8 +9721,6 @@ pres_bytes is smaller than presentation bytes read.
 present fragment
 present time =
 presents
-preview %dx%d, %d places:%n cold %.0f ms, %.0f KB%n disk %.0f ms, memory %.0f ms%n 600m away %.0f ms, %.0f KB
-preview benchmark...
 preview frame delivery started: thread=
 preview frame delivery: callbackFps=
 preview output finalized: size=
@@ -9751,6 +9734,7 @@ preview snapshot completed: durationMs=
 preview snapshot started: file=
 preview surface available: view=
 preview surface destroyed: active=
+preview surface lost: step=
 preview surface size changed: view=
 primary=
 priority
@@ -9889,6 +9873,7 @@ receiverSessionId %s is not valid for hash
 record missing
 record state
 recording rejected as too short: durationMs=
+recording segment failed
 recording segment interrupted in state=
 recording segment rejected; earlier segments are kept
 recording segment stopped: state=
@@ -9915,7 +9900,6 @@ rejected (
 rejoin needed at
 rejoin needed at video
 rejoined after
-release
 release deferred: output is still finishing
 release waits for camera open results: pending=
 release without a matched acquire!
@@ -10006,6 +9990,7 @@ resume prefix selected: source=
 resume prepared without remux: retainedDurationMs=
 resume requested: trim=
 resume trim remux completed: requested=
+resumed segment failed to start
 resync at
 resync at video
 retain() called on an object with refcount < 1
@@ -10394,7 +10379,6 @@ stripByteCounts should not be null or have zero length.
 stripOffsets and stripByteCounts should have same length.
 stripOffsets should not be null or have zero length.
 stripped=
-style failed:
 sub chain (we requested
 sub=
 subchain at #
@@ -10487,7 +10471,6 @@ threadChecker.checkIsOnValidThread failed:
 thread_time=
 threw
 thrown from get()]
-tiles, avg
 time
 time =
 time diff =
@@ -10533,6 +10516,7 @@ too short header:
 too small; defaulting to 1
 took
 topMessage=
+topMsgId =
 topReached=
 topic sync succeeded
 topicId
@@ -10565,7 +10549,6 @@ translating=
 transportName
 triesLeft=
 tripwire tripped but logging not supported:
-truncated varint
 try write deleted story
 trying to get unknown update channel_id for
 trying to read internal file
@@ -10635,7 +10618,6 @@ unsupported
 unsupported bit stream revision
 unsupported block
 unsupported field type.
-unsupported map index
 unsupported view type
 until=
 unzip failed
@@ -10835,7 +10817,6 @@ window.Telegram.WebView.receiveEvent('device_orientation_changed',
 window.Telegram.WebView.receiveEvent('gyroscope_changed',
 window.Telegram.WebView.receiveEvent('viewport_changed',
 window.__tg__postBackgroundChange && window.__tg__postBackgroundChange()
-wire type
 with
 with another fragment for
 with cached meta
