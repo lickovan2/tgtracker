@@ -1139,6 +1139,15 @@
  "ChannelAlertCreate": [
   "CREATE CHANNEL"
  ],
+ "ChannelCollectibleLinks": [
+  "Collectible Links"
+ ],
+ "ChannelCollectibleLinksHeader": [
+  "Links"
+ ],
+ "ChannelCollectibleLinksHelp": [
+  "Tap a link to show or hide it on the info page."
+ ],
  "ChannelColorPreviewTitle": [
   "Color Preview"
  ],
@@ -1243,6 +1252,9 @@
  ],
  "ChatSetLocationInfo": [
   "People will be able to find your group in the \"People Nearby\" section."
+ ],
+ "ChatSettingsPreviewSenderName": [
+  "Duck"
  ],
  "ChatsMute": [
   "Mute"
@@ -1670,6 +1682,123 @@
  "ForwardsRestrictedInfoUser": [
   "Сopying and forwarding is not allowed for this user."
  ],
+ "FragmentCollectibleErrorNotFound": [
+  "This collectible wasn’t found."
+ ],
+ "FragmentUsernameAlsoInWallet": [
+  "Also linked to **Your Wallet >**"
+ ],
+ "FragmentUsernameAssign": [
+  "Link to…"
+ ],
+ "FragmentUsernameAssignConfirmText": [
+  "Link **%1$s** to %2$s?"
+ ],
+ "FragmentUsernameAssignConfirmTitle": [
+  "Link username"
+ ],
+ "FragmentUsernameAssignTitle": [
+  "Link Username to"
+ ],
+ "FragmentUsernameAssigned": [
+  "**%1$s** is now linked to **%2$s**."
+ ],
+ "FragmentUsernameAssignedToPeer": [
+  "Linked to %1$s"
+ ],
+ "FragmentUsernameBotPayButton": [
+  "Pay"
+ ],
+ "FragmentUsernameBotPayFailed": [
+  "The payment for **%1$s** failed."
+ ],
+ "FragmentUsernameBotPayNotEnough": [
+  "You need at least %s in your wallet to link this username to a bot."
+ ],
+ "FragmentUsernameBotPayPending": [
+  "payment is being processed"
+ ],
+ "FragmentUsernameBotPaySent": [
+  "Payment sent. **%1$s** will be linked to **%2$s** once it’s processed."
+ ],
+ "FragmentUsernameBotPayTarget": [
+  "Link to"
+ ],
+ "FragmentUsernameBotPayText": [
+  "Linking **%1$s** to a bot requires a one-time payment. After that, you can link it to any of your bots. The username stays in your wallet."
+ ],
+ "FragmentUsernameBotPayTitle": [
+  "Allow for bots"
+ ],
+ "FragmentUsernameBotPayUsername": [
+  "Username"
+ ],
+ "FragmentUsernameBotPayWait": [
+  "Your payment is being processed. **%1$s** will be linked to **%2$s** after that."
+ ],
+ "FragmentUsernameBoughtFor": [
+  "Bought for"
+ ],
+ "FragmentUsernameCollectible": [
+  "Telegram username"
+ ],
+ "FragmentUsernameCurrentlyUsed": [
+  "linked"
+ ],
+ "FragmentUsernameErrorNotOwned": [
+  "This username isn’t in your wallet anymore."
+ ],
+ "FragmentUsernameErrorTarget": [
+  "This username can’t be linked there."
+ ],
+ "FragmentUsernameErrorWallet": [
+  "Your wallet isn’t ready yet. Please try again in a moment."
+ ],
+ "FragmentUsernameInWallet": [
+  "Linked to **Your Wallet >**"
+ ],
+ "FragmentUsernameLinkWalletDone": [
+  "**%1$s** is now linked to your wallet."
+ ],
+ "FragmentUsernameLinkWalletFailed": [
+  "The transaction linking **%1$s** to your wallet failed."
+ ],
+ "FragmentUsernameLinkWalletSent": [
+  "Transaction sent. **%1$s** will be linked to your wallet once it’s confirmed."
+ ],
+ "FragmentUsernameLinkWalletText": [
+  "**%1$s** will point to your wallet in TON DNS. It takes a transaction of **%2$s** plus the network fee.Where the username is used in Telegram stays the same."
+ ],
+ "FragmentUsernameLinkWalletTitle": [
+  "Link to wallet"
+ ],
+ "FragmentUsernamePurchased": [
+  "Purchased"
+ ],
+ "FragmentUsernameReassignText": [
+  "**%1$s** is linked to %2$s.Link it to %3$s instead?"
+ ],
+ "FragmentUsernameReassignTitle": [
+  "Relink username"
+ ],
+ "FragmentUsernameTargetBot": [
+  "bot"
+ ],
+ "FragmentUsernameTargetProfile": [
+  "personal account"
+ ],
+ "FragmentUsernameTargetWallet": [
+  "Your Wallet"
+ ],
+ "FragmentUsernameViewOnFragment": [
+  "View on Fragment"
+ ],
+ "FragmentUsernameYourProfile": [
+  "your profile"
+ ],
+ "FragmentUsernameYourWallet": [
+  "your wallet"
+ ],
  "GetDirections": [
   "Get Directions"
  ],
@@ -1852,8 +1981,59 @@
  "GiftCraftFailedTitle": [
   "Crafting Failed"
  ],
+ "GiftCraftPurchaseConfirming": [
+  "Confirming purchase…"
+ ],
+ "GiftCraftPurchaseConfirmingText": [
+  "You can craft once it’s done."
+ ],
+ "GiftCraftPurchaseInProgress": [
+  "Purchase in progress…"
+ ],
  "GiftCraftUnavailableText": [
   "These gifts currently can't be crafted."
+ ],
+ "GiftMarketChooseRecipient": [
+  "Choose Recipient"
+ ],
+ "GiftMarketCollections": [
+  "Collections"
+ ],
+ "GiftMarketFilterButton": [
+  "Filter market"
+ ],
+ "GiftMarketListed": [
+  "%1$s listed"
+ ],
+ "GiftMarketListedOf": [
+  "%1$s of %2$s listed"
+ ],
+ "GiftMarketModelNeedsSingleCollection": [
+  "Select a single collection to filter by model"
+ ],
+ "GiftMarketMyMoney": [
+  "My Money"
+ ],
+ "GiftMarketMyStars": [
+  "My Stars"
+ ],
+ "GiftMarketSearchBackdrops": [
+  "Search backdrops"
+ ],
+ "GiftMarketSearchHint": [
+  "Search collectibles"
+ ],
+ "GiftMarketSearchModels": [
+  "Search models"
+ ],
+ "GiftMarketSearchSymbols": [
+  "Search symbols"
+ ],
+ "GiftMarketSendAsGift": [
+  "Send as a Gift"
+ ],
+ "GiftMarketShowResults": [
+  "Show Results"
  ],
  "GiftOfferAmountHigher": [
   "%s higher"
@@ -1905,6 +2085,15 @@
  ],
  "GiftOnchainChangePriceButton": [
   "Change to %s Gram"
+ ],
+ "GiftOnchainNewPriceButton": [
+  "Buy for %s"
+ ],
+ "GiftOnchainNewPriceText": [
+  "The price of **%1$s** has changed from **%2$s** to **%3$s**. Do you want to buy it for the new price?"
+ ],
+ "GiftOnchainNewPriceTitle": [
+  "Price Changed"
  ],
  "GiftOnchainOfferAccept": [
   "Accept"
@@ -1985,6 +2174,32 @@
  ],
  "GiftResaleFilterFromFragment": [
   "From Fragment"
+ ],
+ "GiftUnlistedEmptyTitle": [
+  "No Matching Gifts"
+ ],
+ "GiftUnlistedMore": [
+  "%1$s more such gift exists, but it’s not for sale.",
+  "%1$s more such gifts exist, but they’re not for sale."
+ ],
+ "GiftUnlistedNotOfferable": [
+  "Not available for offers"
+ ],
+ "GiftUnlistedOfferable": [
+  "Available for offers"
+ ],
+ "GiftUnlistedOnly": [
+  "%1$s such gift exists, but it’s not for sale.",
+  "%1$s such gifts exist, but they’re not for sale."
+ ],
+ "GiftUnlistedTitle": [
+  "Not for Sale"
+ ],
+ "GiftUnlistedViewAnyway": [
+  "View Anyway >"
+ ],
+ "GiftValueWeekChange": [
+  "%1$s this week"
  ],
  "GlobalAttachAudioRestricted": [
   "Sending music isn't allowed in this group."
@@ -2240,6 +2455,21 @@
  ],
  "MessageShowSensitiveContentMediaTextClosedButton": [
   "Cancel"
+ ],
+ "MessageStyle": [
+  "Message style"
+ ],
+ "MessageStyleBubbles": [
+  "Bubbles"
+ ],
+ "MessageStyleBubblesInfo": [
+  "All chats show messages in bubbles."
+ ],
+ "MessageStylePlain": [
+  "Plain"
+ ],
+ "MessageStylePlainInfo": [
+  "All chats show messages without bubbles."
  ],
  "MessageTodo": [
   "Checklist"
@@ -2801,6 +3031,9 @@
  ],
  "PhotoSavedToDownloadsHint": [
   "Photo saved to Downloads."
+ ],
+ "PhotoViewerEditCaption": [
+  "Edit Caption"
  ],
  "PhotosSavedHint": [
   "Photo saved to gallery.",
@@ -3383,6 +3616,24 @@
  "SecretChatTimerYears": [
   "y"
  ],
+ "SecurityCodeChatHiddenBack": [
+  "Go Back"
+ ],
+ "SecurityCodeChatHiddenCode": [
+  "It contains your security code. To view it,end your call or stop recording your screen."
+ ],
+ "SecurityCodeChatHiddenNever": [
+  "Never share your security code."
+ ],
+ "SecurityCodeChatHiddenText": [
+  "This chat is hidden duringcalls and screen recording."
+ ],
+ "SecurityCodeChatHiddenTitle": [
+  "Security Alert"
+ ],
+ "SecurityCodeChatHiddenWarning": [
+  "If someone asks you to open this chat duringa call, they may be trying to steal yoursecurity code and take over your account."
+ ],
  "SelectImage": [
   "Select image"
  ],
@@ -3469,6 +3720,93 @@
  ],
  "Shuffle": [
   "Shuffle"
+ ],
+ "SimBindCodeExpired": [
+  "The code has expired. Please request a new one."
+ ],
+ "SimBindCodeTitle": [
+  "Verify your SIM"
+ ],
+ "SimBindHere": [
+  "The SIM is in this phone"
+ ],
+ "SimBindLater": [
+  "Later"
+ ],
+ "SimBindLimitedText": [
+  "Some features are limited until the SIM card with your number **%1$s** is confirmed in this phone."
+ ],
+ "SimBindLimitedTitle": [
+  "Verify your SIM"
+ ],
+ "SimBindNoSimText": [
+  "Insert the SIM card with your number **%1$s** into this phone to continue, or confirm it on the device where it is now. Your chats are safe."
+ ],
+ "SimBindNotAvailable": [
+  "SIM verification is not available for this account on this device."
+ ],
+ "SimBindPermissionAllow": [
+  "Continue"
+ ],
+ "SimBindPermissionText": [
+  "To confirm that the SIM card with your number **%1$s** is in this phone, Telegram needs to read the phone number of your SIM cards. The number never leaves your device."
+ ],
+ "SimBindPermissionTitle": [
+  "Check your SIM"
+ ],
+ "SimBindResendSms": [
+  "Send the SMS again"
+ ],
+ "SimBindSecondaryText": [
+  "Your account is paused until the SIM card with your number **%1$s** is confirmed on your main device. Open Telegram there — this device will continue automatically."
+ ],
+ "SimBindSecondaryTitle": [
+  "Confirm SIM on your main device"
+ ],
+ "SimBindSessionBadge": [
+  "SIM verified"
+ ],
+ "SimBindSessionPrimary": [
+  "Main device"
+ ],
+ "SimBindSessionPrimaryInfo": [
+  "The account's SIM card is verified on this device"
+ ],
+ "SimBindStrongPrimary": [
+  "The SIM card of this account is verified on another device. Confirm it there to use Telegram here."
+ ],
+ "SimBindSuggestText": [
+  "To keep using Telegram with your Indian number, confirm that its SIM card is in this phone. We will send a code by SMS and read it automatically."
+ ],
+ "SimBindSuggestTitle": [
+  "Verify your SIM"
+ ],
+ "SimBindSwitchAccount": [
+  "Switch Account"
+ ],
+ "SimBindText": [
+  "Telegram works on this phone only while the SIM card with your number **%1$s** is inside. Verify it to continue — your chats are safe."
+ ],
+ "SimBindTitle": [
+  "Verify your SIM"
+ ],
+ "SimBindVerify": [
+  "Verify SIM"
+ ],
+ "SimBindWaitingSms": [
+  "We’ve sent an SMS to **%1$s**. Telegram reads the code by itself, so keep this screen open. The SIM card with this number has to be in this phone."
+ ],
+ "SimLoginNotPresent": [
+  "To create an account with the number **%1$s**, insert its SIM card into this phone."
+ ],
+ "SimLoginNumberMismatch": [
+  "The SIM card in this phone has another number. To create an account with **%1$s**, insert the SIM card with this number or check the number you entered."
+ ],
+ "SimLoginPermission": [
+  "To create an account with the number **%1$s**, Telegram needs to check that its SIM card is in this phone. Please allow Telegram to read the phone number of your SIM card."
+ ],
+ "SimLoginUnsupported": [
+  "Telegram can’t check the SIM card with the number **%1$s** on this device. To create an account, use the phone where this SIM card is."
  ],
  "SmsAirplaneMode": [
   "Airplane mode"
@@ -3927,6 +4265,12 @@
  "ThemePreviewTitle": [
   "Reinhardt"
  ],
+ "TimelinePrecisionTip": [
+  "Hold a handle to trim precisely"
+ ],
+ "TimelineSecondsShort": [
+  "%1$s s"
+ ],
  "TonCountX": [
   "%s Grams"
  ],
@@ -4274,6 +4618,9 @@
  "ViewStats": [
   "View Stats"
  ],
+ "VoiceTranscriptShow": [
+  "Show transcript"
+ ],
  "VoipChannelInviteText": [
   "Hey! Join our live stream: %1$s"
  ],
@@ -4346,6 +4693,9 @@
  "WalletAddressCopiedBulletin": [
   "Address copied."
  ],
+ "WalletCardStakingPerMonth": [
+  "%1$s / month"
+ ],
  "WalletCollectibleGift": [
   "Collectible Gift"
  ],
@@ -4385,6 +4735,9 @@
  "WalletNotEnoughGramToTransferGift": [
   "You need at least %s to transfer the gift."
  ],
+ "WalletProfileOwnsGramsStaked": [
+  "%1$s owns %2$s, including %3$s staked."
+ ],
  "WalletSearchGifts": [
   "Search gifts"
  ],
@@ -4411,6 +4764,15 @@
  ],
  "WalletStakingRatePerYear": [
   "%1$s per year"
+ ],
+ "WalletStakingRowEarned": [
+  "Earned"
+ ],
+ "WalletStakingRowPerDay": [
+  "Per day"
+ ],
+ "WalletStakingRowPerMonth": [
+  "Per month"
  ],
  "WalletStakingRowRate": [
   "Rate"

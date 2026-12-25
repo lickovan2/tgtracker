@@ -21,6 +21,9 @@
  "AccDescr.CallSignalStrength": [
   "Signal strength: %1$d of %2$d"
  ],
+ "AccDescr.CameraAccess": [
+  "Camera access"
+ ],
  "AccDescr.ChangeTopicColor": [
   "Change topic color"
  ],
@@ -75,11 +78,17 @@
  "AccDescr.LoginCode": [
   "Login code"
  ],
+ "AccDescr.MediaAccess": [
+  "Camera and microphone access"
+ ],
  "AccDescr.MediaActions": [
   "Media actions"
  ],
  "AccDescr.MessageHistory": [
   "Message history"
+ ],
+ "AccDescr.MicrophoneAccess": [
+  "Microphone access"
  ],
  "AccDescr.MicrophoneLevel": [
   "Microphone level"
@@ -450,9 +459,6 @@
  ],
  "AddUserErrorBlacklisted": [
   "Sorry, you can't add this user because they are in the Removed Users list and you can't unban them."
- ],
- "AddedToFavorites": [
-  "Sticker added to Favorites."
  ],
  "AdminLog.AdminPermissionsChanged": [
   "changed admin permissions for %s"
@@ -1175,20 +1181,26 @@
  "AiEditor.AlwaysUse.Summary.Prompt": [
   "«%s»"
  ],
+ "AiEditor.AlwaysUse.Summary.StyledLanguage": [
+  "%1$s %2$s"
+ ],
  "AiEditor.AlwaysUse.Summary.WithEmoji": [
   "%s + emoji"
  ],
+ "AiEditor.AlwaysUse.ToneInvalid": [
+  "This style was deleted or the link is invalid."
+ ],
  "AiEditor.ApplyOnSend.Error": [
   "The AI editor couldn't rewrite the message, so it wasn't sent. [Send as Written]()"
- ],
- "AiEditor.ApplyOnSend.Label.Fix": [
-  "Spelling fix"
  ],
  "AiEditor.ApplyOnSend.Label.Prompt": [
   "Custom prompt"
  ],
  "AiEditor.ApplyOnSend.Label.Style": [
   "%s style"
+ ],
+ "AiEditor.ApplyOnSend.Label.StyledTranslate": [
+  "%1$s translation to %2$s"
  ],
  "AiEditor.ApplyOnSend.Label.Translate": [
   "Translation to %s"
@@ -1213,9 +1225,6 @@
  ],
  "AiEditor.ApplyOnSend.StyleMissing": [
   "%1$s is no longer available, so the message wasn't sent and the style is turned off. [Send as Written]()"
- ],
- "AiEditor.ApplyOnSend.TurnOff": [
-  "Turn Off %s"
  ],
  "AiEditor.Chat.ViewStyle": [
   "View Style"
@@ -1249,6 +1258,9 @@
  ],
  "AiEditor.Generate": [
   "Generate"
+ ],
+ "AiEditor.LanguageWithStyle": [
+  "%1$s (%2$s)"
  ],
  "AiEditor.MessageChanged": [
   "The message has changed. Reopen the AI editor to apply a result to the current message."
@@ -1309,6 +1321,9 @@
  ],
  "AiEditor.StyleBy": [
   "Style by %s"
+ ],
+ "AiEditor.StyleNeutral": [
+  "Neutral"
  ],
  "AiEditor.StyleNotFound": [
   "Style not found, it was probably deleted"
@@ -2396,9 +2411,6 @@
  "BoostsViaGifts.UsersSubtitle": [
   "Choose if you want to limit the giveaway only to those who joined the channel after the giveaway started or to users from specific countries."
  ],
- "Bot": [
-  "bot"
- ],
  "Bot.Game.Play": [
   "PLAY"
  ],
@@ -2468,8 +2480,54 @@
  "BotInfoTitle": [
   "What can this bot do?"
  ],
+ "BotInvite.AlreadyMany": [
+  "The chosen users already have a chat with this bot."
+ ],
+ "BotInvite.AlreadyOne": [
+  "%s already has a chat with this bot."
+ ],
+ "BotInvite.Failed": [
+  "None of the chosen users could be invited."
+ ],
+ "BotInvite.InvitedYouOwned": [
+  "%1$s invited you to this bot owned by %2$s."
+ ],
+ "BotInvite.Limit": [
+  "You can invite up to %d user at a time.",
+  "You can invite up to %d users at a time."
+ ],
+ "BotInvite.ReportInviter": [
+  "Are you sure you want to report %s, who invited you to this bot, for spam?"
+ ],
+ "BotInvite.SentMany": [
+  "Invitations sent."
+ ],
+ "BotInvite.SentOne": [
+  "Invitation sent."
+ ],
  "BotLocationAccessText": [
   "**%s** requests access to your location. You can revoke this access anytime on the profile page of **%s**."
+ ],
+ "BotMediaAccess.Camera": [
+  "**%1$s** requests access to your **camera**. You will be able to revoke this access in the profile page of **%2$s**."
+ ],
+ "BotMediaAccess.CameraMicrophoneRevoked": [
+  "Camera and microphone access is turned off, the app was restarted."
+ ],
+ "BotMediaAccess.CameraRevoked": [
+  "Camera access is turned off, the app was restarted."
+ ],
+ "BotMediaAccess.Microphone": [
+  "**%1$s** requests access to your **microphone**. You will be able to revoke this access in the profile page of **%2$s**."
+ ],
+ "BotMediaAccess.MicrophoneRevoked": [
+  "Microphone access is turned off, the app was restarted."
+ ],
+ "BotMediaAccess.Reload": [
+  "Reload"
+ ],
+ "BotMediaAccess.ReloadText": [
+  "Reload the mini app to apply new permission settings."
  ],
  "BotOpenPageMessage": [
   "**%1$s** would like to open its web app to proceed.It will be able to access your **IP address** and basic device info."
@@ -2489,6 +2547,9 @@
  ],
  "BotProfileOpenApp": [
   "Open App"
+ ],
+ "BotProfileWidget.ViewProfile": [
+  "View Profile"
  ],
  "BotRequestAttachPermission": [
   "**%1$s** requests to be added as an option to your attachment menu so you can access it from any chat."
@@ -2520,6 +2581,21 @@
  "BotStart": [
   "START"
  ],
+ "BotStatus.Agent": [
+  "agent"
+ ],
+ "BotStatus.Ai": [
+  "ai"
+ ],
+ "BotStatus.App": [
+  "app"
+ ],
+ "BotStatus.Game": [
+  "game"
+ ],
+ "BotStatus.Gay": [
+  "non-binary"
+ ],
  "BotStop": [
   "Block bot"
  ],
@@ -2529,9 +2605,115 @@
  "BotUnblock": [
   "RESTART"
  ],
+ "BotUsername.Add": [
+  "Add Username"
+ ],
+ "BotUsername.AddInfo": [
+  "With Telegram Premium, your bot can have one more username."
+ ],
+ "BotUsername.BotLimit": [
+  "This bot already has a Premium username. Remove it before adding another."
+ ],
+ "BotUsername.Endings": [
+  "Must end in 'bot' – or %1$s with [Telegram Premium]()."
+ ],
+ "BotUsername.EndingsComma": [
+  "%1$s, %2$s"
+ ],
+ "BotUsername.EndingsOr": [
+  "%1$s or %2$s"
+ ],
+ "BotUsername.ExpiredStatus": [
+  "Premium required"
+ ],
+ "BotUsername.ExpiredText": [
+  "%s stopped working when your Telegram Premium subscription ended. Renew Premium to make it work again, or remove it."
+ ],
+ "BotUsername.ExpiredTitle": [
+  "Premium Username"
+ ],
+ "BotUsername.HiddenStatus": [
+  "hidden"
+ ],
+ "BotUsername.OwnerLimit": [
+  "You can only have %1$d username ending in %2$s across all your bots.",
+  "You can only have %1$d usernames ending in %2$s across all your bots."
+ ],
+ "BotUsername.PremiumRequired": [
+  "Usernames ending in '%1$s' require Telegram Premium. [Subscribe ›]()"
+ ],
+ "BotUsername.PremiumRequiredGeneric": [
+  "This username requires Telegram Premium. [Subscribe ›]()"
+ ],
+ "BotUsername.RemoveText": [
+  "Do you want to remove %s from this bot?"
+ ],
+ "BotUsername.RemoveTitle": [
+  "Remove Username"
+ ],
+ "BotUsername.RenewPremium": [
+  "Renew Premium"
+ ],
+ "BotUsername.SuffixMissing": [
+  "The username must end in %s."
+ ],
  "BotUsers": [
   "%d user",
   "%d users"
+ ],
+ "BotVerify.About.Bot": [
+  "You can customize your description for each bot."
+ ],
+ "BotVerify.About.Channel": [
+  "You can customize your description for each channel."
+ ],
+ "BotVerify.About.Group": [
+  "You can customize your description for each group."
+ ],
+ "BotVerify.About.User": [
+  "You can customize your description for each account."
+ ],
+ "BotVerify.Bot": [
+  "Verify Bot"
+ ],
+ "BotVerify.Channel": [
+  "Verify Channel"
+ ],
+ "BotVerify.Group": [
+  "Verify Group"
+ ],
+ "BotVerify.Manage": [
+  "Verify Accounts"
+ ],
+ "BotVerify.Remove.Bot": [
+  "This bot is already verified by you. Do you want to remove verification?"
+ ],
+ "BotVerify.Remove.Channel": [
+  "This channel is already verified by you. Do you want to remove verification?"
+ ],
+ "BotVerify.Remove.Group": [
+  "This group is already verified by you. Do you want to remove verification?"
+ ],
+ "BotVerify.Remove.User": [
+  "This account is already verified by you. Do you want to remove verification?"
+ ],
+ "BotVerify.RemoveDone": [
+  "You've removed this verification."
+ ],
+ "BotVerify.RemoveTitle": [
+  "Remove verification"
+ ],
+ "BotVerify.Sent": [
+  "**%s** has been notified and will receive your verification mark and description upon accepting."
+ ],
+ "BotVerify.Text": [
+  "Do you want to verify **%s** with your verification mark and description?"
+ ],
+ "BotVerify.Title": [
+  "Choose Chat to Verify"
+ ],
+ "BotVerify.User": [
+  "Verify User"
  ],
  "BotWebAppDisclaimerSubtitle": [
   "You are about to use a mini app operated by an independent party **not affiliated with Telegram**. You must agree to the Terms of Use for mini apps to continue."
@@ -3405,6 +3587,9 @@
  "Chat.ChannelBadge": [
   "channel"
  ],
+ "Chat.Code.ToggleWrap": [
+  "Toggle line wrapping"
+ ],
  "Chat.Confirm.ReportSpam.Channel": [
   "Report Spam and Leave Channel?"
  ],
@@ -4084,6 +4269,12 @@
  ],
  "Chat.SendVoice.PrivacyError": [
   "%@ doesn't accept voice and video messages"
+ ],
+ "Chat.Service.BotInvitedUser": [
+  "%1$s was invited by %2$s."
+ ],
+ "Chat.Service.BotInvitedYou": [
+  "%s invited you to this bot."
  ],
  "Chat.Service.Call.Cancelled": [
   "Canceled"
@@ -5000,6 +5191,9 @@
  "CodeCopied": [
   "Code copied to clipboard"
  ],
+ "ColorBlack": [
+  "Black"
+ ],
  "ColorBlue": [
   "Blue"
  ],
@@ -5026,6 +5220,12 @@
  ],
  "ColorViolet": [
   "Violet"
+ ],
+ "ColorWhite": [
+  "White"
+ ],
+ "ColorYellow": [
+  "Yellow"
  ],
  "Comment": [
   "Comment"
@@ -6688,6 +6888,15 @@
  "Experimental.HideNonContactLinks.Subtitle": [
   "Even where the server does not ask to"
  ],
+ "Experimental.InlineVideo": [
+  "Inline Video Player"
+ ],
+ "Experimental.InlineVideo.SearchKeywords": [
+  "playback, video controls, inline player"
+ ],
+ "Experimental.InlineVideo.Subtitle": [
+  "Pause, seek and adjust the sound directly in chats"
+ ],
  "Experimental.InstantChatList": [
   "Instant Chat List"
  ],
@@ -6904,9 +7113,6 @@
  ],
  "FootsAway": [
   "%1$s ft away"
- ],
- "ForgotPassword": [
-  "[Forgot Password?]()"
  ],
  "FormattedDate.CopyDate": [
   "Copy Date"
@@ -8045,6 +8251,9 @@
  ],
  "Language.ceb": [
   "Cebuano"
+ ],
+ "Language.ckb": [
+  "Kurdish (Sorani)"
  ],
  "Language.co": [
   "Corsican"
@@ -9323,15 +9532,6 @@
  "NewChatsFromNonContacts": [
   "New chats from unknown users"
  ],
- "NewChecklist": [
-  "New Checklist"
- ],
- "NewChecklist.TaskPlaceholder": [
-  "Task"
- ],
- "NewChecklist.TitlePlaceholder": [
-  "Title..."
- ],
  "NewContact.Exception.ShareMyPhoneNumber": [
   "Share My Phone Number"
  ],
@@ -9707,6 +9907,15 @@
  "NobodyViews": [
   "No views yet"
  ],
+ "NotSpamMovedText": [
+  "The chat was moved to your main list."
+ ],
+ "NotSpamMovedTitle": [
+  "Noted!"
+ ],
+ "NotSpamNoCaps": [
+  "Not Spam"
+ ],
  "Notification.Contact.Reacted": [
   "%1$@ to your \"%2$@\""
  ],
@@ -9980,17 +10189,8 @@
  "PaidMessages.PriceChanged": [
   "Price changed to %s"
  ],
- "PaidMessages.RemoveFee": [
-  "Remove Fee"
- ],
  "PaidMessages.RemoveFeeDescription": [
   "Add users or entire groups who won't have to pay to send you messages"
- ],
- "PaidMessages.RemoveFeeRefund": [
-  "Refund the %d already paid"
- ],
- "PaidMessages.RemoveFeeWarning": [
-  "Are you sure you want to allow %s to message you for free?"
  ],
  "PaidMessages.SetPrice": [
   "Set your price per message"
@@ -12010,6 +12210,21 @@
  "RichMessage.Upload.Retry": [
   "Try Again"
  ],
+ "RichPaste.ApplyMarkdown": [
+  "Apply Markdown formatting"
+ ],
+ "RichPaste.PasteAsPlainText": [
+  "Paste as plain text instead"
+ ],
+ "RichPaste.PastedAsPlainText": [
+  "Pasted as plain text"
+ ],
+ "RichPaste.PastedWithMarkdown": [
+  "Pasted with Markdown formatting"
+ ],
+ "RichPaste.Premium": [
+  "%s to preserve formatting when pasting."
+ ],
  "RoundVideoTranscription.PremiumAlert": [
   "Subscribe to Telegram Premium to unlock video and audio transcription. [Read More]()"
  ],
@@ -12819,6 +13034,12 @@
  "SoundOn": [
   "Enable sound"
  ],
+ "SpamAutoMarkedHint": [
+  "This message was automatically marked as spam."
+ ],
+ "SpamBadge": [
+  "SPAM"
+ ],
  "SpeechToText.AccDownloaded": [
   "%s downloaded"
  ],
@@ -12833,6 +13054,27 @@
  ],
  "SpeechToText.AccVariants": [
   "Choose variant"
+ ],
+ "SpeechToText.Accuracy": [
+  "Recognition Accuracy"
+ ],
+ "SpeechToText.Accuracy.Auto": [
+  "Adjust Accuracy Automatically"
+ ],
+ "SpeechToText.Accuracy.Auto.SearchKeywords": [
+  "speech recognition, transcription quality, speed, dictation, voice messages, video subtitles, captions"
+ ],
+ "SpeechToText.Accuracy.Balanced": [
+  "Balanced"
+ ],
+ "SpeechToText.Accuracy.Fast": [
+  "Fast"
+ ],
+ "SpeechToText.Accuracy.Thorough": [
+  "Thorough"
+ ],
+ "SpeechToText.AccuracyInfo": [
+  "Automatic mode adapts to your device’s speed. This setting applies to on-device dictation, voice messages and video subtitles."
  ],
  "SpeechToText.AutoDetect": [
   "Auto-Detect"
@@ -14174,6 +14416,10 @@
   "This will be your rating in **%s**, after **%s point** is added.",
   "This will be your rating in **%s**, after **%s points** are added."
  ],
+ "StarsRating.FuturePointsDescription": [
+  "This will be your rating in **%2$s**, after **%1$s point** is added.",
+  "This will be your rating in **%2$s**, after **%1$s points** are added."
+ ],
  "StarsRating.Level": [
   "Level %d"
  ],
@@ -14190,6 +14436,10 @@
  "StarsRating.PendingDescription": [
   "The rating updates in **%s** after purchases. **%s point** is pending.",
   "The rating updates in **%s** after purchases. **%s points** are pending."
+ ],
+ "StarsRating.PendingPointsDescription": [
+  "The rating updates in **%2$s** after purchases. **%1$s point** is pending.",
+  "The rating updates in **%2$s** after purchases. **%1$s points** are pending."
  ],
  "StarsRating.Preview": [
   "Preview"
@@ -14485,9 +14735,6 @@
   "",
   "You can’t pin more than %d posts."
  ],
- "StoriesRemoveFromRecent": [
-  "Remove from Recent"
- ],
  "StoriesRemovedFromRecent": [
   "Stories of **%s** were removed from Recent."
  ],
@@ -14535,6 +14782,9 @@
  ],
  "Story.Notification": [
   "posted a story"
+ ],
+ "Story.Notification.Hidden": [
+  "New story was posted"
  ],
  "Story.Notification.Reacted": [
   "%1$s to your story"
@@ -15234,9 +15484,24 @@
   "%d topic",
   "%d topics"
  ],
+ "TopicsLayout": [
+  "Topics layout"
+ ],
+ "TopicsLayoutInfo": [
+  "Choose how topics appear for all members."
+ ],
+ "TopicsLayoutList": [
+  "List"
+ ],
+ "TopicsLayoutTabs": [
+  "Tabs"
+ ],
  "TopicsSelected": [
   "%d topic selected",
   "%d topics selected"
+ ],
+ "TopicsSidebar": [
+  "Sidebar"
  ],
  "Transcription.ErrorLanguage": [
   "%s can't be transcribed on this device yet."
@@ -15459,6 +15724,10 @@
  "UserBoostedGroup": [
   "**%s** boosted the group %s times",
   "**%s** boosted the group %s times"
+ ],
+ "UserBoostedGroupTimes": [
+  "**%2$s** boosted the group %1$d time",
+  "**%2$s** boosted the group %1$d times"
  ],
  "UserInfo.CustomPhotoHelp": [
   "Set a photo for this contact that only you will see, or suggest a new profile photo to them."
@@ -15694,6 +15963,36 @@
  ],
  "ViaBot": [
   "via"
+ ],
+ "Video.Subtitles": [
+  "Automatic subtitles"
+ ],
+ "Video.Subtitles.Background": [
+  "Background Color"
+ ],
+ "Video.Subtitles.BackgroundOpacity": [
+  "Background Opacity"
+ ],
+ "Video.Subtitles.Move": [
+  "Use the arrow keys to move subtitles."
+ ],
+ "Video.Subtitles.Reset": [
+  "Reset Appearance"
+ ],
+ "Video.Subtitles.ResetPosition": [
+  "Reset Position"
+ ],
+ "Video.Subtitles.Serif": [
+  "Serif"
+ ],
+ "Video.Subtitles.Size": [
+  "Text Size"
+ ],
+ "Video.Subtitles.TextColor": [
+  "Text Color"
+ ],
+ "Video.Subtitles.TextOpacity": [
+  "Text Opacity"
  ],
  "Video.Unsupported.Desktop": [
   "__Unfortunately, this video can't be played on Telegram Web. Try opening it with our [desktop app](https://getdesktop.telegram.org/) instead.__"
@@ -16868,9 +17167,6 @@
  "WalletConnectToDApp": [
   "Connect wallet to dApp"
  ],
- "WalletConnectedAppInfo": [
-  "This app can see your wallet address, balance and activity. It can't move funds without your approval."
- ],
  "WalletConnectedApps": [
   "Connected Apps"
  ],
@@ -16930,9 +17226,6 @@
  ],
  "WalletDisableBackupTitle": [
   "Disable Backup?"
- ],
- "WalletDisconnect": [
-  "Disconnect"
  ],
  "WalletDomain": [
   "Domain"

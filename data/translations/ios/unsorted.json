@@ -74,6 +74,21 @@
  "Appearance.CreateThemeInfo": [
   "A new theme template has been created from your current theme and was sent to your Saved Messages."
  ],
+ "Appearance.MessageStyle": [
+  "Message Style"
+ ],
+ "Appearance.MessageStyle.Bubbles": [
+  "Bubbles"
+ ],
+ "Appearance.MessageStyle.BubblesInfo": [
+  "All chats show messages in bubbles."
+ ],
+ "Appearance.MessageStyle.Simple": [
+  "Simple"
+ ],
+ "Appearance.MessageStyle.SimpleInfo": [
+  "All chats show messages without bubbles."
+ ],
  "Appearance.Preview": [
   "CHAT PREVIEW"
  ],
@@ -735,6 +750,24 @@
  "Chat.ReplyPanel.AccessibilityReplyToYourMessage": [
   "Reply to your message."
  ],
+ "Chat.SecurityAlert.Contains": [
+  "It contains your security code. To view it, end your call or stop recording your screen."
+ ],
+ "Chat.SecurityAlert.GoBack": [
+  "Go Back"
+ ],
+ "Chat.SecurityAlert.Hidden": [
+  "This chat is hidden during calls and screen recording."
+ ],
+ "Chat.SecurityAlert.NeverShare": [
+  "Never share your security code."
+ ],
+ "Chat.SecurityAlert.Title": [
+  "Security Alert"
+ ],
+ "Chat.SecurityAlert.Warning": [
+  "If someone asks you to open this chat during a call, they may be trying to steal your security code and take over your account."
+ ],
  "Chat.SendMessageMenu.AIRewriteTurnOff": [
   "Turn Off Auto-Rewrite"
  ],
@@ -1037,6 +1070,87 @@
  "DialogList.UnknownPinLimitError": [
   "Sorry, you can't pin any more chats to the top."
  ],
+ "DualVideo.ContinueRecording": [
+  "Continue Recording"
+ ],
+ "DualVideo.DualCameraMode": [
+  "Dual Camera Mode"
+ ],
+ "DualVideo.Mask.Beauty": [
+  "Beauty"
+ ],
+ "DualVideo.Mask.Incognito": [
+  "Incognito"
+ ],
+ "DualVideo.Mask.Meme": [
+  "Meme"
+ ],
+ "DualVideo.Mask.None": [
+  "No Mask"
+ ],
+ "DualVideo.Music": [
+  "Music"
+ ],
+ "DualVideo.MusicPaused": [
+  "Paused"
+ ],
+ "DualVideo.MusicPlaying": [
+  "Playing"
+ ],
+ "DualVideo.PlayOnce": [
+  "Play Once"
+ ],
+ "DualVideo.PlayOnceHint": [
+  "Tap to set this message to **Play Once**"
+ ],
+ "DualVideo.Premium.DualText": [
+  "Record with the front and back cameras at once, and swap them with a tap."
+ ],
+ "DualVideo.Premium.DualTitle": [
+  "Dual Camera"
+ ],
+ "DualVideo.Premium.RecordingPaused": [
+  "**Recording paused.** Nothing is lost — continue right where you left off."
+ ],
+ "DualVideo.Premium.Required": [
+  "Requires Telegram Premium"
+ ],
+ "DualVideo.Premium.ShapesText": [
+  "Turn your round video into a heart, a hexagon or a squircle — even while recording."
+ ],
+ "DualVideo.Premium.ShapesTitle": [
+  "Video Shapes"
+ ],
+ "DualVideo.Premium.Subscribe": [
+  "Subscribe to Premium"
+ ],
+ "DualVideo.Premium.Subscribed": [
+  "You're Premium now"
+ ],
+ "DualVideo.RecordingFailed": [
+  "The video message couldn't be recorded."
+ ],
+ "DualVideo.RecordingFailedPartKept": [
+  "The new part couldn't be recorded. The rest of the video message is kept."
+ ],
+ "DualVideo.Shape.Circle": [
+  "Circle"
+ ],
+ "DualVideo.Shape.Heart": [
+  "Heart"
+ ],
+ "DualVideo.Shape.Hexagon": [
+  "Hexagon"
+ ],
+ "DualVideo.Shape.Squircle": [
+  "Rounded Square"
+ ],
+ "DualVideo.TrimFailed": [
+  "The trimmed video couldn't be saved. Nothing was sent."
+ ],
+ "DualVideo.TrimFailedContinue": [
+  "The trimmed video couldn't be saved. Try again."
+ ],
  "EditTheme.ShortLinkInfo": [
   "Your theme will be updated for all users each time you change it. Anyone can install it using this link.Theme links must be longer than 5 characters and can use a-z, 0-9 and underscores."
  ],
@@ -1210,8 +1324,52 @@
  "Gift.AuctionBid.CustomBid.Placeholder": [
   "Amount"
  ],
+ "Gift.Craft.ConfirmingPurchase.Text": [
+  "You can craft once it's done."
+ ],
+ "Gift.Craft.ConfirmingPurchase.Title": [
+  "Confirming purchase..."
+ ],
+ "Gift.Craft.MoveFailed": [
+  "**%@** is in your wallet. You can move it to your gifts from there."
+ ],
+ "Gift.Craft.PurchaseInProgress": [
+  "Purchase in progress..."
+ ],
  "Gift.Craft.Select.SaleGifts": [
   "Suitable Gifts On Sale"
+ ],
+ "Gift.Market.Clear": [
+  "Clear"
+ ],
+ "Gift.Market.CollectionsLimit": [
+  "You can select up to %@ collection",
+  "You can select up to %@ collections"
+ ],
+ "Gift.Market.OnSale": [
+  "%@ on sale",
+  "%@ on sale"
+ ],
+ "Gift.Market.Recent": [
+  "Recent"
+ ],
+ "Gift.Market.Search": [
+  "Search collectibles"
+ ],
+ "Gift.Market.Sort.Newest": [
+  "Newest First"
+ ],
+ "Gift.Market.Sort.NumberAsc": [
+  "Number: Low to High"
+ ],
+ "Gift.Market.Sort.PriceAsc": [
+  "Price: Low to High"
+ ],
+ "Gift.Market.Sort.PriceDesc": [
+  "Price: High to Low"
+ ],
+ "Gift.Market.Title": [
+  "Gift Market"
  ],
  "Gift.MoveToWallet.KeepOnProfile": [
   "Keep showing on my profile"
@@ -1424,17 +1582,74 @@
  "Gift.StarsResaleTon.Title": [
   "Not Enough Stars"
  ],
+ "Gift.Store.Filter.Collection": [
+  "Collection"
+ ],
  "Gift.Store.Filter.FixedSale": [
   "On-Chain Sales"
  ],
  "Gift.Store.Filter.Fragment": [
   "From Fragment"
  ],
+ "Gift.Store.Filter.Selected.Collection": [
+  "%@ Collection",
+  "%@ Collections"
+ ],
  "Gift.Store.Filter.Stars": [
   "For Stars"
  ],
  "Gift.Store.Filter.Ton": [
   "For Grams"
+ ],
+ "Gift.Store.Sheet.Backdrops": [
+  "Backdrops"
+ ],
+ "Gift.Store.Sheet.Collections": [
+  "Collections"
+ ],
+ "Gift.Store.Sheet.CraftedModels": [
+  "%@ model",
+  "%@ models"
+ ],
+ "Gift.Store.Sheet.Models": [
+  "Models"
+ ],
+ "Gift.Store.Sheet.OnSale": [
+  "%@ on sale",
+  "%@ on sale"
+ ],
+ "Gift.Store.Sheet.Reset": [
+  "Reset"
+ ],
+ "Gift.Store.Sheet.SelectAllCrafted": [
+  "Select all crafted models"
+ ],
+ "Gift.Store.Sheet.ShowResults": [
+  "Show Results"
+ ],
+ "Gift.Store.Sheet.Symbols": [
+  "Symbols"
+ ],
+ "Gift.Store.Unlisted.Empty": [
+  "%@ such gift exists, but it's not for sale. [View Anyway >]()",
+  "%@ such gifts exist, but they're not for sale. [View Anyway >]()"
+ ],
+ "Gift.Store.Unlisted.Gifts": [
+  "%@ gift",
+  "%@ gifts"
+ ],
+ "Gift.Store.Unlisted.More": [
+  "%@ more such gift exists, but it's not for sale. [View Anyway >]()",
+  "%@ more such gifts exist, but they're not for sale. [View Anyway >]()"
+ ],
+ "Gift.Store.Unlisted.NotOfferable": [
+  "Not Available for Offers"
+ ],
+ "Gift.Store.Unlisted.Offerable": [
+  "Available for Offers"
+ ],
+ "Gift.Store.Unlisted.Title": [
+  "Not for Sale"
  ],
  "Gift.Transfer.UpdateRequired.Text": [
   "The Telegram version that enables gift transfers to the blockchain is currently under review by the App Store. Please wait a few days."
@@ -1445,11 +1660,17 @@
  "Gift.UnavailableAction.UnlistText": [
   "Unlist this gift from sale to unlock this action."
  ],
+ "Gift.Unique.ValueThisWeek": [
+  "%@ this week"
+ ],
  "Gift.Upgrade.GiftDescription": [
   "Let %@ turn this gift into a unique collectible."
  ],
  "Gift.Upgrade.Transferable.GiftDescription": [
   "%@ will be able to send the gift to anyone on Telegram."
+ ],
+ "Gift.Value.ForSale": [
+  "for sale"
  ],
  "Gift.Variants.Randomize": [
   "Randomize Traits"
@@ -1465,6 +1686,12 @@
  ],
  "Gift.View.KeepUpgradeOrConvertDescription.Channel": [
   "Your channel can keep this gift, upgrade it, or sell it for %@. [More About Stars >]()"
+ ],
+ "Gift.View.OfferToBuy": [
+  "Offer to Buy"
+ ],
+ "Gift.View.SendAsGift": [
+  "Send as a Gift"
  ],
  "Gift.View.UpgradeFreeDescription": [
   "Upgrade this gift for free to turn it into a unique collectible."
@@ -1637,6 +1864,9 @@
  "KeyCommand.SwitchToPIP": [
   "Switch to Picture-in-Picture"
  ],
+ "LiveLocation.Activity.Stop": [
+  "Stop"
+ ],
  "LiveStream.DeleteMessageConfirmation.Title": [
   "Delete Message?"
  ],
@@ -1786,6 +2016,9 @@
  ],
  "Message.AudioTranscription.ErrorOnDevice": [
   "Couldn't transcribe this on your device."
+ ],
+ "Message.AudioTranscription.ShowTranscript": [
+  "Show transcript"
  ],
  "Message.ForwardedPsa.covid": [
   "COVID-19 NotificationFrom: %@"
@@ -2693,8 +2926,14 @@
  "PrivacySettings.SecurityTitle": [
   "SECURITY"
  ],
+ "Profile.HidePhoneNumber": [
+  "Hide Phone Number"
+ ],
  "Profile.Music.ShowPlaylist": [
   "Show Playlist"
+ ],
+ "Profile.ShowPhoneNumber": [
+  "Show Phone Number"
  ],
  "ProfileColorSetup.AccountColorInfoLabel": [
   "Choose a color for your profile"
@@ -2886,6 +3125,9 @@
  "Settings.EditAccount": [
   "Edit Account"
  ],
+ "Settings.GiftMarket": [
+  "Gift Market"
+ ],
  "Settings.PrivacyPolicy_URL": [
   "https://telegram.org/privacy"
  ],
@@ -2975,6 +3217,243 @@
  ],
  "Shortcut.AppIcon": [
   "Edit App Icon"
+ ],
+ "SimBinding.Action.AllowSimCheck": [
+  "Allow SIM Check"
+ ],
+ "SimBinding.Action.ConfirmAgain": [
+  "Confirm SIM Card Again"
+ ],
+ "SimBinding.Action.ConfirmSimCard": [
+  "Confirm SIM Card"
+ ],
+ "SimBinding.Action.GetCode": [
+  "Get a Code by SMS"
+ ],
+ "SimBinding.Action.MakeMainDevice": [
+  "Make This iPhone the Main Device"
+ ],
+ "SimBinding.Action.SendSms": [
+  "Send an SMS"
+ ],
+ "SimBinding.Action.VerifyNow": [
+  "Verify Now"
+ ],
+ "SimBinding.Action.VerifySimCard": [
+  "Verify SIM Card"
+ ],
+ "SimBinding.Cancel": [
+  "Cancel"
+ ],
+ "SimBinding.Devices": [
+  "Devices"
+ ],
+ "SimBinding.Done.Another": [
+  "Another device became your main device."
+ ],
+ "SimBinding.Done.MainDevice": [
+  "This iPhone is now your main device."
+ ],
+ "SimBinding.Done.Verified": [
+  "SIM card verified."
+ ],
+ "SimBinding.Error.Failed": [
+  "Couldn't confirm the SIM card. Try again."
+ ],
+ "SimBinding.Error.Permission": [
+  "Telegram can't check the SIM card without your permission."
+ ],
+ "SimBinding.Error.SenderMismatch": [
+  "The SMS came from another number. Send it from the SIM card for %@."
+ ],
+ "SimBinding.Error.SmsExpired": [
+  "The SMS didn't arrive in time."
+ ],
+ "SimBinding.Error.StrongPrimary": [
+  "Your main device was confirmed by SMS. To move it to this iPhone, send an SMS from this iPhone."
+ ],
+ "SimBinding.Error.TooMany": [
+  "Too many attempts. Try again in %@."
+ ],
+ "SimBinding.Error.Unsupported": [
+  "iOS can't confirm the SIM card in this iPhone. Send an SMS instead."
+ ],
+ "SimBinding.Flow.Checking": [
+  "Checking…"
+ ],
+ "SimBinding.Flow.OpenMessagesAgain": [
+  "Open Messages Again"
+ ],
+ "SimBinding.Flow.SendAgain": [
+  "Send Again"
+ ],
+ "SimBinding.Flow.TimeLeft": [
+  "%@ left"
+ ],
+ "SimBinding.Flow.TryAgain": [
+  "Try Again"
+ ],
+ "SimBinding.Flow.Waiting": [
+  "Waiting for your SMS to arrive…"
+ ],
+ "SimBinding.Footer": [
+  "Indian telecom rules require this for accounts with Indian numbers."
+ ],
+ "SimBinding.LogOut": [
+  "Log Out"
+ ],
+ "SimBinding.LogOutConfirmation.Text": [
+  "Secret chats on this device will be lost."
+ ],
+ "SimBinding.LogOutConfirmation.Title": [
+  "Log out?"
+ ],
+ "SimBinding.Login.PermissionRequired": [
+  "To sign up with this number, Telegram needs to check that its SIM card is in this phone. Try again and allow the check."
+ ],
+ "SimBinding.Login.SimElsewhere": [
+  "This number can only be signed up on a phone that has its SIM card."
+ ],
+ "SimBinding.Login.TryAgain": [
+  "Try Again"
+ ],
+ "SimBinding.Login.Unsupported": [
+  "This device can't confirm this number. Sign up on a phone that has the number's SIM card."
+ ],
+ "SimBinding.Login.UnsupportedOldSystem": [
+  "To sign up with this number, this iPhone needs iOS 27 or later to confirm its SIM card. Update iOS, or sign up on another phone that has this number's SIM card."
+ ],
+ "SimBinding.MainDevice.Text": [
+  "Open Telegram on the phone with the SIM card for %@. This device will unlock by itself once the SIM card is confirmed there."
+ ],
+ "SimBinding.MainDevice.TextNamed": [
+  "Open Telegram on %1$@, the phone with the SIM card for %2$@. This device will unlock by itself once the SIM card is confirmed there."
+ ],
+ "SimBinding.MainDevice.Title": [
+  "Confirm on your main device"
+ ],
+ "SimBinding.Notice.LimitedPassiveText": [
+  "They'll resume once your main device verifies the SIM card."
+ ],
+ "SimBinding.Notice.LimitedText": [
+  "Verify your SIM card to resume them."
+ ],
+ "SimBinding.Notice.LimitedTitle": [
+  "Some actions are paused"
+ ],
+ "SimBinding.Notice.PromptText": [
+  "Required for accounts with Indian numbers."
+ ],
+ "SimBinding.Notice.PromptTitle": [
+  "Confirm your SIM card"
+ ],
+ "SimBinding.OtherWays.Code": [
+  "Get a code by SMS"
+ ],
+ "SimBinding.OtherWays.Header": [
+  "OTHER WAYS"
+ ],
+ "SimBinding.OtherWays.Sms": [
+  "Send an SMS from this iPhone"
+ ],
+ "SimBinding.SessionMark": [
+  "Main device for SIM checks"
+ ],
+ "SimBinding.Settings.AnotherDevice": [
+  "Another Device"
+ ],
+ "SimBinding.Settings.NotSetUp": [
+  "Not Set Up"
+ ],
+ "SimBinding.Settings.Row": [
+  "SIM Verification"
+ ],
+ "SimBinding.Settings.ThisIPhone": [
+  "This iPhone"
+ ],
+ "SimBinding.Sheet.BindText": [
+  "Indian telecom rules require Telegram to confirm that the SIM card for %@ is in your phone."
+ ],
+ "SimBinding.Sheet.BindTitle": [
+  "Confirm your SIM card"
+ ],
+ "SimBinding.Sheet.NotNow": [
+  "Not Now"
+ ],
+ "SimBinding.Sheet.PermissionText": [
+  "Telegram needs your permission to check that the SIM card for %@ is in this iPhone. iOS will ask you."
+ ],
+ "SimBinding.Sheet.PermissionTitle": [
+  "Allow SIM check"
+ ],
+ "SimBinding.Sheet.WarningText": [
+  "Telegram needs to check that the SIM card for %@ is still in this iPhone."
+ ],
+ "SimBinding.Sheet.WarningTitle": [
+  "Verify your SIM card"
+ ],
+ "SimBinding.SwitchAccount": [
+  "Switch Account"
+ ],
+ "SimBinding.ThisPhone.Text": [
+  "Telegram needs to confirm that the SIM card for %@ is in this phone. Your chats are safe and will be back as soon as it's confirmed."
+ ],
+ "SimBinding.ThisPhone.Title": [
+  "Confirm your SIM card"
+ ],
+ "SimBinding.Toast.Limited": [
+  "Paused until you verify your SIM card."
+ ],
+ "SimBinding.Toast.LimitedPassive": [
+  "Paused until your main device verifies the SIM card."
+ ],
+ "SimBinding.Toast.Verify": [
+  "Verify"
+ ],
+ "SimBinding.Verification.Another.Text": [
+  "SIM checks for %@ happen on your main device. To move them to this iPhone, make it the main device."
+ ],
+ "SimBinding.Verification.Another.Title": [
+  "Another device is your main device"
+ ],
+ "SimBinding.Verification.Another.TitleNamed": [
+  "Your main device is %@"
+ ],
+ "SimBinding.Verification.Escalation": [
+  "Telegram still needs a new confirmation of your SIM card."
+ ],
+ "SimBinding.Verification.Main.Text": [
+  "Telegram checks from time to time that the SIM card for %@ is in this iPhone."
+ ],
+ "SimBinding.Verification.Main.Title": [
+  "This iPhone is your main device"
+ ],
+ "SimBinding.Verification.None.Text": [
+  "Indian telecom rules require Telegram to confirm that the SIM card for %@ is in your phone. This iPhone will become your main device."
+ ],
+ "SimBinding.Verification.None.Title": [
+  "Confirm your SIM card"
+ ],
+ "SimBinding.Verification.NotNeeded": [
+  "SIM verification isn't needed for this account."
+ ],
+ "SimBinding.Verification.Passive.Text": [
+  "Telegram confirms the SIM card for %@ on your main phone. Open Telegram there if it asks."
+ ],
+ "SimBinding.Verification.Passive.TextNamed": [
+  "Telegram confirms the SIM card for %2$@ on %1$@. Open Telegram there if it asks."
+ ],
+ "SimBinding.Verification.Passive.Title": [
+  "SIM checks happen on your phone"
+ ],
+ "SimBinding.Verification.Title": [
+  "SIM Verification"
+ ],
+ "SimBinding.YourPhone.Text": [
+  "Open Telegram on the phone with the SIM card for %@. This device will unlock by itself once the SIM card is confirmed there."
+ ],
+ "SimBinding.YourPhone.Title": [
+  "Confirm on your phone"
  ],
  "SocksProxySetup.UseSocks5": [
   "Use SOCKS5 Proxy"
@@ -3588,6 +4067,27 @@
  "VoiceChat.InvitePeer": [
   "Invite"
  ],
+ "VoiceChat.LiveCaptions": [
+  "Live Captions"
+ ],
+ "VoiceChat.LiveCaptionsDownloading": [
+  "Downloading speech model…"
+ ],
+ "VoiceChat.LiveCaptionsDownloadingPercent": [
+  "Downloading speech model… %@"
+ ],
+ "VoiceChat.LiveCaptionsOff": [
+  "Off"
+ ],
+ "VoiceChat.LiveCaptionsOn": [
+  "On"
+ ],
+ "VoiceChat.LiveCaptionsSettings": [
+  "Speech Settings"
+ ],
+ "VoiceChat.LiveCaptionsUnavailable": [
+  "Live captions are unavailable"
+ ],
  "VoiceChat.Panel.MembersSpeaking": [
   "%@ participant speaking",
   "%@ participants talking"
@@ -3984,6 +4484,9 @@
  "Wallet.HowDoesItWork": [
   "How does it work?"
  ],
+ "Wallet.PeerBalanceNoticeStaked": [
+  "%1$@ owns %2$@, including %3$@ staked."
+ ],
  "Wallet.Receive.Buy": [
   "Buy with cash or crypto"
  ],
@@ -3995,6 +4498,12 @@
  ],
  "Wallet.Sign.TextExplanation": [
   "Carefully review the message and, if you agree, sign the data."
+ ],
+ "Wallet.Staking.CardMonthlyReward": [
+  "+%@ / month"
+ ],
+ "Wallet.Staking.DailyProfit": [
+  "Daily Profit"
  ],
  "Wallet.Staking.Deposit": [
   "Staking deposit"
@@ -4031,6 +4540,12 @@
  ],
  "Wallet.Staking.ErrorUnreachable": [
   "Couldn't reach the staking pool. Please try again."
+ ],
+ "Wallet.Staking.LifetimeEarnings": [
+  "Lifetime Earnings"
+ ],
+ "Wallet.Staking.MonthlyProfit": [
+  "Monthly Profit"
  ],
  "Wallet.Staking.PartLater": [
   "%1$@ in %2$@"
@@ -4142,6 +4657,9 @@
  ],
  "Wallet.Staking.WithdrawalUnlocksIn": [
   "Withdrawal unlocks in %@"
+ ],
+ "Wallet.Staking.YearlyProfit": [
+  "Yearly Profit"
  ],
  "Wallet.Staking.YourStake": [
   "Your Stake"
@@ -4284,6 +4802,93 @@
  "Wallet.Transfer.Success": [
   "Grams have been sent to **%@**."
  ],
+ "Wallet.Username.AssignAddressTitle": [
+  "Assign Address"
+ ],
+ "Wallet.Username.AssignWalletText": [
+  "**%@** will be assigned as the address of your wallet."
+ ],
+ "Wallet.Username.AssignedToast": [
+  "**%1$@** is now used as address for **%2$@**."
+ ],
+ "Wallet.Username.BotPaymentPay": [
+  "Pay %@"
+ ],
+ "Wallet.Username.BotPaymentPending": [
+  "payment processing..."
+ ],
+ "Wallet.Username.BotPaymentPendingText": [
+  "The payment for **%@** is being processed. The username will be assigned to the bot as soon as the payment is confirmed."
+ ],
+ "Wallet.Username.BotPaymentPendingTitle": [
+  "Payment Processing"
+ ],
+ "Wallet.Username.BotPaymentText": [
+  "Using **%1$@** as the address of bots requires a one-time payment of **%2$@** from your wallet.Once the payment is confirmed, the username will be assigned to **%3$@**."
+ ],
+ "Wallet.Username.BotPaymentTitle": [
+  "Use for Bots"
+ ],
+ "Wallet.Username.Bots": [
+  "BOTS"
+ ],
+ "Wallet.Username.BoughtFor": [
+  "Bought for"
+ ],
+ "Wallet.Username.BoughtForTonValue": [
+  "%1$@ (~%2$@)"
+ ],
+ "Wallet.Username.Channels": [
+  "CHANNELS"
+ ],
+ "Wallet.Username.CollectibleUsername": [
+  "Telegram username"
+ ],
+ "Wallet.Username.CurrentlyUsed": [
+  "linked used"
+ ],
+ "Wallet.Username.Groups": [
+  "GROUPS"
+ ],
+ "Wallet.Username.LinkedTo": [
+  "Linked to **%@**"
+ ],
+ "Wallet.Username.LinkedToProfile": [
+  "Linked to **Your Profile**"
+ ],
+ "Wallet.Username.MyProfile": [
+  "Your Profile"
+ ],
+ "Wallet.Username.MyWallet": [
+  "Your Wallet"
+ ],
+ "Wallet.Username.NoResults": [
+  "No chats found"
+ ],
+ "Wallet.Username.Proceed": [
+  "Proceed"
+ ],
+ "Wallet.Username.Purchased": [
+  "Purchased"
+ ],
+ "Wallet.Username.ReassignText": [
+  "**%1$@** is currently linked to **%2$@**.Move it to **%3$@**?"
+ ],
+ "Wallet.Username.ReassignTextProfile": [
+  "**%1$@** is currently linked to **%2$@**.Move it to **Your Profile**?"
+ ],
+ "Wallet.Username.ReassignTitle": [
+  "Reassign username?"
+ ],
+ "Wallet.Username.UseAsAddress": [
+  "Link to..."
+ ],
+ "Wallet.Username.UseAsAddressFor": [
+  "Link Username to"
+ ],
+ "Wallet.Username.UseFor": [
+  "link to..."
+ ],
  "Wallpaper.ErrorNotFound": [
   "Sorry, this chat wallpaper doesn't seem to exist."
  ],
@@ -4346,6 +4951,42 @@
  ],
  "WebBrowser.LinkForwardTooltip.SavedMessages.One": [
   "Link forwarded to **Saved Messages**"
+ ],
+ "Widget.Control.AgentChat": [
+  "Open Chat"
+ ],
+ "Widget.Control.AgentDescription": [
+  "Open the chat with @agent or dictate to it."
+ ],
+ "Widget.Control.AgentDictation": [
+  "Start Dictation"
+ ],
+ "Widget.Control.ContactChat": [
+  "Chat"
+ ],
+ "Widget.Control.ContactChoose": [
+  "Choose Contact"
+ ],
+ "Widget.Control.ContactDescription": [
+  "Open a chat or call a contact you choose."
+ ],
+ "Widget.Control.ContactTitle": [
+  "Contact"
+ ],
+ "Widget.Control.ContactVideoCall": [
+  "Video Call"
+ ],
+ "Widget.Control.ContactVoiceCall": [
+  "Voice Call"
+ ],
+ "Widget.Control.SavedMessagesDescription": [
+  "Write or dictate a note to Saved Messages."
+ ],
+ "Widget.Control.SavedMessagesDictation": [
+  "Dictate"
+ ],
+ "Widget.Control.SavedMessagesText": [
+  "New Note"
  ],
  "Widget.MessageAutoremoveTimerRemoved": [
   "Auto-delete timer disabled"
