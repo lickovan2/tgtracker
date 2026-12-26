@@ -1,9 +1,15 @@
 {
+ "AboveMessage": [
+  "Show Above the Message"
+ ],
  "AccDescr.SkipToConversation": [
   "Skip to conversation"
  ],
  "AccDescrCollage": [
   "Collage"
+ ],
+ "AccDescrEditing": [
+  "Editing"
  ],
  "AccDescrIVFormula": [
   "Formula"
@@ -25,6 +31,9 @@
  ],
  "ActionGiftPremiumView": [
   "View"
+ ],
+ "ActionInviteUser": [
+  "un1 joined the group via invite link"
  ],
  "ActionSetSameWallpaperForThisChat": [
   "%s set your wallpaper as their own for this chat"
@@ -56,14 +65,68 @@
  "ActionTTLYouDisabled": [
   "You disabled the auto-delete timer"
  ],
+ "AddAnExplanationInfo": [
+  "Users will see this text after choosing the wrong answer, good for educational purposes."
+ ],
+ "AddContact": [
+  "Add to contacts"
+ ],
+ "AddEffectMessageHint": [
+  "Add an animated effect"
+ ],
+ "AddFactCheck": [
+  "Add Fact Check"
+ ],
  "AddToFavorites": [
   "Add to Favorites"
+ ],
+ "AgentChat.Placeholder": [
+  "Ask %1$s anything"
+ ],
+ "AiEditor.AlwaysUse": [
+  "Always use in this chat"
+ ],
+ "AiEditor.AlwaysUse.Footer": [
+  "Every message you send in this chat will be rewritten with these settings."
+ ],
+ "AiEditor.AlwaysUse.Summary": [
+  "→ %s"
+ ],
+ "AiEditor.AlwaysUse.Summary.Fix": [
+  "Fix grammar"
+ ],
+ "AiEditor.AlwaysUse.Summary.WithEmoji": [
+  "%s + emoji"
+ ],
+ "AiEditor.AlwaysUse.ToneInvalid": [
+  "This style was deleted or the link is invalid."
+ ],
+ "AiEditor.ApplyOnSend.Error": [
+  "The AI editor couldn't rewrite the message, so it wasn't sent. [Send as Written]()"
  ],
  "AiEditor.ApplyOnSend.Label.Fix": [
   "Spelling fix"
  ],
+ "AiEditor.ApplyOnSend.Label.Style": [
+  "%s style"
+ ],
+ "AiEditor.ApplyOnSend.Label.Translate": [
+  "Translation to %s"
+ ],
+ "AiEditor.ApplyOnSend.Label.WithEmoji": [
+  "%s with emoji"
+ ],
+ "AiEditor.ApplyOnSend.PremiumFlood": [
+  "You have hit the AI editor's limit for now, so the message wasn't sent. [Send as Written]() or get [Telegram Premium]() to raise the limit."
+ ],
+ "AiEditor.ApplyOnSend.Removed": [
+  "Messages in this chat will be sent as written."
+ ],
  "AiEditor.ApplyOnSend.SendAsIs": [
   "Send as Written"
+ ],
+ "AiEditor.ApplyOnSend.StyleMissing": [
+  "%1$s is no longer available, so the message wasn't sent and the style is turned off. [Send as Written]()"
  ],
  "AiEditor.ApplyOnSend.TurnOff": [
   "Turn Off %s"
@@ -71,17 +134,238 @@
  "AiEditor.Chat.ViewStyle": [
   "View Style"
  ],
+ "AiEditor.ComposeError": [
+  "Something went wrong while trying to compose the message."
+ ],
+ "AiEditor.Create.AddToMessage": [
+  "Add to Message"
+ ],
+ "AiEditor.Create.InLanguage": [
+  "In %s"
+ ],
+ "AiEditor.Create.Placeholder": [
+  "Generate text, formulas, or tables..."
+ ],
+ "AiEditor.Create.Title": [
+  "Create with AI"
+ ],
+ "AiEditor.DeleteStyle.Description": [
+  "Are you sure you want to delete this style? It will be removed for anyone who saved it."
+ ],
+ "AiEditor.DeleteStyle.Title": [
+  "Delete Style"
+ ],
+ "AiEditor.Emojify": [
+  "emojify"
+ ],
+ "AiEditor.Fix": [
+  "Fix"
+ ],
+ "AiEditor.Generate": [
+  "Generate"
+ ],
+ "AiEditor.MessageChanged": [
+  "The message has changed. Reopen the AI editor to apply a result to the current message."
+ ],
+ "AiEditor.NewStyle.AddLink": [
+  "Add a link to my account"
+ ],
+ "AiEditor.NewStyle.EmojiUnsupported": [
+  "Sorry, this emoji is unsupported, please choose an animated emoji instead."
+ ],
+ "AiEditor.NewStyle.Error": [
+  "Failed to create new style"
+ ],
+ "AiEditor.NewStyle.ErrorEdit": [
+  "Failed to save the style"
+ ],
+ "AiEditor.NewStyle.Instructions": [
+  "Instructions"
+ ],
+ "AiEditor.NewStyle.InstructionsDescription": [
+  "Instructions (for example, \"Write like a swashbuckling pirate. Use arr, ye, matey, and talk about treasure and the sea\")"
+ ],
+ "AiEditor.NewStyle.StyleName": [
+  "Style Name"
+ ],
+ "AiEditor.NewStyle.StyleNameDescription": [
+  "Style name (for example, \"Pirate\")"
+ ],
+ "AiEditor.NewStyle.Title": [
+  "New Style"
+ ],
+ "AiEditor.NewStyle.TitleEdit": [
+  "Edit Style"
+ ],
+ "AiEditor.Original": [
+  "Original"
+ ],
+ "AiEditor.PremiumFlood": [
+  "You have hit the limit for now. Subscribe to [Telegram Premium]() to increase the limit by 50 times or try again later."
+ ],
+ "AiEditor.Prompt": [
+  "Prompt"
+ ],
+ "AiEditor.Result": [
+  "Result"
+ ],
+ "AiEditor.Style": [
+  "Style"
+ ],
+ "AiEditor.StyleAddError": [
+  "Failed to add style"
+ ],
+ "AiEditor.StyleAdded": [
+  "Style was added"
+ ],
+ "AiEditor.StyleBy": [
+  "Style by %s"
+ ],
+ "AiEditor.StyleNotFound": [
+  "Style not found, it was probably deleted"
+ ],
+ "AiEditor.StyleRemoveError": [
+  "Failed to remove style"
+ ],
+ "AiEditor.StyleRemoved": [
+  "Style was removed"
+ ],
+ "AiEditor.Title": [
+  "AI Editor"
+ ],
+ "AiEditor.TranslateFrom": [
+  "From %s"
+ ],
+ "AiEditor.TranslateTo": [
+  "To %s"
+ ],
+ "AiEditor.ViewStyle.After": [
+  "After"
+ ],
+ "AiEditor.ViewStyle.AnotherExample": [
+  "Another Example"
+ ],
+ "AiEditor.ViewStyle.Before": [
+  "Before"
+ ],
+ "AiEditor.ViewStyle.CreatedBy": [
+  "Created by %s"
+ ],
+ "AiEditor.ViewStyle.DeleteStyle": [
+  "Delete Style"
+ ],
+ "AiEditor.ViewStyle.Description": [
+  "Add this style to instantly rewrite your messages."
+ ],
+ "AiEditor.ViewStyle.InstallsCountCreatedByYou": [
+  "Used by %d person. Created by you.",
+  "Used by %d people. Created by you."
+ ],
+ "AiEditor.ViewStyle.MaxSavedTones": [
+  "You have reached the maximum number of custom styles."
+ ],
+ "AiEditor.ViewStyle.RemoveStyle": [
+  "Remove Style"
+ ],
+ "AiEditor.ViewStyle.SaveStyle": [
+  "Save Style"
+ ],
+ "Alert.Confirm.Discard": [
+  "Discard"
+ ],
+ "AndOther": [
+  "and %1$d other",
+  "and %1$d others"
+ ],
+ "AppName": [
+  "Telegram"
+ ],
+ "Apply": [
+  "Apply"
+ ],
+ "ArchivedChats": [
+  "Archived Chats"
+ ],
+ "AreYouSureBlockContact2": [
+  "Are you sure you want to block **%1$s**?"
+ ],
+ "AreYouSureDeleteFewMessages": [
+  "Are you sure you want to delete these messages?"
+ ],
+ "AreYouSureDeleteFewMessagesBot": [
+  "Do you want to delete these messages?This will delete them just for you."
+ ],
+ "AreYouSureDeleteFewMessagesMega": [
+  "Are you sure you want to delete these messages for everyone?"
+ ],
+ "AreYouSureDeleteFewMessagesMixed": [
+  "Do you want to delete these messages?You can also delete the messages you sent from **%s** inbox by checking \"Unsend my messages\"."
+ ],
+ "AreYouSureDeleteFewMessagesOnlyMe": [
+  "Do you want to delete these messages?This will delete them just for you."
+ ],
+ "AreYouSureDeleteSingleMessage": [
+  "Are you sure you want to delete this message?"
+ ],
+ "AreYouSureDeleteSingleMessageBot": [
+  "Do you want to delete this message?This will delete it just for you."
+ ],
+ "AreYouSureDeleteSingleMessageMega": [
+  "Are you sure you want to delete this message for everyone?"
+ ],
+ "AreYouSureDeleteSingleMessageOnlyMe": [
+  "Do you want to delete this message?This will delete it just for you."
+ ],
+ "AskAQuestion": [
+  "Ask a Question"
+ ],
+ "AttachAlbum": [
+  "Album"
+ ],
+ "AttachAudio": [
+  "Voice message"
+ ],
  "AttachGame": [
   "Game"
  ],
  "AttachLiveLocation": [
   "Live Location"
  ],
+ "AttachLocation": [
+  "Location"
+ ],
+ "AttachRound": [
+  "Video message"
+ ],
+ "AttachVideo": [
+  "Video"
+ ],
+ "AudioUnknownArtist": [
+  "Unknown artist"
+ ],
  "AuthorHiddenShort": [
   "Anonymous"
  ],
+ "AutoDeleteMessages": [
+  "Auto-delete messages"
+ ],
+ "AutoDeleteMessages.InfoChannel": [
+  "Automatically delete messages for everyone in this channel after a certain amount of time."
+ ],
+ "AutoDeleteMessages.InfoChat": [
+  "Automatically delete messages for everyone in this chat after a certain amount of time."
+ ],
+ "AutoDeleteMessagesShort": [
+  "Auto-delete"
+ ],
+ "AutoDeletesIn": [
+  "auto-deletes in %s"
+ ],
  "AutoDownloadSettings.Delimeter": [
   ", "
+ ],
+ "BelowMessage": [
+  "Show Below the Message"
  ],
  "BirthdayPopup.Day": [
   "Day"
@@ -101,12 +385,30 @@
  "BirthdaySuggestView": [
   "View"
  ],
+ "BlockUser": [
+  "Block user"
+ ],
+ "BlockUser.DeleteAllReplies": [
+  "Delete all replies from %s"
+ ],
+ "BlockUser.DeleteReply": [
+  "Delete this reply"
+ ],
  "BoldMonths": [
   "**%1$d** month",
   "**%1$d** months"
  ],
+ "BoostGroup": [
+  "Boost Group"
+ ],
  "BoostLinkButton": [
   "BOOST"
+ ],
+ "BoostingGiveawayDeleteMsgText": [
+  "Deleting this message won't cancel the giveaway — the winners will still be selected on **%s**.Once deleted, the Giveaway Announcement cannot be restored."
+ ],
+ "BoostingGiveawayDeleteMsgTitle": [
+  "Delete announcement"
  ],
  "BoostingGiveawayMsgAllSubsPlural": [
   "All subscribers of the channel:",
@@ -129,17 +431,535 @@
  "BoostingHowItWork": [
   "LEARN MORE"
  ],
+ "BoostingPremium": [
+  "Telegram Premium"
+ ],
+ "BoostingSelectCountry": [
+  "Select Countries"
+ ],
+ "BoostingSelectUpToWarningCountriesPlural": [
+  "You can select up to %1$d country.",
+  "You can select up to %1$d countries."
+ ],
  "BoostingWinnersDate": [
   "**Winners Selection Date**"
+ ],
+ "Bot": [
+  "bot"
  ],
  "Bot.Game.Play": [
   "PLAY"
  ],
+ "BusinessHoursDayInfo": [
+  "Specify your working hours during the day."
+ ],
+ "BusinessHoursDayOpenHourPicker": [
+  "Choose opening time"
+ ],
  "Calendar.ClearHistory": [
   "Clear History"
  ],
+ "Calendar.ClearHistory.Confirm": [
+  "Are you sure you want to delete all messages for the %1$@?"
+ ],
+ "Calendar.ClearHistory.SelectedDays": [
+  "selected day",
+  "selected %1$d days"
+ ],
+ "Calendar.SelectedDays": [
+  "%1$d day selected",
+  "%1$d days selected"
+ ],
+ "Call": [
+  "Call"
+ ],
  "Cancel": [
   "Cancel"
+ ],
+ "CancelPollAlertText": [
+  "Are you sure you want to discard this poll?"
+ ],
+ "CancelPollAlertTitle": [
+  "Discard poll?"
+ ],
+ "CancelPollConfirm.Button": [
+  "Cancel Sending"
+ ],
+ "CancelPollConfirm.Description": [
+  "Are you sure you want to cancel sending the poll?"
+ ],
+ "CancelPollConfirm.Timeout": [
+  "The poll was already sent, you can delete the message instead."
+ ],
+ "CancelPollConfirm.Title": [
+  "Cancel Sending Poll"
+ ],
+ "ChannelDirectMessages.CantChangeSuggestedPostMessage": [
+  "Can't change message of this post"
+ ],
+ "ChannelDirectMessages.ChooseMessage": [
+  "Choose a message to reply to"
+ ],
+ "ChannelJoinRequest": [
+  "APPLY TO JOIN GROUP"
+ ],
+ "Chat.Accessory.Forward": [
+  "Forward Message",
+  "Forward %d Messages"
+ ],
+ "Chat.Accessory.Forward.From": [
+  "From"
+ ],
+ "Chat.Accessory.Forward.You": [
+  "You"
+ ],
+ "Chat.Accessory.Hidden": [
+  "Forward Message (sender's name hidden)",
+  "Forward %d Messages (senders' names hidden)"
+ ],
+ "Chat.Alert.Forward.Action.Another": [
+  "Forward to Another Chat"
+ ],
+ "Chat.Alert.Forward.Action.Hide1": [
+  "Hide Sender's Name",
+  "Hide Senders' Names"
+ ],
+ "Chat.Alert.Forward.Action.HideCaption": [
+  "Hide Caption",
+  "Hide Captions"
+ ],
+ "Chat.Alert.Forward.Action.Show1": [
+  "Show Sender's Name",
+  "Show Senders' Names"
+ ],
+ "Chat.Alert.Forward.Action.ShowCaption": [
+  "Show Caption",
+  "Show Captions"
+ ],
+ "Chat.Confirm.ReportSpam.Channel": [
+  "Report Spam and Leave Channel?"
+ ],
+ "Chat.Confirm.ReportSpam.Group": [
+  "Report Spam and Leave Group?"
+ ],
+ "Chat.Confirm.ReportSpam.Header": [
+  "Report Spam"
+ ],
+ "Chat.Confirm.Unpin": [
+  "Would you like to unpin this message?"
+ ],
+ "Chat.Context.Reacted": [
+  "%1$@/%2$@ Reacted"
+ ],
+ "Chat.Context.ReactedFast": [
+  "",
+  "%d Reacted"
+ ],
+ "Chat.ContextMenu.Read": [
+  "Read"
+ ],
+ "Chat.CopySelectedText": [
+  "Copy Selected Text"
+ ],
+ "Chat.Date.ScheduledFor": [
+  "Scheduled for %@"
+ ],
+ "Chat.Date.ScheduledForToday": [
+  "Scheduled for today"
+ ],
+ "Chat.DownloadLimit.Text": [
+  "Subscribe to [Telegram Premium]() to increase download speeds %1$d time.",
+  "Subscribe to [Telegram Premium]() to increase download speeds %1$d times."
+ ],
+ "Chat.DropAsFilesDesc": [
+  "without compression"
+ ],
+ "Chat.DropQuickDesc": [
+  "in a quick way"
+ ],
+ "Chat.DropTitle": [
+  "Drop files here to send them"
+ ],
+ "Chat.Edit.Cancel.Text": [
+  "Are you sure you want to discard all changes?"
+ ],
+ "Chat.File.QuickLook.Svg": [
+  "Previewing this file can potentially expose your IP address to its creator."
+ ],
+ "Chat.Input.Attach.Document": [
+  "Document"
+ ],
+ "Chat.Input.Attach.PhotoOrVideo": [
+  "Photo or Video"
+ ],
+ "Chat.Input.Editor.Button.ActionCopy": [
+  "Copy"
+ ],
+ "Chat.Input.Editor.Button.ActionDisabled": [
+  "Disabled"
+ ],
+ "Chat.Input.Editor.Button.ActionMention": [
+  "Mention"
+ ],
+ "Chat.Input.Editor.Button.ActionUrl": [
+  "Link"
+ ],
+ "Chat.Input.Editor.Button.ChooseUser": [
+  "Choose User"
+ ],
+ "Chat.Input.Editor.Button.CopyText": [
+  "Text to copy"
+ ],
+ "Chat.Input.Editor.Button.CreateTitle": [
+  "Add Button"
+ ],
+ "Chat.Input.Editor.Button.Delete": [
+  "Delete Button"
+ ],
+ "Chat.Input.Editor.Button.EditTitle": [
+  "Edit Button"
+ ],
+ "Chat.Input.Editor.Button.NoUser": [
+  "Choose a user for this button."
+ ],
+ "Chat.Input.Editor.Button.SeparateLine": [
+  "Separate Line Button"
+ ],
+ "Chat.Input.Editor.Button.StyleDanger": [
+  "Red"
+ ],
+ "Chat.Input.Editor.Button.StyleDefault": [
+  "Default"
+ ],
+ "Chat.Input.Editor.Button.StylePrimary": [
+  "Blue"
+ ],
+ "Chat.Input.Editor.Button.StyleSuccess": [
+  "Green"
+ ],
+ "Chat.Input.Editor.Button.Text": [
+  "Button Text"
+ ],
+ "Chat.Input.Editor.ButtonRow.Add": [
+  "Add Button"
+ ],
+ "Chat.Input.Editor.ButtonRow.AlignCenter": [
+  "Align Center"
+ ],
+ "Chat.Input.Editor.ButtonRow.AlignRight": [
+  "Align Right"
+ ],
+ "Chat.Input.Editor.ButtonRow.Delete": [
+  "Delete Row"
+ ],
+ "Chat.Input.Editor.ButtonRow.Stretch": [
+  "Full Width"
+ ],
+ "Chat.Input.Editor.CodeLanguage.Auto": [
+  "Auto"
+ ],
+ "Chat.Input.Editor.CodeLanguage.Custom": [
+  "Custom language"
+ ],
+ "Chat.Input.Editor.CodeLanguage.CustomTitle": [
+  "Set code language"
+ ],
+ "Chat.Input.Editor.Link.EditTitle": [
+  "Edit Link"
+ ],
+ "Chat.Input.Editor.Link.Text": [
+  "Text"
+ ],
+ "Chat.Input.Editor.Link.Title": [
+  "Create Link"
+ ],
+ "Chat.Input.Editor.List.Decimal": [
+  "Decimal"
+ ],
+ "Chat.Input.Editor.List.ItemStyle": [
+  "Current item marker"
+ ],
+ "Chat.Input.Editor.List.LowerAlpha": [
+  "Lowercase letters"
+ ],
+ "Chat.Input.Editor.List.LowerRoman": [
+  "Lowercase Roman"
+ ],
+ "Chat.Input.Editor.List.NumberStyle": [
+  "Number style"
+ ],
+ "Chat.Input.Editor.List.Reversed": [
+  "Reversed order"
+ ],
+ "Chat.Input.Editor.List.UpperAlpha": [
+  "Uppercase letters"
+ ],
+ "Chat.Input.Editor.List.UpperRoman": [
+  "Uppercase Roman"
+ ],
+ "Chat.Input.Editor.Map.Address": [
+  "Address"
+ ],
+ "Chat.Input.Editor.Map.CaptionTitle": [
+  "Title"
+ ],
+ "Chat.Input.Editor.Map.EditTitle": [
+  "Edit map"
+ ],
+ "Chat.Input.Editor.Map.Title": [
+  "Insert map"
+ ],
+ "Chat.Input.Editor.Map.UseCurrentLocation": [
+  "Use current location"
+ ],
+ "Chat.Input.Editor.Math.EditTitle": [
+  "Edit Math Formula"
+ ],
+ "Chat.Input.Editor.Math.Latex": [
+  "LaTeX"
+ ],
+ "Chat.Input.Editor.Math.Placeholder": [
+  "LaTeX formula"
+ ],
+ "Chat.Input.Editor.Math.Result": [
+  "Result"
+ ],
+ "Chat.Input.Editor.Math.SeparateLine": [
+  "Separate line"
+ ],
+ "Chat.Input.Editor.Math.Title": [
+  "Insert Math Formula"
+ ],
+ "Chat.Input.Editor.Media.Add": [
+  "Add media"
+ ],
+ "Chat.Input.Editor.Media.Edit": [
+  "Edit Media"
+ ],
+ "Chat.Input.Editor.Media.GroupAsCollage": [
+  "Group selected media as collage"
+ ],
+ "Chat.Input.Editor.Media.GroupAsSlideshow": [
+  "Group selected media as slideshow"
+ ],
+ "Chat.Input.Editor.Media.Next": [
+  "Next media"
+ ],
+ "Chat.Input.Editor.Media.Previous": [
+  "Previous media"
+ ],
+ "Chat.Input.Editor.Media.Remove": [
+  "Remove media"
+ ],
+ "Chat.Input.Editor.Media.Replace": [
+  "Replace media"
+ ],
+ "Chat.Input.Editor.Media.Spoiler": [
+  "Toggle spoiler"
+ ],
+ "Chat.Input.Editor.Placeholder.Author": [
+  "Author"
+ ],
+ "Chat.Input.Editor.Placeholder.Caption": [
+  "Add caption..."
+ ],
+ "Chat.Input.Editor.Placeholder.DetailsHeader": [
+  "Header Details"
+ ],
+ "Chat.Input.Editor.Placeholder.Footer": [
+  "Footer"
+ ],
+ "Chat.Input.Editor.Placeholder.Heading": [
+  "Heading"
+ ],
+ "Chat.Input.Editor.Placeholder.Pullquote": [
+  "Type a quote here"
+ ],
+ "Chat.Input.Editor.Placeholder.PullquoteAuthor": [
+  "Add author"
+ ],
+ "Chat.Input.Editor.Placeholder.Quote": [
+  "Quote"
+ ],
+ "Chat.Input.Editor.Table.CellPlaceholder": [
+  "Cell"
+ ],
+ "Chat.Input.Editor.Table.HeaderPlaceholder": [
+  "Header"
+ ],
+ "Chat.Input.Editor.Table.TitlePlaceholder": [
+  "Add title"
+ ],
+ "Chat.Input.Editor.Toolbar.Audio": [
+  "Audio File"
+ ],
+ "Chat.Input.Editor.Toolbar.BodyText": [
+  "Body text"
+ ],
+ "Chat.Input.Editor.Toolbar.BulletList": [
+  "Bulleted list"
+ ],
+ "Chat.Input.Editor.Toolbar.Button": [
+  "Button"
+ ],
+ "Chat.Input.Editor.Toolbar.Checklist": [
+  "Checklist"
+ ],
+ "Chat.Input.Editor.Toolbar.Details": [
+  "Details block"
+ ],
+ "Chat.Input.Editor.Toolbar.Divider": [
+  "Divider"
+ ],
+ "Chat.Input.Editor.Toolbar.Footer": [
+  "Footer"
+ ],
+ "Chat.Input.Editor.Toolbar.Heading": [
+  "Heading"
+ ],
+ "Chat.Input.Editor.Toolbar.Heading1": [
+  "Heading 1"
+ ],
+ "Chat.Input.Editor.Toolbar.Heading2": [
+  "Heading 2"
+ ],
+ "Chat.Input.Editor.Toolbar.Heading3": [
+  "Heading 3"
+ ],
+ "Chat.Input.Editor.Toolbar.Heading4": [
+  "Heading 4"
+ ],
+ "Chat.Input.Editor.Toolbar.Heading5": [
+  "Heading 5"
+ ],
+ "Chat.Input.Editor.Toolbar.Heading6": [
+  "Heading 6"
+ ],
+ "Chat.Input.Editor.Toolbar.OrderedList": [
+  "Numbered list"
+ ],
+ "Chat.Input.Editor.Toolbar.Pullquote": [
+  "Pull quote"
+ ],
+ "Chat.Input.Editor.Toolbar.ShowAsCollage": [
+  "Show as collage"
+ ],
+ "Chat.Input.Editor.Toolbar.ShowAsSlideshow": [
+  "Show as slideshow"
+ ],
+ "Chat.Input.Editor.Toolbar.TableAddCells": [
+  "Add Cells"
+ ],
+ "Chat.Input.Editor.Toolbar.TableAlign": [
+  "Alignment"
+ ],
+ "Chat.Input.Editor.Toolbar.TableAlignBottom": [
+  "Align bottom"
+ ],
+ "Chat.Input.Editor.Toolbar.TableAlignCenter": [
+  "Align center"
+ ],
+ "Chat.Input.Editor.Toolbar.TableAlignLeft": [
+  "Align left"
+ ],
+ "Chat.Input.Editor.Toolbar.TableAlignMiddle": [
+  "Align middle"
+ ],
+ "Chat.Input.Editor.Toolbar.TableAlignRight": [
+  "Align right"
+ ],
+ "Chat.Input.Editor.Toolbar.TableAlignTop": [
+  "Align top"
+ ],
+ "Chat.Input.Editor.Toolbar.TableBorderless": [
+  "Borderless Table"
+ ],
+ "Chat.Input.Editor.Toolbar.TableColumnLeft": [
+  "Add Column Left"
+ ],
+ "Chat.Input.Editor.Toolbar.TableColumnRight": [
+  "Add Column Right"
+ ],
+ "Chat.Input.Editor.Toolbar.TableCompact": [
+  "Compact Table"
+ ],
+ "Chat.Input.Editor.Toolbar.TableDelete": [
+  "Delete table"
+ ],
+ "Chat.Input.Editor.Toolbar.TableDeleteCells": [
+  "Delete Cells"
+ ],
+ "Chat.Input.Editor.Toolbar.TableDeleteColumn": [
+  "Delete Column"
+ ],
+ "Chat.Input.Editor.Toolbar.TableDeleteColumns": [
+  "Delete Columns"
+ ],
+ "Chat.Input.Editor.Toolbar.TableDeleteRow": [
+  "Delete Row"
+ ],
+ "Chat.Input.Editor.Toolbar.TableDeleteRows": [
+  "Delete Rows"
+ ],
+ "Chat.Input.Editor.Toolbar.TableHeaderCell": [
+  "Header Cell"
+ ],
+ "Chat.Input.Editor.Toolbar.TableMove": [
+  "Move"
+ ],
+ "Chat.Input.Editor.Toolbar.TableMoveDown": [
+  "Move down"
+ ],
+ "Chat.Input.Editor.Toolbar.TableMoveLeft": [
+  "Move left"
+ ],
+ "Chat.Input.Editor.Toolbar.TableMoveRight": [
+  "Move right"
+ ],
+ "Chat.Input.Editor.Toolbar.TableMoveUp": [
+  "Move up"
+ ],
+ "Chat.Input.Editor.Toolbar.TableRowAbove": [
+  "Add Row Above"
+ ],
+ "Chat.Input.Editor.Toolbar.TableRowBelow": [
+  "Add Row Below"
+ ],
+ "Chat.Input.Editor.Toolbar.TableSplitCell": [
+  "Split cell"
+ ],
+ "Chat.Input.Editor.Toolbar.TableStriped": [
+  "Striped Table"
+ ],
+ "Chat.Input.Editor.Toolbar.TableUniteCells": [
+  "Unite Cells"
+ ],
+ "Chat.Input.Editor.TrailingPlaceholder": [
+  "Type something..."
+ ],
+ "Chat.Input.Record.Video": [
+  "Video Message"
+ ],
+ "Chat.Input.Record.VideoLimitReached": [
+  "Maximum video message length reached"
+ ],
+ "Chat.Input.Record.Voice": [
+  "Voice Message"
+ ],
+ "Chat.Input.UnpinAll": [
+  "Unpin All Messages"
+ ],
+ "Chat.Menu.ClearSelection": [
+  "Clear Selection"
+ ],
+ "Chat.Menu.Hint": [
+  "To **edit** or **reply**, close this menu.Then tap next to a message."
+ ],
+ "Chat.Menu.SelectMessages": [
+  "Select Messages"
+ ],
+ "Chat.Menu.SendGift": [
+  "Send a Gift"
  ],
  "Chat.Message.RequestToJoin": [
   "REQUEST TO JOIN"
@@ -159,6 +979,18 @@
  "Chat.Poll.AddAnOption": [
   "Add an Option"
  ],
+ "Chat.Poll.AttachLink": [
+  "Add Link"
+ ],
+ "Chat.Poll.CopyOption": [
+  "Copy Option"
+ ],
+ "Chat.Poll.CopyOptionLink": [
+  "Copy Option Link"
+ ],
+ "Chat.Poll.DeleteOption": [
+  "Delete Option"
+ ],
  "Chat.Poll.EndsIn": [
   "ends in %s"
  ],
@@ -174,8 +1006,14 @@
  "Chat.Poll.OptionDeletedMe": [
   "You deleted **%s** from the poll"
  ],
+ "Chat.Poll.ReplyToOption": [
+  "Reply to Poll Option"
+ ],
  "Chat.Poll.SelectAnOption": [
   "Select an option"
+ ],
+ "Chat.Poll.Stop": [
+  "Stop Poll"
  ],
  "Chat.Poll.SubmitVote": [
   "Vote"
@@ -208,14 +1046,26 @@
   "%d member answered",
   "%d members answered"
  ],
+ "Chat.SearchSelected": [
+  "Search Selected Text"
+ ],
  "Chat.Send.ScheduledMessage": [
   "Schedule Message"
+ ],
+ "Chat.Send.SetReminder": [
+  "Set a Reminder"
  ],
  "Chat.Send.WithCaption": [
   "Send GIF with caption"
  ],
  "Chat.Send.WithoutSound": [
   "Send Without Sound"
+ ],
+ "Chat.SendAs.PersonalAccount": [
+  "personal account"
+ ],
+ "Chat.SendVoice.PrivacyError": [
+  "%@ doesn't accept voice and video messages"
  ],
  "Chat.Service.ChangeCreator": [
   "%s made %s the new owner of the group."
@@ -250,17 +1100,67 @@
  "Chat.Service.NoForwardsToggle.You.Enabled": [
   "You disabled sharing in this chat"
  ],
+ "Chat.Service.PaymentSentRecurringUsedNoTitle": [
+  "You have just successfully transferred **%1$@** to **%2$@** via recurrent payments"
+ ],
  "Chat.Service.PeerJoinedTelegram": [
   "%@ joined Telegram"
+ ],
+ "Chat.Service.PeerRequest.Confirm.Add": [
+  "Are you sure you want to send %1$@ to %2$@? This will also add %3$@ to %4$@."
+ ],
+ "Chat.Service.PeerRequest.Confirm.Ok": [
+  "Send"
+ ],
+ "Chat.Service.VoiceChatInvitationByYou": [
+  "You invited %1$@ to the [video chat](open)"
+ ],
+ "Chat.Service.VoiceChatInvitationForYou": [
+  "%1$@ invited you to the [video chat](open)"
+ ],
+ "Chat.Subscribe": [
+  "SUBSCRIBE"
  ],
  "Chat.Translate.Menu.To": [
   "Choose Another Language"
  ],
+ "Chat.UnpinAllMessagesConfirmation": [
+  "Do you want to unpin %d message in this chat?",
+  "Do you want to unpin all %d messages in this chat?"
+ ],
+ "Chat.UploadLimit.Text": [
+  "Subscribe to [Telegram Premium]() to increase upload speeds %1$d time.",
+  "Subscribe to [Telegram Premium]() to increase upload speeds %1$d times."
+ ],
  "Chat.Voice.Transribe.Error": [
   "No speech detected"
  ],
+ "ChatApplyTheme": [
+  "Apply Theme"
+ ],
+ "ChatChangeWallpaper": [
+  "Change Wallpaper"
+ ],
+ "ChatList.Context.DeleteChat": [
+  "Delete Chat"
+ ],
+ "ChatList.Context.LeaveGroup": [
+  "Leave Group"
+ ],
+ "ChatList.Context.Mute": [
+  "Mute"
+ ],
  "ChatList.Service.Call.outgoing": [
   "Outgoing Call (%@)"
+ ],
+ "ChatList.Service.VoiceChatScheduledYou": [
+  "You scheduled a video chat for %2$@"
+ ],
+ "ChatNoTheme": [
+  "No Theme"
+ ],
+ "ChatThemeCantVoice": [
+  "Sorry, you can't change the chat theme while you have an unsent voice message."
  ],
  "ChatThemeChangedTo": [
   "%1$s changed the chat theme to %2$s"
@@ -295,6 +1195,9 @@
  "ChecklistAddTask": [
   "Add Task"
  ],
+ "ChecklistAddedTask": [
+  "**%s** added a new task **\"%s\"** to **\"%s\"**."
+ ],
  "ChecklistAddedTaskMany": [
   "**%s** added %s to **\"%s\"**."
  ],
@@ -313,11 +1216,26 @@
  "ChecklistCompleted": [
   "%s of %s tasks completed"
  ],
+ "ChecklistDeleteItem": [
+  "Delete Item"
+ ],
+ "ChecklistEditItem": [
+  "Edit Item"
+ ],
+ "ChecklistMarkedDone": [
+  "**%s** marked %s as done."
+ ],
  "ChecklistMarkedDoneYou": [
   "You marked %2$s as done."
  ],
+ "ChecklistMarkedMixed": [
+  "**%s** marked %s as done and %s as not done."
+ ],
  "ChecklistMarkedMixedYou": [
   "You marked %2$s as done and %s as not done."
+ ],
+ "ChecklistMarkedUndone": [
+  "**%s** marked %s as not done."
  ],
  "ChecklistMarkedUndoneYou": [
   "You marked %2$s as not done."
@@ -325,8 +1243,20 @@
  "ChecklistOptions": [
   "Checklist options"
  ],
+ "ChecklistReadonlyForwarded": [
+  "You can't edit forwarded checklists."
+ ],
+ "ChecklistReadonlyPersonal": [
+  "**%s** has restricted others from marking tasks as done."
+ ],
+ "ChecklistUncheck": [
+  "Uncheck"
+ ],
  "Clear": [
   "Clear"
+ ],
+ "ClearHistory": [
+  "Clear history"
  ],
  "ClearRecentReactionsAlertMessage": [
   "Do you want to clear your recent reaction emoji from suggestions?"
@@ -334,8 +1264,20 @@
  "ClearRecentReactionsAlertTitle": [
   "Clear recent emoji"
  ],
+ "ClearRecentStickersAlertMessage": [
+  "Do you want to clear all your recent stickers?"
+ ],
+ "ClearRecentStickersAlertTitle": [
+  "Clear recent stickers"
+ ],
+ "CodeCopied": [
+  "Code copied to clipboard"
+ ],
  "Context.ViewStickerSet": [
   "View Sticker Set"
+ ],
+ "Continue": [
+  "Continue"
  ],
  "Copy": [
   "Copy"
@@ -356,14 +1298,47 @@
   "%1$d day",
   "%1$d days"
  ],
+ "Delete": [
+  "Delete"
+ ],
+ "DeleteForAll": [
+  "Delete for all members"
+ ],
+ "DeleteFromFavorites": [
+  "Delete from Favorites"
+ ],
  "DeleteFromRecent": [
   "Remove from Recent"
+ ],
+ "DeleteMessagesOption": [
+  "Unsend My Messages"
+ ],
+ "DeleteMessagesOptionAlso": [
+  "Also delete for %1$s"
+ ],
+ "DeleteMessagesTextGroup": [
+  "You can also delete the %1$s you sent from the inboxes of other group members by checking \"Unsend my messages\"."
+ ],
+ "DeleteMessagesTitle": [
+  "Delete %1$s"
+ ],
+ "DeleteReportSpam": [
+  "Report spam"
+ ],
+ "DeleteSingleMessagesTitle": [
+  "Delete message"
  ],
  "Deleted": [
   "Deleted"
  ],
  "DeletedMessage": [
   "Deleted message"
+ ],
+ "DeletedMessageToast": [
+  "This message has been deleted."
+ ],
+ "DescriptionOptionalPlaceholder": [
+  "Description (optional)"
  ],
  "Dice.Lost": [
   "%s lost %s"
@@ -383,14 +1358,162 @@
  "Dice.WonYou": [
   "You won %s"
  ],
+ "Dictation.Detecting": [
+  "Detecting…"
+ ],
+ "Dictation.DownloadFailed": [
+  "Could not download speech recognition for %s."
+ ],
+ "Dictation.DownloadSize": [
+  "%1$s · %2$s"
+ ],
+ "Dictation.Downloading": [
+  "Downloading speech recognition for %s…"
+ ],
+ "Dictation.DownloadingModel": [
+  "Downloading model…"
+ ],
+ "Dictation.DownloadingModelProgress": [
+  "Downloading model… %1$d / %2$d MB"
+ ],
+ "Dictation.Enhance": [
+  "Enhance"
+ ],
+ "Dictation.EnhanceAllStyles": [
+  "All Styles"
+ ],
+ "Dictation.EnhanceApplying": [
+  "%s…"
+ ],
+ "Dictation.EnhanceLimitText": [
+  "Get **Telegram Premium** for **50x** more AI text transformation per day."
+ ],
+ "Dictation.EnhanceLimitTitle": [
+  "Daily Limit Reached"
+ ],
+ "Dictation.Enhancing": [
+  "Enhancing…"
+ ],
+ "Dictation.Failed": [
+  "Dictation stopped because of an error."
+ ],
+ "Dictation.Google.Text": [
+  "Chrome cannot recognize %s on this device. To dictate in it, what you say will be sent to Google to be recognized."
+ ],
+ "Dictation.Google.Title": [
+  "Dictate via Google?"
+ ],
+ "Dictation.Listening": [
+  "Listening…"
+ ],
+ "Dictation.MoreViaGoogle": [
+  "More languages via Google"
+ ],
+ "Dictation.Network": [
+  "Dictation via Google needs an internet connection."
+ ],
+ "Dictation.Unavailable": [
+  "Dictation in %s is not available in this browser."
+ ],
+ "Dictation.ViaGoogle": [
+  "%s · via Google"
+ ],
+ "DisableSharing": [
+  "Disable Sharing"
+ ],
+ "DisableSharing.Row1.Subtitle": [
+  "Disable message forwarding to other chats."
+ ],
+ "DisableSharing.Row1.Title": [
+  "No Forwarding"
+ ],
+ "DisableSharing.Row2.Subtitle": [
+  "Disable copying texts and saving photos and videos to gallery."
+ ],
+ "DisableSharing.Row2.Title": [
+  "No Saving"
+ ],
+ "Discard": [
+  "Discard"
+ ],
+ "DiscardVoiceMessageAction": [
+  "Discard"
+ ],
+ "DiscardVoiceMessageDescription": [
+  "Are you sure you want to stop recording and discard your voice message?"
+ ],
+ "DiscardVoiceMessageTitle": [
+  "Discard Voice Message"
+ ],
+ "DoNotForward": [
+  "Do Not Forward"
+ ],
+ "DoNotQuote": [
+  "Do Not Quote"
+ ],
+ "DoNotReply": [
+  "Do Not Reply"
+ ],
  "DoNotTranslateLanguage": [
   "Don't translate %s"
+ ],
+ "Done": [
+  "Done"
+ ],
+ "DownloadSpeedLimited": [
+  "Download speed limited"
+ ],
+ "Edit": [
+  "Edit"
+ ],
+ "EditChecklist": [
+  "Edit Checklist"
+ ],
+ "EditDate": [
+  "Edit Date"
+ ],
+ "EditFactCheck": [
+  "Edit Fact Check"
+ ],
+ "EditLimitReached": [
+  "You've reached the message text limit. Please make the text shorter by %d character.",
+  "You've reached the message text limit. Please make the text shorter by %d characters."
+ ],
+ "EditThisPhoto": [
+  "Edit this photo"
+ ],
+ "EditThisVideo": [
+  "Edit this video"
  ],
  "EditedMessage": [
   "edited"
  ],
  "EditedMessage.At": [
   "edited at %1$s"
+ ],
+ "Emoji.ActivityAndSport": [
+  "Activity & Sport"
+ ],
+ "Emoji.AnimalsAndNature": [
+  "Animals & Nature"
+ ],
+ "Emoji.Flags": [
+  "Flags"
+ ],
+ "Emoji.FoodAndDrink": [
+  "Food & Drink"
+ ],
+ "Emoji.Objects": [
+  "Objects"
+ ],
+ "Emoji.Recent": [
+  "Frequently Used"
+ ],
+ "Emoji.SmilesAndPeople": [
+  "Smileys & People"
+ ],
+ "Emoji.TravelAndPlaces": [
+  "Travel & Places"
  ],
  "EnableSharingRequested": [
   "%s would like to enable sharing in this chat, which includes:"
@@ -410,6 +1533,30 @@
  "EnableSharingRequestedList3": [
   "Copying messages"
  ],
+ "Ephemeral.CantSchedule": [
+  "Ephemeral messages can’t be scheduled."
+ ],
+ "Ephemeral.CommandAmbiguous": [
+  "Add @username to choose which bot should receive this command."
+ ],
+ "Ephemeral.CommandUnavailable": [
+  "This bot isn’t available yet. Please try again."
+ ],
+ "Ephemeral.Retry": [
+  "Retry"
+ ],
+ "Ephemeral.SendFailed": [
+  "Failed to send this private message."
+ ],
+ "Ephemeral.SendUnavailable": [
+  "This private message can’t be sent anymore."
+ ],
+ "Ephemeral.SingleAttachment": [
+  "You can attach only one file to an ephemeral message."
+ ],
+ "Ephemeral.UnsupportedContent": [
+  "This content can’t be sent as an ephemeral message."
+ ],
  "Ephemeral.Updated": [
   "updated"
  ],
@@ -419,17 +1566,29 @@
  "Ephemeral.VisibleYou": [
   "Only visible to you"
  ],
+ "Error.PreviewSender.CaptionTooLong": [
+  "Caption is too long."
+ ],
  "FactCheck": [
+  "Fact Check"
+ ],
+ "FactCheckDialog": [
   "Fact Check"
  ],
  "FactCheckFooter": [
   "This clarification was provided by Telegram."
+ ],
+ "FactCheckPlaceholder": [
+  "Add Fact or Context"
  ],
  "FactCheckToast": [
   "This clarification was provided by Telegram."
  ],
  "FactCheckWhat": [
   "what’s this?"
+ ],
+ "FavoriteStickers": [
+  "Favorites"
  ],
  "FileSize.GB": [
   "%@ GB"
@@ -442,6 +1601,15 @@
  ],
  "FileSize.TB": [
   "%@ TB"
+ ],
+ "FilterAllChatsShort": [
+  "All"
+ ],
+ "FormattedDate.CopyDate": [
+  "Copy Date"
+ ],
+ "FormattedDate.DateCopied": [
+  "Date copied to clipboard"
  ],
  "FormattedDate.DaysAgo": [
   "%1$d day ago",
@@ -502,8 +1670,32 @@
   "%1$d year ago",
   "%1$d years ago"
  ],
+ "Forward": [
+  "Forward"
+ ],
  "ForwardedFrom": [
   "Forwarded from %s"
+ ],
+ "ForwardsRestrictedInfoBot": [
+  "Copying and forwarding is not allowed from this bot."
+ ],
+ "ForwardsRestrictedInfoChannel": [
+  "Copying and forwarding is not allowed in this channel."
+ ],
+ "ForwardsRestrictedInfoGroup": [
+  "Copying and forwarding is not allowed from this group."
+ ],
+ "ForwardsRestrictedInfoUser": [
+  "Copying and forwarding is not allowed for this user."
+ ],
+ "ForwardsRestrictedInfoUserBecauseUser": [
+  "**%s** disabled copying and forwarding in this chat."
+ ],
+ "ForwardsRestrictedInfoUserBecauseYou": [
+  "You disabled copying and forwarding in this chat."
+ ],
+ "GiftThemesSetByYou": [
+  "You set %s as a new theme for this chat."
  ],
  "Giveaway.ToBeSelected": [
   "%d winner to be selected on %s",
@@ -515,38 +1707,478 @@
  "GroupChecklist": [
   "Group Checklist"
  ],
+ "HashtagStoriesFound": [
+  "%d Story found",
+  "%d Stories found"
+ ],
+ "HashtagStoriesFoundSubtitle": [
+  "View stories with %s"
+ ],
  "Hide": [
   "Hide"
  ],
  "HistoryCleared": [
   "History was cleared"
  ],
+ "Hours": [
+  "%1$d hour",
+  "%1$d hours"
+ ],
  "ImportedMessage": [
   "imported"
+ ],
+ "Input.Quote.Collapsed": [
+  "Quote text will be collapsed"
+ ],
+ "Input.Quote.Expanded": [
+  "Quote text will be fully visible"
+ ],
+ "IsSelectingContact": [
+  "%1$s is selecting contact to share"
+ ],
+ "IsSelectingLocation": [
+  "%1$s is selecting location to share"
  ],
  "JoinCall": [
   "JOIN CALL"
  ],
+ "JumpToDate": [
+  "Jump to Date"
+ ],
  "JustArgument": [
   "%@"
+ ],
+ "Language.af": [
+  "Afrikaans"
+ ],
+ "Language.am": [
+  "Amharic"
+ ],
+ "Language.ar": [
+  "Arabic"
+ ],
+ "Language.az": [
+  "Azerbaijani"
+ ],
+ "Language.be": [
+  "Belarusian"
+ ],
+ "Language.bg": [
+  "Bulgarian"
+ ],
+ "Language.bn": [
+  "Bengali"
+ ],
+ "Language.bs": [
+  "Bosnian"
+ ],
+ "Language.ca": [
+  "Catalan"
+ ],
+ "Language.ceb": [
+  "Cebuano"
+ ],
+ "Language.co": [
+  "Corsican"
+ ],
+ "Language.cs": [
+  "Czech"
+ ],
+ "Language.cy": [
+  "Welsh"
+ ],
+ "Language.da": [
+  "Danish"
+ ],
+ "Language.de": [
+  "German"
+ ],
+ "Language.el": [
+  "Greek"
  ],
  "Language.en": [
   "English"
  ],
+ "Language.eo": [
+  "Esperanto"
+ ],
  "Language.es": [
   "Spanish"
+ ],
+ "Language.et": [
+  "Estonian"
+ ],
+ "Language.eu": [
+  "Basque"
+ ],
+ "Language.fa": [
+  "Persian"
+ ],
+ "Language.fi": [
+  "Finnish"
+ ],
+ "Language.fr": [
+  "French"
+ ],
+ "Language.fy": [
+  "Frisian"
+ ],
+ "Language.ga": [
+  "Irish"
+ ],
+ "Language.gd": [
+  "Scots Gaelic"
+ ],
+ "Language.gl": [
+  "Galician"
+ ],
+ "Language.gu": [
+  "Gujarati"
+ ],
+ "Language.ha": [
+  "Hausa"
+ ],
+ "Language.haw": [
+  "Hawaiian"
+ ],
+ "Language.he": [
+  "Hebrew"
+ ],
+ "Language.hi": [
+  "Hindi"
+ ],
+ "Language.hmn": [
+  "Hmong"
+ ],
+ "Language.hr": [
+  "Croatian"
+ ],
+ "Language.ht": [
+  "Haitian Creole"
+ ],
+ "Language.hu": [
+  "Hungarian"
+ ],
+ "Language.hy": [
+  "Armenian"
+ ],
+ "Language.id": [
+  "Indonesian"
+ ],
+ "Language.ig": [
+  "Igbo"
+ ],
+ "Language.is": [
+  "Icelandic"
+ ],
+ "Language.it": [
+  "Italian"
+ ],
+ "Language.iw": [
+  "Hebrew (Obsolete code)"
+ ],
+ "Language.ja": [
+  "Japanese"
+ ],
+ "Language.jv": [
+  "Javanese"
+ ],
+ "Language.ka": [
+  "Georgian"
+ ],
+ "Language.kk": [
+  "Kazakh"
+ ],
+ "Language.km": [
+  "Khmer"
+ ],
+ "Language.kn": [
+  "Kannada"
+ ],
+ "Language.ko": [
+  "Korean"
+ ],
+ "Language.ku": [
+  "Kurdish"
+ ],
+ "Language.ky": [
+  "Kyrgyz"
+ ],
+ "Language.la": [
+  "Latin"
+ ],
+ "Language.lb": [
+  "Luxembourgish"
+ ],
+ "Language.lo": [
+  "Lao"
+ ],
+ "Language.lt": [
+  "Lithuanian"
+ ],
+ "Language.lv": [
+  "Latvian"
+ ],
+ "Language.mg": [
+  "Malagasy"
+ ],
+ "Language.mi": [
+  "Maori"
+ ],
+ "Language.mk": [
+  "Macedonian"
+ ],
+ "Language.ml": [
+  "Malayalam"
+ ],
+ "Language.mn": [
+  "Mongolian"
+ ],
+ "Language.mr": [
+  "Marathi"
+ ],
+ "Language.ms": [
+  "Malay"
+ ],
+ "Language.mt": [
+  "Maltese"
+ ],
+ "Language.my": [
+  "Burmese"
+ ],
+ "Language.ne": [
+  "Nepali"
+ ],
+ "Language.nl": [
+  "Dutch"
+ ],
+ "Language.no": [
+  "Norwegian"
+ ],
+ "Language.ny": [
+  "Nyanja"
+ ],
+ "Language.or": [
+  "Odia (Oriya)"
+ ],
+ "Language.pa": [
+  "Punjabi"
+ ],
+ "Language.pl": [
+  "Polish"
+ ],
+ "Language.ps": [
+  "Pashto"
+ ],
+ "Language.pt": [
+  "Portuguese"
+ ],
+ "Language.ro": [
+  "Romanian"
+ ],
+ "Language.ru": [
+  "Russian"
+ ],
+ "Language.rw": [
+  "Kinyarwanda"
+ ],
+ "Language.sd": [
+  "Sindhi"
+ ],
+ "Language.si": [
+  "Sinhala"
+ ],
+ "Language.sk": [
+  "Slovak"
+ ],
+ "Language.sl": [
+  "Slovenian"
+ ],
+ "Language.sm": [
+  "Samoan"
+ ],
+ "Language.sn": [
+  "Shona"
+ ],
+ "Language.so": [
+  "Somali"
+ ],
+ "Language.sq": [
+  "Albanian"
+ ],
+ "Language.sr": [
+  "Serbian"
+ ],
+ "Language.st": [
+  "Sesotho"
+ ],
+ "Language.su": [
+  "Sundanese"
+ ],
+ "Language.sv": [
+  "Swedish"
+ ],
+ "Language.sw": [
+  "Swahili"
+ ],
+ "Language.ta": [
+  "Tamil"
+ ],
+ "Language.te": [
+  "Telugu"
+ ],
+ "Language.tg": [
+  "Tajik"
+ ],
+ "Language.th": [
+  "Thai"
+ ],
+ "Language.tk": [
+  "Turkmen"
+ ],
+ "Language.tl": [
+  "Tagalog"
+ ],
+ "Language.tr": [
+  "Turkish"
+ ],
+ "Language.tt": [
+  "Tatar"
+ ],
+ "Language.ug": [
+  "Uyghur"
+ ],
+ "Language.uk": [
+  "Ukrainian"
+ ],
+ "Language.ur": [
+  "Urdu"
+ ],
+ "Language.uz": [
+  "Uzbek"
+ ],
+ "Language.vi": [
+  "Vietnamese"
+ ],
+ "Language.xh": [
+  "Xhosa"
+ ],
+ "Language.yi": [
+  "Yiddish"
+ ],
+ "Language.yo": [
+  "Yoruba"
+ ],
+ "Language.zh": [
+  "Chinese"
+ ],
+ "Language.zh-CN": [
+  "Chinese (Simplified)"
+ ],
+ "Language.zh-TW": [
+  "Chinese (Traditional)"
+ ],
+ "Language.zu": [
+  "Zulu"
+ ],
+ "LargerMedia": [
+  "Show Larger Media"
+ ],
+ "LastSeen.HoursAgo": [
+  "last seen %d hour ago",
+  "last seen %d hours ago"
  ],
  "LocationUpdatedJustNow": [
   "updated just now"
  ],
+ "Map": [
+  "Map"
+ ],
+ "MediaViewer.Context.Copy": [
+  "Copy Media"
+ ],
+ "MediaViewer.Context.Download": [
+  "Download"
+ ],
+ "MemberTag.EditMember": [
+  "Edit member tag"
+ ],
+ "Mention": [
+  "Mention"
+ ],
+ "Message": [
+  "Message"
+ ],
+ "Message.Context.AttachedStickers": [
+  "Attached Stickers"
+ ],
+ "Message.Context.CopyFilename": [
+  "Copy Filename"
+ ],
+ "Message.Context.Pin": [
+  "Pin"
+ ],
  "Message.Context.RemoveGif": [
   "Remove GIF"
+ ],
+ "Message.Context.Select": [
+  "Select"
+ ],
+ "Message.Context.Selection.Clear": [
+  "Clear selection"
+ ],
+ "Message.Context.Selection.Copy": [
+  "Copy selected"
+ ],
+ "Message.Context.Selection.Delete": [
+  "Delete selected"
+ ],
+ "Message.Context.Selection.Download": [
+  "Download selected"
+ ],
+ "Message.Context.Selection.Forward": [
+  "Forward selected"
+ ],
+ "Message.Context.Selection.SendNow": [
+  "Send selected now"
+ ],
+ "Message.Context.Unpin": [
+  "Unpin"
  ],
  "Message.Unsupported.Desktop": [
   "__This message is currently not supported on Telegram Web. Try [getdesktop.telegram.org](https://getdesktop.telegram.org/)__"
  ],
  "Message.Unsupported.Mobile": [
   "__This message is currently not supported on Telegram Web. Try [telegram.org/dl](https://telegram.org/dl/)__"
+ ],
+ "MessageContainsEmojiPack": [
+  "This message contains emoji from %s set."
+ ],
+ "MessageContainsEmojiPacks": [
+  "",
+  "This message contains emoji from **%d Sets**."
+ ],
+ "MessageContainsReactionPack": [
+  "This reaction is an emoji from %s set."
+ ],
+ "MessageContext.CopyMessageLink1": [
+  "Copy Message Link"
+ ],
+ "MessageNotFound": [
+  "Message doesn't exist"
+ ],
+ "MessageScheduleEditTime": [
+  "Reschedule"
+ ],
+ "MessageScheduleSend": [
+  "Send Now"
+ ],
+ "MessageScheduledUntilOnline": [
+  "Scheduled until online"
+ ],
+ "MessageSeen": [
+  "Seen",
+  "%1$d Seen"
  ],
  "MessageTimer.ShortHours": [
   "%@h"
@@ -559,6 +2191,9 @@
   "%1$d month",
   "%1$d months"
  ],
+ "Never": [
+  "Never"
+ ],
  "NewChecklist": [
   "New Checklist"
  ],
@@ -568,14 +2203,149 @@
  "NewChecklist.TitlePlaceholder": [
   "Title..."
  ],
+ "NewPoll": [
+  "New Poll"
+ ],
+ "NewPoll.AllowAddingOptions": [
+  "Allow Adding Options"
+ ],
+ "NewPoll.AllowAddingOptionsSubtitle": [
+  "Participants can suggest new options"
+ ],
+ "NewPoll.AllowMultipleAnswers": [
+  "Allow Multiple Answers"
+ ],
+ "NewPoll.AllowMultipleAnswersSubtitle": [
+  "Voters can select more than one option"
+ ],
+ "NewPoll.AllowRevoting": [
+  "Allow Revoting"
+ ],
+ "NewPoll.AllowRevotingSubtitle": [
+  "Voters can change their answers"
+ ],
+ "NewPoll.AllowedCountries": [
+  "Allowed Countries"
+ ],
+ "NewPoll.ChooseCountry": [
+  "Please choose at least one country."
+ ],
+ "NewPoll.CountriesCount": [
+  "%d country",
+  "%d countries"
+ ],
+ "NewPoll.EndDate": [
+  "End on %@ at %@"
+ ],
+ "NewPoll.EndToday": [
+  "End today at %@"
+ ],
+ "NewPoll.Explanation.Placeholder": [
+  "Add an Explanation (Optional)"
+ ],
+ "NewPoll.HideResults": [
+  "Hide Results"
+ ],
+ "NewPoll.HideResultsSubtitle": [
+  "Results will not be visible until the polls ends"
+ ],
+ "NewPoll.LimitByCountry": [
+  "Limit by Country"
+ ],
+ "NewPoll.LimitByCountrySubtitle": [
+  "Only users from selected countries can vote."
+ ],
+ "NewPoll.LimitDuration": [
+  "Limit Duration"
+ ],
+ "NewPoll.LimitDurationSubtitle": [
+  "Automatically close the poll after a certain time"
+ ],
+ "NewPoll.MaxOptions": [
+  "You have added the maximum amount of options"
+ ],
+ "NewPoll.MinEndTime": [
+  "Minimum End Time: %s"
+ ],
+ "NewPoll.Option": [
+  "Option"
+ ],
+ "NewPoll.OptionsAddOption": [
+  "Add an Option"
+ ],
+ "NewPoll.OptionsLeft": [
+  "You can add %d more option",
+  "You can add %d more options"
+ ],
+ "NewPoll.PollDuration": [
+  "Poll Duration"
+ ],
+ "NewPoll.RestrictToSubscribers": [
+  "Restrict to Subscribers"
+ ],
+ "NewPoll.RestrictToSubscribersSubtitle": [
+  "Only subscribers who joined 24+ hours ago can vote."
+ ],
+ "NewPoll.SetCorrectAnswer": [
+  "Set Correct Answer"
+ ],
+ "NewPoll.SetCorrectAnswerSubtitle": [
+  "Mark one option as the correct answer"
+ ],
+ "NewPoll.SetMultipleCorrectAnswerSubtitle": [
+  "Mark one or more options as the correct answer"
+ ],
+ "NewPoll.ShowWhoVoted": [
+  "Show Who Voted"
+ ],
+ "NewPoll.ShowWhoVotedSubtitle": [
+  "Display who voted for each option"
+ ],
+ "NewPoll.ShuffleOptions": [
+  "Shuffle Options"
+ ],
+ "NewPoll.ShuffleOptionsSubtitle": [
+  "Answers appear in random order for each voter"
+ ],
+ "NoEmojiFound": [
+  "No emoji found"
+ ],
+ "NoGIFsFound": [
+  "No GIFs found"
+ ],
  "NoPaidMessagesToken.Used": [
   "%s used your QR code and can message you for free"
  ],
  "NoPaidMessagesToken.UsedOut": [
   "You used the QR code of %s and can message them for free"
  ],
+ "NoResult": [
+  "No results"
+ ],
  "NoScheduledMessages": [
   "No scheduled messages here yet..."
+ ],
+ "NoStickersFound": [
+  "No stickers found"
+ ],
+ "NobodyViewed": [
+  "Nobody viewed"
+ ],
+ "OK": [
+  "OK"
+ ],
+ "Of": [
+  "%1$d of %2$d"
+ ],
+ "OffThreadMessage": [
+  "Off-Topic Message"
+ ],
+ "OnlineCount": [
+  "%1$d online",
+  "%1$d online"
+ ],
+ "Open": [
+  "Open"
  ],
  "OpenChatlist": [
   "VIEW CHAT LIST"
@@ -586,11 +2356,20 @@
  "OpenGroup": [
   "VIEW GROUP"
  ],
+ "OpenGroup2": [
+  "Open Group"
+ ],
  "OpenMessage": [
   "VIEW MESSAGE"
  ],
  "OpenStickers": [
   "VIEW STICKERS"
+ ],
+ "PaidMedia.Unlock": [
+  "Unlock for %s"
+ ],
+ "PaidMessages.MessageForStars": [
+  "Message for %d"
  ],
  "PaidMessages.StarsRefundedByYou": [
   "You refunded **%1$d Star** to %2$s",
@@ -604,8 +2383,118 @@
   "%2$s refunded **%1$d Star** to you",
   "%2$s refunded **%1$d Stars** to you"
  ],
+ "Peer.Activity.Chat.ChoosingSticker": [
+  "%@ is choosing a sticker"
+ ],
+ "Peer.Activity.Chat.EnjoyingAnimations": [
+  "%@ is watching %@"
+ ],
+ "Peer.Activity.Chat.Multi.ChoosingSticker1": [
+  "%@ and %d others are choosing stickers"
+ ],
+ "Peer.Activity.Chat.Multi.PlayingGame1": [
+  "%@ and %d others are playing a game"
+ ],
+ "Peer.Activity.Chat.Multi.RecordingAudio1": [
+  "%@ and %d others are recording voice"
+ ],
+ "Peer.Activity.Chat.Multi.RecordingVideo1": [
+  "%@ and %d others are recording video"
+ ],
+ "Peer.Activity.Chat.Multi.SendingFile1": [
+  "%@ and %d others are sending files"
+ ],
+ "Peer.Activity.Chat.Multi.SendingPhoto1": [
+  "%@ and %d others are sending photos"
+ ],
+ "Peer.Activity.Chat.Multi.SendingVideo1": [
+  "%@ and %d others are sending videos"
+ ],
+ "Peer.Activity.Chat.Multi.TypingText1": [
+  "%@ and %d others are typing"
+ ],
+ "Peer.Activity.Chat.Pair.ChoosingSticker": [
+  "%1$@ and %2$@ are choosing stickers"
+ ],
+ "Peer.Activity.Chat.Pair.PlayingGame": [
+  "%1$@ and %2$@ are playing a game"
+ ],
+ "Peer.Activity.Chat.Pair.RecordingAudio": [
+  "%1$@ and %2$@ are recording voice"
+ ],
+ "Peer.Activity.Chat.Pair.RecordingVideo": [
+  "%1$@ and %2$@ are recording video"
+ ],
+ "Peer.Activity.Chat.Pair.SendingFile": [
+  "%1$@ and %2$@ are sending files"
+ ],
+ "Peer.Activity.Chat.Pair.SendingPhoto": [
+  "%1$@ and %2$@ are sending photos"
+ ],
+ "Peer.Activity.Chat.Pair.SendingVideo": [
+  "%1$@ and %2$@ are sending videos"
+ ],
+ "Peer.Activity.Chat.Pair.TypingText": [
+  "%1$@ and %2$@ are typing"
+ ],
+ "Peer.Activity.Chat.PlayingGame": [
+  "%@ is playing a game"
+ ],
+ "Peer.Activity.Chat.RecordingAudio": [
+  "%@ is recording voice"
+ ],
+ "Peer.Activity.Chat.RecordingVideo": [
+  "%@ is recording video"
+ ],
+ "Peer.Activity.Chat.SendingFile": [
+  "%@ is sending a file"
+ ],
+ "Peer.Activity.Chat.SendingPhoto": [
+  "%@ is sending a photo"
+ ],
+ "Peer.Activity.Chat.SendingVideo": [
+  "%@ is sending a video"
+ ],
+ "Peer.Activity.Chat.TypingText": [
+  "%@ is typing"
+ ],
+ "Peer.Activity.User.ChoosingSticker": [
+  "choosing a sticker"
+ ],
+ "Peer.Activity.User.EnjoyingAnimations": [
+  "watching %@"
+ ],
+ "Peer.Activity.User.PlayingGame": [
+  "playing a game"
+ ],
+ "Peer.Activity.User.RecordingAudio": [
+  "recording voice"
+ ],
+ "Peer.Activity.User.RecordingVideo": [
+  "recording video"
+ ],
+ "Peer.Activity.User.SendingFile": [
+  "sending file"
+ ],
+ "Peer.Activity.User.SendingPhoto": [
+  "sending a photo"
+ ],
+ "Peer.Activity.User.SendingVideo": [
+  "sending a video"
+ ],
+ "Peer.Activity.User.TypingText": [
+  "typing"
+ ],
  "Peer.RepliesNotifications": [
   "Reply Notifications"
+ ],
+ "Peer.Status.Member": [
+  "%d member",
+  "%d members"
+ ],
+ "Peer.Status.Subscribers": [
+  "%d subscriber",
+  "%d subscribers"
  ],
  "Peer.Status.Today": [
   "today"
@@ -613,8 +2502,186 @@
  "PeerInfo.Action.LiveStream": [
   "Live Stream"
  ],
+ "PinAlsoFor": [
+  "Also pin for %1$s"
+ ],
+ "PinMessage": [
+  "Pin"
+ ],
+ "PinMessageAlert": [
+  "Pin this message in the group?"
+ ],
+ "PinMessageAlertChannel": [
+  "Do you want to pin this message in this channel?"
+ ],
+ "PinMessageAlertChat": [
+  "Do you want to pin this message at the top of the chat?"
+ ],
+ "PinMessageAlertTitle": [
+  "Pin message"
+ ],
+ "PinNotify": [
+  "Notify all members"
+ ],
+ "PinnedJoinCall": [
+  "Join Call"
+ ],
+ "PinnedMessage": [
+  "Pinned Message"
+ ],
+ "PinnedMessages": [
+  "Pinned Messages"
+ ],
+ "PinnedMessagesCount": [
+  "Pinned Message",
+  "%1$d Pinned Messages"
+ ],
+ "PmReadShowWhen": [
+  "show when"
+ ],
+ "PollAddedByAtTime": [
+  "Added by **%1$s** %2$s"
+ ],
+ "PollOptions": [
+  "Poll options"
+ ],
+ "Popup.OpenInGoogleMaps": [
+  "Open in Google Maps?"
+ ],
+ "Popup.Unpin.AllTitle": [
+  "Unpin all messages"
+ ],
+ "Popup.Unpin.Hide": [
+  "Hide"
+ ],
+ "Popup.Unpin.HideDescription": [
+  "Do you want to hide the pinned message bar? It wil stay hidden until a new message is pinned."
+ ],
+ "Popup.Unpin.HideTitle": [
+  "Hide pinned messages"
+ ],
+ "Preview.Dragging.AddItems": [
+  "Add Item",
+  "Add Items"
+ ],
+ "Quote": [
+  "Quote"
+ ],
+ "QuotePrivate": [
+  "This quote is from a private chat"
+ ],
+ "RateTranscription": [
+  "Rate transcription"
+ ],
+ "Reaction.Tag.From": [
+  "This tag is from **%s set**."
+ ],
+ "ReactionMaxCountError": [
+  "You can select at most %1$d reaction.",
+  "You can select at most %1$d reactions."
+ ],
+ "Reactions.Tag.Description": [
+  "Tag the message with an emoji for quick search"
+ ],
  "Reactions.Tag.PremiumHint": [
   "Organize your Saved Messages with tagsfor quicker access. **[Learn more…]()**"
+ ],
+ "ReadAllMentions": [
+  "Read all mentions"
+ ],
+ "ReadAllPollVotes": [
+  "Read all poll votes"
+ ],
+ "ReadAllReactions": [
+  "Read all reactions"
+ ],
+ "ReminderScheduled": [
+  "Reminder scheduled in [Saved Messages]()."
+ ],
+ "Reminders": [
+  "Reminders"
+ ],
+ "Remove": [
+  "Remove"
+ ],
+ "RemoveDate": [
+  "Remove Date"
+ ],
+ "ReplaceSticker": [
+  "Replace Sticker"
+ ],
+ "Reply": [
+  "Reply"
+ ],
+ "ReplyPrivate": [
+  "This reply is from a private chat."
+ ],
+ "ReplyTo": [
+  "Reply to %s"
+ ],
+ "ReplyToAnotherChat": [
+  "Reply in Another Chat"
+ ],
+ "ReplyToQuote": [
+  "Reply to quote by %s"
+ ],
+ "Report2Comment": [
+  "Add Comment"
+ ],
+ "Report2CommentOptional": [
+  "Add Comment (Optional)"
+ ],
+ "Report2MessagesCount": [
+  "Report %1$d Message",
+  "Report %1$d Messages"
+ ],
+ "Report2SelectMessages": [
+  "Please select messages to report."
+ ],
+ "Report2Send": [
+  "Send Report"
+ ],
+ "ReportAd": [
+  "Report Ad"
+ ],
+ "ReportAdLearnMore": [
+  "Learn more about our [Ad Policies and Guidelines](https://ads.telegram.org/guidelines)."
+ ],
+ "ReportChat": [
+  "Report"
+ ],
+ "ReportChatChild": [
+  "Child Abuse"
+ ],
+ "ReportChatCopyright": [
+  "Copyright"
+ ],
+ "ReportChatOther": [
+  "Other"
+ ],
+ "ReportChatPornography": [
+  "Pornography"
+ ],
+ "ReportChatSpam": [
+  "Spam"
+ ],
+ "ReportChatViolence": [
+  "Violence"
+ ],
+ "ReportInfo": [
+  "Please enter any additional details relevant to your report."
+ ],
+ "ReportProfilePhotoTitle": [
+  "Report profile photo"
+ ],
+ "ReportSentInfo": [
+  "Telegram moderators will review your report.Thank you for your cooperation!"
+ ],
+ "ReportSpamUserEmojiStatusHint": [
+  "This account uses %1$s as a custom status next to its name. Such emoji statuses are available to all subscribers of %2$s."
+ ],
+ "Reported2": [
+  "Telegram moderators will review your report. Thank you!"
  ],
  "RequestPeer.MultipleLimit.Groups": [
   "%d group",
@@ -622,6 +2689,114 @@
  ],
  "RestrictedUser": [
   "This user is restricted"
+ ],
+ "RichMessage.Error.InsertTargetChanged": [
+  "The message changed before the file could be inserted. Try again."
+ ],
+ "RichMessage.Error.MediaUnsupported": [
+  "Rich text can't be combined with attachment media. Send it as a separate message."
+ ],
+ "RichMessage.Error.MediaUploading": [
+  "Wait until media finishes uploading before sending."
+ ],
+ "RichMessage.Error.ResourcesUnavailable": [
+  "Some referenced rich text content is no longer available. Insert it again before sending."
+ ],
+ "RichMessage.Error.TooDeep": [
+  "This rich text message is nested too deeply (%1$d of %2$d levels)."
+ ],
+ "RichMessage.Error.TooLarge": [
+  "This rich text message is too large (%1$d of %2$d bytes)."
+ ],
+ "RichMessage.Error.TooLong": [
+  "This rich text message is too long (%1$d of %2$d characters)."
+ ],
+ "RichMessage.Error.TooManyBlocks": [
+  "This rich text message has too many blocks (%1$d of %2$d)."
+ ],
+ "RichMessage.Error.TooManyMedia": [
+  "This rich text message has too many media items (%1$d of %2$d)."
+ ],
+ "RichMessage.Error.TooManyTableColumns": [
+  "A table has too many columns (%1$d of %2$d)."
+ ],
+ "RichMessage.Error.UnsupportedContent": [
+  "This rich text message contains content that this editor can't safely edit yet."
+ ],
+ "RichMessage.PremiumRequired.Text": [
+  "This message uses rich formatting, which requires Telegram Premium."
+ ],
+ "RichMessage.PremiumRequired.Title": [
+  "Remove Formatting?"
+ ],
+ "RichMessage.RemoveFormatting": [
+  "Remove Formatting"
+ ],
+ "RichMessage.SubscribeToPremium": [
+  "Subscribe to Premium"
+ ],
+ "RichMessage.Unavailable.Text": [
+  "Rich text posting is currently disabled. You can send this message without rich formatting instead."
+ ],
+ "RichMessage.Unavailable.Title": [
+  "Rich Text Is Unavailable"
+ ],
+ "RichMessage.Upload.Retry": [
+  "Try Again"
+ ],
+ "Save": [
+  "Save"
+ ],
+ "SaveToGIFs": [
+  "Add to GIFs"
+ ],
+ "SavedMessages": [
+  "Saved Messages"
+ ],
+ "SavedTagFilterByTag": [
+  "Filter by Tag"
+ ],
+ "SavedTagLabelPlaceholder": [
+  "Name"
+ ],
+ "SavedTagLabelTag": [
+  "Add Name"
+ ],
+ "SavedTagLabelTagText": [
+  "You can label your emoji tag with a text name."
+ ],
+ "SavedTagRemoveTag": [
+  "Remove Tag"
+ ],
+ "SavedViewAsChats": [
+  "View as Chats"
+ ],
+ "Schedule.Repeat": [
+  "Repeat"
+ ],
+ "Schedule.Repeat.Biweekly": [
+  "Biweekly"
+ ],
+ "Schedule.Repeat.Daily": [
+  "Daily"
+ ],
+ "Schedule.Repeat.Every3Months": [
+  "Every 3 Months"
+ ],
+ "Schedule.Repeat.Every6Months": [
+  "Every 6 Months"
+ ],
+ "Schedule.Repeat.Monthly": [
+  "Monthly"
+ ],
+ "Schedule.Repeat.PremiumRequired": [
+  "Subscribe to **[Telegram Premium]()** to schedule repeating messages."
+ ],
+ "Schedule.Repeat.Weekly": [
+  "Weekly"
+ ],
+ "Schedule.Repeat.Yearly": [
+  "Yearly"
  ],
  "Schedule.Repeated.Biweekly": [
   "biweekly"
@@ -641,8 +2816,53 @@
  "Schedule.Repeated.Yearly": [
   "yearly"
  ],
+ "Schedule.SendDate": [
+  "Send on %@ at %@"
+ ],
+ "Schedule.SendToday": [
+  "Send today at %@"
+ ],
+ "Schedule.SendWhenOnline": [
+  "Send When Online"
+ ],
+ "Schedule.TimeInPast": [
+  "This time has already passed. Choose a time in the future."
+ ],
  "ScheduleController.at": [
   "at"
+ ],
+ "Search": [
+  "Search"
+ ],
+ "Search.EmptyFrom": [
+  "There were no messages from **%@**."
+ ],
+ "Search.EmptyHashtag": [
+  "There were no results for \"%@\". Try another hashtag."
+ ],
+ "Search.From": [
+  "From:"
+ ],
+ "Search.Hashtag": [
+  "Search Hashtag"
+ ],
+ "Search.HelpHashtag": [
+  "Enter a hashtag to find messages containing it."
+ ],
+ "Search.Types.MyMessages": [
+  "My Messages"
+ ],
+ "Search.Types.PublicPosts": [
+  "Public Posts"
+ ],
+ "Search.Types.ThisChat": [
+  "This Chat"
+ ],
+ "SearchAsChat": [
+  "Show as Chat"
+ ],
+ "SearchAsList": [
+  "Show as List"
  ],
  "SearchEmoji": [
   "Search Emoji"
@@ -656,6 +2876,15 @@
  "Seconds": [
   "%1$d second",
   "%1$d seconds"
+ ],
+ "SelectTheme": [
+  "Select theme"
+ ],
+ "SelectingContact": [
+  "selecting a contact to share"
+ ],
+ "SelectingLocation": [
+  "selecting a location to share"
  ],
  "SelfDestructingOnMobile.Photo": [
   "%s sent you a self-destructing photo. Please view it on your mobile."
@@ -693,6 +2922,15 @@
  "SelfDestructingOnMobile.Voice.You": [
   "You sent a self-destructing voice message"
  ],
+ "SendAnonymously": [
+  "Send anonymously"
+ ],
+ "SendMessage": [
+  "Send Message"
+ ],
+ "SendMessageAsTitle": [
+  "Send message as..."
+ ],
  "SetAsEmojiStatus": [
   "Set as Status"
  ],
@@ -707,6 +2945,21 @@
  ],
  "SetEmojiStatusUntil8Hours": [
   "Set for 8 hours"
+ ],
+ "SetWallpapers": [
+  "Change Wallpaper"
+ ],
+ "Settings": [
+  "Settings"
+ ],
+ "ShareYouLocationInfo": [
+  "This will send your current location to the bot."
+ ],
+ "ShareYouLocationTitle": [
+  "Share your location?"
+ ],
+ "ShareYouLocationUnable": [
+  "App was unable to determine your current location"
  ],
  "SharedContactAdd": [
   "ADD"
@@ -723,8 +2976,38 @@
  "ShowAllReactions": [
   "Show All Reactions"
  ],
+ "ShowMessage": [
+  "Show Message"
+ ],
  "ShowOriginalButton": [
   "Show Original"
+ ],
+ "SlowmodeSendError": [
+  "Slow Mode is active. You can't send more than one message at once."
+ ],
+ "SlowmodeSendErrorTooLong": [
+  "This text is too long to send as one message.Slow Mode is active. You can't send more than one message at once."
+ ],
+ "SmallerMedia": [
+  "Show Smaller Media"
+ ],
+ "SpeechToText.AutoDetect": [
+  "Auto-Detect"
+ ],
+ "SpeechToText.Variant.Bokmal": [
+  "Bokmål"
+ ],
+ "SpeechToText.Variant.Gulf": [
+  "Gulf"
+ ],
+ "SpeechToText.Variant.LatinRussian": [
+  "Latin, Russian"
+ ],
+ "SpeechToText.Variant.Levantine": [
+  "Levantine"
+ ],
+ "SpeechToText.Variant.Nynorsk": [
+  "Nynorsk"
  ],
  "StarGiftCollectionLinkButton": [
   "VIEW COLLECTION"
@@ -750,8 +3033,20 @@
  "StickerEffects": [
   "Effects from stickers"
  ],
+ "Stickers.Recent": [
+  "Recent"
+ ],
  "SuggestedPosts.Accept": [
   "Accept"
+ ],
+ "SuggestedPosts.EnterPrice.Description": [
+  "Choose how many Stars to pay to publish this post. Setting a price is fully optional."
+ ],
+ "SuggestedPosts.EnterPrice.Label": [
+  "Enter Price in Stars"
+ ],
+ "SuggestedPosts.EnterPrice.MinOffer": [
+  "Minimum Offer: %d Stars"
  ],
  "SuggestedPosts.GenericRefund": [
   "The stars were returned because the message was deleted"
@@ -759,8 +3054,23 @@
  "SuggestedPosts.GenericRejectedPost": [
   "%s The post was rejected"
  ],
+ "SuggestedPosts.MakeAnOffer": [
+  "Make an Offer"
+ ],
  "SuggestedPosts.Price": [
   "Price"
+ ],
+ "SuggestedPosts.PublishingTime.Anytime": [
+  "Anytime"
+ ],
+ "SuggestedPosts.PublishingTime.Description": [
+  "Select the date and time you want the post to be published. The post should remain available for at least 24 hours from this date."
+ ],
+ "SuggestedPosts.PublishingTime.Label": [
+  "Publishing Time"
+ ],
+ "SuggestedPosts.PublishingTime.MinSendTime": [
+  "Minimum send time: %s"
  ],
  "SuggestedPosts.Refund": [
   "The stars were returned to %s because the message was deleted"
@@ -768,17 +3078,35 @@
  "SuggestedPosts.Reject": [
   "Reject"
  ],
+ "SuggestedPosts.SuggestAChange": [
+  "Suggest a change"
+ ],
+ "SuggestedPosts.SuggestAPost": [
+  "Suggest a post"
+ ],
  "SuggestedPosts.SuggestChanges": [
   "Suggest Changes"
  ],
  "SuggestedPosts.SuggestedAChange": [
   "%s suggested a change to the post"
  ],
+ "SuggestedPosts.SuggestedAPostTopInfoSubtitle.NoConditions": [
+  "Offer the post for free"
+ ],
+ "SuggestedPosts.SuggestedAPostTopInfoSubtitle.NoConditionsChange": [
+  "Click to add terms"
+ ],
  "SuggestedPosts.YouRejectedAPost": [
   "%s **You** rejected the post"
  ],
  "SuggestedPosts.YouSuggestedAChange": [
   "**You** suggested a change to the post"
+ ],
+ "Suggestion.Notifications": [
+  "Never miss a message! %s"
+ ],
+ "Suggestion.Notifications.Subtitle": [
+  "Enable notifications to stay updated."
  ],
  "Summary.Limited": [
   "Reached summary limits"
@@ -801,6 +3129,27 @@
  "TapAndHoldToDeleteReaction": [
   "Tap and hold to delete reaction."
  ],
+ "Telegram.LanguageViewController": [
+  "Language"
+ ],
+ "Text.Context.Copy.Email": [
+  "Copy Email"
+ ],
+ "Text.Context.Copy.Hashtag": [
+  "Copy Hashtag"
+ ],
+ "Text.Context.Copy.Username": [
+  "Copy Username"
+ ],
+ "TextCopied": [
+  "Text copied to clipboard"
+ ],
+ "TextCopyFailed": [
+  "Failed to copy text to clipboard"
+ ],
+ "TodayAtFormattedWithToday": [
+  "today at %1$s"
+ ],
  "Transcription.ErrorLanguage": [
   "%s can't be transcribed on this device yet."
  ],
@@ -813,8 +3162,35 @@
  "Transcription.ErrorTooLong": [
   "This voice message is too long to transcribe"
  ],
+ "TranscriptionReportSent": [
+  "Thank you for your feedback."
+ ],
+ "Translate": [
+  "Translate"
+ ],
+ "Translate.Error": [
+  "Something went wrong while trying to translate the text."
+ ],
+ "TranslateMessage": [
+  "Translate"
+ ],
  "TranslateToButton": [
   "Translate to %s"
+ ],
+ "TranslationBarHidden": [
+  "The translation bar is now hidden for this chat."
+ ],
+ "TranslationBarHiddenChannel": [
+  "The translation bar is now hidden for this channel."
+ ],
+ "TypeMessageIn": [
+  "Message in %1$s"
+ ],
+ "URL": [
+  "URL"
+ ],
+ "Unarchive": [
+  "Unarchive"
  ],
  "UnknownUserName": [
   "User updated name %s ago"
@@ -837,6 +3213,12 @@
  "UnknownUserUnofficial": [
   "Not an official account"
  ],
+ "UnpinMessage": [
+  "Unpin"
+ ],
+ "UnpinMessageAlertTitle": [
+  "Unpin message"
+ ],
  "UnsupportedAttachment": [
   "Unsupported attachment"
  ],
@@ -850,17 +3232,39 @@
   "updated %1$d minute ago",
   "updated %1$d minutes ago"
  ],
+ "UploadSpeedLimited": [
+  "Upload speed limited"
+ ],
+ "VideoCall": [
+  "Video Call"
+ ],
+ "ViewAllReplies": [
+  "View All Replies"
+ ],
  "ViewContact": [
   "VIEW CONTACT"
  ],
  "ViewPackPreview": [
   "View Set"
  ],
+ "ViewReplies": [
+  "View %1$d Reply",
+  "View %1$d Replies"
+ ],
+ "ViewStatistics": [
+  "View Statistics"
+ ],
  "ViewStoryAlbum": [
   "VIEW ALBUM"
  ],
  "ViewWallpaperAction": [
   "View Wallpaper"
+ ],
+ "VoiceChat.DiscussionGroup": [
+  "discussion group"
+ ],
+ "VoiceChat.OpenProfile": [
+  "Open Profile"
  ],
  "VoipChannelJoinVoiceChatUrl": [
   "Join Live Stream"
@@ -870,6 +3274,9 @@
  ],
  "Wallet.Action.TonConnectAppSignData": [
   "%s asks you to sign data. Click to review."
+ ],
+ "WalletSendMoney": [
+  "Send Money"
  ],
  "WalletTonConnectRequestAppDeclined": [
   "%s's transaction request declined"
@@ -898,13 +3305,32 @@
  "WebPage.InstantView": [
   "INSTANT VIEW"
  ],
+ "WebPage.RemovePreview": [
+  "Remove Link Preview"
+ ],
+ "Widget.Failed": [
+  "The widget couldn't be started."
+ ],
  "Widget.NetworkMarker": [
   "Tapping this widget may send data to the bot."
+ ],
+ "Widget.Restart": [
+  "Restart"
+ ],
+ "Widget.Title": [
+  "Interactive widget"
  ],
  "WithinAWeek": [
   "last seen within a week"
  ],
  "YouWereKicked": [
   "you were removed"
+ ],
+ "formatDateAtTime": [
+  "%1$s at %2$s"
+ ],
+ "messages": [
+  "%1$d message",
+  "%1$d messages"
  ]
 }

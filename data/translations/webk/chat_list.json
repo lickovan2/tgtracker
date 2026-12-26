@@ -1,9 +1,36 @@
 {
+ "ALongTimeAgo": [
+  "last seen a long time ago"
+ ],
+ "ActionCreateChannel": [
+  "Channel created"
+ ],
+ "Add": [
+  "Add"
+ ],
+ "AddToFolder": [
+  "Add to Folder"
+ ],
+ "AlertClearHistory": [
+  "Clear History"
+ ],
+ "AllChats": [
+  "All Chats"
+ ],
+ "AppName": [
+  "Telegram"
+ ],
  "Archive": [
   "Archive"
  ],
  "Archive.HideFromChatList": [
   "Hide from Chat List"
+ ],
+ "Archive.MarkAllAsRead.ConfirmationDescription": [
+  "Are you sure you want to mark all archived chats as read?"
+ ],
+ "Archive.MarkAllAsRead.ConfirmationTitle": [
+  "Mark all as read"
  ],
  "Archive.ShowInChatList": [
   "Show in Chat List"
@@ -38,14 +65,65 @@
  "ArchiveFeatureDetails.Title": [
   "This is your Archive"
  ],
+ "ArchiveSearchFilter": [
+  "Archive"
+ ],
  "ArchiveSettings": [
   "Archive Settings"
+ ],
+ "ArchiveSettings.FolderChats.Action": [
+  "Always keep archived"
+ ],
+ "ArchiveSettings.FolderChats.Description": [
+  "Always keep the chats from folders in the archive, even if they are unmuted and get a new message."
+ ],
+ "ArchiveSettings.FolderChats.Title": [
+  "Chats from folders"
+ ],
+ "ArchiveSettings.NewChats.Action": [
+  "Archive and Mute"
+ ],
+ "ArchiveSettings.NewChats.Description": [
+  "Automatically archive and mute new chats, groups and channels from non-contacts."
+ ],
+ "ArchiveSettings.NewChats.Title": [
+  "New chats from Unknown users"
+ ],
+ "ArchiveSettings.UnmutedChats.Action": [
+  "Always keep archived"
+ ],
+ "ArchiveSettings.UnmutedChats.Description": [
+  "Always keep the chats in the archive, even if they are unmuted and get a new message."
+ ],
+ "ArchiveSettings.UnmutedChats.Title": [
+  "Unmuted Chats"
  ],
  "ArchivedChats": [
   "Archived Chats"
  ],
+ "AreYouSureClearHistory": [
+  "Are you sure you want to delete all messages in this chat?"
+ ],
+ "AreYouSureClearHistorySavedMessages": [
+  "Are you sure you want to clear **Saved Messages**?"
+ ],
+ "AreYouSureClearHistoryWithChannel": [
+  "Are you sure you want to clear the channel history in **%1$s**?"
+ ],
+ "AreYouSureClearHistoryWithUser": [
+  "Are you sure you want to clear your chat history with **%1$s**?"
+ ],
+ "AreYouSureDeleteAndExit": [
+  "Are you sure you want to delete and leave the group?"
+ ],
+ "AreYouSureDeleteAndExitChannel": [
+  "Do you want to delete and leave the channel?"
+ ],
  "AreYouSureDeleteAndExitName": [
   "Are you sure you want to delete and leave the group **%1$s**?"
+ ],
+ "AreYouSureDeleteThisChatSavedMessages": [
+  "Are you sure you want to delete **Saved Messages**?"
  ],
  "AreYouSureDeleteThisChatWithUser": [
   "Are you sure you want to delete the chat with **%1$s**?"
@@ -77,8 +155,62 @@
  "AttachVideo": [
   "Video"
  ],
+ "AutoDownloadSettings.Delimeter": [
+  ", "
+ ],
+ "AutoDownloadSettings.LastDelimeter": [
+  " and "
+ ],
+ "BlockUser": [
+  "Block user"
+ ],
+ "BotProfileOpenApp": [
+  "Open App"
+ ],
+ "BotUsers": [
+  "%d user",
+  "%d users"
+ ],
+ "Calls": [
+  "Calls"
+ ],
  "Cancel": [
   "Cancel"
+ ],
+ "Channel": [
+  "Channel"
+ ],
+ "ChannelBroadcast": [
+  "Broadcast"
+ ],
+ "ChannelDeleteMenu": [
+  "Delete channel"
+ ],
+ "ChannelJoined": [
+  "You joined this channel"
+ ],
+ "ChannelLeaveAlertWithName": [
+  "Are you sure you want to leave **%1$s**?"
+ ],
+ "Channels": [
+  "%1$d channel",
+  "%1$d channels"
+ ],
+ "ChannelsTab": [
+  "Channels"
+ ],
+ "Chat.Menu.SendGift": [
+  "Send a Gift"
+ ],
+ "Chat.Search.JoinedChannels": [
+  "Channels you joined"
+ ],
+ "Chat.Search.MessagesFound": [
+  "%d message found",
+  "%d messages found"
+ ],
+ "Chat.Search.NothingFound": [
+  "Nothing interesting here yet..."
  ],
  "Chat.Service.Channel.UpdatedVideo": [
   "Channel photo updated"
@@ -89,11 +221,38 @@
  "Chat.Service.VoiceChatFinishedYou": [
   "You ended the video chat (%@)"
  ],
+ "Chat.Translate.Menu.To": [
+  "Choose Another Language"
+ ],
+ "ChatAutomation.ConnectionReview.Confirm": [
+  "Yes, it's me"
+ ],
+ "ChatAutomation.ConnectionReview.Reject": [
+  "No, it's not me!"
+ ],
+ "ChatAutomation.ConnectionReview.Text": [
+  "connected to your account from %s. Was this you?"
+ ],
+ "ChatAutomation.ConnectionReview.TextNoLocation": [
+  "connected to your account. Was this you?"
+ ],
+ "ChatAutomation.ConnectionReview.Title": [
+  "A bot just got access to your messages!"
+ ],
+ "ChatList.Context.DeleteChat": [
+  "Delete Chat"
+ ],
+ "ChatList.Context.LeaveChannel": [
+  "Leave Channel"
+ ],
  "ChatList.Context.Mute": [
   "Mute"
  ],
  "ChatList.Context.Pin": [
   "Pin"
+ ],
+ "ChatList.Context.Preview": [
+  "Preview"
  ],
  "ChatList.Context.Unmute": [
   "Unmute"
@@ -101,38 +260,447 @@
  "ChatList.Context.Unpin": [
   "Unpin"
  ],
+ "ChatList.Filter.Archive": [
+  "Archived"
+ ],
+ "ChatList.Filter.Bots": [
+  "Bots"
+ ],
+ "ChatList.Filter.Channels": [
+  "Channels"
+ ],
+ "ChatList.Filter.Confirm.Remove.Header": [
+  "Remove Folder"
+ ],
+ "ChatList.Filter.Confirm.Remove.Text": [
+  "Are you sure you want to remove this folder? Your chats will not be deleted."
+ ],
+ "ChatList.Filter.Contacts": [
+  "Contacts"
+ ],
+ "ChatList.Filter.Groups": [
+  "Groups"
+ ],
+ "ChatList.Filter.Header": [
+  "Create folders for different groups of chats and quickly switch between them."
+ ],
+ "ChatList.Filter.Include.AddChat": [
+  "Add Chats"
+ ],
+ "ChatList.Filter.List.Title": [
+  "Chat Folders"
+ ],
+ "ChatList.Filter.MutedChats": [
+  "Muted"
+ ],
+ "ChatList.Filter.NewTitle": [
+  "Create Folder"
+ ],
+ "ChatList.Filter.NonContacts": [
+  "Non-Contacts"
+ ],
+ "ChatList.Filter.ReadChats": [
+  "Read"
+ ],
+ "ChatList.Main.EmptyPlaceholder.Subtitle": [
+  "You have %s on Telegram"
+ ],
+ "ChatList.Main.EmptyPlaceholder.SubtitleNoContacts": [
+  "Use Telegram app on your [Android](https://telegram.org/android) or [iOS](https://telegram.org/dl/ios) device to sync your contacts"
+ ],
+ "ChatList.Main.EmptyPlaceholder.Title": [
+  "Your chats will appear here"
+ ],
+ "ChatList.Mute.1Day": [
+  "For 1 Day"
+ ],
+ "ChatList.Mute.1Hour": [
+  "For 1 Hour"
+ ],
+ "ChatList.Mute.3Days": [
+  "For 3 Days"
+ ],
+ "ChatList.Mute.4Hours": [
+  "For 4 Hours"
+ ],
+ "ChatList.Mute.8Hours": [
+  "For 8 Hours"
+ ],
+ "ChatList.Mute.Forever": [
+  "Forever"
+ ],
+ "ChatList.ShowAllChats": [
+  "Show All Chats"
+ ],
+ "ChatList.ShowUnreadOnly": [
+  "Show Unread Only"
+ ],
+ "ChatList.UnreadOnly.Empty": [
+  "No unread chats"
+ ],
+ "ChatList.UnreadOnly.EmptyInfo": [
+  "Every chat here has been read."
+ ],
+ "ChatList.UnreadOnly.Title": [
+  "Unread chats only"
+ ],
+ "ChatTips.Appearance": [
+  "Appearance"
+ ],
+ "ChatTips.Appearance.Dark": [
+  "Dark"
+ ],
+ "ChatTips.Appearance.Description": [
+  "You can change these parameters and many others in Settings > [General Settings]()."
+ ],
+ "ChatTips.Appearance.Light": [
+  "Light"
+ ],
+ "ChatTips.Appearance.System": [
+  "System"
+ ],
+ "ChatTips.Chats": [
+  "Chats"
+ ],
+ "ChatTips.Chats.Description": [
+  "Use **Ctrl+F** to enter [search]() mode."
+ ],
+ "ChatTips.Chats.Empty": [
+  "Nothing here yet."
+ ],
+ "ChatTips.Chats.Popular": [
+  "Popular"
+ ],
+ "ChatTips.Chats.RecentSearch": [
+  "Searched"
+ ],
+ "ChatTips.Chats.RecentlyClosed": [
+  "Closed"
+ ],
+ "ChatTips.NextTip": [
+  "Next Tip"
+ ],
+ "ChatTips.PreviousTip": [
+  "Previous Tip"
+ ],
+ "ChatYourSelf": [
+  "forward here to save"
+ ],
+ "Chats": [
+  "%1$d chat",
+  "%1$d chats"
+ ],
+ "ChatsSelected": [
+  "%d chat selected",
+  "%d chats selected"
+ ],
+ "ClearButton": [
+  "Clear"
+ ],
+ "ClearHistory": [
+  "Clear history"
+ ],
+ "ClearHistoryOptionAlso": [
+  "Also clear history for %1$s"
+ ],
+ "ClearRecentSearch": [
+  "clear"
+ ],
+ "ClientPip.Exit": [
+  "Exit Picture-in-Picture"
+ ],
+ "CloseTopic": [
+  "Close topic"
+ ],
+ "ColorTheme": [
+  "Color theme"
+ ],
+ "ConferenceCall.New": [
+  "New Group Call"
+ ],
+ "Confirm": [
+  "Confirm"
+ ],
  "ConnectionStatus.ReconnectInPlain": [
   "Reconnect in %ds"
+ ],
+ "ConnectionStatus.Reconnecting": [
+  "Reconnecting..."
  ],
  "Contacts": [
   "Contacts"
  ],
+ "Contacts.Count": [
+  "%d contact",
+  "%d contacts"
+ ],
+ "CopyLink": [
+  "Copy Link"
+ ],
+ "CreateANew": [
+  "Create a New"
+ ],
+ "CtrlFSearchTip": [
+  "Tip: Use **Ctrl+F** to open Search"
+ ],
+ "CtrlFSearchTipMac": [
+  "Tip: Use **Cmd+F** to open Search"
+ ],
+ "Date.Today": [
+  "Today"
+ ],
  "Delete": [
   "Delete"
+ ],
+ "DeleteChannelForAll": [
+  "Delete for all subscribers"
+ ],
+ "DeleteChat.DeleteGroupForAll": [
+  "Delete for all members"
  ],
  "DeleteChatUser": [
   "Delete chat"
  ],
+ "DeleteFromRecent": [
+  "Remove from Recent"
+ ],
+ "DeleteMega": [
+  "Delete Group"
+ ],
+ "DeleteMegaMenu": [
+  "Delete group"
+ ],
  "DeleteMessagesOptionAlso": [
   "Also delete for %1$s"
+ ],
+ "DeleteMessagesOptionAlsoChat": [
+  "Also clear for all members"
+ ],
+ "DeleteSavedDialogDescription": [
+  "Are you sure you want to delete all saved messages from **%s**?"
+ ],
+ "DeleteSelectedTopic": [
+  "Are you sure you want delete %s?"
+ ],
+ "DeleteTopics": [
+  "Delete topic",
+  "Delete topics"
+ ],
+ "DeselectAll": [
+  "deselect all"
+ ],
+ "Devices": [
+  "Devices"
+ ],
+ "DisableAnimations": [
+  "Disable Animations"
+ ],
+ "Discard": [
+  "Discard"
+ ],
+ "DoNotTranslate": [
+  "Do Not Translate"
  ],
  "Draft": [
   "Draft"
  ],
+ "EditFolder.EmojiAsIconTip": [
+  "If you put only one emoji at the beginning (or at the end), it will be displayed as the icon in the folders sidebar"
+ ],
+ "EditFolder.Toast.ChooseChat": [
+  "Please choose at least one chat for this folder."
+ ],
+ "EnableAnimations": [
+  "Enable Animations"
+ ],
+ "EnableDarkMode": [
+  "Enable Dark Mode"
+ ],
+ "FilterAllChats": [
+  "All Chats"
+ ],
  "FilterAllChatsShort": [
   "All"
+ ],
+ "FilterAlwaysShow": [
+  "Include Chats"
+ ],
+ "FilterChatTypes": [
+  "Chat types"
+ ],
+ "FilterChats": [
+  "Chats"
+ ],
+ "FilterEdit": [
+  "Edit folder"
+ ],
+ "FilterEditAll": [
+  "Edit folders"
+ ],
+ "FilterExclude": [
+  "Excluded Chats"
+ ],
+ "FilterExcludeInfo": [
+  "Choose chats or types of chats that will not appear in this folder."
+ ],
+ "FilterHeaderEdit": [
+  "Edit Folder"
+ ],
+ "FilterInclude": [
+  "Included Chats"
+ ],
+ "FilterIncludeExcludeInfo": [
+  "Choose chats and types of chats that willappear and never appear in this folder."
+ ],
+ "FilterIncludeInfo": [
+  "Choose chats or types of chats that will appear in this folder."
+ ],
+ "FilterMenuDelete": [
+  "Delete Folder"
+ ],
+ "FilterNameHint": [
+  "Folder name"
+ ],
+ "FilterNeverShow": [
+  "Exclude Chats"
+ ],
+ "FilterNew": [
+  "New Folder"
+ ],
+ "FilterNoChatsToDisplay": [
+  "Folder is empty"
+ ],
+ "FilterNoChatsToDisplayInfo": [
+  "No chats currently belong to this folder."
+ ],
+ "FilterPersonal": [
+  "Personal"
+ ],
+ "FilterRecommended": [
+  "Recommended Folders"
+ ],
+ "FilterRemoveChats": [
+  "Remove Chats"
+ ],
+ "Filters": [
+  "Folders"
+ ],
+ "FiltersOnLeft": [
+  "Folders on the Left"
+ ],
+ "FiltersOnTop": [
+  "Folders above chats"
+ ],
+ "FiltersView": [
+  "Folders view"
+ ],
+ "FolderShowTags": [
+  "Show Folder Tags"
+ ],
+ "FolderShowTagsInfo": [
+  "Display folder names for each chat in the chat list."
+ ],
+ "FolderShowTagsInfoPremium": [
+  "Subscribe to **Telegram Premium** to display folder names for each chat in the chat list."
+ ],
+ "FolderTagColor": [
+  "Folder color in chat list"
+ ],
+ "FolderTagColorInfo": [
+  "Choose a color for the tag of this folder."
+ ],
+ "FolderTagNoColorPremium": [
+  "Premium expired"
  ],
  "FromYou": [
   "You"
  ],
+ "FwdMessageTo": [
+  "Message forwarded to %s."
+ ],
+ "FwdMessageToSavedMessages": [
+  "Message forwarded to **Saved Messages**."
+ ],
+ "FwdMessagesTo": [
+  "Messages forwarded to %s."
+ ],
+ "FwdMessagesToChats": [
+  "",
+  "%d chats"
+ ],
+ "FwdMessagesToSavedMessages": [
+  "Messages forwarded to **Saved Messages**."
+ ],
+ "GlobalSearch": [
+  "Global search"
+ ],
+ "Group": [
+  "Group"
+ ],
+ "Groups": [
+  "%1$d group",
+  "%1$d groups"
+ ],
+ "HideAboveTheList": [
+  "Hide from Chat List"
+ ],
  "HistoryCleared": [
   "History was cleared"
+ ],
+ "ImportedInfo": [
+  "This message was imported from another app. It may not be real."
  ],
  "IncreaseLimit": [
   "Increase Limit"
  ],
+ "InviteLink": [
+  "Invite Link"
+ ],
+ "InviteLinks": [
+  "Invite Links"
+ ],
+ "Language.ar": [
+  "Arabic"
+ ],
+ "Language.de": [
+  "German"
+ ],
+ "Language.en": [
+  "English"
+ ],
+ "Language.es": [
+  "Spanish"
+ ],
+ "Language.fa": [
+  "Persian"
+ ],
+ "Language.fr": [
+  "French"
+ ],
+ "Language.ru": [
+  "Russian"
+ ],
+ "Language.uz": [
+  "Uzbek"
+ ],
+ "LastSeen.HoursAgo": [
+  "last seen %d hour ago",
+  "last seen %d hours ago"
+ ],
+ "Lately": [
+  "last seen recently"
+ ],
+ "LeaveChannel": [
+  "Leave Channel"
+ ],
+ "LeaveChannelMenu": [
+  "Leave channel"
+ ],
  "LeaveMegaMenu": [
   "Leave group"
+ ],
+ "LeaveMonoforum": [
+  "Leave Conversation"
  ],
  "LimitFree": [
   "Free"
@@ -143,14 +711,50 @@
  "LimitReached": [
   "Limit Reached"
  ],
+ "LimitReachedPinnedTopics": [
+  "Sorry, you can't pin more than %d topics to the top."
+ ],
+ "MarkAllAsRead": [
+  "Mark all as read"
+ ],
  "MarkAsRead": [
   "Mark as read"
  ],
  "MarkAsUnread": [
   "Mark as unread"
  ],
+ "Message.Context.Select": [
+  "Select"
+ ],
+ "MiniApps.AppsSearch": [
+  "Apps"
+ ],
+ "MonoforumLeaveAlertWithName": [
+  "Are you sure you want to leave **%1$s**?"
+ ],
+ "MoreSimilar": [
+  "More Channels"
+ ],
+ "MoreSimilarBotsButton": [
+  "Show More Apps"
+ ],
  "MultiAccount.AccountsLimitDescription": [
   "You have reached the limit of **3** connected accounts. You can add more by subscribing to **Telegram Premium**."
+ ],
+ "MultiAccount.AddAccount": [
+  "Add Account"
+ ],
+ "MultiAccount.More": [
+  "More"
+ ],
+ "MuteForPopup": [
+  "Mute for..."
+ ],
+ "MyStories.Title": [
+  "My Stories"
+ ],
+ "New": [
+  "New"
  ],
  "NewChannel": [
   "New Channel"
@@ -161,8 +765,247 @@
  "NewPrivateChat": [
   "New Private Chat"
  ],
+ "News": [
+  "News"
+ ],
+ "News.AddToChats": [
+  "Add to Chats"
+ ],
+ "News.Added": [
+  "Added"
+ ],
+ "News.AddedToChats": [
+  "Added to Chats"
+ ],
+ "News.AddedToNews": [
+  "Added to News"
+ ],
+ "News.DoNotNotify": [
+  "Do Not Notify"
+ ],
+ "News.Empty.Added": [
+  "Posts from your channels will appear here."
+ ],
+ "News.Empty.ForYou": [
+  "No posts for you yet."
+ ],
+ "News.Feedback.Less": [
+  "You will see fewer posts like this."
+ ],
+ "News.ForYou": [
+  "For you"
+ ],
+ "News.Hidden.ChannelDone": [
+  "You won't see posts from %s."
+ ],
+ "News.Hidden.NotFromChannel": [
+  "Don't show posts from %s"
+ ],
+ "News.Hidden.NotLikeThis": [
+  "Don't show posts like this"
+ ],
+ "News.Hidden.Title": [
+  "Post hidden. Tell us more?"
+ ],
+ "News.Interesting": [
+  "Interesting"
+ ],
+ "News.Interests.Title": [
+  "What are you interested in?"
+ ],
+ "News.LoadFailed": [
+  "Couldn't load posts."
+ ],
+ "News.NewPostsCount": [
+  "%d new",
+  "%d new"
+ ],
+ "News.NotInterested": [
+  "Not Interested"
+ ],
+ "News.NotNow": [
+  "Not now"
+ ],
+ "News.NothingFound": [
+  "No posts found."
+ ],
+ "News.Notify": [
+  "Notify"
+ ],
+ "News.Refresh": [
+  "Refresh"
+ ],
+ "News.ReloadFeed": [
+  "Reload Feed"
+ ],
+ "News.RemoveFromChats": [
+  "Remove from Chats"
+ ],
+ "News.RemoveFromNews": [
+  "Remove from News"
+ ],
+ "News.Retry": [
+  "Retry"
+ ],
+ "News.Search": [
+  "Recent news"
+ ],
+ "News.Settings": [
+  "News Settings"
+ ],
+ "News.Settings.Hidden": [
+  "Hidden channels"
+ ],
+ "News.Settings.Hidden.Caption": [
+  "Channels you marked as not interesting."
+ ],
+ "News.Settings.Interests": [
+  "Interests"
+ ],
+ "News.Settings.Saved": [
+  "Settings saved"
+ ],
+ "News.Settings.Saved.Text": [
+  "You can change them here anytime."
+ ],
+ "News.Settings.Translate": [
+  "Translate Posts"
+ ],
+ "News.Settings.TranslateTo": [
+  "Translate To"
+ ],
+ "News.Settings.Unhide": [
+  "Unhide"
+ ],
+ "News.ShowMore": [
+  "Show more"
+ ],
+ "News.Time.Days": [
+  "%dd"
+ ],
+ "News.Time.Hours": [
+  "%dh"
+ ],
+ "News.Time.Minutes": [
+  "%dm"
+ ],
+ "News.Time.Months": [
+  "%dmo"
+ ],
+ "News.Time.Now": [
+  "now"
+ ],
+ "News.Time.Weeks": [
+  "%dw"
+ ],
+ "News.Time.Years": [
+  "%dy"
+ ],
+ "News.Translation.Ask": [
+  "Translate posts in other languages into %s?"
+ ],
+ "News.Translation.DoNotTranslate": [
+  "Don't translate posts in"
+ ],
+ "NoMessagesYet": [
+  "No messages yet"
+ ],
+ "NoResultsSubtitle": [
+  "Try a different search term"
+ ],
+ "NoResultsTitle": [
+  "No results"
+ ],
+ "Notifications": [
+  "Notifications"
+ ],
+ "OK": [
+  "OK"
+ ],
  "Open": [
   "Open"
+ ],
+ "Other": [
+  "Other"
+ ],
+ "PWA.Install": [
+  "Install App"
+ ],
+ "PasscodeLock.TapToLock": [
+  "Tap to lock Telegram."
+ ],
+ "Peer.Status.LastSeenAt": [
+  "last seen %@ at %@"
+ ],
+ "Peer.Status.Member": [
+  "%d member",
+  "%d members"
+ ],
+ "Peer.Status.Subscribers": [
+  "%d subscriber",
+  "%d subscribers"
+ ],
+ "Peer.Status.Yesterday": [
+  "yesterday"
+ ],
+ "Peer.Status.minAgo": [
+  "last seen %d minute ago",
+  "last seen %d minutes ago"
+ ],
+ "PeerInfo.AppFooter": [
+  "By launching this mini app, you agree to the [Terms of Service for Mini Apps](https://telegram.org/privacy)."
+ ],
+ "PictureInPicture": [
+  "Picture-in-Picture"
+ ],
+ "PinFolderLimitReached": [
+  "Sorry, you can't pin any more chats to the top."
+ ],
+ "PostsSearch.DescriptionLimited": [
+  "You can make up to %d search query per day.",
+  "You can make up to %d search queries per day."
+ ],
+ "PostsSearch.FreeUnlocksIn": [
+  "free search unlocks in %s"
+ ],
+ "PostsSearch.SearchFor": [
+  "Search for %s"
+ ],
+ "PostsSearch.StarsSpent": [
+  "**%s** spent on extra search"
+ ],
+ "PostsSearch.TabName": [
+  "Posts"
+ ],
+ "PostsSearch.TitleLimited": [
+  "Limit Reached"
+ ],
+ "Presence.YourChat": [
+  "chat with yourself"
+ ],
+ "PrivateChat": [
+  "Private Chat"
+ ],
+ "Profile.Info.Bot": [
+  "Bot Info"
+ ],
+ "ProfileStories": [
+  "Posts"
+ ],
+ "Recent": [
+  "Recent"
+ ],
+ "ReduceAnimations": [
+  "Reduce Animations"
+ ],
+ "RemoveSharedFolder": [
+  "Are you sure you want to delete this folder? This will also deactivate all the invite links created to share this folder."
+ ],
+ "ReportBug": [
+  "Report Bug"
+ ],
+ "Save": [
+  "Save"
  ],
  "Saved": [
   "Saved"
@@ -173,9 +1016,33 @@
  "Search": [
   "Search"
  ],
+ "Search.Confirm.ClearHistory": [
+  "Are you sure you want to clear your search history?"
+ ],
+ "SearchAllChatsShort": [
+  "Chats"
+ ],
+ "SearchInAllChats": [
+  "Search in All Chats"
+ ],
+ "SearchMessages": [
+  "Messages"
+ ],
  "Seconds": [
   "%1$d second",
   "%1$d seconds"
+ ],
+ "SelectAll": [
+  "select all"
+ ],
+ "SendGiftSelfCaption": [
+  "buy yourself a gift"
+ ],
+ "SendGiftTo": [
+  "Send Gift To"
+ ],
+ "Separator.ShowMore": [
+  "show more"
  ],
  "Settings": [
   "Settings"
@@ -183,8 +1050,232 @@
  "SettingsHelp": [
   "Help"
  ],
+ "Share": [
+  "Share"
+ ],
+ "ShareAtTimeWith": [
+  "Share at %1$s with"
+ ],
+ "ShareLink": [
+  "Share Link"
+ ],
+ "ShareModal.Search.ForwardPlaceholder": [
+  "Forward to..."
+ ],
+ "SharedFilesTab2": [
+  "Files"
+ ],
+ "SharedFolder.Cant.Share": [
+  "you can't invite others here"
+ ],
+ "SharedFolder.Cant.ShareBots": [
+  "you can't share chats with bots"
+ ],
+ "SharedFolder.Cant.ShareUsers": [
+  "you can't share chats with users"
+ ],
+ "SharedFolder.CreateLink": [
+  "Create a New Link"
+ ],
+ "SharedFolder.Description": [
+  "Give your friends and colleagues access to the entire folder including all of its groups and channels where you have the necessary rights."
+ ],
+ "SharedFolder.Edit.Description": [
+  "Anyone with this link can add **%s** folder and the %s selected below"
+ ],
+ "SharedFolder.Edit.Subtitle": [
+  "You can only share groups and channels in which you are allowed to create invite links."
+ ],
+ "SharedFolder.Edit.Title": [
+  "Share Folder"
+ ],
+ "SharedFolder.Includes": [
+  "Includes %s"
+ ],
+ "SharedFolder.Link.ChannelAlready": [
+  "you are already subscribed"
+ ],
+ "SharedFolder.Link.ChatAlready": [
+  "you are already a member"
+ ],
+ "SharedFolder.Link.Chats": [
+  "%s in folder to join"
+ ],
+ "SharedFolder.Link.ChatsAdd": [
+  "%s to join"
+ ],
+ "SharedFolder.Link.ChatsAlready": [
+  "%s in this folder"
+ ],
+ "SharedFolder.Link.ChatsRemove": [
+  "%s to leave"
+ ],
+ "SharedFolder.Link.Description": [
+  "Do you want to add a new chat folder and join its groups and channels?"
+ ],
+ "SharedFolder.Link.DescriptionAdd": [
+  "Do you want to join **%s** and add them to the folder **%s**?"
+ ],
+ "SharedFolder.Link.DescriptionAlready": [
+  "You have already added this folder and its chats."
+ ],
+ "SharedFolder.Link.DescriptionRemove": [
+  "Do you want to leave the chats you joined when adding the folder **%s**?"
+ ],
+ "SharedFolder.Link.Expired": [
+  "The folder link has expired."
+ ],
+ "SharedFolder.Link.Join": [
+  "JOIN CHATS"
+ ],
+ "SharedFolder.Link.Remove": [
+  "Remove Folder and Chats"
+ ],
+ "SharedFolder.Link.Title": [
+  "Add Folder"
+ ],
+ "SharedFolder.Link.TitleAdd": [
+  "Add Chats to Folder"
+ ],
+ "SharedFolder.Link.TitleRemove": [
+  "Remove Folder"
+ ],
+ "SharedFolder.NoChats": [
+  "There are no chats in this folder that you can share with others."
+ ],
+ "SharedFolder.NoChats.Title": [
+  "These chats cannot be shared"
+ ],
+ "SharedFolder.Toast.NeedName": [
+  "Add a name for this folder to share it."
+ ],
+ "SharedFolder.Toast.NoAdminChannel": [
+  "You don't have the admin rights to share invite links to this channel."
+ ],
+ "SharedFolder.Toast.NoAdminGroup": [
+  "You don't have the admin rights to share invite links to this group chat."
+ ],
+ "SharedFolder.Toast.NoExcluded": [
+  "Excluded chats are not supported in shared folders."
+ ],
+ "SharedFolder.Toast.NoPrivate": [
+  "You can't share private chats."
+ ],
+ "SharedFolder.Toast.NoTypes": [
+  "Chat types are not supported in shared folders."
+ ],
+ "SharedLinksTab2": [
+  "Links"
+ ],
+ "SharedMediaTab2": [
+  "Media"
+ ],
+ "SharedMusicTab2": [
+  "Music"
+ ],
  "SharedVoiceTab2": [
   "Voice"
+ ],
+ "SimilarBots": [
+  "Similar Bots"
+ ],
+ "SimilarBots.Unlock": [
+  "Subscribe to **[Telegram Premium]()** to unlock up to **%1$d** similar bot.",
+  "Subscribe to **[Telegram Premium]()** to unlock up to **%1$d** similar bots."
+ ],
+ "SimilarChannels": [
+  "Similar Channels"
+ ],
+ "SimilarChannels.Unlock": [
+  "Subscribe to **[Telegram Premium]()** to unlock up to **%1$d** similar channel.",
+  "Subscribe to **[Telegram Premium]()** to unlock up to **%1$d** similar channels."
+ ],
+ "SimilarChannelsCount": [
+  "%d similar channel",
+  "%d similar channels"
+ ],
+ "SoundOff": [
+  "Disable sound"
+ ],
+ "SoundOn": [
+  "Enable sound"
+ ],
+ "StarGiftAvailability": [
+  "Availability"
+ ],
+ "StarGiftAvailabilityIssued": [
+  "%1$d/%2$d issued"
+ ],
+ "StarGiftBackdrop": [
+  "Backdrop"
+ ],
+ "StarGiftCollectibleNum": [
+  "Collectible #%s"
+ ],
+ "StarGiftOriginalDetailsSenderComment": [
+  "Gifted by %s to %s on %s with the comment “%s”."
+ ],
+ "StarGiftOwner": [
+  "Owner"
+ ],
+ "StarGiftPattern": [
+  "Symbol"
+ ],
+ "StarGiftTransfer": [
+  "transfer"
+ ],
+ "StarGiftUnlistButton": [
+  "unlist"
+ ],
+ "StarGiftValue": [
+  "Value"
+ ],
+ "StarGiftValueLearnMore": [
+  "learn more"
+ ],
+ "StarGiftVisibleHideLink": [
+  "Hide >"
+ ],
+ "StarGiftVisibleHint": [
+  "The gift is visible on your profile."
+ ],
+ "StarGiftWear": [
+  "wear"
+ ],
+ "Stars": [
+  "%d Star",
+  "%d Stars"
+ ],
+ "Suggestion.BirthdayContacts.Multiple": [
+  "%d contact has a birthday today! 🎂",
+  "%d contacts have birthdays today! 🎂"
+ ],
+ "Suggestion.BirthdayContacts.Single": [
+  "It’s %s's birthday today! 🎂"
+ ],
+ "Suggestion.BirthdayContacts.Subtitle": [
+  "Send them a Gift."
+ ],
+ "Suggestion.BirthdayContacts.Today": [
+  "Birthday today"
+ ],
+ "Suggestion.BirthdayContacts.Tomorrow": [
+  "Birthday tomorrow"
+ ],
+ "Suggestion.BirthdayContacts.Yesterday": [
+  "Birthday yesterday"
+ ],
+ "Suggestion.BirthdaySetup": [
+  "Add your birthday! %s"
+ ],
+ "Suggestion.BirthdaySetup.Subtitle": [
+  "Let your contacts know when to celebrate."
+ ],
+ "Suggestion.Frozen.Subtitle": [
+  "Tap to view details and submit an appeal >"
+ ],
+ "Suggestion.Frozen.Title": [
+  "Your account is frozen! %s"
  ],
  "Suggestion.Notifications": [
   "Never miss a message! %s"
@@ -192,7 +1283,74 @@
  "Suggestion.Notifications.Subtitle": [
   "Enable notifications to stay updated."
  ],
+ "Suggestion.PasskeySetup": [
+  "Create Passkey! %s"
+ ],
+ "Suggestion.PasskeySetup.Subtitle": [
+  "Log in safely and keep your account secure."
+ ],
+ "TelegramFeatures": [
+  "Telegram Features"
+ ],
+ "Translate": [
+  "Translate"
+ ],
+ "TranslateMessage": [
+  "Translate"
+ ],
+ "Translation": [
+  "Translation"
+ ],
  "Unarchive": [
   "Unarchive"
+ ],
+ "UnconfirmedAuthConfirm": [
+  "Yes, it’s me"
+ ],
+ "UnconfirmedAuthConfirmed": [
+  "New Login Allowed"
+ ],
+ "UnconfirmedAuthConfirmedMessage": [
+  "You can check the list of your active logins in %s."
+ ],
+ "UnconfirmedAuthDeniedButton": [
+  "Got it"
+ ],
+ "UnconfirmedAuthDeniedMessageSingle": [
+  "We have terminated the login attempt from %s."
+ ],
+ "UnconfirmedAuthDeniedTitle": [
+  "New Login Prevented",
+  "New Logins Prevented"
+ ],
+ "UnconfirmedAuthDeniedWarning": [
+  "Never send your login code to anyone or you can lose your Telegram account!"
+ ],
+ "UnconfirmedAuthDeny": [
+  "No, it’s not me!"
+ ],
+ "UnconfirmedAuthSingle": [
+  "We detected a new login to your account from %s. Is it you?"
+ ],
+ "UnconfirmedAuthTitle": [
+  "Someone just got access to your messages!"
+ ],
+ "Undo": [
+  "Undo"
+ ],
+ "UnlockSimilar": [
+  "Unlock more channels"
+ ],
+ "UnsavedChanges": [
+  "Unsaved Changes"
+ ],
+ "UnsavedChangesDescription.Archive": [
+  "You have changed some archive settings. Save changes?"
+ ],
+ "Updating": [
+  "Updating..."
+ ],
+ "WalletAttachMoney": [
+  "Money"
  ]
 }

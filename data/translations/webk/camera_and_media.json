@@ -1,9 +1,36 @@
 {
+ "Add": [
+  "Add"
+ ],
+ "AddEmojiNotFound": [
+  "Emoji set not found."
+ ],
+ "AddStickersCount": [
+  "ADD %1$s"
+ ],
  "AddedToFavorites": [
   "Sticker added to Favorites."
  ],
+ "Appearance.Color.Hex": [
+  "HEX"
+ ],
+ "Appearance.Color.RGB": [
+  "RGB"
+ ],
+ "AttachGif": [
+  "GIF"
+ ],
+ "Cancel": [
+  "Cancel"
+ ],
  "Caption": [
   "Caption"
+ ],
+ "CaptionAbove": [
+  "Move Caption Up"
+ ],
+ "CaptionBelow": [
+  "Move Caption Down"
  ],
  "Chat.Input.Attach.Document": [
   "Document"
@@ -11,8 +38,271 @@
  "Chat.Input.Attach.PhotoOrVideo": [
   "Photo or Video"
  ],
+ "ClientPip.FullscreenHint": [
+  "Return to the tab to enter fullscreen"
+ ],
+ "CopyLink": [
+  "Copy Link"
+ ],
+ "Delete": [
+  "Delete"
+ ],
+ "DisablePhotoSpoiler": [
+  "Remove spoiler"
+ ],
+ "Discard": [
+  "Discard"
+ ],
+ "Done": [
+  "Done"
+ ],
+ "Edit": [
+  "Edit"
+ ],
+ "Emoji": [
+  "Emoji"
+ ],
+ "EmojiCount": [
+  "",
+  "%1$d emoji"
+ ],
+ "EmojiPackCount": [
+  "%1$d Emoji Set",
+  "%1$d Emoji Sets"
+ ],
+ "EnablePhotoSpoiler": [
+  "Hide with spoiler"
+ ],
  "Error.PreviewSender.CaptionTooLong": [
   "Caption is too long."
+ ],
+ "FileSize.B": [
+  "%@ B"
+ ],
+ "FileSize.KB": [
+  "%@ KB"
+ ],
+ "FileSize.MB": [
+  "%@ MB"
+ ],
+ "Forward": [
+  "Forward"
+ ],
+ "GifSavedHint": [
+  "Added to Favorite GIFs."
+ ],
+ "Hls.ResolutionHeightAuto": [
+  "Auto"
+ ],
+ "Hls.ResolutionHeightName1080": [
+  "High"
+ ],
+ "Hls.ResolutionHeightName480": [
+  "Low"
+ ],
+ "Hls.ResolutionHeightName720": [
+  "Medium"
+ ],
+ "Hls.SaveIn1080": [
+  "Save in 1080p"
+ ],
+ "Hls.SaveIn480": [
+  "Save in 480p"
+ ],
+ "Hls.SaveIn720": [
+  "Save in 720p"
+ ],
+ "LimitReachedFavoriteGifsSubtitle": [
+  "An older GIF was replaced with this one. You can [increase the limit]() to %d GIFs."
+ ],
+ "LimitReachedFavoriteGifsSubtitlePremium": [
+  "An older GIF was replaced with this one."
+ ],
+ "LimitReachedFavoriteStickersSubtitle": [
+  "An older sticker was replaced with this one. You can [increase the limit]() to %d stickers."
+ ],
+ "LimitReachedFavoriteStickersSubtitlePremium": [
+  "An older sticker was replaced with this one."
+ ],
+ "MediaCopied": [
+  "Media copied to clipboard"
+ ],
+ "MediaCopyFailed": [
+  "Failed to copy media to clipboard"
+ ],
+ "MediaEditor.Adjustments.Brightness": [
+  "Brightness"
+ ],
+ "MediaEditor.Adjustments.Contrast": [
+  "Contrast"
+ ],
+ "MediaEditor.Adjustments.Enhance": [
+  "Enhance"
+ ],
+ "MediaEditor.Adjustments.Fade": [
+  "Fade"
+ ],
+ "MediaEditor.Adjustments.Highlights": [
+  "Highlights"
+ ],
+ "MediaEditor.Adjustments.Saturation": [
+  "Saturation"
+ ],
+ "MediaEditor.Adjustments.Shadows": [
+  "Shadows"
+ ],
+ "MediaEditor.Adjustments.Warmth": [
+  "Warmth"
+ ],
+ "MediaEditor.AspectRatio": [
+  "Aspect ratio"
+ ],
+ "MediaEditor.Brushes.Arrow": [
+  "Arrow"
+ ],
+ "MediaEditor.Brushes.Blur": [
+  "Blur"
+ ],
+ "MediaEditor.Brushes.Brush": [
+  "Marker"
+ ],
+ "MediaEditor.Brushes.Eraser": [
+  "Eraser"
+ ],
+ "MediaEditor.Brushes.Neon": [
+  "Neon"
+ ],
+ "MediaEditor.Brushes.Pen": [
+  "Pen"
+ ],
+ "MediaEditor.DiscardChanges": [
+  "Discard Changes"
+ ],
+ "MediaEditor.DiscardWarning": [
+  "Are you sure you want to discard your changes?"
+ ],
+ "MediaEditor.EnlargeLayer": [
+  "Enlarge layer"
+ ],
+ "MediaEditor.Font": [
+  "Font"
+ ],
+ "MediaEditor.Fonts.Chewy": [
+  "Chewy"
+ ],
+ "MediaEditor.Fonts.CourierPrime": [
+  "Courier Prime"
+ ],
+ "MediaEditor.Fonts.FugazOne": [
+  "Fugaz One"
+ ],
+ "MediaEditor.Fonts.Playwrite": [
+  "Playwrite"
+ ],
+ "MediaEditor.Fonts.Roboto": [
+  "Roboto"
+ ],
+ "MediaEditor.Fonts.RubikBubbles": [
+  "Rubik Bubbles"
+ ],
+ "MediaEditor.Fonts.Sedan": [
+  "Sedan"
+ ],
+ "MediaEditor.Fonts.SuezOne": [
+  "Suez One"
+ ],
+ "MediaEditor.Free": [
+  "Free"
+ ],
+ "MediaEditor.MoveDown": [
+  "Move down"
+ ],
+ "MediaEditor.MoveLeft": [
+  "Move left"
+ ],
+ "MediaEditor.MoveRight": [
+  "Move right"
+ ],
+ "MediaEditor.MoveUp": [
+  "Move up"
+ ],
+ "MediaEditor.Original": [
+  "Original"
+ ],
+ "MediaEditor.RecentlyUsed": [
+  "Recently Used"
+ ],
+ "MediaEditor.RotateLayer": [
+  "Rotate layer"
+ ],
+ "MediaEditor.ShrinkLayer": [
+  "Shrink layer"
+ ],
+ "MediaEditor.Size": [
+  "Size"
+ ],
+ "MediaEditor.Square": [
+  "Square"
+ ],
+ "MediaEditor.Tool": [
+  "Tool"
+ ],
+ "MediaEditor.VideoMutedTooltip": [
+  "Sound is muted, the video will loop like a GIF if it's short enough"
+ ],
+ "MediaViewer.Context.CopyFrame": [
+  "Copy Frame"
+ ],
+ "MediaViewer.Context.Download": [
+  "Download"
+ ],
+ "MediaViewer.Context.ShareAtTime": [
+  "Share at %1$s"
+ ],
+ "MusicSearch.Global": [
+  "Global Search"
+ ],
+ "MusicSearch.Profile": [
+  "Profile Music"
+ ],
+ "NoMicrophoneAccess": [
+  "Please allow access to your microphone"
+ ],
+ "Of": [
+  "%1$d of %2$d"
+ ],
+ "PaidMedia.Menu": [
+  "Make this content paid"
+ ],
+ "PaidMedia.Menu.Edit": [
+  "Edit price"
+ ],
+ "PaidMedia.Unlock": [
+  "Unlock for %s"
+ ],
+ "PlaybackRateDragTip": [
+  "Hold and move the cursor left or right to change the speed."
+ ],
+ "Popup.Attach.AsMedia": [
+  "Send as media"
+ ],
+ "Popup.Attach.EnableSpoilers": [
+  "Hide all with spoilers"
+ ],
+ "Popup.Attach.GroupMedia": [
+  "Group all media"
+ ],
+ "Popup.Attach.MoveEarlier": [
+  "Move earlier"
+ ],
+ "Popup.Attach.MoveLater": [
+  "Move later"
+ ],
+ "Popup.Attach.RemoveSpoilers": [
+  "Remove all spoilers"
+ ],
+ "Popup.Attach.UngroupMedia": [
+  "Ungroup all media"
  ],
  "PreviewSender.CaptionPlaceholder": [
   "Add a caption..."
@@ -28,6 +318,10 @@
   "Send File",
   "Send %d Files"
  ],
+ "PreviewSender.SendGif": [
+  "Send GIF",
+  "Send %d GIFs"
+ ],
  "PreviewSender.SendPhoto": [
   "Send Photo",
   "Send %d Photos"
@@ -35,6 +329,67 @@
  "PreviewSender.SendVideo": [
   "Send Video",
   "Send %d Videos"
+ ],
+ "Quality": [
+  "Quality"
+ ],
+ "RemoveStickersCount": [
+  "REMOVE %1$s"
+ ],
+ "RemovedFromFavorites": [
+  "Sticker was removed from Favorites."
+ ],
+ "RemovedFromRecent": [
+  "Sticker was removed from Recents."
+ ],
+ "RemovedGIFFromFavorites": [
+  "GIF was removed from Favorites."
+ ],
+ "ReplaceFile": [
+  "Replace file"
+ ],
+ "ReplaceGIF": [
+  "Replace GIF"
+ ],
+ "ReplacePhoto": [
+  "Replace photo"
+ ],
+ "ReplaceVideo": [
+  "Replace video"
+ ],
+ "ScheduleController.at": [
+  "at"
+ ],
+ "Search": [
+  "Search"
+ ],
+ "SearchGifsTitle": [
+  "Search GIFs"
+ ],
+ "SendAsFile": [
+  "Send as file"
+ ],
+ "SendAsFiles": [
+  "Send as files"
+ ],
+ "SharedMusicTab2": [
+  "Music"
+ ],
+ "Sticker.Premium.Click.Info": [
+  "This set contains premium stickers like this one. [View Set]()"
+ ],
+ "StickerSet.Archive": [
+  "Archive Stickers"
+ ],
+ "StickerSet.Archived": [
+  "Sticker set has been archived."
+ ],
+ "StickerSet.DontExist": [
+  "Sorry, this sticker set doesn't seem to exist."
+ ],
+ "Stickers": [
+  "%1$d sticker",
+  "%1$d stickers"
  ],
  "Stickers.SearchAdd": [
   "Add"
@@ -44,5 +399,11 @@
  ],
  "StickersTab.SearchPlaceholder": [
   "Search Stickers"
+ ],
+ "Video.Unsupported.Desktop": [
+  "__Unfortunately, this video can't be played on Telegram Web. Try opening it with our [desktop app](https://getdesktop.telegram.org/) instead.__"
+ ],
+ "Video.Unsupported.Mobile": [
+  "__Unfortunately, this video can't be played on Telegram Web. Try opening it with our [mobile app](https://telegram.org/dl/) instead.__"
  ]
 }

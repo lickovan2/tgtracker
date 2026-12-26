@@ -12,6 +12,12 @@
  "ActionGiftOutbound": [
   "You have sent a gift for **un2**"
  ],
+ "ActionGiftPremiumSubtitle2": [
+  "Subscription for exclusive Telegram features."
+ ],
+ "ActionGiftPremiumTitle2": [
+  "%s Premium"
+ ],
  "ActionGiftPremiumUnpack": [
   "Unpack"
  ],
@@ -81,6 +87,9 @@
  "ActionGiftUpgradedSelfChannel": [
   "You turned this gift to %s into a unique collectible"
  ],
+ "AppName": [
+  "Telegram"
+ ],
  "AttachContact": [
   "Contact"
  ],
@@ -95,8 +104,24 @@
   "**%1$d** year",
   "**%1$d** years"
  ],
+ "BoostingBoostsCountTitle": [
+  "%d boost",
+  "%d boosts"
+ ],
  "BoostingCongratulations": [
   "Congratulations!"
+ ],
+ "BoostingFrom": [
+  "From"
+ ],
+ "BoostingGift": [
+  "Gift"
+ ],
+ "BoostingGiveaway": [
+  "Giveaway"
+ ],
+ "BoostingReason": [
+  "Reason"
  ],
  "BoostingReceivedGiftDuration": [
   "Your gift is a **Telegram Premium**subscription for %s."
@@ -116,6 +141,9 @@
  "BoostingReceivedPrizeFrom": [
   "You won a prize in a giveaway organized by **%s**."
  ],
+ "BoostingTo": [
+  "To"
+ ],
  "BoostingUnclaimedPrize": [
   "Unclaimed Prize"
  ],
@@ -124,6 +152,9 @@
  ],
  "BoostingYouHaveUnclaimedPrize": [
   "You have an unclaimed prize from a giveaway by **%s**."
+ ],
+ "Bot": [
+  "bot"
  ],
  "Cancel": [
   "Cancel"
@@ -137,12 +168,27 @@
  "Confirm": [
   "Confirm"
  ],
+ "ConfirmPayment": [
+  "Confirm Payment"
+ ],
+ "CopyLink": [
+  "Copy Link"
+ ],
+ "Create": [
+  "Create"
+ ],
  "Date.Today": [
   "Today"
  ],
  "Days": [
   "%1$d day",
   "%1$d days"
+ ],
+ "Delete": [
+  "Delete"
+ ],
+ "DontAskAgain": [
+  "Don't ask again"
  ],
  "EditedMessage.On": [
   "edited on %1$s at %2$s"
@@ -162,21 +208,136 @@
  "ForwardedFromAuthor": [
   "Forwarded from %s (%s)"
  ],
+ "FragmentTopUp": [
+  "Top-Up via Fragment"
+ ],
+ "GetMoreStars": [
+  "Get More Stars >"
+ ],
+ "Gift2ChannelNotify": [
+  "Notify About New Gifts"
+ ],
+ "Gift2ChannelNotifyChecked": [
+  "Telegram will send you a message when your channel receives a gift."
+ ],
+ "Gift2ChannelNotifyNotChecked": [
+  "You will not be notified when your channel receives a gift."
+ ],
+ "Gift2Reorder": [
+  "Reorder"
+ ],
+ "GiftRecipientDoesNotAccept": [
+  "This user doesn’t accept gifts."
+ ],
+ "GiftStarsTitle": [
+  "Gift Stars"
+ ],
  "GiftThemesSetByOther": [
   "%1$s set %2$s as a new theme for this chat."
  ],
  "GiftThemesSetByYou": [
   "You set %s as a new theme for this chat."
  ],
+ "GiftThemesSetIn": [
+  "Set as Theme in..."
+ ],
+ "GiftThemesSetInReuseInfo": [
+  "This gift is already your theme in the chat with **%s**. Remove it there and use it here instead?"
+ ],
+ "Giveaway.Prize": [
+  "Prize"
+ ],
+ "Hide": [
+  "Hide"
+ ],
+ "Hours": [
+  "%1$d hour",
+  "%1$d hours"
+ ],
+ "LastSeen.HoursAgo": [
+  "last seen %d hour ago",
+  "last seen %d hours ago"
+ ],
+ "LoginPassword": [
+  "Password"
+ ],
+ "Message": [
+  "Message"
+ ],
+ "Message.Context.Select": [
+  "Select"
+ ],
+ "Minutes": [
+  "%1$d minute",
+  "%1$d minutes"
+ ],
+ "Months": [
+  "%1$d month",
+  "%1$d months"
+ ],
+ "NoPaidMessagesToken.Imported": [
+  "You can now message **%s** for free."
+ ],
+ "NoPaidMessagesToken.Invalid": [
+  "This free messages link is invalid or has expired."
+ ],
+ "NoPaidMessagesToken.UserInvalid": [
+  "This free messages link can't be used."
+ ],
+ "OK": [
+  "OK"
+ ],
+ "Online": [
+  "online"
+ ],
+ "PaidMedia.Button": [
+  "Make This Media Paid"
+ ],
+ "PaidMedia.Caption": [
+  "Users will have to transfer this amount of Stars to your channel in order to view this media. [Learn more >]()"
+ ],
+ "PaidMedia.Enter": [
+  "Enter unlock cost"
+ ],
+ "PaidMedia.KeepFree": [
+  "Keep this media free"
+ ],
+ "PaidMedia.Title": [
+  "Paid Content"
+ ],
  "PaidMedia.Unlock": [
   "Unlock for %s"
+ ],
+ "PaidMessages.ChargeFee": [
+  "Charge Fee"
+ ],
+ "PaidMessages.ChargeFeeWarning": [
+  "Are you sure you want to charge %s to message you?"
  ],
  "PaidMessages.FailedToPayForMessage": [
   "You failed to pay **%2$s** to send a message.",
   "You failed to pay **%2$s** to send %1$d messages."
  ],
+ "PaidMessages.FeeForMessages": [
+  "Fee for %d message",
+  "Fee for %d messages"
+ ],
+ "PaidMessages.FullPrice": [
+  "Full Price"
+ ],
+ "PaidMessages.MessagesSent": [
+  "%d Message sent!",
+  "%d Messages sent!"
+ ],
  "PaidMessages.NewChatDescription": [
   "%s charges %d for each message"
+ ],
+ "PaidMessages.PayForMessages": [
+  "Pay for %d message",
+  "Pay for %d messages"
+ ],
+ "PaidMessages.PriceChanged": [
+  "Price changed to %s"
  ],
  "PaidMessages.RemoveFee": [
   "Remove Fee"
@@ -187,18 +348,175 @@
  "PaidMessages.RemoveFeeWarning": [
   "Are you sure you want to allow %s to message you for free?"
  ],
+ "PaidMessages.UserChargesForMultipleMessageWarning": [
+  "**%s** charges **%s** per incoming message. Would you like to pay **%s** to send **%d messages**?"
+ ],
+ "PaidMessages.UserChargesForOneMessageWarning": [
+  "**%s** charges **%s** per incoming message. Would you like to pay **%s** to send one message?"
+ ],
+ "PaidMessages.UserPaysForMessagesNotice": [
+  "%s must pay %d for each message to you."
+ ],
+ "PaidMessages.YouPaidForMessages": [
+  "You paid %d Star.",
+  "You paid %d Stars."
+ ],
  "PaidMessages.YouPaidToSendMessages": [
   "You paid **%2$s** to send a message",
   "You paid **%2$s** to send %1$d messages."
  ],
+ "PaidMessages.YouReceiveWithCommissionNotice": [
+  "You receive %d% of the price that you charge for each incoming message."
+ ],
  "PaidMessages.YouReceivedStarsFrom": [
   "%1$s paid %2$s to send a message"
+ ],
+ "PaidReaction.Send": [
+  "Send %d"
+ ],
+ "PaidReaction.Sent": [
+  "Star sent!",
+  "Stars sent!"
+ ],
+ "PayWithStars": [
+  "Pay with %s %s"
+ ],
+ "PleaseEnterCurrentPassword": [
+  "Enter your password"
+ ],
+ "Reply": [
+  "Reply"
+ ],
+ "Resend": [
+  "Resend"
+ ],
+ "SavedMessages": [
+  "Saved Messages"
  ],
  "ScheduleController.at": [
   "at"
  ],
+ "Search": [
+  "Search"
+ ],
+ "SearchAppsExamples": [
+  "Examples"
+ ],
+ "SendAnotherGift": [
+  "Send Another Gift"
+ ],
+ "SendStarGiftSubtitle": [
+  "Give %s gifts that can be kept on the profile or converted to Stars."
+ ],
+ "SendStarGiftSubtitleSelf": [
+  "Buy yourself a gift to add to your profile or reserve for later.Limited-edition gifts upgraded to collectibles can be gifted to others."
+ ],
+ "ShareFile": [
+  "Share"
+ ],
+ "StarGiftAttributeTooltip": [
+  "Only %s of such collectibles have this attribute."
+ ],
+ "StarGiftAvailability": [
+  "Availability"
+ ],
+ "StarGiftAvailabilityIssued": [
+  "%1$d/%2$d issued"
+ ],
+ "StarGiftAvailabilityValue2": [
+  "",
+  "%1$d of %2$d left"
+ ],
+ "StarGiftAveragePrice": [
+  "Average Price"
+ ],
+ "StarGiftAveragePriceTooltip": [
+  "**%s** is the average sale price of **%s** gifts on Telegram and Fragment over the past month."
+ ],
  "StarGiftBackdrop": [
   "Backdrop"
+ ],
+ "StarGiftCategoryAll": [
+  "All Gifts"
+ ],
+ "StarGiftCategoryCollectibles": [
+  "Collectibles"
+ ],
+ "StarGiftCategoryOwned": [
+  "My Gifts"
+ ],
+ "StarGiftChangePrice": [
+  "Change price"
+ ],
+ "StarGiftChoose": [
+  "Choose Gifts"
+ ],
+ "StarGiftCollectibleNum": [
+  "Collectible #%s"
+ ],
+ "StarGiftCollectionsAdd": [
+  "Add Collection"
+ ],
+ "StarGiftCollectionsAddGifts": [
+  "Add Gifts"
+ ],
+ "StarGiftCollectionsAddPlaceholder": [
+  "Title"
+ ],
+ "StarGiftCollectionsAddText": [
+  "Choose a name for your collection and add your gifts."
+ ],
+ "StarGiftCollectionsAddTitle": [
+  "Create a New Collection"
+ ],
+ "StarGiftCollectionsAddToCollection": [
+  "Add to collection"
+ ],
+ "StarGiftCollectionsAll": [
+  "All Gifts"
+ ],
+ "StarGiftCollectionsDeleteAreYouSure": [
+  "Are you sure you want to delete collection **%s**?"
+ ],
+ "StarGiftCollectionsDeleteTitle": [
+  "Delete collection"
+ ],
+ "StarGiftCollectionsEmptyOther": [
+  "No matching gifts."
+ ],
+ "StarGiftCollectionsEmptySubtitle": [
+  "Add some gifts to this collection."
+ ],
+ "StarGiftCollectionsEmptyTitle": [
+  "Organize Your Gifts"
+ ],
+ "StarGiftCollectionsRename": [
+  "Edit Name"
+ ],
+ "StarGiftConfirmFreeTransferText": [
+  "Do you want to transfer %s to **%s**?"
+ ],
+ "StarGiftConfirmPurchaseText": [
+  "Do you want to buy a gift for **%1$d star**?",
+  "Do you want to buy a gift for **%1$d stars**?"
+ ],
+ "StarGiftConfirmTransferPopupText": [
+  "Do you want to transfer ownership of %s to **%s** for **%s**?"
+ ],
+ "StarGiftConfirmTransferText": [
+  "Do you want to transfer a gift for **%1$d star**?",
+  "Do you want to transfer a gift for **%1$d stars**?"
+ ],
+ "StarGiftConvertButton": [
+  "sell for %d Star",
+  "sell for %d Stars"
+ ],
+ "StarGiftConvertText": [
+  "Do you want to sell this gift for **%d Star**? This cannot be undone.",
+  "Do you want to sell this gift for **%d Stars**? This cannot be undone."
+ ],
+ "StarGiftDate": [
+  "Date"
  ],
  "StarGiftDefaultMessage": [
   "You can add this gift to your profile."
@@ -217,20 +535,171 @@
  "StarGiftDefaultMessageUpgrade": [
   "Upgrade this gift to a unique collectible."
  ],
+ "StarGiftDropOriginalDetailsText": [
+  "Do you want to permanently remove the description from this collectible?"
+ ],
+ "StarGiftDropOriginalDetailsTitle": [
+  "Remove Description"
+ ],
+ "StarGiftFragmentTransferConfirm": [
+  "Open Fragment"
+ ],
+ "StarGiftFragmentTransferItem": [
+  "Send via Blockchain"
+ ],
+ "StarGiftFragmentTransferPassword": [
+  "Please enter your password to send **%s** to Fragment."
+ ],
+ "StarGiftFragmentTransferText": [
+  "You can use Fragment, a third-party service, to transfer **%s** to the TON blockchain. After that, you can manage it as an NFT with any TON wallet application.You can also move such NFTs back to your Telegram account via Fragment."
+ ],
+ "StarGiftFragmentTransferTitle": [
+  "Manage with Fragment"
+ ],
  "StarGiftFrom": [
   "Gift from %s"
+ ],
+ "StarGiftFromShort": [
+  "From"
+ ],
+ "StarGiftGiftUpgrade": [
+  "Gift an Upgrade"
+ ],
+ "StarGiftGotStars": [
+  "You got **%d Star** for this gift.",
+  "You got **%d Stars** for this gift."
+ ],
+ "StarGiftHiddenHint": [
+  "This gift is hidden. Only you can see it."
+ ],
+ "StarGiftHiddenSender": [
+  "Only you can see the sender's name."
+ ],
+ "StarGiftHideMyName": [
+  "Hide My Name"
+ ],
+ "StarGiftHideMyNameHint": [
+  "Hide my name and message from visitors to %s’s profile. %s will still see your name and message."
+ ],
+ "StarGiftInitialPrice": [
+  "Initial Price"
+ ],
+ "StarGiftInitialPriceValue": [
+  "%s (~%s)"
+ ],
+ "StarGiftInitialSale": [
+  "Initial Sale"
+ ],
+ "StarGiftLastPrice": [
+  "Last Price"
+ ],
+ "StarGiftLastSale": [
+  "Last Sale"
+ ],
+ "StarGiftLimitReached": [
+  "You've already sent **%d** of these gifts, and it's the limit."
+ ],
+ "StarGiftLimitSent": [
+  "You can send **%d** more."
+ ],
+ "StarGiftLimitedBadge": [
+  "limited"
  ],
  "StarGiftLimitedBadgeNum": [
   "1 of %s"
  ],
+ "StarGiftLimitedLeft": [
+  "%d left"
+ ],
+ "StarGiftLimitedSold2": [
+  "",
+  "%d sold"
+ ],
+ "StarGiftMakeUnique": [
+  "Make Unique for %s %s"
+ ],
+ "StarGiftMakeUniqueHint": [
+  "Enable this to let %s turn your gift into a unique collectible. %s"
+ ],
+ "StarGiftMakeUniqueLink": [
+  "Learn more >"
+ ],
+ "StarGiftMaxSellAmountStars": [
+  "You can request maximum %s Star",
+  "You can request maximum %s Stars"
+ ],
+ "StarGiftMaxSellAmountTon": [
+  "You can request maximum %s Grams"
+ ],
+ "StarGiftMessagePlaceholder": [
+  "Enter Message (Optional)"
+ ],
+ "StarGiftMinSellAmountStars": [
+  "You must request minimum %s Star",
+  "You must request minimum %s Stars"
+ ],
+ "StarGiftMinSellAmountTon": [
+  "You must request minimum %s Grams"
+ ],
+ "StarGiftMinimumPrice": [
+  "Minimum Price"
+ ],
+ "StarGiftMinimumPriceTooltip": [
+  "**%s** is the floor price for **%s** gifts listed on Telegram and Fragment."
+ ],
  "StarGiftModel": [
   "Model"
+ ],
+ "StarGiftNBackdrops": [
+  "%d Backdrop",
+  "%d Backdrops"
+ ],
+ "StarGiftNModels": [
+  "%d Model",
+  "%d Models"
+ ],
+ "StarGiftNPatterns": [
+  "%d Symbol",
+  "%d Symbols"
  ],
  "StarGiftOffer.Accept": [
   "Accept"
  ],
+ "StarGiftOffer.AcceptOfferButton": [
+  "Sell for %s"
+ ],
+ "StarGiftOffer.AcceptOfferText": [
+  "Do you want to sell **%s** to **%s** for **%s**?You will receive **%s** after fees."
+ ],
  "StarGiftOffer.Accepted": [
   "This offer was accepted."
+ ],
+ "StarGiftOffer.CreateOffer": [
+  "Offer to buy"
+ ],
+ "StarGiftOffer.CreateOfferPlaceholderTON": [
+  "Grams to offer"
+ ],
+ "StarGiftOffer.CreateOfferPlacholderStars": [
+  "Stars to offer"
+ ],
+ "StarGiftOffer.CreateOfferStars": [
+  "Offer Stars"
+ ],
+ "StarGiftOffer.CreateOfferSubmit": [
+  "Offer %s"
+ ],
+ "StarGiftOffer.CreateOfferSubtitleStars": [
+  "Enter the amount of Stars you'd like to offer for **%s**"
+ ],
+ "StarGiftOffer.CreateOfferSubtitleTON": [
+  "Enter the amount of Grams you'd like to offer for **%s**"
+ ],
+ "StarGiftOffer.CreateOfferTON": [
+  "Offer Grams"
+ ],
+ "StarGiftOffer.CreateOfferTitle": [
+  "Offer to Buy"
  ],
  "StarGiftOffer.Expired": [
   "This offer has expired."
@@ -244,11 +713,26 @@
  "StarGiftOffer.Incoming": [
   "**%s** offered you **%s** for **%s**"
  ],
+ "StarGiftOffer.OfferDuration": [
+  "Offer Duration"
+ ],
+ "StarGiftOffer.OfferDurationDescriptionStars": [
+  "Choose how long **%s** has to accept your offer. When it expires, your Stars will be refunded"
+ ],
+ "StarGiftOffer.OfferDurationDescriptionTON": [
+  "Choose how long **%s** has to accept your offer. When it expires, your Grams will be refunded"
+ ],
  "StarGiftOffer.Outgoing": [
   "You offered **%s** **%s** for **%s**"
  ],
  "StarGiftOffer.Reject": [
   "Reject"
+ ],
+ "StarGiftOffer.RejectOfferText": [
+  "Are you sure you want to reject the offer from **%s**?"
+ ],
+ "StarGiftOffer.RejectOfferTitle": [
+  "Reject Offer"
  ],
  "StarGiftOffer.Rejected": [
   "This offer was rejected."
@@ -259,8 +743,134 @@
  "StarGiftOffer.RejectedFullOutgoing": [
   "You rejected **%1$s's** offer to buy your **%3$s** for **%2$s**"
  ],
+ "StarGiftOnlyAcceptTon": [
+  "Only Accept Grams"
+ ],
+ "StarGiftOnlyAcceptTonInfo": [
+  "If the buyer pays you in Grams there's no risk of refunds, unlike Star payments."
+ ],
+ "StarGiftOriginalDetailsBasic": [
+  "Gifted to %s on %s."
+ ],
+ "StarGiftOriginalDetailsComment": [
+  "Gifted to %s on %s with the comment “%s”."
+ ],
+ "StarGiftOriginalDetailsSender": [
+  "Gifted by %s to %s on %s."
+ ],
+ "StarGiftOriginalDetailsSenderComment": [
+  "Gifted by %s to %s on %s with the comment “%s”."
+ ],
+ "StarGiftOwner": [
+  "Owner"
+ ],
  "StarGiftPattern": [
   "Symbol"
+ ],
+ "StarGiftPin": [
+  "Pin"
+ ],
+ "StarGiftPremiumBadge": [
+  "premium"
+ ],
+ "StarGiftPriceDecrease": [
+  "Price decreases in %s"
+ ],
+ "StarGiftPriceDecreaseLink": [
+  "See how price will decrease"
+ ],
+ "StarGiftReceivedTitle": [
+  "Received Gift"
+ ],
+ "StarGiftResaleBadgeProfile": [
+  "on sale"
+ ],
+ "StarGiftResaleBoughtOther": [
+  "%s has been notified about your gift."
+ ],
+ "StarGiftResaleBoughtSelf": [
+  "%s is now yours."
+ ],
+ "StarGiftResaleBuy": [
+  "Buy for %s"
+ ],
+ "StarGiftResaleBuyConfirm": [
+  "Buy for %s"
+ ],
+ "StarGiftResaleBuyText": [
+  "Do you want to buy **%s** for **%s**?"
+ ],
+ "StarGiftResaleBuyTextWithRecipient": [
+  "Do you want to buy **%s** for **%s** and gift it to **%s**?"
+ ],
+ "StarGiftResaleCooldown": [
+  "You will be able to resell this gift in %s"
+ ],
+ "StarGiftResaleNothingFound": [
+  "No matching collectibles found"
+ ],
+ "StarGiftResaleOnlyTon": [
+  "The seller only accepts Grams as payment."
+ ],
+ "StarGiftResalePriceChangedText": [
+  "This gift price was changed and now is **%s**. Do you still want to buy?"
+ ],
+ "StarGiftResalePriceChangedTitle": [
+  "Price change!"
+ ],
+ "StarGiftResaleSend": [
+  "Send a gift for %s"
+ ],
+ "StarGiftResaleSortDate": [
+  "Sort by Date"
+ ],
+ "StarGiftResaleSortDateShort": [
+  "Date"
+ ],
+ "StarGiftResaleSortNum": [
+  "Sort by Number"
+ ],
+ "StarGiftResaleSortNumShort": [
+  "Number"
+ ],
+ "StarGiftResaleSortPrice": [
+  "Sort by Price"
+ ],
+ "StarGiftResaleSortPriceShort": [
+  "Price"
+ ],
+ "StarGiftResaleStarsAmount": [
+  "Equals to %s"
+ ],
+ "StarGiftResaleSubtitle": [
+  "%s for resale"
+ ],
+ "StarGiftSell": [
+  "sell"
+ ],
+ "StarGiftSellButton": [
+  "List for Sale"
+ ],
+ "StarGiftSellTitlePopup": [
+  "Sell Gift"
+ ],
+ "StarGiftSellTitleStars": [
+  "Price in Stars"
+ ],
+ "StarGiftSellTitleTon": [
+  "Price in Grams"
+ ],
+ "StarGiftSend": [
+  "Send a Gift for %s"
+ ],
+ "StarGiftSendGift": [
+  "Send a Gift"
+ ],
+ "StarGiftSendGiftSelf": [
+  "Buy a Gift"
+ ],
+ "StarGiftSendInline": [
+  "send a gift"
  ],
  "StarGiftSentMessageIncoming": [
   "**%2$s** sent you a gift for **%1$d Star**",
@@ -303,12 +913,558 @@
  "StarGiftSentMessageSelfTon": [
   "You bought a gift for **%d Grams**"
  ],
+ "StarGiftShowDisplayed": [
+  "Displayed"
+ ],
+ "StarGiftShowHidden": [
+  "Hidden"
+ ],
+ "StarGiftShowLimited": [
+  "Limited"
+ ],
+ "StarGiftShowUnique": [
+  "Unique"
+ ],
+ "StarGiftShowUnlimited": [
+  "Unlimited"
+ ],
+ "StarGiftShowUpgradable": [
+  "Upgradable"
+ ],
+ "StarGiftSoldOutBadge": [
+  "sold out"
+ ],
+ "StarGiftSortByDate": [
+  "Sort by Date"
+ ],
+ "StarGiftSortByValue": [
+  "Sort by Value"
+ ],
+ "StarGiftStatus": [
+  "Status"
+ ],
+ "StarGiftStatusNonUnique": [
+  "Non-Unique"
+ ],
+ "StarGiftStatusUpgrade": [
+  "upgrade"
+ ],
+ "StarGiftTitle": [
+  "Gift"
+ ],
+ "StarGiftTransfer": [
+  "transfer"
+ ],
+ "StarGiftTransferCooldown": [
+  "You will be able to transfer this gift in %s"
+ ],
+ "StarGiftTransferFull": [
+  "Transfer"
+ ],
+ "StarGiftTransferFullFor": [
+  "Transfer for %s"
+ ],
+ "StarGiftTransferTo": [
+  "Transfer to"
+ ],
+ "StarGiftTransferToMyself": [
+  "Transfer to myself"
+ ],
+ "StarGiftUnavailableFirstSale": [
+  "First sale"
+ ],
+ "StarGiftUnavailableLastSale": [
+  "Last sale"
+ ],
+ "StarGiftUnavailableSubtitle": [
+  "This gift has sold out."
+ ],
+ "StarGiftUnavailableTitle": [
+  "Unavailable"
+ ],
+ "StarGiftUnlistButton": [
+  "unlist"
+ ],
+ "StarGiftUnlistConfirm": [
+  "Unlist"
+ ],
+ "StarGiftUnlistText": [
+  "Are you sure you want to unlist your gift?"
+ ],
+ "StarGiftUnlistTitle": [
+  "Unlist %s"
+ ],
+ "StarGiftUnpin": [
+  "Unpin"
+ ],
+ "StarGiftUpgrade": [
+  "Upgrade %s"
+ ],
+ "StarGiftUpgradeFree": [
+  "Upgrade for Free"
+ ],
  "StarGiftUpgradeFrom": [
   "Upgrade from %s"
+ ],
+ "StarGiftUpgradeKeepInfo": [
+  "Add sender’s name and comment"
+ ],
+ "StarGiftUpgradePrepaid": [
+  "Pay %s for Upgrade"
+ ],
+ "StarGiftUpgradePriceAbout": [
+  "Upgrade cost drops every minute."
+ ],
+ "StarGiftUpgradePriceSubtitle": [
+  "Users who upgrade their gifts first get collectibles with lower numbers."
+ ],
+ "StarGiftUpgradePriceTitle": [
+  "Upgrade Cost"
+ ],
+ "StarGiftUpgradePriceUnderstood": [
+  "UNDERSTOOD"
+ ],
+ "StarGiftUpgradeSubtitle": [
+  "Turn your gift into a unique collectible that you can transfer or auction."
+ ],
+ "StarGiftUpgradeSubtitleFor": [
+  "Let %s turn this gift into a unique collectible."
+ ],
+ "StarGiftUpgradeTitle": [
+  "Upgrade Gift"
+ ],
+ "StarGiftUpgradeTitleFor": [
+  "Make Unique"
+ ],
+ "StarGiftUpgradeTradableText": [
+  "Sell or auction your gift on third-party NFT marketplaces."
+ ],
+ "StarGiftUpgradeTradableTextPrepaid": [
+  "%s will be able to auction the gift on third-party NFT marketplaces."
+ ],
+ "StarGiftUpgradeTradableTitle": [
+  "Tradable"
+ ],
+ "StarGiftUpgradeTransferableText": [
+  "Send your upgraded gift to any of your friends on Telegram."
+ ],
+ "StarGiftUpgradeTransferableTextPrepaid": [
+  "%s will be able to send the gift to anyone on Telegram."
+ ],
+ "StarGiftUpgradeTransferableTitle": [
+  "Transferable"
+ ],
+ "StarGiftUpgradeUniqueText": [
+  "Get a unique number, model, backdrop and symbol for your gift."
+ ],
+ "StarGiftUpgradeUniqueTextPrepaid": [
+  "%s will get a unique number, model, backdrop and symbol for the gift."
+ ],
+ "StarGiftUpgradeUniqueTitle": [
+  "Unique"
+ ],
+ "StarGiftValue": [
+  "Value"
+ ],
+ "StarGiftValueAboutAverage": [
+  "The average sale price of **%s** gifts on Telegram and Fragment over the past month."
+ ],
+ "StarGiftValueAboutLastFragment": [
+  "This is the price at which **%s** was last sold on Fragment"
+ ],
+ "StarGiftValueAboutLastTelegram": [
+  "This is the price at which **%s** was last sold on Telegram"
+ ],
+ "StarGiftValueLearnMore": [
+  "learn more"
+ ],
+ "StarGiftViewResaleFragment": [
+  "%s for sale on Fragment %s"
+ ],
+ "StarGiftViewResaleTelegram": [
+  "%s for sale on Telegram %s"
+ ],
+ "StarGiftVisibleHideLink": [
+  "Hide >"
+ ],
+ "StarGiftVisibleHint": [
+  "The gift is visible on your profile."
+ ],
+ "StarGiftVisibleShowLink": [
+  "Show >"
+ ],
+ "StarGiftWear": [
+  "wear"
+ ],
+ "StarGiftWearBenefit1Text": [
+  "This gift will be displayed next to your name with a glittering icon."
+ ],
+ "StarGiftWearBenefit1Title": [
+  "Radiant Badge"
+ ],
+ "StarGiftWearBenefit2Text": [
+  "Your profile will use the color and the symbol of this gift."
+ ],
+ "StarGiftWearBenefit2Title": [
+  "Unique Profile Design"
+ ],
+ "StarGiftWearBenefit3Text": [
+  "Tapping the icon of this gift next to your name will show its info and owner."
+ ],
+ "StarGiftWearBenefit3Title": [
+  "Proof of Ownership"
+ ],
+ "StarGiftWearFull": [
+  "Wear"
+ ],
+ "StarGiftWearStart": [
+  "Start Wearing"
+ ],
+ "StarGiftWearStop": [
+  "stop wearing"
+ ],
+ "StarGiftWearStopFull": [
+  "Stop Wearing"
+ ],
+ "StarGiftWearSubtitle": [
+  "and get these benefits:"
+ ],
+ "StarGiftWearTitle": [
+  "Wear %s"
+ ],
+ "StarGiftYouWillReceivePercent": [
+  "You will receive %d% of the selected amount."
+ ],
+ "StarGiftYouWillReceiveStars": [
+  "You will receive **%s** Star.",
+  "You will receive **%s** Stars."
+ ],
+ "StarGiftYouWillReceiveTon": [
+  "You will receive **%s** Grams."
+ ],
+ "StarGiftsCount": [
+  "%d gift",
+  "%d gifts"
+ ],
+ "StarMediaPurchase": [
+  "Media Purchase"
  ],
  "Stars": [
   "%d Star",
   "%d Stars"
+ ],
+ "Stars.ConfirmPurchaseButton": [
+  "Confirm and Pay %d"
+ ],
+ "Stars.Subscribe.Button": [
+  "Subscribe"
+ ],
+ "Stars.Subscribe.Description": [
+  "Do you want to subscribe for **%s** for **%s** per month?"
+ ],
+ "Stars.Subscribe.Need": [
+  "Buy **Stars** and use them to subscribe to channels."
+ ],
+ "Stars.Subscribe.Terms": [
+  "By subscribing you agree to the [Terms of Service](https://telegram.org)."
+ ],
+ "Stars.Subscribe.Title": [
+  "Subscribe to the Channel"
+ ],
+ "Stars.Subscription": [
+  "Subscription"
+ ],
+ "Stars.Subscription.Active": [
+  "If you cancel now, you can still access your subscription until %s."
+ ],
+ "Stars.Subscription.BotCancelled": [
+  "Canceled by the bot"
+ ],
+ "Stars.Subscription.BusinessCancelled": [
+  "Canceled by the business"
+ ],
+ "Stars.Subscription.Cancel": [
+  "Cancel Subscription"
+ ],
+ "Stars.Subscription.Cancelled": [
+  "You have canceled your subscription."
+ ],
+ "Stars.Subscription.Expired": [
+  "Expired"
+ ],
+ "Stars.Subscription.ExpiredCaption": [
+  "Your subscription expired on %s."
+ ],
+ "Stars.Subscription.Expires": [
+  "Expires"
+ ],
+ "Stars.Subscription.Fee": [
+  "%s / month"
+ ],
+ "Stars.Subscription.FeeForPeriod": [
+  "%1$s / %2$s"
+ ],
+ "Stars.Subscription.Fulfill": [
+  "SUBSCRIBE TO CHANNEL"
+ ],
+ "Stars.Subscription.MissingBalance": [
+  "Insufficient Stars"
+ ],
+ "Stars.Subscription.MissingBalanceCaption": [
+  "You do not have enough Stars to renew this subscription."
+ ],
+ "Stars.Subscription.Renew": [
+  "RENEW SUBSCRIPTION"
+ ],
+ "Stars.Subscription.Renews": [
+  "Renews"
+ ],
+ "Stars.Subscription.Restore": [
+  "RESUME SUBSCRIPTION"
+ ],
+ "Stars.Subscription.RestoreCaption": [
+  "You have already paid for this subscription until %s."
+ ],
+ "Stars.Subscription.Subscribed": [
+  "Subscribed"
+ ],
+ "Stars.Subscription.Title": [
+  "Monthly subscription fee"
+ ],
+ "Stars.Subscriptions": [
+  "My Subscriptions"
+ ],
+ "Stars.Subscriptions.Cancelled": [
+  "canceled"
+ ],
+ "Stars.Subscriptions.Expired": [
+  "expired on %s"
+ ],
+ "Stars.Subscriptions.Expires": [
+  "expires on %s"
+ ],
+ "Stars.TOS": [
+  "By proceeding and purchasing Stars, you agree with the [Terms and Conditions](https://telegram.org/tos)."
+ ],
+ "Stars.TopUp": [
+  "Stars Top-Up"
+ ],
+ "Stars.TopUp.Enough": [
+  "You have enough Stars at the moment. [Buy anyway]()"
+ ],
+ "Stars.TopUp.Reaction": [
+  "Buy **Stars** and send them to **%s** to support their posts."
+ ],
+ "Stars.Transaction.API": [
+  "Telegram API"
+ ],
+ "Stars.Transaction.Ads": [
+  "Telegram Ads"
+ ],
+ "Stars.Transaction.AdsProceeds": [
+  "Advertising revenue"
+ ],
+ "Stars.Transaction.AffiliateProgram": [
+  "Affiliate program"
+ ],
+ "Stars.Transaction.AppStore": [
+  "App Store"
+ ],
+ "Stars.Transaction.Auction": [
+  "Gift auction bid"
+ ],
+ "Stars.Transaction.Blockchain": [
+  "Blockchain transaction"
+ ],
+ "Stars.Transaction.BoughtFrom": [
+  "Bought from"
+ ],
+ "Stars.Transaction.Broadcast": [
+  "Paid broadcast · %d messages"
+ ],
+ "Stars.Transaction.BusinessTransfer": [
+  "Business bot transfer"
+ ],
+ "Stars.Transaction.Commission": [
+  "Affiliate commission · %s%"
+ ],
+ "Stars.Transaction.CommissionAmount": [
+  "Commission amount"
+ ],
+ "Stars.Transaction.CommissionLabel": [
+  "Commission"
+ ],
+ "Stars.Transaction.Completed": [
+  "Completed"
+ ],
+ "Stars.Transaction.ConfirmGramPurchase": [
+  "Do you want to buy this gift for **%s Grams**?"
+ ],
+ "Stars.Transaction.ConfirmGramTransfer": [
+  "Do you want to transfer this gift for **%s Grams**?"
+ ],
+ "Stars.Transaction.Duration": [
+  "Duration"
+ ],
+ "Stars.Transaction.Empty": [
+  "No transactions yet"
+ ],
+ "Stars.Transaction.Fragment": [
+  "Fragment"
+ ],
+ "Stars.Transaction.GiftConverted": [
+  "Gift converted to Stars"
+ ],
+ "Stars.Transaction.GiftDescription": [
+  "Gift description removed"
+ ],
+ "Stars.Transaction.GiftPurchase": [
+  "Gift purchase"
+ ],
+ "Stars.Transaction.GiftSale": [
+  "Gift sale"
+ ],
+ "Stars.Transaction.GiftTransfer": [
+  "Gift transfer"
+ ],
+ "Stars.Transaction.GramTOS": [
+  "Review the **[Terms of Service](https://telegram.org/tos)** for Grams."
+ ],
+ "Stars.Transaction.GramTopup": [
+  "Gram top-up"
+ ],
+ "Stars.Transaction.History": [
+  "Transaction history"
+ ],
+ "Stars.Transaction.LiveMessages": [
+  "Live stream messages · %d"
+ ],
+ "Stars.Transaction.LiveReaction": [
+  "Live stream reaction"
+ ],
+ "Stars.Transaction.Messages": [
+  "Messages"
+ ],
+ "Stars.Transaction.MiniApp": [
+  "Mini app"
+ ],
+ "Stars.Transaction.Months": [
+  "%d months"
+ ],
+ "Stars.Transaction.Payment": [
+  "Payment"
+ ],
+ "Stars.Transaction.Period": [
+  "Billing period"
+ ],
+ "Stars.Transaction.PeriodSeconds": [
+  "%d seconds"
+ ],
+ "Stars.Transaction.PlayMarket": [
+  "Google Play"
+ ],
+ "Stars.Transaction.Premium": [
+  "Telegram Premium · %d months"
+ ],
+ "Stars.Transaction.PrepaidUpgrade": [
+  "Prepaid gift upgrade"
+ ],
+ "Stars.Transaction.Referred": [
+  "Referred user"
+ ],
+ "Stars.Transaction.Referrer": [
+  "Affiliate"
+ ],
+ "Stars.Transaction.Retry": [
+  "Retry"
+ ],
+ "Stars.Transaction.RevenuePeriod": [
+  "Revenue period"
+ ],
+ "Stars.Transaction.Search": [
+  "Post search fee"
+ ],
+ "Stars.Transaction.SoldTo": [
+  "Sold to"
+ ],
+ "Stars.Transaction.Subscription": [
+  "Subscription fee"
+ ],
+ "Stars.Transaction.UnknownPeer": [
+  "Unknown user"
+ ],
+ "Stars.Transaction.Unsupported": [
+  "Unknown transaction"
+ ],
+ "Stars.Transaction.Upgrade": [
+  "Gift upgrade"
+ ],
+ "Stars.Transaction.View": [
+  "View transaction"
+ ],
+ "Stars.Transaction.Withdrawal": [
+  "Withdrawal via Fragment"
+ ],
+ "Stars.TransactionTOS": [
+  "Review the **[Terms of Service](https://telegram.org/tos)** for Stars."
+ ],
+ "Stars.Unlock": [
+  "Do you want to unlock %s in **%s** for **%s**?"
+ ],
+ "Stars.Unlock.FromBot": [
+  "Do you want to unlock %s from **%s** for **%s**?"
+ ],
+ "Stars.Unlock.Media": [
+  "%s and %s"
+ ],
+ "Stars.Unlock.Photo": [
+  "a **photo**"
+ ],
+ "Stars.Unlock.Stars": [
+  "%d Star",
+  "%d Stars"
+ ],
+ "Stars.Unlock.Video": [
+  "a **video**"
+ ],
+ "Stars.Unlock.Videos": [
+  "**%d video**",
+  "**%d videos**"
+ ],
+ "Stars.Via": [
+  "Via"
+ ],
+ "Stars.Via.Bot": [
+  "Stars Bot"
+ ],
+ "StarsBalance": [
+  "Balance"
+ ],
+ "StarsBalanceLong": [
+  "Your balance is %s %s"
+ ],
+ "StarsConfirmPurchaseTitle": [
+  "Confirm Your Purchase"
+ ],
+ "StarsCount": [
+  "%d Star",
+  "%d Stars"
+ ],
+ "StarsFailed": [
+  "Failed"
+ ],
+ "StarsGiftReceived": [
+  "Received Gift"
+ ],
+ "StarsGiftSent": [
+  "Sent Gift"
+ ],
+ "StarsGiftSentPopupInfo": [
+  "**%1$d Star** sent as gift to %2$s.",
+  "**%1$d Stars** sent as gift to %2$s."
+ ],
+ "StarsGiveawayPrizeReceived": [
+  "Received Prize"
  ],
  "StarsMediaPurchaseCompleted": [
   "Media Unlocked"
@@ -317,14 +1473,119 @@
   "**%1$d Star** transferred to **%2$s**.",
   "**%1$d Stars** transferred to **%2$s**."
  ],
+ "StarsNeededText": [
+  "Buy **Stars** and use them on **%s** and other mini apps."
+ ],
+ "StarsNeededTitle": [
+  "%d Star Needed",
+  "%d Stars Needed"
+ ],
+ "StarsNotAvailableText": [
+  "Sorry, no star purchases are available from your country."
+ ],
+ "StarsNotAvailableTitle": [
+  "Not Available"
+ ],
+ "StarsPending": [
+  "Pending"
+ ],
+ "StarsPurchaseUnavailable": [
+  "Purchasing stars is not available at this time."
+ ],
+ "StarsRating.Level": [
+  "Level %d"
+ ],
+ "StarsRating.Negative": [
+  "Negative Rating"
+ ],
+ "StarsRating.NegativeDescription": [
+  "A negative rating indicates that **%s**'s payments are unreliable."
+ ],
+ "StarsRating.NegativeDescriptionMy": [
+  "A negative rating indicates that your payments are unreliable. Spend **%s Star** to fix this issue.",
+  "A negative rating indicates that your payments are unreliable. Spend **%s Stars** to fix this issue."
+ ],
+ "StarsRating.Row1Title": [
+  "Gifts from Telegram"
+ ],
+ "StarsRating.Row2Title": [
+  "Gifts and Posts from Users"
+ ],
+ "StarsRating.Row3Title": [
+  "Refunds and Conversions"
+ ],
+ "StarsRating.Subtitle": [
+  "This rating reflects **%s**’s activity on Telegram. What affects it:"
+ ],
+ "StarsRating.SubtitleMy": [
+  "This rating reflects your activity on Telegram. What affects it:"
+ ],
+ "StarsRating.Title": [
+  "Rating"
+ ],
+ "StarsRating.Understood": [
+  "UNDERSTOOD"
+ ],
+ "StarsReactionShowMeInTopSenders": [
+  "Show me in Top Senders"
+ ],
+ "StarsReactionText": [
+  "Choose how many stars you want to send to **%s** to support this post."
+ ],
+ "StarsReactionTitle": [
+  "Star Reaction"
+ ],
+ "StarsReactionTopSenders": [
+  "Top Senders"
+ ],
+ "StarsRefunded": [
+  "Refund"
+ ],
+ "StarsSentText": [
+  "You reacted with **%d** star.",
+  "You reacted with **%d** stars."
+ ],
+ "StarsTransactionDate": [
+  "Date"
+ ],
+ "StarsTransactionID": [
+  "Transaction ID"
+ ],
+ "StarsTransactionIDCopied": [
+  "Transaction ID copied to clipboard"
+ ],
+ "StarsTransactionMedia": [
+  "Media"
+ ],
+ "StarsTransactionsAll": [
+  "All Transactions"
+ ],
+ "StarsTransactionsIncoming": [
+  "Incoming"
+ ],
+ "StarsTransactionsOutgoing": [
+  "Outgoing"
+ ],
  "SuggestedPosts.Accept": [
   "Accept"
  ],
  "SuggestedPosts.AcceptOffer": [
   "Accept Offer"
  ],
+ "SuggestedPosts.AcceptOfferDescription.ForAdmin": [
+  "Do you want to publish this post from **%s**?"
+ ],
  "SuggestedPosts.AcceptOfferDescription.ForAdminPaid": [
   "Do you want to publish this post from **%s**?You will receive **%s** (%d) after the post has been live for **%d hours**."
+ ],
+ "SuggestedPosts.AcceptOfferDescription.ForSubscriber": [
+  "Do you want to allow publishing this post to **%s**?"
+ ],
+ "SuggestedPosts.AcceptOfferDescription.ForSubscriberPaid": [
+  "Do you want to allow publishing this post to **%s**?You will pay **%s** for publishing **%s**."
+ ],
+ "SuggestedPosts.AcceptOfferDescription.ForSubscriberPaidNow": [
+  "Do you want to allow publishing this post to **%s**?You will pay **%s** for publishing right now."
  ],
  "SuggestedPosts.AgreementReached": [
   "%s Agreement Reached!"
@@ -386,14 +1647,38 @@
  "SuggestedPosts.SuggestedAPost": [
   "%s suggested a post"
  ],
+ "SuggestedPosts.TONAmount": [
+  "%d Grams"
+ ],
  "SuggestedPosts.Time": [
   "Time"
  ],
  "SuggestedPosts.YouSuggestedAPost": [
   "**You** suggested a post"
  ],
+ "TelegramStars": [
+  "Telegram Stars"
+ ],
+ "TelegramStarsGift": [
+  "Gift Stars to Friends"
+ ],
+ "TelegramStarsInfo": [
+  "Buy Stars to unlock content and servicesin mini apps on Telegram."
+ ],
  "TonGiftSubtitle": [
   "Use Grams to buy gifts and suggest posts to channels."
+ ],
+ "TonNeededText": [
+  "You can add Grams to your balance via the third-party platform Fragment."
+ ],
+ "TonNeededTitle": [
+  "%s Grams Needed"
+ ],
+ "Undo": [
+  "Undo"
+ ],
+ "Yes": [
+  "Yes"
  ],
  "Yesterday": [
   "yesterday"

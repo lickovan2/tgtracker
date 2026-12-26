@@ -1,12 +1,39 @@
 {
+ "ALongTimeAgo": [
+  "last seen a long time ago"
+ ],
+ "AllViewers": [
+  "All viewers"
+ ],
  "ArchivePeerStories": [
   "Hide Stories"
  ],
  "ArchivedStories": [
   "Archived Stories"
  ],
+ "BoostGroup": [
+  "Boost Group"
+ ],
+ "BoostsLevel": [
+  "Level %d"
+ ],
+ "Cancel": [
+  "Cancel"
+ ],
+ "Contacts": [
+  "Contacts"
+ ],
+ "CopyLink": [
+  "Copy Link"
+ ],
+ "Create": [
+  "Create"
+ ],
  "Date.Today": [
   "Today"
+ ],
+ "Delete": [
+  "Delete"
  ],
  "DeleteStoriesSubtitle": [
   "Are you sure you want to delete %d story?",
@@ -21,6 +48,9 @@
  "DeleteStoryTitle": [
   "Delete Story"
  ],
+ "Edit": [
+  "Edit"
+ ],
  "ExpiredStory": [
   "Expired Story"
  ],
@@ -33,6 +63,12 @@
  "ExpiredStorySubtitle": [
   "From: %s"
  ],
+ "ExpiredViewsStub": [
+  "List of viewers isn't available after **24 hours** of story expiration."
+ ],
+ "ExpiredViewsStubPremiumDescription": [
+  "To unlock viewers’ lists for expired and saved stories, subscribe to **Telegram Premium.**"
+ ],
  "ForwardedStoryFrom": [
   "Forwarded StoryFrom: %s"
  ],
@@ -42,20 +78,68 @@
  "ForwardedStoryFromAuthor1": [
   "Story From %s (%s)"
  ],
+ "Hours": [
+  "%1$d hour",
+  "%1$d hours"
+ ],
+ "HoursShortAgo": [
+  "%dh ago"
+ ],
+ "LearnMore": [
+  "Learn More"
+ ],
+ "LocationStories": [
+  "%d story from this location",
+  "%d stories from this location"
+ ],
  "MediaViewer.Context.Download": [
   "Download"
+ ],
+ "Message.Context.Select": [
+  "Select"
+ ],
+ "Minutes": [
+  "%1$d minute",
+  "%1$d minutes"
  ],
  "MinutesShortAgo": [
   "%dm ago"
  ],
+ "MyStories.Archive": [
+  "Archive"
+ ],
+ "MyStories.ShowArchive": [
+  "Show Archive"
+ ],
  "MyStories.Subtitle": [
   "Only you can see archived stories unless you choose to post them to your profile."
  ],
- "MyStories.Title": [
-  "My Stories"
+ "MyStory": [
+  "My Story"
+ ],
+ "NoContactsViewed": [
+  "None of your contacts viewed this story."
+ ],
+ "NoHashtagStoriesTitle": [
+  "No stories found"
+ ],
+ "NoReactions": [
+  "No reactions"
+ ],
+ "NoReactionsStub": [
+  "No one has reacted to this story so far."
  ],
  "NoStoryFound": [
   "Sorry, this story doesn't seem to exist."
+ ],
+ "NoViews": [
+  "No views"
+ ],
+ "NoViewsStub": [
+  "No one has viewed this story so far."
+ ],
+ "NobodyViews": [
+  "No views yet"
  ],
  "NobodyViewsArchived": [
   "No views available"
@@ -63,23 +147,171 @@
  "NotificationsStoryMute2": [
   "Do Not NotifyAbout Stories"
  ],
+ "NotificationsStoryMutedHint": [
+  "Disabled notifications for **%s** stories."
+ ],
  "NotificationsStoryUnmute2": [
   "Notify AboutStories"
+ ],
+ "NotificationsStoryUnmutedHint": [
+  "You will receive a notification whenever **%s** posts a new story."
  ],
  "OpenStory": [
   "OPEN STORY"
  ],
+ "Peer.Status.Today": [
+  "today"
+ ],
+ "Proceed": [
+  "Proceed"
+ ],
+ "ProfileStoriesArchiveChannelHint": [
+  "Only admins can see archived stories unless you choose to post them to channel profile."
+ ],
+ "ProfileStoriesArchiveGroupHint": [
+  "Only admins of the group can see archived stories unless they are posted to the group page."
+ ],
+ "ProfileStoriesArchiveHint": [
+  "Only you can see archived stories unless you choose to post them to your profile."
+ ],
  "PublicStories": [
   "Public Stories"
+ ],
+ "Reactions": [
+  "Reactions"
+ ],
+ "ReactionsNotifyEveryone": [
+  "Everyone"
+ ],
+ "RemoveFromPosts": [
+  "Remove from Posts"
  ],
  "ReportChat": [
   "Report"
  ],
+ "Save": [
+  "Save"
+ ],
+ "SaveToPosts": [
+  "Post to Profile"
+ ],
+ "SavedMusic.AddToProfile": [
+  "Add to Profile"
+ ],
  "SavedStories": [
   "Posted Stories"
  ],
- "Stories": [
-  "Stories"
+ "ScheduleController.at": [
+  "at"
+ ],
+ "Search": [
+  "Search"
+ ],
+ "ServerErrorViewers": [
+  "Information about the viewers wasn't recorded."
+ ],
+ "ServerErrorViewersFull": [
+  "Information about the other viewers wasn't recorded."
+ ],
+ "ServerErrorViewersTitle": [
+  "Oops"
+ ],
+ "ShareFile": [
+  "Share"
+ ],
+ "SharedPlace": [
+  "Place"
+ ],
+ "SortByReactions": [
+  "Reactions First"
+ ],
+ "SortByReposts": [
+  "Reposts First"
+ ],
+ "SortByTime": [
+  "Newest First"
+ ],
+ "Stories.Albums.AddAlbum": [
+  "Add Album"
+ ],
+ "Stories.Albums.AddStories": [
+  "Add Stories"
+ ],
+ "Stories.Albums.AddToAlbum": [
+  "Add to Album"
+ ],
+ "Stories.Albums.CreateAlbum": [
+  "Create Album"
+ ],
+ "Stories.Albums.CreatePlaceholder": [
+  "Album Name"
+ ],
+ "Stories.Albums.CreateTitle": [
+  "New Album"
+ ],
+ "Stories.Albums.Delete": [
+  "Delete Album"
+ ],
+ "Stories.Albums.DeleteConfirm": [
+  "Are you sure you want to delete this album?"
+ ],
+ "Stories.Albums.EmptySubtitle": [
+  "Add some of your stories to this album."
+ ],
+ "Stories.Albums.EmptyTitle": [
+  "Organize Your Stories"
+ ],
+ "Stories.Albums.RemoveFromAlbum": [
+  "Remove from Album"
+ ],
+ "Stories.Albums.Removed": [
+  "This story was removed from the album.",
+  "%1$d stories were removed from the album."
+ ],
+ "Stories.Albums.Rename": [
+  "Rename Album"
+ ],
+ "Stories.Albums.RenameTitle": [
+  "Rename Album"
+ ],
+ "Stories.Reorder": [
+  "Reorder"
+ ],
+ "Stories.StealthMode.Activated.Subtitle": [
+  "The creators of stories you viewed in the past **%s** or will view in the next **%s** won't see you in the list of viewers."
+ ],
+ "Stories.StealthMode.Activated.Title": [
+  "Stealth Mode On"
+ ],
+ "Stories.StealthMode.Button": [
+  "ENABLE STEALTH MODE"
+ ],
+ "Stories.StealthMode.Cooldown": [
+  "Available in %s"
+ ],
+ "Stories.StealthMode.Placeholder": [
+  "Stealth Mode active — %s"
+ ],
+ "Stories.StealthMode.Row1.Subtitle": [
+  "Hide my views from the past **%s**."
+ ],
+ "Stories.StealthMode.Row1.Title": [
+  "Hide Recent Views"
+ ],
+ "Stories.StealthMode.Row2.Subtitle": [
+  "Hide my views for the next **%s**."
+ ],
+ "Stories.StealthMode.Row2.Title": [
+  "Hide Upcoming Views"
+ ],
+ "Stories.StealthMode.Subtitle": [
+  "Turn Stealth Mode on to watch without appearing in the list of viewers."
+ ],
+ "Stories.StealthMode.Title": [
+  "Stealth Mode"
+ ],
+ "Stories.StealthMode.Unlock": [
+  "UNLOCK STEALTH MODE"
  ],
  "Stories.StealthMode.View": [
   "Hide My View"
@@ -88,8 +320,21 @@
   "%1$d story",
   "%1$d stories"
  ],
+ "StoriesMovedToContacts": [
+  "Stories of **%s** were moved to the **Archive**."
+ ],
+ "StoriesMovedToDialogs": [
+  "Stories of **%s** were moved to **Chats**."
+ ],
+ "StoriesPinLimit": [
+  "",
+  "You can’t pin more than %d posts."
+ ],
  "StoriesRemoveFromRecent": [
   "Remove from Recent"
+ ],
+ "StoriesRemovedFromRecent": [
+  "Stories of **%s** were removed from Recent."
  ],
  "Story": [
   "Story"
@@ -97,11 +342,59 @@
  "Story.AddToProfile": [
   "Post to Profile"
  ],
+ "Story.AddedToAlbum": [
+  "This story has been added to **%s** album."
+ ],
+ "Story.BoostToUnrestrict": [
+  "Boost the group %1$s to remove messaging restrictions. Your boosts will help **%2$s** to unlock new features."
+ ],
+ "Story.BoostToUnrestrict.Times": [
+  "**%d** time",
+  "**%d** times"
+ ],
+ "Story.CommentPlaceholder": [
+  "Comment Story..."
+ ],
+ "Story.CommentsRestricted": [
+  "Comments restricted"
+ ],
+ "Story.ContainsEmoji": [
+  "This story contains emoji from **%d set**.",
+  "This story contains emoji from **%d sets**."
+ ],
+ "Story.ContainsEmojiFrom": [
+  "This story contains emoji from **%s**."
+ ],
+ "Story.ContainsStickers": [
+  "This story contains stickers from **%d set**.",
+  "This story contains stickers from **%d sets**."
+ ],
+ "Story.ContainsStickersFrom": [
+  "This story contains stickers from **%s**."
+ ],
+ "Story.ContextMenuHD": [
+  "Increase Quality"
+ ],
+ "Story.ContextMenuSD": [
+  "Decrease Quality"
+ ],
  "Story.ExpiredToast": [
   "This story is no longer available"
  ],
+ "Story.HideTranslation": [
+  "Hide Translation"
+ ],
  "Story.NoSound": [
   "This video has no sound"
+ ],
+ "Story.PlaybackSpeed": [
+  "Playback Speed"
+ ],
+ "Story.ReactionsHint.LongTap": [
+  "Long tap for more reactions"
+ ],
+ "Story.ReactionsHint.RightClick": [
+  "Right-click for more reactions"
  ],
  "Story.RemoveFromProfile": [
   "Remove from Profile"
@@ -112,15 +405,100 @@
  "Story.ReportTitle": [
   "Report Story"
  ],
+ "Story.SendReactionAsGroupMessage": [
+  "Send reaction as a message"
+ ],
+ "Story.SendReactionAsMessage": [
+  "Send reaction as a private message"
+ ],
+ "Story.SlideToSeek": [
+  "Slide left or right to seek"
+ ],
+ "Story.SoundTooltip": [
+  "Click here to enable sound."
+ ],
+ "Story.StealthModeConfirm.Text": [
+  "If you send a reply or reaction, the creator of the story will also see you in the list of viewers."
+ ],
+ "Story.StealthModeConfirm.Title": [
+  "You are in Stealth Mode now"
+ ],
+ "Story.ToastPremiumSaveToGallery": [
+  "Subscribe to [Telegram Premium]() to save other people's unprotected stories."
+ ],
+ "Story.ToastQualityHD.Text": [
+  "You can lower the quality later for faster downloads."
+ ],
+ "Story.ToastQualityHD.Title": [
+  "Quality Increased"
+ ],
+ "Story.ToastQualitySD.Text": [
+  "Stories will now download faster."
+ ],
+ "Story.ToastQualitySD.Title": [
+  "Quality Lowered"
+ ],
+ "Story.ToastStealthModeActiveText": [
+  "The creators of stories you will view in the next **%s** won't see you in the viewers' lists."
+ ],
+ "Story.ToastStealthModeActiveTitle": [
+  "You are in Stealth Mode now"
+ ],
+ "Story.Tooltip.MessageSent": [
+  "Message Sent."
+ ],
+ "Story.Tooltip.ReactionSent": [
+  "Reaction Sent."
+ ],
+ "Story.Unsupported": [
+  "This story is not supported on Telegram Web yet. Try opening it in another Telegram app."
+ ],
+ "Story.UpgradeQuality.Action": [
+  "Increase Quality"
+ ],
+ "Story.UpgradeQuality.Text": [
+  "Subscribe to Premium to view stories in higher resolution."
+ ],
+ "Story.UpgradeQuality.Title": [
+  "High-Quality Stories"
+ ],
+ "Story.ViewGift": [
+  "View Gift"
+ ],
+ "Story.ViewPost": [
+  "View Message"
+ ],
+ "StoryAlbumAll": [
+  "All Stories"
+ ],
+ "StoryAllowScreenshots": [
+  "Allow Screenshots"
+ ],
  "StoryArchived": [
   "%d story removed from your profile",
   "%d stories removed from your profile"
  ],
+ "StoryArchivedFromChannel": [
+  "This story is hidden from the channel profile."
+ ],
+ "StoryArchivedFromGroup": [
+  "This story is hidden from the group profile."
+ ],
  "StoryArchivedFromProfile": [
   "This story is hidden from your profile."
  ],
+ "StoryAudioAddToSavedMessages": [
+  "Add to Saved Messages"
+ ],
+ "StoryAudioAddToSavedMessagesToast": [
+  "Saved in **Saved Messages**."
+ ],
  "StoryCantReply": [
   "You can't reply to this story"
+ ],
+ "StoryChannelArchived": [
+  "%d story removed from the channel profile",
+  "%d stories removed from the channel profile"
  ],
  "StoryCloseFriendsHint": [
   "You are seeing this story because **%s** added you to their list of Close Friends."
@@ -128,8 +506,30 @@
  "StoryContactsHint": [
   "Only **%s’s** contacts can view this story."
  ],
+ "StoryDeleteContact": [
+  "Delete Contact"
+ ],
+ "StoryGroupArchived": [
+  "%d story removed from the group profile",
+  "%d stories removed from the group profile"
+ ],
+ "StoryHidFromToast": [
+  "%s would not be able to see your stories."
+ ],
+ "StoryHideFrom": [
+  "Hide My Stories From %s"
+ ],
  "StoryJustNow": [
   "just now"
+ ],
+ "StoryKeep": [
+  "Post to My Profile"
+ ],
+ "StoryKeepChannel": [
+  "Post to Channel Page"
+ ],
+ "StoryKeepGroup": [
+  "Post to Group Page"
  ],
  "StoryMention": [
   "%s mentioned you in a story"
@@ -140,18 +540,143 @@
  "StoryMentionYou": [
   "You mentioned %s in a story"
  ],
+ "StoryPinnedToChannel": [
+  "Story posted to the channel profile."
+ ],
+ "StoryPinnedToGroup": [
+  "Story posted to the group profile."
+ ],
+ "StoryPinnedToPosts": [
+  "Story posted to the channel page"
+ ],
  "StoryPinnedToProfile": [
   "Story posted to your profile."
+ ],
+ "StoryPrivacyAlertExcludeFromEveryoneTitle": [
+  "Everyone except…"
+ ],
+ "StoryPrivacyAlertExcludedContactsTitle": [
+  "Excluded Contacts"
+ ],
+ "StoryPrivacyAlertSelectContactsTitle": [
+  "Select Contacts"
+ ],
+ "StoryPrivacyButtonSave": [
+  "SAVE SETTINGS"
+ ],
+ "StoryPrivacyOptionCloseFriends": [
+  "Close Friends"
+ ],
+ "StoryPrivacyOptionCloseFriendsDetail": [
+  "edit list"
+ ],
+ "StoryPrivacyOptionContactsDetail": [
+  "exclude people"
+ ],
+ "StoryPrivacyOptionDetail": [
+  "%s >"
+ ],
+ "StoryPrivacyOptionExcludePeople": [
+  "except %d person",
+  "except %d people"
+ ],
+ "StoryPrivacyOptionPeople": [
+  "%d person",
+  "%d people"
+ ],
+ "StoryPrivacyOptionSelectedContacts": [
+  "Selected Contacts"
+ ],
+ "StoryReactionsSortDescription": [
+  "Choose the order for the list of reactions."
+ ],
+ "StoryRepostCommented": [
+  "commented"
+ ],
+ "StorySavedChannelTitle": [
+  "%d story posted to the channel profile",
+  "%d stories posted to the channel profile"
+ ],
+ "StorySavedGroupTitle": [
+  "%d story posted to the group profile",
+  "%d stories posted to the group profile"
  ],
  "StorySavedTitle": [
   "%d story posted to your profile",
   "%d stories posted to your profile"
  ],
+ "StorySelectedContactsHint": [
+  "Only some users **%s** selected can view this story."
+ ],
+ "StorySettings": [
+  "Story Settings"
+ ],
+ "StorySettingsHiddenPeople": [
+  "[%s]() will never see your stories."
+ ],
+ "StorySettingsHideFrom": [
+  "Hide My Stories From"
+ ],
+ "StorySettingsKeepChannelInfo": [
+  "Keep this story on the channel page after it expires."
+ ],
+ "StorySettingsKeepGroupInfo": [
+  "Keep this story on the group page after it expires."
+ ],
+ "StorySettingsKeepInfo": [
+  "Keep this story on your profile even after it expires in %s. Privacy settings will apply."
+ ],
+ "StorySettingsLoadError": [
+  "Could not load story settings. Please try again."
+ ],
+ "StorySettingsPrivacyInfo": [
+  "[Select people]() who will never see your stories."
+ ],
+ "StorySettingsSaveError": [
+  "Could not save settings. Please try again."
+ ],
+ "StorySettingsWhoCanView": [
+  "Who can view this story"
+ ],
+ "StorySharedTo": [
+  "Story forwarded to **%s**."
+ ],
+ "StorySharedToSavedMessages": [
+  "Story forwarded to **Saved Messages**"
+ ],
+ "StoryShowBackTo": [
+  "Do Not Hide My Stories From %s"
+ ],
+ "StoryShownBackToToast": [
+  "%s would be able to see your stories again."
+ ],
+ "StoryUnpinnedFromPosts": [
+  "Story removed from the channel page"
+ ],
  "StoryViewLocation": [
   "View Location"
  ],
+ "StoryViewers": [
+  "Story Viewers"
+ ],
+ "StoryViewsPremiumHint": [
+  "To unlock viewers’ lists for expired and saved stories, subscribe to **Telegram Premium.**"
+ ],
+ "StoryViewsSortDescription": [
+  "Choose the order for the list of viewers."
+ ],
  "UnarchiveStories": [
   "Unhide Stories"
+ ],
+ "Unlock": [
+  "Unlock"
+ ],
+ "ViewInChat": [
+  "View in chat"
+ ],
+ "Views": [
+  "%1$s view",
+  "%1$s views"
  ],
  "YourStory": [
   "Your story"

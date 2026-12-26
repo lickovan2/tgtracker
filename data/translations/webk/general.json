@@ -1,9 +1,61 @@
 {
+ "18Plus": [
+  "18+"
+ ],
+ "ALongTimeAgo": [
+  "last seen a long time ago"
+ ],
+ "Alert.UserDoesntExists": [
+  "Sorry, this user doesn't seem to exist."
+ ],
+ "AppName": [
+  "Telegram"
+ ],
  "ArchivedChats": [
   "Archived Chats"
  ],
+ "AreYouSureBlockContact2": [
+  "Are you sure you want to block **%1$s**?"
+ ],
+ "AreYouSureDeleteFewChats": [
+  "Are you sure you want to delete selected chats?"
+ ],
  "AskAQuestion": [
   "Ask a Question"
+ ],
+ "Attach.FileEmpty": [
+  "File: %s is empty and can't be sent."
+ ],
+ "BlockUser": [
+  "Block user"
+ ],
+ "BoldMonths": [
+  "**%1$d** month",
+  "**%1$d** months"
+ ],
+ "BoostingGiveAwayAbout": [
+  "About this giveaway"
+ ],
+ "BoostingGiveawayEnd": [
+  "Giveaway ended"
+ ],
+ "BoostingGiveawayHowItWorksText": [
+  "This giveaway is sponsored by the admins of **%2$s**, who acquired **%3$s Telegram Premium** subscription for %4$s for its followers.",
+  "This giveaway is sponsored by the admins of **%2$s**, who acquired **%3$s Telegram Premium** subscriptions for %4$s for its followers."
+ ],
+ "BoostingGiveawayHowItWorksTextEnd": [
+  "This giveaway was sponsored by the admins of **%2$s**, who acquired **%3$s Telegram Premium** subscription for %4$s for its followers.",
+  "This giveaway was sponsored by the admins of **%2$s**, who acquired **%3$s Telegram Premium** subscriptions for %4$s for its followers."
+ ],
+ "BoostingGiveawayUsedLinksPlural": [
+  "**%1$d** of the winners already used their gift links.",
+  "**%1$d** of the winners already used their gift links."
+ ],
+ "BoostingGiveawayYouNotWon": [
+  "You didn't win a prize in this giveaway."
+ ],
+ "Bot": [
+  "bot"
  ],
  "Cancel": [
   "Cancel"
@@ -31,6 +83,9 @@
  ],
  "Chat.Menu.SelectMessages": [
   "Select Messages"
+ ],
+ "Chat.Message.Sponsored.Link": [
+  "https://ads.telegram.org"
  ],
  "Chat.Pinned.DontShow": [
   "Hide Pinned Messages"
@@ -68,6 +123,16 @@
  "ChatList.Service.Call.outgoing": [
   "Outgoing Call (%@)"
  ],
+ "ChatYourSelf": [
+  "forward here to save"
+ ],
+ "Chats": [
+  "%1$d chat",
+  "%1$d chats"
+ ],
+ "Close": [
+  "Close"
+ ],
  "Copy": [
   "Copy"
  ],
@@ -77,14 +142,77 @@
  "Delete": [
   "Delete"
  ],
+ "DeleteMessagesForBothSidesWherePossible": [
+  "Delete for both sides where possible"
+ ],
+ "DeleteMessagesTitle": [
+  "Delete %1$s"
+ ],
+ "DeleteSelectedTopics": [
+  "Are you sure you want delete these topics?"
+ ],
+ "DeleteThisChat": [
+  "Delete this chat"
+ ],
+ "DeleteTopics": [
+  "Delete topic",
+  "Delete topics"
+ ],
+ "Deselect": [
+  "Deselect"
+ ],
+ "DisableDarkMode": [
+  "Disable Dark Mode"
+ ],
+ "Discard": [
+  "Discard"
+ ],
  "Edit": [
   "Edit"
  ],
  "Forward": [
   "Forward"
  ],
+ "Giveaway.Info.Date": [
+  "On **%s**, Telegram will automatically select %s **%s** after **%s**."
+ ],
+ "Giveaway.Info.OtherChannels": [
+  "**%d** other listed channel",
+  "**%d** other listed channels"
+ ],
+ "Giveaway.Info.Several": [
+  "On **%s**, Telegram will automatically select %s **%s** and %s."
+ ],
+ "Giveaway.Info.Several.End": [
+  "On **%s**, Telegram automatically selected %s **%s** and %s."
+ ],
+ "Giveaway.Info.Users": [
+  "**%d** random user that joined",
+  "**%d** random users that joined"
+ ],
+ "Giveaway.TakePart": [
+  "To take part in this giveaway please join channel **%s** before **%s**."
+ ],
+ "Giveaway.TakePart.Multi": [
+  "To take part in this giveaway please join channel **%s** (and %s) before **%s**."
+ ],
  "HistoryCleared": [
   "History was cleared"
+ ],
+ "InAppBrowser.PdfImageLeftOut": [
+  "An image in this file is too large to show here. Download the file to see it whole."
+ ],
+ "InAppBrowser.PdfPartLeftOut": [
+  "Part of this file could not be shown here. Download the file to see it whole."
+ ],
+ "InAppBrowser.PdfTabGone": [
+  "This file is no longer open here. Open it again from its chat in Telegram."
+ ],
+ "InstantView.Media.Url": [
+  "Click to open the link:"
+ ],
+ "InstantView.Media.Url.Touch": [
+  "Tap to open the link:"
  ],
  "JumpToDate": [
   "Jump to Date"
@@ -93,8 +221,23 @@
   "last seen %d hour ago",
   "last seen %d hours ago"
  ],
+ "Link.NotSupported": [
+  "This link is not supported on Telegram Web."
+ ],
+ "LinkCopied": [
+  "Link copied to clipboard"
+ ],
+ "LinkCopiedPrivateInfo": [
+  "This link will only work for members of this chat."
+ ],
+ "LinkNotFound": [
+  "Unfortunately, you can't access this message. You are not a member of the chat where it was posted."
+ ],
  "Loading": [
   "Loading..."
+ ],
+ "MediaViewer.Context.Download": [
+  "Download"
  ],
  "Message": [
   "Message"
@@ -123,6 +266,28 @@
  "Message.Context.Unpin": [
   "Unpin"
  ],
+ "MiniApps.Apps": [
+  "Apps you use"
+ ],
+ "MiniApps.AppsLess": [
+  "Show less"
+ ],
+ "MiniApps.AppsMore": [
+  "Show more"
+ ],
+ "MiniApps.Collapsed.Many": [
+  "",
+  "%2$s & %1$d Other"
+ ],
+ "MiniApps.Collapsed.Two": [
+  "%s & %s"
+ ],
+ "MiniApps.Popular": [
+  "Popular Apps"
+ ],
+ "MiniApps.Search": [
+  "Search Apps"
+ ],
  "NewPoll": [
   "New Poll"
  ],
@@ -138,8 +303,43 @@
  "NewPoll.Quiz": [
   "Quiz Mode"
  ],
+ "NoUsernameFound": [
+  "There is no Telegram account with this username."
+ ],
+ "OK": [
+  "OK"
+ ],
+ "Of": [
+  "%1$d of %2$d"
+ ],
+ "Open": [
+  "Open"
+ ],
+ "OpenInNewTab": [
+  "Open in new tab"
+ ],
+ "OpenUrlAlert2": [
+  "Do you want to open %1$s?"
+ ],
+ "OpenUrlOption1": [
+  "Log in to %1$s as **%2$s**"
+ ],
+ "OpenUrlOption2": [
+  "Allow **%1$s** to send me messages"
+ ],
+ "OpenUrlTitle": [
+  "Open Link"
+ ],
  "Peer.ServiceNotifications": [
   "service notifications"
+ ],
+ "Peer.Status.Member": [
+  "%d member",
+  "%d members"
+ ],
+ "Peer.Status.Subscribers": [
+  "%d subscriber",
+  "%d subscribers"
  ],
  "Peer.Status.justNow": [
   "last seen just now"
@@ -154,11 +354,17 @@
  "Presence.YourChat": [
   "chat with yourself"
  ],
+ "PreviewSender.CaptionPlaceholder": [
+  "Add a caption..."
+ ],
  "Reminders": [
   "Reminders"
  ],
  "Reply": [
   "Reply"
+ ],
+ "ReplyToDialog": [
+  "Reply in..."
  ],
  "Saved": [
   "Saved"
@@ -166,16 +372,68 @@
  "SavedMessages": [
   "Saved Messages"
  ],
+ "SavedMessagesInfoQuote": [
+  "Quote here to save."
+ ],
+ "ScheduleController.at": [
+  "at"
+ ],
  "ScheduledMessages": [
   "Scheduled Messages"
  ],
  "Search": [
   "Search"
  ],
+ "SelectChats": [
+  "Select Chats"
+ ],
+ "Send": [
+  "Send"
+ ],
+ "SendContactToGroupText": [
+  "Do you want to send this contact to **%1$s**?"
+ ],
+ "SendMessageTitle": [
+  "Send message"
+ ],
+ "SensitiveContentConfirm": [
+  "View anyway"
+ ],
+ "SensitiveContentDesc": [
+  "This media may contain sensitive content suitable only for adults. Do you still want to view it?"
+ ],
+ "SensitiveContentRemember": [
+  "Always show 18+ media"
+ ],
  "Settings": [
   "Settings"
  ],
  "ShareModal.Search.ForwardPlaceholder": [
   "Forward to..."
+ ],
+ "ShareWith": [
+  "Share with"
+ ],
+ "Stars.TOS": [
+  "By proceeding and purchasing Stars, you agree with the [Terms and Conditions](https://telegram.org/tos)."
+ ],
+ "Stars.TopUp.Label_default": [
+  "Buy Stars to unlock content and servicesin mini apps on Telegram."
+ ],
+ "Stars.TopUp.Label_stargift": [
+  "Buy **Stars** to send gifts."
+ ],
+ "StarsBalance": [
+  "Balance"
+ ],
+ "StarsNeededTitle": [
+  "%d Star Needed",
+  "%d Stars Needed"
+ ],
+ "UnsavedChanges": [
+  "Unsaved Changes"
+ ],
+ "UnsavedChangesDescription": [
+  "Are you sure you want to discard all changes?"
  ]
 }

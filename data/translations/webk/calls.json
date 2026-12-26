@@ -1,6 +1,132 @@
 {
+ "ALongTimeAgo": [
+  "last seen a long time ago"
+ ],
+ "Add": [
+  "Add"
+ ],
+ "AppName": [
+  "Telegram"
+ ],
  "AutoDownloadSettings.Delimeter": [
   ", "
+ ],
+ "Call.Accept": [
+  "Accept"
+ ],
+ "Call.Camera": [
+  "Camera"
+ ],
+ "Call.Confirm.Discard.Call.Header": [
+  "Call in Progress"
+ ],
+ "Call.Confirm.Discard.Call.ToCall.Text": [
+  "End call with \"%1$@\" and start a video chat in \"%2$@\"?"
+ ],
+ "Call.Confirm.Discard.Call.ToConference.Text": [
+  "End call with \"%1$@\" and join a group call?"
+ ],
+ "Call.Confirm.Discard.Call.ToLive.Text": [
+  "End call with \"%1$@\" and start a live stream in \"%2$@\"?"
+ ],
+ "Call.Confirm.Discard.Call.ToVoice.Text": [
+  "End call with \"%1$@\" and start a video chat in \"%2$@\"?"
+ ],
+ "Call.Confirm.Discard.Conference.Header": [
+  "Group Call in Progress"
+ ],
+ "Call.Confirm.Discard.Conference.ToCall.Text": [
+  "Leave the group call and start a call with \"%2$@\"?"
+ ],
+ "Call.Confirm.Discard.Conference.ToConference.Text": [
+  "Leave the current group call and join a new one?"
+ ],
+ "Call.Confirm.Discard.Conference.ToLive.Text": [
+  "Leave the group call and start a live stream in \"%2$@\"?"
+ ],
+ "Call.Confirm.Discard.Conference.ToVoice.Text": [
+  "Leave the group call and start a video chat in \"%2$@\"?"
+ ],
+ "Call.Confirm.Discard.Live.Header": [
+  "Live Stream in Progress"
+ ],
+ "Call.Confirm.Discard.Live.ToCall.Text": [
+  "Leave live stream in \"%1$@\" and start a call with \"%2$@\"?"
+ ],
+ "Call.Confirm.Discard.Live.ToConference.Text": [
+  "Leave live stream in \"%1$@\" and join a group call?"
+ ],
+ "Call.Confirm.Discard.Live.ToLive.Text": [
+  "Leave live stream in \"%1$@\" and start a new one in \"%2$@\"?"
+ ],
+ "Call.Confirm.Discard.Live.ToVoice.Text": [
+  "Leave live stream in \"%1$@\" and start a video chat in \"%2$@\"?"
+ ],
+ "Call.Confirm.Discard.Voice.Header": [
+  "Video Chat in Progress"
+ ],
+ "Call.Confirm.Discard.Voice.ToCall.Text": [
+  "Leave video chat in \"%1$@\" and start a call with \"%2$@\"?"
+ ],
+ "Call.Confirm.Discard.Voice.ToConference.Text": [
+  "Leave video chat in \"%1$@\" and join a group call?"
+ ],
+ "Call.Confirm.Discard.Voice.ToLive.Text": [
+  "Leave video chat in \"%1$@\" and start a live stream in \"%2$@\"?"
+ ],
+ "Call.Confirm.Discard.Voice.ToVoice.Text": [
+  "Leave video chat in \"%1$@\" and start a new one in \"%2$@\"?"
+ ],
+ "Call.Decline": [
+  "Decline"
+ ],
+ "Call.End": [
+  "End"
+ ],
+ "Call.Mute": [
+  "Mute"
+ ],
+ "Call.PrivacyErrorMessage": [
+  "Sorry, you cannot call %@ because of their privacy settings."
+ ],
+ "Call.Screen": [
+  "Screen"
+ ],
+ "Call.StatusCalling": [
+  "is calling you..."
+ ],
+ "Call.StatusConnecting": [
+  "Connecting..."
+ ],
+ "Call.StatusGroupInvite": [
+  "Telegram Group Call"
+ ],
+ "Call.StatusRequesting": [
+  "Contacting..."
+ ],
+ "Call.StatusRinging": [
+  "Ringing..."
+ ],
+ "Call.Toast.LowBattery": [
+  "%@'s battery is low"
+ ],
+ "CallLink.About": [
+  "Anyone on Telegram can join your call by following the link below."
+ ],
+ "CallLink.Join": [
+  "Be the first to join the call and add people from there. %1$@"
+ ],
+ "CallLink.JoinLink": [
+  "Open call >"
+ ],
+ "CallLink.RevokeAlert": [
+  "Are you sure you want to revoke this link? A new link will be generated and no one will be able to join using the previous one."
+ ],
+ "CallLink.Revoked": [
+  "Link revoked. A new link has been generated."
+ ],
+ "CallLink.Title": [
+  "Call Link"
  ],
  "CallMessageIncoming": [
   "Incoming Call"
@@ -17,6 +143,9 @@
  "CallMessageOutgoingMissed": [
   "Canceled Call"
  ],
+ "CallMessageReportProblem": [
+  "Rate Call"
+ ],
  "CallMessageVideoIncoming": [
   "Incoming Video Call"
  ],
@@ -31,6 +160,57 @@
  ],
  "CallMessageVideoOutgoingMissed": [
   "Canceled Video Call"
+ ],
+ "CallReportHint": [
+  "What went wrong?"
+ ],
+ "CallSettings.Camera": [
+  "Device"
+ ],
+ "CallSettings.CameraSection": [
+  "Camera"
+ ],
+ "CallSettings.CameraUnavailable": [
+  "Camera is unavailable. Check camera access and try again."
+ ],
+ "CallSettings.DeviceDefault": [
+  "Default"
+ ],
+ "CallSettings.EndCall": [
+  "End Call"
+ ],
+ "CallSettings.Microphone": [
+  "Microphone"
+ ],
+ "CallSettings.MicrophoneUnavailable": [
+  "Microphone is unavailable. Check microphone access and try again."
+ ],
+ "CallSettings.MuteNewParticipants": [
+  "Mute new participants"
+ ],
+ "CallSettings.NoiseSuppression": [
+  "Noise suppression"
+ ],
+ "CallSettings.ShareInviteLink": [
+  "Share Invite Link"
+ ],
+ "CallSettings.Speakers": [
+  "Speakers"
+ ],
+ "CallSettings.Title": [
+  "Settings"
+ ],
+ "Calls": [
+  "Calls"
+ ],
+ "Calls.ActiveVideoChats": [
+  "Active video chats"
+ ],
+ "Calls.Status.Group": [
+  "(%1$s) %2$s"
+ ],
+ "Cancel": [
+  "Cancel"
  ],
  "Chat.CallMessage.GroupCallParticipantCount": [
   "%d person",
@@ -78,15 +258,557 @@
  "ChatList.Service.VideoCall.outgoing": [
   "Outgoing Video Call (%@)"
  ],
+ "ChatYourSelf": [
+  "forward here to save"
+ ],
+ "ConferenceCall.Controls.HandRaised": [
+  "Hand raised"
+ ],
+ "ConferenceCall.Controls.RaiseHand": [
+  "Raise hand"
+ ],
+ "ConferenceCall.Create.Action": [
+  "Start New Call"
+ ],
+ "ConferenceCall.Create.Button": [
+  "Start"
+ ],
+ "ConferenceCall.Create.Description": [
+  "You can add up to %1$d participant to a call.",
+  "You can add up to %1$d participants to a call."
+ ],
+ "ConferenceCall.Create.Text": [
+  "You will join muted. You can invite people after the conference starts."
+ ],
+ "ConferenceCall.Create.Title": [
+  "Start an encrypted group call?"
+ ],
+ "ConferenceCall.Invite.Already": [
+  "**%1$@** is already in the call."
+ ],
+ "ConferenceCall.Invite.AlreadyMany": [
+  "**%d person** is already in the call.",
+  "**%d people** are already in the call."
+ ],
+ "ConferenceCall.Invite.Button": [
+  "Call"
+ ],
+ "ConferenceCall.Invite.Done": [
+  "You're calling **%1$@** to join."
+ ],
+ "ConferenceCall.Invite.DoneMany": [
+  "You're calling **%d person** to join.",
+  "You're calling **%d people** to join."
+ ],
+ "ConferenceCall.Invite.Fail": [
+  "Couldn't call **%1$@** to join."
+ ],
+ "ConferenceCall.Invite.FailMany": [
+  "Couldn't call **%d person** to join.",
+  "Couldn't call **%d people** to join."
+ ],
+ "ConferenceCall.Invite.Kicked": [
+  "**%1$@** was banned from the call."
+ ],
+ "ConferenceCall.Invite.KickedMany": [
+  "**%d person** was removed from the call.",
+  "**%d people** were removed from the call."
+ ],
+ "ConferenceCall.Invite.Limit": [
+  "This is currently the maximum allowed number of participants."
+ ],
+ "ConferenceCall.Invite.NotConnected": [
+  "You can add more people once you're connected."
+ ],
+ "ConferenceCall.Invite.Title": [
+  "Add People"
+ ],
+ "ConferenceCall.Invite.ViaLink": [
+  "Invite via Link"
+ ],
+ "ConferenceCall.Join.AlreadyMany": [
+  "**%2$@**, **%3$@** and **%1$d** other person already joined this call.",
+  "**%2$@**, **%3$@** and **%1$d** other people already joined this call."
+ ],
+ "ConferenceCall.Join.AlreadyOne": [
+  "**%1$@** already joined this call."
+ ],
+ "ConferenceCall.Join.AlreadyThree": [
+  "**%1$@**, **%2$@** and **%3$@** already joined this call."
+ ],
+ "ConferenceCall.Join.AlreadyTwo": [
+  "**%1$@** and **%2$@** already joined this call."
+ ],
+ "ConferenceCall.Join.Button": [
+  "Join Group Call"
+ ],
+ "ConferenceCall.Join.Text": [
+  "You are invited to join a Telegram Call."
+ ],
+ "ConferenceCall.Join.TextInviter": [
+  "**%1$@** is inviting you to join a Telegram Call."
+ ],
+ "ConferenceCall.Join.Title": [
+  "Group Call"
+ ],
+ "ConferenceCall.Media.CameraError": [
+  "Could not change the camera state. Check camera access and try again."
+ ],
+ "ConferenceCall.Media.MicrophoneError": [
+  "Could not change the microphone state. Check microphone access and try again."
+ ],
+ "ConferenceCall.Media.ScreenError": [
+  "Could not change screen sharing. Try again."
+ ],
+ "ConferenceCall.NewCall.Title": [
+  "New Call"
+ ],
+ "ConferenceCall.Title": [
+  "Encrypted call"
+ ],
+ "ConferenceCall.Unsupported": [
+  "Encrypted group calls are not supported in this browser. Open this call in a supported Telegram app."
+ ],
+ "ConferenceEncrypted": [
+  "End-to-End Encrypted"
+ ],
+ "ConferenceEncryptedShort": [
+  "Encrypted"
+ ],
+ "ConferenceEncryptedSyncing": [
+  "End-to-End Encrypted"
+ ],
+ "Contacts": [
+  "Contacts"
+ ],
+ "Copy": [
+  "Copy"
+ ],
+ "CopyLink": [
+  "Copy Link"
+ ],
  "Date.Today": [
   "Today"
+ ],
+ "Delete": [
+  "Delete"
+ ],
+ "DeleteAllCalls": [
+  "Delete All Calls"
+ ],
+ "DeleteAllCallsText": [
+  "Do you want to delete all recent calls?"
+ ],
+ "DeleteCallsForEveryone": [
+  "Delete for everyone"
+ ],
+ "InviteLink.ContextGetQRCode": [
+  "Get QR Code"
+ ],
+ "LastSeen.HoursAgo": [
+  "last seen %d hour ago",
+  "last seen %d hours ago"
+ ],
+ "Lately": [
+  "last seen recently"
  ],
  "Minutes": [
   "%1$d minute",
   "%1$d minutes"
  ],
+ "NoRecentCalls": [
+  "No recent calls"
+ ],
+ "NoRecentCallsInfo": [
+  "Your recent voice and video calls will appear here."
+ ],
+ "OK": [
+  "OK"
+ ],
+ "Peer.Status.Subscribers": [
+  "%d subscriber",
+  "%d subscribers"
+ ],
+ "PeerInfo.Action.VoiceChat": [
+  "Video Chat"
+ ],
+ "PremiumOr": [
+  "or"
+ ],
+ "RateCallDistorted": [
+  "Speech was distorted"
+ ],
+ "RateCallDropped": [
+  "Call ended unexpectedly"
+ ],
+ "RateCallEcho": [
+  "I heard my own voice"
+ ],
+ "RateCallInterruptions": [
+  "The other side kept disappearing"
+ ],
+ "RateCallNoise": [
+  "I heard background noise"
+ ],
+ "RateCallSilentLocal": [
+  "I couldn't hear the other side"
+ ],
+ "RateCallSilentRemote": [
+  "The other side couldn't hear me"
+ ],
+ "RateCallVideoDistorted": [
+  "Video was distorted"
+ ],
+ "RateCallVideoPixelated": [
+  "Video was pixelated"
+ ],
+ "RevokeButton": [
+  "Revoke"
+ ],
+ "RevokeLink": [
+  "Revoke Link"
+ ],
+ "Rtmp.MediaViewer.Failed.Description": [
+  "Telegram doesn't see any stream coming from your streaming app. Please make sure you entered the right Server URL and Stream Key in your app."
+ ],
+ "Rtmp.MediaViewer.Failed.Title": [
+  "Oops!"
+ ],
+ "Rtmp.MediaViewer.Live": [
+  "LIVE"
+ ],
+ "Rtmp.MediaViewer.Menu.EndLiveStream": [
+  "End Live Stream"
+ ],
+ "Rtmp.MediaViewer.Menu.OutputDevice": [
+  "Output Device"
+ ],
+ "Rtmp.MediaViewer.Menu.StartRecording": [
+  "Start Recording"
+ ],
+ "Rtmp.MediaViewer.Menu.StopRecording": [
+  "Stop Recording"
+ ],
+ "Rtmp.MediaViewer.Menu.StreamSettings": [
+  "Stream Settings"
+ ],
+ "Rtmp.MediaViewer.Streaming": [
+  "streaming"
+ ],
+ "Rtmp.OutputPopup.Default": [
+  "Default"
+ ],
+ "Rtmp.OutputPopup.Title": [
+  "Output Device"
+ ],
+ "Rtmp.RecordPopup.AlsoRecordVideo": [
+  "Also Record Video"
+ ],
+ "Rtmp.RecordPopup.ButtonRecord": [
+  "START RECORDING"
+ ],
+ "Rtmp.RecordPopup.Failed": [
+  "Failed to start recording"
+ ],
+ "Rtmp.RecordPopup.RecordAudioHint": [
+  "This chat will be recorded into an audio file"
+ ],
+ "Rtmp.RecordPopup.RecordVideoHint": [
+  "Choose video orientation"
+ ],
+ "Rtmp.RecordPopup.RecordingHint": [
+  "Participants will see that the chat is being recorded."
+ ],
+ "Rtmp.RecordPopup.RecordingQuestion": [
+  "Record this stream and save the result into a file?"
+ ],
+ "Rtmp.RecordPopup.RecordingTitle": [
+  "Recording Title"
+ ],
+ "Rtmp.RecordPopup.Title": [
+  "Start Recording"
+ ],
+ "Rtmp.StreamPopup.Description": [
+  "To stream video with another app, enter this Server URL and Stream Key in your streaming app. Software encoding recommended (x264 in OBS)."
+ ],
+ "Rtmp.StreamPopup.EndLiveStream": [
+  "END LIVE STREAM"
+ ],
+ "Rtmp.StreamPopup.Hint": [
+  "Once you start broadcasting in your streaming app, click Start Streaming below."
+ ],
+ "Rtmp.StreamPopup.KeyCopied": [
+  "Key copied to clipboard"
+ ],
+ "Rtmp.StreamPopup.RevokeStreamKey": [
+  "Revoke Stream Key"
+ ],
+ "Rtmp.StreamPopup.ServerURL": [
+  "Server URL"
+ ],
+ "Rtmp.StreamPopup.StartStreaming": [
+  "START STREAMING"
+ ],
+ "Rtmp.StreamPopup.StreamKey": [
+  "Stream Key"
+ ],
+ "Rtmp.StreamPopup.Title": [
+  "Stream With..."
+ ],
+ "Rtmp.StreamPopup.TitleSettings": [
+  "Stream Settings"
+ ],
+ "Rtmp.StreamPopup.URLCopied": [
+  "URL copied to clipboard"
+ ],
+ "Rtmp.Watching": [
+  "",
+  "%s watching"
+ ],
+ "Save": [
+  "Save"
+ ],
+ "Saved": [
+  "Saved"
+ ],
+ "SavedMessages": [
+  "Saved Messages"
+ ],
+ "Search": [
+  "Search"
+ ],
  "Seconds": [
   "%1$d second",
   "%1$d seconds"
+ ],
+ "Send": [
+  "Send"
+ ],
+ "SendMessage": [
+  "Send Message"
+ ],
+ "Share": [
+  "Share"
+ ],
+ "ShareLink": [
+  "Share Link"
+ ],
+ "ShareModal.Search.Placeholder": [
+  "Share to..."
+ ],
+ "ShareWith": [
+  "Share with"
+ ],
+ "VoiceChat.CancelSpeakRequest": [
+  "Cancel Request to Speak"
+ ],
+ "VoiceChat.Chat.Ended": [
+  "Video chat ended."
+ ],
+ "VoiceChat.Chat.StartNew": [
+  "Video chat ended. Start a new one?"
+ ],
+ "VoiceChat.Chat.StartNew.OK": [
+  "Start"
+ ],
+ "VoiceChat.DiscardInvite": [
+  "Discard invite"
+ ],
+ "VoiceChat.End.OK": [
+  "Leave"
+ ],
+ "VoiceChat.End.Text": [
+  "Are you sure you want to leave this video chat?"
+ ],
+ "VoiceChat.End.Third": [
+  "End Video Chat"
+ ],
+ "VoiceChat.End.Title": [
+  "Leave video chat"
+ ],
+ "VoiceChat.Invite.AddToGroup.All": [
+  "Those users aren't members of «%1$@». Add them to the group?"
+ ],
+ "VoiceChat.Invite.AddToGroup.One": [
+  "%1$@ isn't a member of «%2$@». Add them to the group?"
+ ],
+ "VoiceChat.Invite.AddToGroup.Some": [
+  "Some of those users aren't members of «%1$@». Add them to the group?"
+ ],
+ "VoiceChat.Invite.Button": [
+  "Invite"
+ ],
+ "VoiceChat.Invite.DoneMany": [
+  "You invited **%d participant** to the video chat.",
+  "You invited **%d participants** to the video chat."
+ ],
+ "VoiceChat.Invite.Members": [
+  "Group members"
+ ],
+ "VoiceChat.Invite.SearchResults": [
+  "Search results"
+ ],
+ "VoiceChat.InviteLink.CanSpeak": [
+  "Users with this link can speak"
+ ],
+ "VoiceChat.InviteLink.CopyListenerLink": [
+  "Copy Listener Link"
+ ],
+ "VoiceChat.InviteLink.CopySpeakerLink": [
+  "Copy Speaker Link"
+ ],
+ "VoiceChat.JoinConfirm": [
+  "Join the video chat **%@**?"
+ ],
+ "VoiceChat.JoinConfirm.Channel": [
+  "Do you want to join the live stream **%@**?"
+ ],
+ "VoiceChat.Leave": [
+  "Leave"
+ ],
+ "VoiceChat.LinkInvalid": [
+  "This invite link is invalid or has expired."
+ ],
+ "VoiceChat.MuteForMe": [
+  "Mute For Me"
+ ],
+ "VoiceChat.MutePeer": [
+  "Mute"
+ ],
+ "VoiceChat.OpenProfile": [
+  "Open Profile"
+ ],
+ "VoiceChat.PinScreencast": [
+  "Pin Screencast"
+ ],
+ "VoiceChat.PinVideo": [
+  "Pin Video"
+ ],
+ "VoiceChat.RemovePeer": [
+  "Remove"
+ ],
+ "VoiceChat.RemovePeer.Confirm": [
+  "Are you sure you want to remove %1$@ from the group?"
+ ],
+ "VoiceChat.RemovePeer.Confirm.Call": [
+  "Are you sure you want to remove %1$@ from this call?"
+ ],
+ "VoiceChat.RemovePeer.Confirm.Channel": [
+  "Do you want to remove %1$@ from the channel?"
+ ],
+ "VoiceChat.RemovePeer.Confirm.OK": [
+  "Remove"
+ ],
+ "VoiceChat.StartAs": [
+  "Start Video Chat as..."
+ ],
+ "VoiceChat.StartAs.Channel": [
+  "Start Live Stream as..."
+ ],
+ "VoiceChat.Status.Calling": [
+  "calling..."
+ ],
+ "VoiceChat.Status.Connecting": [
+  "Connecting..."
+ ],
+ "VoiceChat.Status.Invited": [
+  "invited"
+ ],
+ "VoiceChat.Status.Listening": [
+  "listening"
+ ],
+ "VoiceChat.Status.Members": [
+  "%d participant",
+  "%d participants"
+ ],
+ "VoiceChat.Status.MutedForYou": [
+  "muted for you"
+ ],
+ "VoiceChat.Status.Speaking": [
+  "speaking"
+ ],
+ "VoiceChat.Status.WantsSpeak": [
+  "wants to speak"
+ ],
+ "VoiceChat.Status.You": [
+  "This is you"
+ ],
+ "VoiceChat.StopCalling": [
+  "Stop calling"
+ ],
+ "VoiceChat.TitleChanged": [
+  "Video chat title changed to **%1$@**"
+ ],
+ "VoiceChat.TitleChanged.Channel": [
+  "Live stream title changed to **%1$@**"
+ ],
+ "VoiceChat.Topbar.Join": [
+  "Join"
+ ],
+ "VoiceChat.UnmuteForMe": [
+  "Unmute For Me"
+ ],
+ "VoiceChat.UnmutePeer": [
+  "Allow To Speak"
+ ],
+ "VoiceChat.UnpinScreencast": [
+  "Unpin Screencast"
+ ],
+ "VoiceChat.UnpinVideo": [
+  "Unpin Video"
+ ],
+ "VoiceChat.YouCanNowSpeak": [
+  "You can now speak."
+ ],
+ "VoipChannelEditTitle": [
+  "Edit Live Stream Title"
+ ],
+ "VoipChannelJoinAs": [
+  "Join Live Stream as..."
+ ],
+ "VoipChannelUserChanged": [
+  "Participants of this live stream will now see you as **%1$@**"
+ ],
+ "VoipExchangingKeys": [
+  "Exchanging encryption keys"
+ ],
+ "VoipFeedbackCommentHint": [
+  "Add an optional comment"
+ ],
+ "VoipGroupDisplayAs": [
+  "Display me as..."
+ ],
+ "VoipGroupEditTitle": [
+  "Edit Video Chat Title"
+ ],
+ "VoipGroupInviteMember": [
+  "Invite Members"
+ ],
+ "VoipGroupInvitedUser": [
+  "You invited **%1$@** to the video chat."
+ ],
+ "VoipGroupJoinAs": [
+  "Join Video Chat as..."
+ ],
+ "VoipGroupPersonalAccount": [
+  "personal account"
+ ],
+ "VoipGroupStartAsInfo": [
+  "Choose whether you want to be displayed as your personal account or as your channel."
+ ],
+ "VoipGroupUserChanged": [
+  "Participants of this video chat will now see you as **%1$@**"
+ ],
+ "VoipPeerIncompatible": [
+  "**%1$s**'s app is using an incompatible protocol. They need to update their app before you can call them."
+ ],
+ "VoipRateCallAlert": [
+  "Please rate the quality of your Telegram call"
+ ],
+ "VoipUnmute": [
+  "Unmute"
+ ],
+ "VoipWeakNetwork": [
+  "Weak network signal"
  ]
 }
