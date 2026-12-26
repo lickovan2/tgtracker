@@ -1,4 +1,183 @@
 {
+ "Action.StarGiveawayPrize": [
+  "You won a prize in a giveaway organized by **%s**.Your prize is **%1$d Star**.",
+  "You won a prize in a giveaway organized by **%s**.Your prize is **%1$d Stars**."
+ ],
+ "ActionCreateChannel": [
+  "Channel created"
+ ],
+ "ActionGiftInbound": [
+  "un1 sent you a gift for **un2**"
+ ],
+ "ActionGiftOutbound": [
+  "You have sent a gift for **un2**"
+ ],
+ "ActionGiftPremiumUnpack": [
+  "Unpack"
+ ],
+ "ActionGiftPremiumView": [
+  "View"
+ ],
+ "ActionGiftSentChannel": [
+  "**%2$s** sent a gift to **%3$s** for **%1$d Star**",
+  "**%2$s** sent a gift to **%3$s** for **%1$d Stars**"
+ ],
+ "ActionGiftSentChannelTon": [
+  "**%2$s** sent a gift to **%3$s** for **%1$s Grams**"
+ ],
+ "ActionGiftSentSelfChannel": [
+  "You sent a gift to **%2$s** for **%1$d Star**",
+  "You sent a gift to **%2$s** for **%1$d Stars**"
+ ],
+ "ActionGiftSentSelfChannelTon": [
+  "You sent a gift to **%2$s** for **%1$s Grams**"
+ ],
+ "ActionGiftSold": [
+  "You sold a gift to %s"
+ ],
+ "ActionGiftStarsSubtitle": [
+  "With Stars, **%s** is able to unlock content and services on Telegram."
+ ],
+ "ActionGiftStarsSubtitleYou": [
+  "Use Stars to unlock content and services on Telegram."
+ ],
+ "ActionGiftStarsTitle": [
+  "%d Star",
+  "%d Stars"
+ ],
+ "ActionGiftTransferredChannel": [
+  "%1$s transferred a gift to %2$s"
+ ],
+ "ActionGiftTransferredInbound": [
+  "%s transferred a gift to you"
+ ],
+ "ActionGiftTransferredOutbound": [
+  "You transferred a gift to %s"
+ ],
+ "ActionGiftTransferredSelf": [
+  "You transferred a unique collectible"
+ ],
+ "ActionGiftTransferredSelfChannel": [
+  "You transferred a gift to %s"
+ ],
+ "ActionGiftUpgradedChannel": [
+  "%1$s turned this gift to %2$s into a unique collectible"
+ ],
+ "ActionGiftUpgradedHelped": [
+  "%s unpacked the gift that you helped to upgrade."
+ ],
+ "ActionGiftUpgradedHelpedSelf": [
+  "You unpacked the gift that %s helped to upgrade."
+ ],
+ "ActionGiftUpgradedInbound": [
+  "%s turned the gift from you into a unique collectible"
+ ],
+ "ActionGiftUpgradedOutbound": [
+  "You turned the gift from %s into a unique collectible"
+ ],
+ "ActionGiftUpgradedSelf": [
+  "You turned this gift into a unique collectible"
+ ],
+ "ActionGiftUpgradedSelfChannel": [
+  "You turned this gift to %s into a unique collectible"
+ ],
+ "AttachContact": [
+  "Contact"
+ ],
+ "AuthorHidden": [
+  "Author Hidden"
+ ],
+ "BoldMonths": [
+  "**%1$d** month",
+  "**%1$d** months"
+ ],
+ "BoldYears": [
+  "**%1$d** year",
+  "**%1$d** years"
+ ],
+ "BoostingCongratulations": [
+  "Congratulations!"
+ ],
+ "BoostingReceivedGiftDuration": [
+  "Your gift is a **Telegram Premium**subscription for %s."
+ ],
+ "BoostingReceivedGiftFrom": [
+  "You've received a giftfrom **%s**."
+ ],
+ "BoostingReceivedGiftNoName": [
+  "You've received a gift."
+ ],
+ "BoostingReceivedGiftOpenBtn": [
+  "Open Gift Link"
+ ],
+ "BoostingReceivedPrizeDuration": [
+  "Your prize is a **Telegram Premium** subscription for %s."
+ ],
+ "BoostingReceivedPrizeFrom": [
+  "You won a prize in a giveaway organized by **%s**."
+ ],
+ "BoostingUnclaimedPrize": [
+  "Unclaimed Prize"
+ ],
+ "BoostingUnclaimedPrizeDuration": [
+  "This prize is a **Telegram Premium** subscription for %s."
+ ],
+ "BoostingYouHaveUnclaimedPrize": [
+  "You have an unclaimed prize from a giveaway by **%s**."
+ ],
+ "Cancel": [
+  "Cancel"
+ ],
+ "ChannelDirectMessages.WelcomePaid": [
+  "%scharges %s per message to its admin"
+ ],
+ "ChannelJoined": [
+  "You joined this channel"
+ ],
+ "Confirm": [
+  "Confirm"
+ ],
+ "Date.Today": [
+  "Today"
+ ],
+ "Days": [
+  "%1$d day",
+  "%1$d days"
+ ],
+ "EditedMessage.On": [
+  "edited on %1$s at %2$s"
+ ],
+ "FactCheck": [
+  "Fact Check"
+ ],
+ "FactCheckFooter": [
+  "This clarification was provided by Telegram."
+ ],
+ "FactCheckWhat": [
+  "what’s this?"
+ ],
+ "FileSize.MB": [
+  "%@ MB"
+ ],
+ "ForwardedFromAuthor": [
+  "Forwarded from %s (%s)"
+ ],
+ "GiftThemesSetByOther": [
+  "%1$s set %2$s as a new theme for this chat."
+ ],
+ "GiftThemesSetByYou": [
+  "You set %s as a new theme for this chat."
+ ],
+ "PaidMedia.Unlock": [
+  "Unlock for %s"
+ ],
+ "PaidMessages.FailedToPayForMessage": [
+  "You failed to pay **%2$s** to send a message.",
+  "You failed to pay **%2$s** to send %1$d messages."
+ ],
+ "PaidMessages.NewChatDescription": [
+  "%s charges %d for each message"
+ ],
  "PaidMessages.RemoveFee": [
   "Remove Fee"
  ],
@@ -7,5 +186,216 @@
  ],
  "PaidMessages.RemoveFeeWarning": [
   "Are you sure you want to allow %s to message you for free?"
+ ],
+ "PaidMessages.YouPaidToSendMessages": [
+  "You paid **%2$s** to send a message",
+  "You paid **%2$s** to send %1$d messages."
+ ],
+ "PaidMessages.YouReceivedStarsFrom": [
+  "%1$s paid %2$s to send a message"
+ ],
+ "ScheduleController.at": [
+  "at"
+ ],
+ "StarGiftBackdrop": [
+  "Backdrop"
+ ],
+ "StarGiftDefaultMessage": [
+  "You can add this gift to your profile."
+ ],
+ "StarGiftDefaultMessageConvertable": [
+  "Add this gift to your profile or convert it to %d Star.",
+  "Add this gift to your profile or convert it to %d Stars."
+ ],
+ "StarGiftDefaultMessageConvertableOut": [
+  "%2$s can add this gift on their profile or convert it to %1$d Star.",
+  "%2$s can add this gift on their profile or convert it to %1$d Stars."
+ ],
+ "StarGiftDefaultMessageOut": [
+  "%s can display this gift on their profile."
+ ],
+ "StarGiftDefaultMessageUpgrade": [
+  "Upgrade this gift to a unique collectible."
+ ],
+ "StarGiftFrom": [
+  "Gift from %s"
+ ],
+ "StarGiftLimitedBadgeNum": [
+  "1 of %s"
+ ],
+ "StarGiftModel": [
+  "Model"
+ ],
+ "StarGiftOffer.Accept": [
+  "Accept"
+ ],
+ "StarGiftOffer.Accepted": [
+  "This offer was accepted."
+ ],
+ "StarGiftOffer.Expired": [
+  "This offer has expired."
+ ],
+ "StarGiftOffer.ExpiredFull": [
+  "Your offer to **%s** has expired. **%s** for **%s**"
+ ],
+ "StarGiftOffer.ExpiresIn": [
+  "This offer expires in **%s**"
+ ],
+ "StarGiftOffer.Incoming": [
+  "**%s** offered you **%s** for **%s**"
+ ],
+ "StarGiftOffer.Outgoing": [
+  "You offered **%s** **%s** for **%s**"
+ ],
+ "StarGiftOffer.Reject": [
+  "Reject"
+ ],
+ "StarGiftOffer.Rejected": [
+  "This offer was rejected."
+ ],
+ "StarGiftOffer.RejectedFullIncoming": [
+  "**%1$s** rejected your offer of **%3$s** for **%2$s**"
+ ],
+ "StarGiftOffer.RejectedFullOutgoing": [
+  "You rejected **%1$s's** offer to buy your **%3$s** for **%2$s**"
+ ],
+ "StarGiftPattern": [
+  "Symbol"
+ ],
+ "StarGiftSentMessageIncoming": [
+  "**%2$s** sent you a gift for **%1$d Star**",
+  "**%2$s** sent you a gift for **%1$d Stars**"
+ ],
+ "StarGiftSentMessageIncomingTon": [
+  "**%2$s** sent you a gift for **%1$s Grams**"
+ ],
+ "StarGiftSentMessageOutgoing": [
+  "**You** sent a gift for **%d Star**",
+  "**You** sent a gift for **%d Stars**"
+ ],
+ "StarGiftSentMessageOutgoingTon": [
+  "**You** sent a gift for **%s Grams**"
+ ],
+ "StarGiftSentMessagePrepaidChannel": [
+  "You sent an upgrade worth **%1$d Star** for your gift to **%2$s**",
+  "You sent an upgrade worth **%1$d Stars** for your gift to **%2$s**"
+ ],
+ "StarGiftSentMessagePrepaidIncoming": [
+  "**%2$s** sent an upgrade worth **%1$d Star** for your gift",
+  "**%2$s** sent an upgrade worth **%1$d Stars** for your gift"
+ ],
+ "StarGiftSentMessagePrepaidIncomingOther": [
+  "**%2$s** sent an upgrade worth **%1$d Star** for the gift you received from **%3$s**",
+  "**%2$s** sent an upgrade worth **%1$d Stars** for the gift you received from **%3$s**"
+ ],
+ "StarGiftSentMessagePrepaidOutgoing": [
+  "You sent an upgrade worth **%d Star**",
+  "You sent an upgrade worth **%d Stars**"
+ ],
+ "StarGiftSentMessagePrepaidOutgoingOther": [
+  "You sent an upgrade worth **%1$d Star** for the gift **%2$s** received from **%3$s**",
+  "You sent an upgrade worth **%1$d Stars** for the gift **%2$s** received from **%3$s**"
+ ],
+ "StarGiftSentMessageSelf": [
+  "You bought a gift for **%d Star**",
+  "You bought a gift for **%d Stars**"
+ ],
+ "StarGiftSentMessageSelfTon": [
+  "You bought a gift for **%d Grams**"
+ ],
+ "StarGiftUpgradeFrom": [
+  "Upgrade from %s"
+ ],
+ "Stars": [
+  "%d Star",
+  "%d Stars"
+ ],
+ "StarsMediaPurchaseCompleted": [
+  "Media Unlocked"
+ ],
+ "StarsMediaPurchaseCompletedInfo": [
+  "**%1$d Star** transferred to **%2$s**.",
+  "**%1$d Stars** transferred to **%2$s**."
+ ],
+ "SuggestedPosts.Accept": [
+  "Accept"
+ ],
+ "SuggestedPosts.AcceptOffer": [
+  "Accept Offer"
+ ],
+ "SuggestedPosts.AcceptOfferDescription.ForAdminPaid": [
+  "Do you want to publish this post from **%s**?You will receive **%s** (%d) after the post has been live for **%d hours**."
+ ],
+ "SuggestedPosts.AgreementReached": [
+  "%s Agreement Reached!"
+ ],
+ "SuggestedPosts.AgreementReached.HasBeenCharged": [
+  "%s %s has been charged **%s**"
+ ],
+ "SuggestedPosts.AgreementReached.Published": [
+  "%s The post was published on %s"
+ ],
+ "SuggestedPosts.AgreementReached.ToBePublished": [
+  "%s The post will be automatically published on %s"
+ ],
+ "SuggestedPosts.AgreementReached.WillBeRefunded": [
+  "%s If %s removes the post before it has been live for **%d** hours, the payment will be refunded"
+ ],
+ "SuggestedPosts.AgreementReached.WillReceive": [
+  "%s %s will receive the **Stars** once the post has been live for **%d** hours"
+ ],
+ "SuggestedPosts.AgreementReached.YouHaveBeenCharged": [
+  "%s You have been charged **%s**"
+ ],
+ "SuggestedPosts.BalanceTooLow": [
+  "%s Balance too low to publish the suggested post"
+ ],
+ "SuggestedPosts.PostSuccess": [
+  "%s The channel was awarded **%d** for publishing the post"
+ ],
+ "SuggestedPosts.Price": [
+  "Price"
+ ],
+ "SuggestedPosts.PublishingTime.Label": [
+  "Publishing Time"
+ ],
+ "SuggestedPosts.PublishingTime.PublishNow": [
+  "Publish Now"
+ ],
+ "SuggestedPosts.Refund": [
+  "The stars were returned to %s because the message was deleted"
+ ],
+ "SuggestedPosts.Reject": [
+  "Reject"
+ ],
+ "SuggestedPosts.RejectComment.Caption": [
+  "You can leave an optional comment explaining why you rejected the post."
+ ],
+ "SuggestedPosts.RejectComment.Label": [
+  "Reject with Comment (Optional)"
+ ],
+ "SuggestedPosts.RejectOffer": [
+  "Reject Offer"
+ ],
+ "SuggestedPosts.RejectedAPost": [
+  "%s %s rejected the post"
+ ],
+ "SuggestedPosts.SuggestChanges": [
+  "Suggest Changes"
+ ],
+ "SuggestedPosts.SuggestedAPost": [
+  "%s suggested a post"
+ ],
+ "SuggestedPosts.Time": [
+  "Time"
+ ],
+ "SuggestedPosts.YouSuggestedAPost": [
+  "**You** suggested a post"
+ ],
+ "TonGiftSubtitle": [
+  "Use Grams to buy gifts and suggest posts to channels."
+ ],
+ "Yesterday": [
+  "yesterday"
  ]
 }

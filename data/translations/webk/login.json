@@ -1,6 +1,46 @@
 {
+ "AutoDownloadSettings.Delimeter": [
+  ", "
+ ],
+ "Cancel": [
+  "Cancel"
+ ],
  "Code": [
   "Code"
+ ],
+ "Country": [
+  "Country"
+ ],
+ "Days": [
+  "%1$d day",
+  "%1$d days"
+ ],
+ "Deactivated.LoadFailed.Subtitle": [
+  "Part of the app could not be downloaded. Check your connection.Click anywhere to reload this tab."
+ ],
+ "Deactivated.LoadFailed.Title": [
+  "Telegram didn't load..."
+ ],
+ "Deactivated.OtherClient.Subtitle": [
+  "Another app is running.Click anywhere to continue using this app."
+ ],
+ "Deactivated.OtherClient.Title": [
+  "App is inactive..."
+ ],
+ "Deactivated.Subtitle": [
+  "Telegram supports only one active tab with the app.Click anywhere to continue using this tab."
+ ],
+ "Deactivated.Title": [
+  "Too many tabs..."
+ ],
+ "Deactivated.Version.Subtitle": [
+  "Another tab is running a newer version of Telegram.Click anywhere to reload this tab."
+ ],
+ "Deactivated.Version.Title": [
+  "WebK has updated..."
+ ],
+ "Error.AnError": [
+  "An error occurred. Please try again later."
  ],
  "FirstName": [
   "First name (required)"
@@ -11,17 +51,80 @@
  "LastName": [
   "Last name (optional)"
  ],
+ "LogOut": [
+  "Log out"
+ ],
+ "Login.Code.CallAvailableIn": [
+  "You can request a call in %s"
+ ],
+ "Login.Code.ResendCall": [
+  "[Get the code via a phone call]()"
+ ],
+ "Login.Code.ResendFragment": [
+  "[Get a code via Fragment]()"
+ ],
+ "Login.Code.ResendSms": [
+  "[Send the code as an SMS]()"
+ ],
+ "Login.Code.Resending": [
+  "Requesting a new code..."
+ ],
+ "Login.Code.SecretPhrase": [
+  "Secret phrase"
+ ],
+ "Login.Code.SecretWord": [
+  "Secret word"
+ ],
+ "Login.Code.SentCall": [
+  "We will call you and dictatethe code."
+ ],
+ "Login.Code.SentEmail": [
+  "Please check your email **%s** (don't forget the spam folder) and enter the code we just sent you."
+ ],
  "Login.Code.SentInApp": [
   "We have sent you a message in Telegramwith the code."
  ],
+ "Login.Code.SentMissedCall": [
+  "Within the next few seconds you should receivea short call from **%s**. Don't answer it —just enter the last digits of that number."
+ ],
  "Login.Code.SentSms": [
   "We have sent you an SMSwith the code."
+ ],
+ "Login.Code.SentSmsPhrase": [
+  "We've sent an SMS with a secret phraseto your phone **%s**."
+ ],
+ "Login.Code.SentSmsPhraseBeginning": [
+  "We've sent an SMS with a secret phrase that startswith \"**%2$s**\" to your phone **%1$s**."
+ ],
+ "Login.Code.SentSmsWord": [
+  "We've sent an SMS with a secret wordto your phone **%s**."
+ ],
+ "Login.Code.SentSmsWordBeginning": [
+  "We've sent an SMS with a secret word that startswith \"**%2$s**\" to your phone **%1$s**."
+ ],
+ "Login.Code.SentUnknown": [
+  "Please check everythingfor a code (type: %s)"
+ ],
+ "Login.Code.SmsAvailableIn": [
+  "You can request an SMS in %s"
+ ],
+ "Login.Code.TooManyAttempts": [
+  "Too many attempts, try again in %s"
+ ],
+ "Login.Code.WordBeginningInvalid": [
+  "Incorrect word"
+ ],
+ "Login.Code.WordInvalid": [
+  "Incorrect, please try again"
  ],
  "Login.KeepSigned": [
   "Keep me signed in"
  ],
  "Login.Next": [
   "Next"
+ ],
+ "Login.Passkey": [
+  "Log in by passkey >"
  ],
  "Login.Password.Subtitle": [
   "Your account is protected withan additional password"
@@ -50,11 +153,62 @@
  "Login.QR.Login": [
   "Log in by QR Code >"
  ],
+ "Login.QR.Subtitle": [
+  "Scan with Telegram app on your phone"
+ ],
  "Login.QR.Title": [
   "Log in by QR Code"
  ],
  "Login.Register.Subtitle": [
   "Enter your name and adda profile photo"
+ ],
+ "Login.ResetAccount.Text": [
+  "This action can't be undone.If you reset your account, all your messages and chats will be deleted."
+ ],
+ "Login.ResetAccount.Title": [
+  "Warning"
+ ],
+ "Login.ResetAccountFail.TextCancelled": [
+  "Your recent attempts to reset this account have been canceled by its active user. Please try again in 7 days."
+ ],
+ "Login.ResetAccountFail.TextWait": [
+  "Since this account is active and protected by a password, we will delete it in 1 week for security purposes.You can cancel this process at any time.You'll be able to reset your account in: %s."
+ ],
+ "Login.ResetAccountFail.Title": [
+  "Sorry"
+ ],
+ "Login.ResetEmail.NeedPremium": [
+  "Telegram Premium Required"
+ ],
+ "Login.ResetEmail.NeedPremiumText": [
+  "Due to the high cost of SMS in your country, you need a **Telegram Premium** account to immediately reset this email via an SMS code.You can ask a friend to gift a Premium subscription for your account"
+ ],
+ "Login.ResetEmail.Pending": [
+  "Email will be reset in %s. [Reset now via SMS]()"
+ ],
+ "Login.ResetEmail.PleaseWait": [
+  "Resetting email, please wait..."
+ ],
+ "Login.ResetEmail.Text": [
+  "You can change your login email if you are logged into Telegram from another device.Otherwise, if you don't have access to this email, you can reset it with an **SMS** code in **%s**."
+ ],
+ "Login.ResetEmail.Title": [
+  "Reset Email"
+ ],
+ "Login.ResetPassword.Cancel": [
+  "Cancel"
+ ],
+ "Login.ResetPassword.NoEmailText": [
+  "Since you didn't provide a recovery email when setting up your password, your remaining options are either to remember your password or to reset your account."
+ ],
+ "Login.ResetPassword.ResetAccount": [
+  "Reset Account"
+ ],
+ "Login.ResetPassword.Subtitle": [
+  "Enter the code we just sentto your email **%s**."
+ ],
+ "Login.ResetPassword.Title": [
+  "Reset Password"
  ],
  "Login.StartText": [
   "Please confirm your country codeand enter your phone number."
@@ -62,14 +216,56 @@
  "Login.Title": [
   "Sign in to Telegram"
  ],
+ "Minutes": [
+  "%1$d minute",
+  "%1$d minutes"
+ ],
+ "OK": [
+  "OK"
+ ],
  "PASSWORD_HASH_INVALID": [
   "Incorrect password"
  ],
  "PHONE_CODE_INVALID": [
   "Invalid code"
  ],
+ "PasscodeLock.EnterYourPasscode": [
+  "Enter your passcode"
+ ],
+ "PasscodeLock.ForgotPasscode.MultipleAccounts": [
+  "Note: if you forget your passcode, you'll need to [log out]() from all your current accounts."
+ ],
+ "PasscodeLock.ForgotPasscode.OneAccount": [
+  "Note: if you forget your passcode, you'll need to [log out]()."
+ ],
+ "PasscodeLock.LogoutPopup.Description": [
+  "Are you sure you want to log out?"
+ ],
+ "PasscodeLock.Proceed": [
+  "Proceed"
+ ],
+ "PasscodeLock.TooManyAttempts": [
+  "Too many attempts, try again later"
+ ],
+ "PasscodeLock.WrongPasscode": [
+  "Wrong passcode. Please try again."
+ ],
+ "PhoneNumber.Code.Fragment.Info": [
+  "Get the code in the Numbers section on [Fragment]()"
+ ],
+ "Seconds": [
+  "%1$d second",
+  "%1$d seconds"
+ ],
  "StartMessaging": [
   "Start Messaging"
+ ],
+ "TroubleEmail": [
+  "[Can't access this email?]()"
+ ],
+ "Weeks": [
+  "%1$d week",
+  "%1$d weeks"
  ],
  "YourName": [
   "Your Name"

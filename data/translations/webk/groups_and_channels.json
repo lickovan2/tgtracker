@@ -8,6 +8,9 @@
  "ActionAddUserSelf": [
   "un1 returned to the group"
  ],
+ "ActionAddUserSelfMega": [
+  "un1 joined the group"
+ ],
  "ActionAddUserSelfYou": [
   "You returned to the group"
  ],
@@ -22,6 +25,9 @@
  ],
  "ActionCreateChannel": [
   "Channel created"
+ ],
+ "ActionCreateDirectMessages": [
+  "Direct Messages Opened"
  ],
  "ActionCreateGroup": [
   "un1 created the group"
@@ -44,8 +50,41 @@
  "ActionRemovedPhoto": [
   "un1 removed the group photo"
  ],
+ "ActionSetWallpaperForThisChannel": [
+  "Channel set a new wallpaper"
+ ],
+ "ActionSetWallpaperForThisGroup": [
+  "Group set a new wallpaper"
+ ],
+ "ActionSetWallpaperForThisGroupByUser": [
+  "%s set a new wallpaper"
+ ],
+ "ActionTTLChanged": [
+  "%s set messages to auto-delete in %s"
+ ],
+ "ActionTTLChannelChanged": [
+  "Messages in this channel will be automatically deleted after %1$s"
+ ],
+ "ActionTTLChannelDisabled": [
+  "Messages in this channel will no longer be automatically deleted"
+ ],
+ "ActionUserScored": [
+  "un1 scored %2$s"
+ ],
+ "ActionYouCreateGroup": [
+  "You created the group"
+ ],
+ "ActionYouScored": [
+  "You scored %1$s"
+ ],
  "AddAnExplanationInfo": [
   "Users will see this text after choosing the wrong answer, good for educational purposes."
+ ],
+ "AdminRecentActionsPlaceholder.WithFilterDescription": [
+  "Try adjusting your filters or search for a specific action."
+ ],
+ "AdminRecentActionsPlaceholder.WithFilterTitle": [
+  "No results"
  ],
  "AreYouSureDeleteAndExit": [
   "Are you sure you want to delete and leave the group?"
@@ -55,6 +94,19 @@
  ],
  "AskAQuestion": [
   "Ask a Question"
+ ],
+ "AutoDownloadSettings.Delimeter": [
+  ", "
+ ],
+ "AutoDownloadSettings.LastDelimeter": [
+  " and "
+ ],
+ "BoostingGiveawayJustStarted": [
+  "%s just started a giveaway of Telegram Premium subscriptions to its followers."
+ ],
+ "BoostingStarsGiveawayJustStarted": [
+  "%2$s just started a giveaway of %1$d Star to its followers.",
+  "%2$s just started a giveaway of %1$d Stars to its followers."
  ],
  "Channel.DescriptionHolderDescrpiton": [
   "You can provide an optional description for your channel."
@@ -68,8 +120,20 @@
  "ChannelBlockedUsers": [
   "Removed users"
  ],
+ "ChannelBroadcast": [
+  "Broadcast"
+ ],
  "ChannelDeleteMenu": [
   "Delete channel"
+ ],
+ "ChannelDirectMessages.Welcome": [
+  "Send a direct message to the administrator of%s"
+ ],
+ "ChannelJoined": [
+  "You joined this channel"
+ ],
+ "ChannelMegaJoined": [
+  "You joined this group"
  ],
  "ChannelPermissions": [
   "Permissions"
@@ -79,6 +143,24 @@
  ],
  "ChannelType": [
   "Channel Type"
+ ],
+ "Chat.ChannelBadge": [
+  "channel"
+ ],
+ "Chat.Input.Attach.Article": [
+  "Article"
+ ],
+ "Chat.Input.Attach.Document": [
+  "Document"
+ ],
+ "Chat.Input.Attach.PhotoOrVideo": [
+  "Photo or Video"
+ ],
+ "Chat.Poll.TotalVotesEmpty": [
+  "No votes yet"
+ ],
+ "Chat.Poll.Type.Anonymous": [
+  "Anonymous Poll"
  ],
  "Chat.Service.Channel.RemovedPhoto": [
   "Channel photo removed"
@@ -92,18 +174,154 @@
  "Chat.Service.Channel.UpdatedVideo": [
   "Channel photo updated"
  ],
+ "Chat.Service.CommunityAdded.Channel": [
+  "The channel was added to %1$s community"
+ ],
+ "Chat.Service.CommunityAdded.Group.By": [
+  "%1$s added this group to %2$s community"
+ ],
+ "Chat.Service.CommunityAdded.Group.Unknown": [
+  "This group was added to %1$s community"
+ ],
+ "Chat.Service.CommunityAdded.Group.You": [
+  "You added this group to %1$s community"
+ ],
+ "Chat.Service.CommunityRemoved.Channel": [
+  "The channel was removed from a community"
+ ],
+ "Chat.Service.CommunityRemoved.Group.By": [
+  "%1$s removed this group from a community"
+ ],
+ "Chat.Service.CommunityRemoved.Group.You": [
+  "You removed this group from a community"
+ ],
+ "Chat.Service.Group.TopicEdited.Hided": [
+  "%1$@ hid the general topic"
+ ],
+ "Chat.Service.Group.TopicEdited.Icon": [
+  "%1$@ changed topic icon to %2$@"
+ ],
+ "Chat.Service.Group.TopicEdited.Icon.Removed": [
+  "%1$@ removed the icon"
+ ],
+ "Chat.Service.Group.TopicEdited.Paused": [
+  "%1$@ closed the topic"
+ ],
+ "Chat.Service.Group.TopicEdited.Resumed": [
+  "%1$@ reopened the topic"
+ ],
+ "Chat.Service.Group.TopicEdited.Title": [
+  "%1$@ changed topic name to \"%2$@\""
+ ],
+ "Chat.Service.Group.TopicEdited.Unhided": [
+  "%1$@ unhid the general topic"
+ ],
+ "Chat.Service.Group.TopicEdited.You.Hided": [
+  "You hid the general topic"
+ ],
+ "Chat.Service.Group.TopicEdited.You.Icon": [
+  "You changed topic icon to %1$@"
+ ],
+ "Chat.Service.Group.TopicEdited.You.Icon.Removed": [
+  "You removed the icon"
+ ],
+ "Chat.Service.Group.TopicEdited.You.Paused": [
+  "You closed the topic"
+ ],
+ "Chat.Service.Group.TopicEdited.You.Resumed": [
+  "You reopened the topic"
+ ],
+ "Chat.Service.Group.TopicEdited.You.Title": [
+  "You changed topic name to \"%1$@\""
+ ],
+ "Chat.Service.Group.TopicEdited.You.Unhided": [
+  "You unhid the general topic"
+ ],
+ "Chat.Service.Group.UpdatedPinnedMessage": [
+  "%@ pinned \"%@\""
+ ],
+ "Chat.Service.JoinedViaCommunity": [
+  "%1$s joined the group via the %2$s community"
+ ],
+ "Chat.Service.JoinedViaCommunity.Unknown": [
+  "%1$s joined the group via a community"
+ ],
+ "Chat.Service.NewCreatorPending": [
+  "%s will become the new owner in 7 days if %s does not return."
+ ],
+ "Chat.Service.PeerRequested": [
+  "You shared %1$@ with %2$@."
+ ],
+ "Chat.Service.TopicEdited.Mixed": [
+  "%1$@ changed the topic name and icon to %2$@"
+ ],
+ "Chat.Service.TopicEdited.Mixed.IconRemoved": [
+  "%1$@ changed the topic name to \"%1$@\" and removed icon"
+ ],
+ "Chat.Service.TopicEdited.You.Mixed": [
+  "You changed the topic name and icon to %2$@"
+ ],
+ "Chat.Service.TopicEdited.You.Mixed.IconRemoved": [
+  "You changed the topic name to \"%1$@\" and removed icon"
+ ],
+ "Chat.Service.VoiceChatFinished": [
+  "%1$@ ended the video chat (%2$@)"
+ ],
+ "Chat.Service.VoiceChatFinished.Channel": [
+  "Live Stream ended (%1$@)"
+ ],
+ "Chat.Service.VoiceChatFinishedYou": [
+  "You ended the video chat (%@)"
+ ],
+ "Chat.Service.VoiceChatInvitation": [
+  "%1$@ invited %2$@ to the [video chat](open)"
+ ],
+ "Chat.Service.VoiceChatStarted": [
+  "%1$@ started a [video chat](open)"
+ ],
+ "Chat.Service.VoiceChatStarted.Channel": [
+  "[Live Stream](open) started"
+ ],
+ "Chat.Service.VoiceChatStartedYou": [
+  "You started a [video chat](open)"
+ ],
  "Chat.Subscribe": [
   "SUBSCRIBE"
+ ],
+ "ChatList.Service.VoiceChatScheduled": [
+  "%1$@ scheduled a video chat for %2$@"
+ ],
+ "ChatList.Service.VoiceChatScheduled.Channel": [
+  "Video chat scheduled for %@"
+ ],
+ "ChatList.Service.VoiceChatScheduledYou": [
+  "You scheduled a video chat for %2$@"
+ ],
+ "ChatService.UserJoinedChannelByRequest": [
+  "%@ joined the channel by request"
+ ],
+ "ChatService.UserJoinedGroupByRequest": [
+  "%@ was accepted to the group"
+ ],
+ "Checklist": [
+  "Checklist"
  ],
  "Comments": [
   "%1$d Comment",
   "%1$d Comments"
+ ],
+ "Community.CommunityAdded.View": [
+  "View"
  ],
  "CreateGroup.NameHolder": [
   "Group Name"
  ],
  "Date.Today": [
   "Today"
+ ],
+ "Days": [
+  "%1$d day",
+  "%1$d days"
  ],
  "DeleteChannelForAll": [
   "Delete for all subscribers"
@@ -120,11 +338,32 @@
  "DescriptionPlaceholder": [
   "Description"
  ],
+ "DiscussionStarted": [
+  "Discussion started"
+ ],
  "Edit": [
   "Edit"
  ],
  "ExceptionModal.Search.Placeholder": [
   "Add exception..."
+ ],
+ "Giveaway.Results": [
+  "%d winner of the giveaway was randomly selected by Telegram and received private message with giftcode.",
+  "%d winners of the giveaway were randomly selected by Telegram and received private messages with giftcodes."
+ ],
+ "Giveaway.Results.Combined": [
+  "%s%s"
+ ],
+ "Giveaway.Results.NoWinners": [
+  "Due to the giveaway terms, no winner could be selected by Telegram, **1** gift link was forwarded to channel administrators.",
+  "Due to the giveaway terms, no winners could be selected by Telegram, all **%d** gift links were forwarded to channel administrators."
+ ],
+ "Giveaway.Results.NoWinners.Stars": [
+  "Due to the giveaway terms, no winners could be selected by Telegram, all stars were credited to channel administrators."
+ ],
+ "Giveaway.Results.Unclaimed": [
+  "%d undistributed link code was forwarded to channel administrators.",
+  "%d undistributed link codes were forwarded to channel administrators."
  ],
  "GroupAddMembers": [
   "Add Members"
@@ -169,6 +408,10 @@
   "%1$d member",
   "%1$d members"
  ],
+ "Minutes": [
+  "%1$d minute",
+  "%1$d minutes"
+ ],
  "NewChannel": [
   "New Channel"
  ],
@@ -195,6 +438,23 @@
  ],
  "NoBlockedUsers": [
   "No removed users"
+ ],
+ "PaidMessages.ChannelPriceChanged": [
+  "%2$s now accepts direct messages for **%1$d Star**",
+  "%2$s now accepts direct messages for **%1$d Stars**"
+ ],
+ "PaidMessages.ChannelPriceChangedFree": [
+  "%s now accepts direct messages for free"
+ ],
+ "PaidMessages.ChannelPriceDisabled": [
+  "%s disabled direct messages"
+ ],
+ "PaidMessages.GroupPriceChanged": [
+  "Messages now cost **%d Star** in this group",
+  "Messages now cost **%d Stars** in this group"
+ ],
+ "PaidMessages.GroupPriceChangedFree": [
+  "Messages in this group are now free"
  ],
  "Peer.Status.Member": [
   "%d member",
@@ -228,11 +488,38 @@
  "PinnedMessage": [
   "Pinned Message"
  ],
+ "Poll": [
+  "Poll"
+ ],
+ "Poll.VoteRestricted.Countries": [
+  "Only users from selected countries can vote."
+ ],
+ "Poll.VoteRestricted.CountriesList": [
+  "Only users from %s can vote."
+ ],
+ "Poll.VoteRestricted.Subscribers": [
+  "Only subscribers can vote."
+ ],
+ "Poll.VoteRestricted.SubscribersChannel": [
+  "Only subscribers of %s can vote."
+ ],
+ "Poll.VoteRestricted.SubscribersRecent": [
+  "Only subscribers who joined more than 24 hours ago can vote."
+ ],
  "PollOptions": [
   "Poll options"
  ],
  "PrivacyExceptions": [
   "Exceptions"
+ ],
+ "RequestToJoinChannelApproved": [
+  "Your request to join the channel was approved"
+ ],
+ "RequestToJoinGroupApproved": [
+  "Your request to join the group was approved"
+ ],
+ "RestrictedChat": [
+  "This chat is restricted"
  ],
  "RevokeAlert": [
   "Are you sure you want to revoke this link? Once the link is revoked, no one will be able to join using it."
@@ -249,21 +536,44 @@
  "Search.Member": [
   "Search Members"
  ],
+ "Seconds": [
+  "%1$d second",
+  "%1$d seconds"
+ ],
  "SendMessageTo": [
   "Add people..."
+ ],
+ "SensitiveChannel": [
+  "This channel contains sensitive content suitable only for adults."
  ],
  "Settings": [
   "Settings"
  ],
+ "SharedMusicTab2": [
+  "Music"
+ ],
  "Subscribers": [
   "%1$d subscriber",
   "%1$d subscribers"
+ ],
+ "Time.TomorrowAt": [
+  "tomorrow at %@"
+ ],
+ "TodayAtFormattedWithToday": [
+  "today at %1$s"
+ ],
+ "TopicWasCreatedAction": [
+  "%s was created"
  ],
  "TypePrivate": [
   "Private"
  ],
  "TypePrivateGroup": [
   "Private"
+ ],
+ "UserBoostedGroupTimes": [
+  "**%2$s** boosted the group %1$d time",
+  "**%2$s** boosted the group %1$d times"
  ],
  "UserRestrictions": [
   "User Permissions"
@@ -297,5 +607,21 @@
  ],
  "UserRestrictionsSendStickers": [
   "Send Stickers and GIFs"
+ ],
+ "Weeks": [
+  "%1$d week",
+  "%1$d weeks"
+ ],
+ "WelcomeMessages.EmptyAbout": [
+  "Automatically greet new members when they join."
+ ],
+ "WelcomeMessages.EmptyTitle": [
+  "Create a Welcome Message"
+ ],
+ "YouLeft": [
+  "You left this group"
+ ],
+ "formatDateAtTime": [
+  "%1$s at %2$s"
  ]
 }
