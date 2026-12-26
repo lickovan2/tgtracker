@@ -1193,6 +1193,10 @@
  "AriaLabelOpenMenu": [
   "Open menu"
  ],
+ "AriaLabelSenderBoosts": [
+  "Boosted the group {count} time",
+  "Boosted the group {count} times"
+ ],
  "AriaMenuDisableNightMode": [
   "Disable night mode"
  ],
@@ -1507,11 +1511,79 @@
  "BlockedUsersInfo": [
   "Blocked users can't send you messages or add you to groups. They will not see your profile photos, stories, online and last seen status."
  ],
+ "BoostAdditionalFeatures": [
+  "Additional Features"
+ ],
  "BoostChannel": [
   "Boost Channel"
  ],
+ "BoostEnableStories": [
+  "Enable Stories"
+ ],
  "BoostExpireOn": [
   "boost expires on {date}"
+ ],
+ "BoostFeatureAutoTranslate": [
+  "Autotranslation of Messages"
+ ],
+ "BoostFeatureCustomWallpaper": [
+  "Custom Channel Background"
+ ],
+ "BoostFeatureCustomWallpaperGroup": [
+  "Custom Group Background"
+ ],
+ "BoostFeatureEmojiPack": [
+  "Custom Emoji Pack"
+ ],
+ "BoostFeatureEmojiStatuses": [
+  "1000+ Emoji Statuses"
+ ],
+ "BoostFeatureLinkColor": [
+  "{count} Style for Links and Quotes",
+  "{count} Styles for Links and Quotes"
+ ],
+ "BoostFeatureLinkIcon": [
+  "Custom Logo for Links and Quotes"
+ ],
+ "BoostFeatureNameColor": [
+  "{count} Channel Name Color",
+  "{count} Channel Name Colors"
+ ],
+ "BoostFeatureNoAds": [
+  "Switch Off Ads"
+ ],
+ "BoostFeatureProfileColor": [
+  "{count} Color for Channel Cover",
+  "{count} Colors for Channel Cover"
+ ],
+ "BoostFeatureProfileColorGroup": [
+  "{count} Color for Group Cover",
+  "{count} Colors for Group Cover"
+ ],
+ "BoostFeatureProfileIcon": [
+  "Custom Logo for Channel Cover"
+ ],
+ "BoostFeatureProfileIconGroup": [
+  "Custom Logo for Group Cover"
+ ],
+ "BoostFeatureReactions": [
+  "{count} Custom Reaction",
+  "{count} Custom Reactions"
+ ],
+ "BoostFeatureStoriesPerDay": [
+  "{count} Story Per Day",
+  "{count} Stories Per Day"
+ ],
+ "BoostFeatureTranscription": [
+  "Voice-to-Text Conversion"
+ ],
+ "BoostFeatureWallpaper": [
+  "{count} Channel Background",
+  "{count} Channel Backgrounds"
+ ],
+ "BoostFeatureWallpaperGroup": [
+  "{count} Group Background",
+  "{count} Group Backgrounds"
  ],
  "BoostGiftDateEnds": [
   "Ends"
@@ -1528,8 +1600,57 @@
  "BoostGroup": [
   "Boost Group"
  ],
+ "BoostIncreaseStoryLimit": [
+  "Increase Story Limit"
+ ],
+ "BoostLevelUnlocks": [
+  "Level {level} Unlocks:"
+ ],
+ "BoostOwnerBoost": [
+  "Boost"
+ ],
  "BoostReason": [
   "Reason"
+ ],
+ "BoostReassignAvailableIn": [
+  "Available in {time}"
+ ],
+ "BoostReassignDone": [
+  "{boosts} from {chats}."
+ ],
+ "BoostReassignDoneBoosts": [
+  "{count} boost is reassigned",
+  "{count} boosts are reassigned"
+ ],
+ "BoostReassignDoneChannels": [
+  "{count} other channel",
+  "{count} other channels"
+ ],
+ "BoostReassignDoneGroups": [
+  "{count} other group",
+  "{count} other groups"
+ ],
+ "BoostReassignDoneGroupsAndChannels": [
+  "{count} other group and channel",
+  "{count} other groups and channels"
+ ],
+ "BoostReassignExpiresOn": [
+  "Boost expires on {date}"
+ ],
+ "BoostReassignText": [
+  "To boost **{chat}**, reassign a previous boost or gift **Telegram Premium** to a friend to get **{count}** additional boost.",
+  "To boost **{chat}**, reassign a previous boost or gift **Telegram Premium** to a friend to get **{count}** additional boosts."
+ ],
+ "BoostReassignTitle": [
+  "Reassign Boosts"
+ ],
+ "BoostReassignWaitForCooldown": [
+  "Wait until the boost is available or get **{count}** more boost by gifting a **Telegram Premium** subscription.",
+  "Wait until the boost is available or get **{count}** more boosts by gifting a **Telegram Premium** subscription."
+ ],
+ "BoostStoriesPerDay": [
+  "**{count}** story per day",
+  "**{count}** stories per day"
  ],
  "BoostingAddChannelOrGroup": [
   "Add Group or Channel"
@@ -2192,8 +2313,17 @@
  "ChannelArchivedBulletin": [
   "**{title}** archived."
  ],
+ "ChannelBoostAdditionalFeaturesText": [
+  "By gaining **boosts**, your channel reaches higher levels and unlocks more features."
+ ],
+ "ChannelBoostAutoTranslateText": [
+  "Your channel needs **Level {level}** to enable autotranslation of messages."
+ ],
  "ChannelBoostBoostChannel": [
   "Boost Channel"
+ ],
+ "ChannelBoostEnableStoriesText": [
+  "Your channel needs {moreBoosts} to enable posting stories."
  ],
  "ChannelBoostErrorBoostTooOftenText": [
   "You can change the channel you boost only once a day. Next time you can boost is in **{time}**."
@@ -2208,8 +2338,14 @@
  "ChannelBoostMoreBoostsNeededText": [
   "**{chat}** needs {moreBoosts} to unlock new features."
  ],
+ "ChannelBoostPremiumUsersCanBoost": [
+  "**Premium** users can boost your channel with this link:"
+ ],
  "ChannelBoostReplaceBoost": [
   "You currently boost **{currentChat}**. Do you want to boost **{chat}** instead?"
+ ],
+ "ChannelBoostStoryLimitText": [
+  "Your channel needs {moreBoosts} to post {stories}."
  ],
  "ChannelBoostYouBoostedChannelText": [
   "You boosted {chat}!"
@@ -3392,6 +3528,12 @@
  ],
  "EphemeralAnchoredNotice": [
   "This version of the message is only visible to you."
+ ],
+ "EphemeralCantSchedule": [
+  "Ephemeral messages can't be scheduled."
+ ],
+ "EphemeralCommandAmbiguous": [
+  "Add @username to choose which bot should receive this command."
  ],
  "EphemeralContextMenuNotice": [
   "Only you see this message. It will disappear after you log in again."
@@ -4671,9 +4813,6 @@
  "GiftMessagePublicHint": [
   "Your name and message will be visible on the recipient's profile. The recipient always sees them in chat."
  ],
- "GiftMessageSendNow": [
-  "Send Now"
- ],
  "GiftMoveAppear": [
   "It will appear in"
  ],
@@ -5398,6 +5537,9 @@
  "GramWithdrawUnavailable": [
   "Withdrawing to your wallet is not available yet."
  ],
+ "GroupBoostAdditionalFeaturesText": [
+  "By gaining **boosts**, your group reaches higher levels and unlocks more features."
+ ],
  "GroupBoostBoostGroup": [
   "Boost Group"
  ],
@@ -5407,6 +5549,22 @@
  "GroupBoostBoostToUnrestrictTimes": [
   "**{count}** time",
   "**{count}** times"
+ ],
+ "GroupBoostEnableStoriesText": [
+  "Your group needs {moreBoosts} to enable posting stories."
+ ],
+ "GroupBoostForBadge": [
+  "Boost **{chat}** to help it unlock new features and get a booster **badge** for your messages."
+ ],
+ "GroupBoostMemberBoosted": [
+  "**{user}** boosted the group **{count}** time.",
+  "**{user}** boosted the group **{count}** times."
+ ],
+ "GroupBoostPremiumUsersCanBoost": [
+  "**Premium** users can boost your group with this link:"
+ ],
+ "GroupBoostStoryLimitText": [
+  "Your group needs {moreBoosts} to post {stories}."
  ],
  "GroupCallContextPinCamera": [
   "Pin video"
@@ -5796,6 +5954,9 @@
   "Sorry, you can't post more than **{count}** story in a week.",
   "Sorry, you can't post more than **{count}** stories in a week."
  ],
+ "LinkCopyFailed": [
+  "Couldn't copy the link."
+ ],
  "LinkDescriptionRatingBack": [
   "Back >"
  ],
@@ -5931,6 +6092,9 @@
  ],
  "MenuCopyDate": [
   "Copy Date"
+ ],
+ "MenuHolidayEffects": [
+  "Holiday Effects"
  ],
  "MenuInstallApp": [
   "Install App"
@@ -6247,8 +6411,14 @@
  "NewsDisplayExpanded": [
   "Expanded"
  ],
+ "NewsFeedbackLess": [
+  "You will see fewer posts like this."
+ ],
  "NewsForYou": [
   "For you"
+ ],
+ "NewsHiddenChannelDone": [
+  "You won't see posts from {title}."
  ],
  "NewsHiddenChannels": [
   "Hidden Channels"
@@ -6258,6 +6428,15 @@
  ],
  "NewsHiddenChannelsUnhide": [
   "Unhide"
+ ],
+ "NewsHiddenNotFromChannel": [
+  "Don't show posts from {title}"
+ ],
+ "NewsHiddenNotLikeThis": [
+  "Don't show posts like this"
+ ],
+ "NewsHiddenTitle": [
+  "Post hidden. Tell us more?"
  ],
  "NewsHideChannel": [
   "Hide Channel"
@@ -6280,6 +6459,16 @@
  "NewsLoadErrorTitle": [
   "Couldn't load news"
  ],
+ "NewsMarkAllRead": [
+  "Mark All as Read"
+ ],
+ "NewsNewPosts": [
+  "New posts"
+ ],
+ "NewsNewPostsCount": [
+  "{count} new",
+  "{count} new"
+ ],
  "NewsNotInterested": [
   "Not Interested"
  ],
@@ -6291,6 +6480,9 @@
  ],
  "NewsSaveInterests": [
   "Save Interests"
+ ],
+ "NewsSearchPlaceholder": [
+  "Recent news"
  ],
  "NewsSettings": [
   "News Settings"
@@ -6330,6 +6522,21 @@
  ],
  "NewsTitle": [
   "News"
+ ],
+ "NewsTranslationAsk": [
+  "Translate posts in other languages into {language}?"
+ ],
+ "NewsTranslationDoNotTranslate": [
+  "Don't translate posts in"
+ ],
+ "NewsTranslationNotNow": [
+  "Not now"
+ ],
+ "NewsTranslationOther": [
+  "Other"
+ ],
+ "NewsTranslationTranslate": [
+  "Translate"
  ],
  "NoAudioFiles": [
   "No audio files"
@@ -6730,6 +6937,12 @@
  ],
  "PaymentInvoiceNotFound": [
   "Invoice not found"
+ ],
+ "PaymentTip": [
+  "Tip"
+ ],
+ "PaymentTipOptional": [
+  "Tip (Optional)"
  ],
  "PeerChannel": [
   "channel"
@@ -8502,6 +8715,9 @@
  "SettingsFoldersDesc": [
   "Sort chats into folders"
  ],
+ "SettingsForceSnow": [
+  "Snow all year round"
+ ],
  "SettingsGeneralDesc": [
   "Wallpaper, Theme, Keyboard"
  ],
@@ -8591,6 +8807,9 @@
  ],
  "SettingsLanguageDesc": [
   "{language}, Translate Messages"
+ ],
+ "SettingsLaunchNewYear": [
+  "Celebrate New Year"
  ],
  "SettingsMyStories": [
   "My Stories"
@@ -9704,9 +9923,6 @@
  ],
  "StoryBlocklistTitle": [
   "Hide My Stories From"
- ],
- "StoryBoostsRequired": [
-  "This channel needs more boosts to post stories."
  ],
  "StoryCanceledMaybePosted": [
   "The canceled story may have been posted. Check your stories."
@@ -10959,6 +11175,9 @@
  "WalletConnectActionExcess": [
   "Excess"
  ],
+ "WalletConnectActionSend": [
+  "Send"
+ ],
  "WalletConnectActionToken": [
   "Token Transfer"
  ],
@@ -10986,8 +11205,8 @@
  "WalletConnectAssetMissing": [
   "Couldn't verify this asset. Reopen the request to try again."
  ],
- "WalletConnectAttached": [
-  "Attached to the message: {amount}"
+ "WalletConnectAssetUnverified": [
+  "Requested, but not verified"
  ],
  "WalletConnectBalanceNote": [
   "The app can send this transfer later. Your balance may cover up to {amount} plus network fees."
@@ -11040,6 +11259,9 @@
  "WalletConnectError": [
   "Couldn't complete the wallet request. Please try again."
  ],
+ "WalletConnectEstimateNote": [
+  "This preview is an estimate. Incoming transfers are not guaranteed."
+ ],
  "WalletConnectExpired": [
   "This request has expired."
  ],
@@ -11073,6 +11295,9 @@
  ],
  "WalletConnectNoMetadata": [
   "Some asset details are unavailable. Check the contract address and amount before approving."
+ ],
+ "WalletConnectOwnWallet": [
+  "Your wallet"
  ],
  "WalletConnectPermissionInfo": [
   "The app won't be able to move funds without permission."
@@ -11120,6 +11345,9 @@
  ],
  "WalletConnectScreenTitle": [
   "Wallet Request"
+ ],
+ "WalletConnectSendToContract": [
+  "Send to contract"
  ],
  "WalletConnectSessionChanged": [
   "The wallet or the TON Connect session has changed. Open the request again."
