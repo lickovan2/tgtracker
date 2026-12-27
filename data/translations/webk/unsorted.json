@@ -174,6 +174,21 @@
  "ActionGiftPremiumTitle": [
   "Telegram Premium"
  ],
+ "ActionTakeScreenshoot": [
+  "%s took a screenshot!"
+ ],
+ "ActionTakeScreenshootYou": [
+  "You took a screenshot!"
+ ],
+ "ActionUserWithinOtherRadius": [
+  "%1$s is now within %2$s from %3$s"
+ ],
+ "ActionUserWithinRadius": [
+  "%1$s is now within %2$s from you"
+ ],
+ "ActionUserWithinYouRadius": [
+  "You are now within %1$s from %2$s"
+ ],
  "AddDate": [
   "Add Date"
  ],
@@ -279,6 +294,9 @@
  ],
  "AskAQuestion.SearchKeywords": [
   "help, support, contact, feedback"
+ ],
+ "AttachDocument": [
+  "File"
  ],
  "AttachWidget": [
   "Widget"
@@ -511,6 +529,21 @@
  ],
  "Call.Close": [
   "Close"
+ ],
+ "Call.Confirm.Discard.Call.JoinLive.Text": [
+  "End call with \"%1$@\" and join the live stream in \"%2$@\"?"
+ ],
+ "Call.Confirm.Discard.Call.NewCall.Text": [
+  "End call with \"%1$@\" and start a call with \"%2$@\"?"
+ ],
+ "Call.Confirm.Discard.Conference.JoinLive.Text": [
+  "Leave the group call and join the live stream in \"%2$@\"?"
+ ],
+ "Call.Confirm.Discard.Live.JoinLive.Text": [
+  "Leave live stream in \"%1$@\" and join the one in \"%2$@\"?"
+ ],
+ "Call.Confirm.Discard.Voice.JoinLive.Text": [
+  "Leave video chat in \"%1$@\" and join the live stream in \"%2$@\"?"
  ],
  "Call.EncryptedAlertText": [
   "If the emoji on %1$@'s screen are the same, this call is 100% secure."
@@ -1343,6 +1376,9 @@
  "KMetersAway2": [
   "%1$s km away"
  ],
+ "KMetersShort": [
+  "%1$s km"
+ ],
  "KeyboardShortcuts.Caption": [
   "Shortcuts shown for your platform."
  ],
@@ -1520,6 +1556,9 @@
  "MetersAway2": [
   "%1$s m away"
  ],
+ "MetersShort": [
+  "%1$s m"
+ ],
  "MilesAway": [
   "%1$s mi away"
  ],
@@ -1607,6 +1646,9 @@
  "OpenChat": [
   "Open Chat"
  ],
+ "PaidMedia.PriceRemoved": [
+  "Only photos and videos, up to %d in a post, can be paid. The price was removed."
+ ],
  "PaidMessage.RemoveFeeRefund": [
   "Refund the %d already paid"
  ],
@@ -1643,6 +1685,9 @@
  ],
  "Pause": [
   "Pause"
+ ],
+ "PaymentCancelled": [
+  "The payment was canceled."
  ],
  "PaymentShippingCountry": [
   "Country"
@@ -1761,6 +1806,30 @@
  ],
  "PremiumBusinessIntro.SearchKeywords": [
   "intro, start page, greeting, empty chat, sticker, business"
+ ],
+ "PremiumPreviewAIEditor": [
+  "AI Tools"
+ ],
+ "PremiumPreviewAIEditorDescription": [
+  "Transform your messages and entire chats in your preferred style and language."
+ ],
+ "PremiumPreviewEffects": [
+  "Message Effects"
+ ],
+ "PremiumPreviewEffectsDescription": [
+  "Add over 500 animated effects to private messages."
+ ],
+ "PremiumPreviewRichEditor": [
+  "Rich Formatting"
+ ],
+ "PremiumPreviewRichEditorDescription": [
+  "Add headers, tables, lists, AI and inline media to messages."
+ ],
+ "PremiumPreviewTodo": [
+  "Checklists"
+ ],
+ "PremiumPreviewTodoDescription": [
+  "Plan, assign, and complete tasks – seamlessly and efficiently."
  ],
  "PremiumStickersShort": [
   "Premium"
@@ -1955,6 +2024,12 @@
  "SavedViewAsMessages": [
   "View as Messages"
  ],
+ "ScheduledMessages.BotActionUnavailable": [
+  "This action will become available after the message is published."
+ ],
+ "ScheduledMessages.PollUnavailable": [
+  "Voting will become available after the message is published."
+ ],
  "Search.Empty": [
   "There were no results for \"**%@**\". Try a new search."
  ],
@@ -2075,6 +2150,9 @@
  "StarGiftLimitedSold": [
   "%d sold"
  ],
+ "StarGiftOffer.ExpiredFullOutgoing": [
+  "**%1$s's** offer has expired. **%2$s** for **%3$s**"
+ ],
  "StarGiftRarityRare": [
   "rare"
  ],
@@ -2109,11 +2187,23 @@
  "StarGiftShare": [
   "share"
  ],
+ "StarGiftTransferPriceChangedText": [
+  "The price of this transfer has changed and now is **%s**. Do you still want to pay for it?"
+ ],
+ "StarGiftUpgradePriceChangedText": [
+  "The price of this upgrade has changed and now is **%s**. Do you still want to pay for it?"
+ ],
  "StarGiftVisibleHintLink": [
   "View >"
  ],
  "StarGiftWearStopped": [
   "You stopped wearing **%s**."
+ ],
+ "Stars.Subscribe.BotDescription": [
+  "Do you want to subscribe to **%1$s** in **%2$s** for **%3$s** per month?"
+ ],
+ "Stars.Subscribe.BusinessDescription": [
+  "Do you want to subscribe to **%1$s** from **%2$s** for **%3$s** per month?"
  ],
  "Stars.Subscription.CancelCaption": [
   "If you cancel now, you can still access your subscription until %s"
@@ -2233,11 +2323,41 @@
  "SuggestStickersNone": [
   "None"
  ],
+ "SuggestedPosts.AgreementReached.WillReceiveTON": [
+  "%s %s will receive the **Grams** once the post has been live for **%d** hours"
+ ],
  "SuggestedPosts.ApprovedAPost": [
   "%s approved the post"
  ],
+ "SuggestedPosts.DeletePaid.Confirm": [
+  "Delete Anyway"
+ ],
+ "SuggestedPosts.DeletePaid.TextStars": [
+  "You won't receive **Stars** for the post if you delete it now. The post must remain visible for at least **%s** after it was published."
+ ],
+ "SuggestedPosts.DeletePaid.TextTON": [
+  "You won't receive **Grams** for the post if you delete it now. The post must remain visible for at least **%s** after it was published."
+ ],
+ "SuggestedPosts.DeletePaid.TitleStars": [
+  "Stars will be lost"
+ ],
+ "SuggestedPosts.DeletePaid.TitleTON": [
+  "Grams will be lost"
+ ],
+ "SuggestedPosts.GenericRefundByDeletion": [
+  "The payment was returned because the post was deleted too early"
+ ],
+ "SuggestedPosts.GenericRefundByPayer": [
+  "The post was deleted because the payer requested a refund"
+ ],
  "SuggestedPosts.PublishingTime.ChooseTime": [
   "Publish %s"
+ ],
+ "SuggestedPosts.RefundByDeletion": [
+  "The payment was returned to %s because the post was deleted too early"
+ ],
+ "SuggestedPosts.RefundByPayer": [
+  "The post was deleted because %s requested a refund"
  ],
  "SuggestedPosts.SuggestedAPostTopInfoSubtitle.TimeOnly": [
   "Publish %s"
@@ -2318,6 +2438,9 @@
  "UserInfo.SuggestedPhotoUpdate": [
   "Update Profile Photo"
  ],
+ "UserRestrictionsNoCreateTopics": [
+  "can't create topics"
+ ],
  "UserRestrictionsNoInviteUsers": [
   "can't add users"
  ],
@@ -2341,6 +2464,9 @@
  ],
  "VerificationCodesBotDescription": [
   "Third-party services, like websites and stores, can send verification codes to your phone number via Telegram instead of SMS. Such codes will appear in this chat.If you didn't request any codes – don't worry! Most likely, someone made a mistake when entering their number."
+ ],
+ "Verified.User": [
+  "This user was verified by Telegram."
  ],
  "Video.Subtitles": [
   "Automatic subtitles"
