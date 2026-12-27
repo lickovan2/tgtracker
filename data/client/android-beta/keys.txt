@@ -261,8 +261,6 @@ base_amount
 base_currency
 base_lang_code
 base_lang_pack_version
-base_max_amount
-base_min_amount
 base_theme
 battery_low
 bday_check
@@ -401,7 +399,6 @@ button_color
 button_id
 button_text
 button_text_color
-buy_allowed
 buyer_refund
 by_location
 by_me
@@ -701,9 +698,6 @@ credentials_title
 crypto_amount
 crypto_currencies
 crypto_currency
-crypto_max_amount
-crypto_min_amount
-crypto_price
 current_algo
 current_balance
 current_level_boosts
@@ -1025,7 +1019,6 @@ external_payment_dialog_result_receiver
 external_primary
 external_surround_sound_enabled
 extra_currency
-extra_fee_amount
 extra_force_call
 extra_package_uid
 extra_pkgname
@@ -1045,9 +1038,10 @@ feature_usage_last_report_time
 feature_usage_package_name
 feature_usage_sdk_version
 featured_hidden
-fee_amount
 fee_bps
 feed_events
+feed_translations_mode_nopremium
+feed_translations_neighbors_nopremium
 few_value
 fgcolor_macro
 file_download_requested
@@ -1313,7 +1307,6 @@ has_my_invites
 has_password
 has_preview_medias
 has_recovery
-has_saved_credentials
 has_scheduled
 has_secure_values
 has_settings
@@ -1473,6 +1466,7 @@ jlatexmathcumsup_macro
 jlmv_background
 jlmv_latex
 jni_zero
+job_id
 join_as
 join_date_asc
 join_muted
@@ -1820,7 +1814,6 @@ need_debug
 need_rating
 need_remove_previous_same_chat_activity
 need_zip
-network_fee_amount
 network_mcc_mnc
 new_algo
 new_banned_rights
@@ -2317,6 +2310,7 @@ raw_id
 reaction_mentions
 reaction_mentions_topics
 reaction_on_double_tap
+reaction_peer
 reactions_are_possible
 reactions_as_tags
 reactions_by_emotion_graph

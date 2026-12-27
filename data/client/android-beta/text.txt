@@ -1405,6 +1405,9 @@
 , zone:
 ,collectForDebugExpiryTimeMillis:
 ,collectForDebugStartTimeMillis:
+- Consider specifying Compaction.AUTO instead of Compaction.NUMERIC
+- Consider specifying Compaction.AUTO instead of Compaction.TEXT
+- Consider specifying EncodeHintType.PDF417_AUTO_ECI and/or EncodeTypeHint.CHARACTER_SET
 - DecoderConfigDescr1 read:
 - DecoderConfigDescr2 read:
 - ESDescriptor1 read:
@@ -2119,6 +2122,7 @@ Bitmap queued but no timestamps provided.
 Bits size does not equal capacity
 Black Metal
 Block ID too large
+Block length exceeds field size
 Blocking call was interrupted due to parent cancellation
 Bluetooth SCO state updated:
 Body Main
@@ -2578,8 +2582,6 @@ ConnectionService onDisconnect
 ConnectionService onStateChanged
 Connectivity change received registered
 Connectivity changed. Starting background sync.
-Consider specifying Compaction.AUTO instead of Compaction.TEXT
-Consider specifying EncodeHintType.PDF417_AUTO_ECI and/or EncodeTypeHint.CHARACTER_SET
 Considering local module
 Constructor or field is not accessible:
 Consuming purchase with token:
@@ -2856,6 +2858,7 @@ Data to large for user specified layer
 Data too big
 Data too big for any version
 Data too big for requested version
+Data too big for version
 Data too large for an Aztec code
 Data too short to be an ID3 tag
 DataStore running in process
@@ -3042,7 +3045,6 @@ Divide by 0
 Division algorithm failed to reduce polynomial? r:
 Divisor and dividend must be integer numbers
 Divisor must not be 0
-DnsAsyncTask #
 Do Not Force Forum Tabs
 Do mutate preferences once returned to DataStore.
 Do not call dispatchConfigurationChanged() on host. Host implements OnConfigurationChangedProvider and automatically dispatches configuration changes to fragments.
@@ -3222,6 +3224,7 @@ Error encoding AuthenticatorAttestationResponse to JSON object
 Error encoding AuthenticatorErrorResponse to JSON object
 Error encoding PublicKeyCredential to JSON object
 Error encoding UvmEntries to JSON object
+Error evaluator degree is not less than error locator degree
 Error extracting the date
 Error extracting the time substring: %s
 Error failed to fetch the remote configs:
@@ -3713,6 +3716,7 @@ Field '
 Field has no @Protobuf config
 Field is not accessible:
 Field must have a fixed set of values:
+Field size must be a power of 2 >= 2:
 Fields
 File
 File extension for file:
@@ -4273,11 +4277,13 @@ Invalid channel. Defaulting to CC1.
 Invalid character reference: %s
 Invalid closed caption MIME type provided: %s
 Invalid codec buffer range: offset=
+Invalid codeword value
 Invalid component registrar.
 Invalid compressed palette
 Invalid connect event ID
 Invalid crop size values. cropSize=
 Invalid data cell
+Invalid data value:
 Invalid date '
 Invalid date 'DayOfYear 366' as '
 Invalid date 'February 29' as '
@@ -4337,6 +4343,7 @@ Invalid length
 Invalid length in above macro
 Invalid magic
 Invalid map reference encoding
+Invalid margin:
 Invalid marker:
 Invalid mask pattern
 Invalid mask pattern:
@@ -4351,6 +4358,7 @@ Invalid native token array
 Invalid native token name table
 Invalid native token range
 Invalid number of entries for fontSize:
+Invalid number of error correction codewords
 Invalid or expired transaction
 Invalid output channel config (isOffload=
 Invalid output encoding (isOffload=
@@ -4615,6 +4623,7 @@ Manifest URL must use HTTPS and include a host
 Manifest domain does not match the connection request
 Map reference palette size mismatch
 Mapping file ID is:
+Margin too large:
 Marine Blue
 Mark is currently unsupported
 Mark not set
@@ -4808,6 +4817,9 @@ Native noise suppressor is already released
 Native token is outside its parent
 NavigationLayout added in non-activity context!
 Navy Blue
+Negative dimensions are not allowed:
+Negative margin is not allowed:
+Negative quiet zone is not allowed:
 Negative size:
 Negative text must be set and non-empty.
 Negative text must not be set if device credential authentication is allowed.
@@ -4965,7 +4977,6 @@ Nonexistent connection status for service config:
 Not Acceptable
 Not Found
 Not Implemented
-Not JSON
 Not Modified
 Not a JPEG:
 Not a binary PGM (P5), got:
@@ -5273,6 +5284,7 @@ PRAGMA user_version = 184
 PRAGMA user_version = 185
 PRAGMA user_version = 186
 PRAGMA user_version = 187
+PRAGMA user_version = 188
 PRAGMA user_version = 19
 PRAGMA user_version = 2
 PRAGMA user_version = 20
@@ -5465,6 +5477,7 @@ Please set your Project ID. A valid Firebase Project ID is required to communica
 Points are coincident
 Points are too far apart
 Polsk Punk
+Polynomial 0x
 Porn Groove
 Portuguese (Brazil)
 Português (Brasil)
@@ -5563,6 +5576,7 @@ Querying owned items, item type:
 Querying product details is not supported.
 Queue size:
 Queueing
+Quiet zone too large:
 Quitting render thread.
 REPLACE INTO
 RLottieDrawable nativePtr == 0
@@ -5597,11 +5611,11 @@ Received InstanceID error
 Received a Queue Reordered message with an empty reordered items IDs list.
 Received a null purchase data.
 Received call in update:
+Received data length exceeds field maximum
 Received duplicate message:
 Received event of unsupported encoding
 Received event with track-conversion=false. Do not set user property
 Received event with track-conversion=true. Setting user property and reengagement event
-Received legacy TL_updateTranscribeAudio update
 Received message with unknown type:
 Received null app settings at app startup. Cannot send cached reports
 Received null app settings, cannot send reports at crash time.
@@ -8716,7 +8730,6 @@ https://twitter.com/
 https://twitter.com/hashtag/
 https://usher.ttvnw.net/api/channel/hls/
 https://web.telegram.org/
-https://www.google.com/resolve?name=
 https://www.google.com/search?q=
 https://www.googleapis.com/auth/games
 https://www.googleapis.com/auth/games_lite
@@ -8889,6 +8902,7 @@ is not found.
 is not in the range -18 to 18
 is not in the range -59 to 59
 is not logged in
+is not primitive for GF(
 is not supported
 is not supported. Falling back to OpenGl tone mapping.
 is not valid for month
@@ -10490,7 +10504,7 @@ title=? AND account_type=? AND account_name=?
 tlang=
 tmpDetached
 to
-to 187, db size
+to 188, db size
 to Long
 to a ByteString threw an IOException (should never happen).
 to a byte array threw an IOException (should never happen).
