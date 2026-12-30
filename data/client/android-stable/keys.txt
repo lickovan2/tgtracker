@@ -29,6 +29,7 @@ actions_graph
 activate_animation
 activated_count
 active_date
+active_provider
 active_subscription_count
 active_time_in_view_ms
 active_until_date
@@ -104,7 +105,6 @@ anchor_msg_id
 anchor_public_key
 android_active_animated
 android_animated
-android_audio_recorder_v2_disabled
 android_call_audio_device
 android_check_reset_langpack
 android_collect_device_stats
@@ -166,6 +166,8 @@ asr_local_premium
 asr_paragraphs
 asr_show_detected
 asr_video_captions
+asr_video_captions_explicit
+assigned_to
 atop_macro
 atopwithdelims_macro
 attach_bot
@@ -184,7 +186,6 @@ auction_start_date
 audio_id
 audio_preload_next
 audio_recorder_noise_suppression
-audio_recorder_v2_enabled
 audio_source
 audio_unused
 auth_api_credentials_authorize
@@ -201,6 +202,7 @@ author_id
 author_photo_id
 authorization_autoconfirm_period
 authorization_ttl_days
+auto_code_entry
 auto_delete
 auto_init
 auto_setting_from
@@ -259,8 +261,6 @@ base_amount
 base_currency
 base_lang_code
 base_lang_pack_version
-base_max_amount
-base_min_amount
 base_theme
 battery_low
 bday_check
@@ -315,6 +315,7 @@ boosts_unrestrict
 bot_active_users
 bot_additional_usernames_limit
 bot_admin_rights
+bot_allowed
 bot_allowed_suffixes
 bot_attach_menu
 bot_broadcast_admin_rights
@@ -365,6 +366,8 @@ bots_guestchat
 bots_inline
 bots_pm
 bottom_bar_bg_color
+bound_missing
+bound_ready
 brace_macro
 brack_macro
 broadcast_id
@@ -381,6 +384,7 @@ business_bot_manage_url
 business_bot_paused
 business_bots
 business_chat_links_limit
+business_connection_id
 business_greeting_message
 business_hours
 business_intro
@@ -394,7 +398,6 @@ button_color
 button_id
 button_text
 button_text_color
-buy_allowed
 buyer_refund
 by_location
 by_me
@@ -478,6 +481,7 @@ caption_length_limit_default
 caption_length_limit_premium
 caption_length_max
 caption_limit
+card_layer239
 carrier_auth
 cast_media_notification
 category_ids
@@ -554,6 +558,7 @@ chats_draft
 chats_message
 chats_name
 chatthemeconfig_emoji
+check_date
 check_duration_ms
 check_limit
 choose_brackets
@@ -565,6 +570,8 @@ chroma_sample_loc_type_bottom_field
 chroma_sample_loc_type_top_field
 classes_to_restore
 clear_draft
+cleared_auto
+cleared_tap
 client_data
 client_date
 client_id
@@ -633,6 +640,7 @@ community_bot_peers_limit
 community_id
 community_peers_limit
 compare_sound
+compare_stories
 completed_by
 compute_ph
 conf_win_bottom_offset
@@ -649,6 +657,7 @@ cong_macro
 connected_bots
 connection_id
 connectionless_client_record_id
+constructor_layer238
 consumer_package
 contact_id
 contact_note_length_limit
@@ -683,9 +692,6 @@ credentials_title
 crypto_amount
 crypto_currencies
 crypto_currency
-crypto_max_amount
-crypto_min_amount
-crypto_price
 current_algo
 current_balance
 current_level_boosts
@@ -704,15 +710,18 @@ custom_pending_suggestion
 custom_prompt
 cxless_caf_control
 cxless_client_minimal
+daily_profit
 daily_revenue_per_user
 dapp_client_id
 dapp_name
 dark_accent_color
 dark_colors
+data_default
 data_gasless
 data_hash
 data_normal
 date_active
+date_connected
 date_created
 date_modified
 day_of_week
@@ -809,6 +818,7 @@ dialogs_hint
 dict_glow_day2_contrast
 dict_glow_day2_preset
 diff_text
+different_subscription
 digital_credential_payload
 direct_share
 disable_sharing_learn
@@ -826,6 +836,7 @@ dismissed_suggestions
 display_author
 display_close_button
 display_gifts_button
+display_metadata
 display_name
 display_url
 displaystyle_macro
@@ -841,7 +852,6 @@ dotminus_macro
 double_limits
 doublebox_macro
 download_queue
-download_speed
 downloading_documents
 drag_aborted
 driver_license
@@ -853,6 +863,7 @@ dstrok_macro
 dual_available
 duration_months
 duration_ms
+earned_total
 edge_color
 edit_bio
 edit_date
@@ -869,6 +880,7 @@ edited_at
 effect_animation
 effect_animation_id
 effect_sticker_id
+effort_supported
 email_pattern
 email_requested
 email_to_provider
@@ -950,8 +962,8 @@ exchange_id
 exclude_archive
 exclude_archived
 exclude_featured
+exclude_hosted
 exclude_muted
-exclude_new_messages
 exclude_peers
 exclude_pinned
 exclude_read
@@ -968,6 +980,7 @@ existing_chats
 exit_code
 exp_month
 exp_year
+expanded_view
 expected_amount
 expiration_month
 expiration_year
@@ -976,7 +989,6 @@ expires_at
 expires_date
 expiry_date
 explicit_content
-export_card
 export_group_urls
 export_private_urls
 export_regex
@@ -994,7 +1006,6 @@ external_payment_dialog_result_receiver
 external_primary
 external_surround_sound_enabled
 extra_currency
-extra_fee_amount
 extra_force_call
 extra_package_uid
 extra_pkgname
@@ -1014,9 +1025,10 @@ feature_usage_last_report_time
 feature_usage_package_name
 feature_usage_sdk_version
 featured_hidden
-fee_amount
 fee_bps
 feed_events
+feed_translations_mode_nopremium
+feed_translations_neighbors_nopremium
 few_value
 fgcolor_macro
 file_download_requested
@@ -1277,7 +1289,6 @@ has_my_invites
 has_password
 has_preview_medias
 has_recovery
-has_saved_credentials
 has_scheduled
 has_secure_values
 has_settings
@@ -1355,7 +1366,6 @@ inapp_exceptions
 inapp_update_check_delay
 inbox_date
 include_address_book
-include_hidden
 include_peers
 include_upgrade
 includegraphics_macro
@@ -1402,8 +1412,9 @@ invite_users
 inviter_id
 invites_count
 invoice_closed
-invoice_media
 invoice_slug
+ios_auth_status
+ios_hint
 ios_push_secret
 ios_sound
 ios_token
@@ -1411,6 +1422,7 @@ ip_address
 is_active
 is_admin
 is_app
+is_assigned_to_my_wallet
 is_copy
 is_fullscreen
 is_fully_rolled_out
@@ -1468,8 +1480,10 @@ key_from_ecdh
 key_from_public_key
 key_generate_temporary_private_key
 key_hash
+key_last4
 key_sheet_other
 key_to_public_key
+key_url
 key_use_count_in
 key_use_count_out
 kicked_by
@@ -1492,6 +1506,7 @@ last_call_time
 last_checked
 last_gift_num
 last_gift_slug
+last_message
 last_message_date
 last_msg_date
 last_msg_id
@@ -1505,6 +1520,7 @@ last_sale_price
 last_seen
 last_selected_mute_until_time
 last_selected_mute_until_time2
+last_seq
 last_server_outcome
 last_session_id
 last_space_check
@@ -1603,10 +1619,13 @@ manifest_url
 many_value
 map_state
 marino_f
+market_search_collections
+market_search_recent
 mask_coords
 match_code
 match_codes
 match_codes_first
+matched_subscription_id
 mathbf_macro
 mathbin_macro
 mathclose_macro
@@ -1709,9 +1728,12 @@ missing_balance
 missing_invitees
 missing_peers
 ml_sdk_instance_id
+model_name
+models_searchable
 module_flag_control
 monoforum_peer_id
 monthly_amount
+monthly_profit
 monthly_sent_sms
 more_upload
 motion_vectors_over_pic_boundaries_flag
@@ -1774,7 +1796,7 @@ need_debug
 need_rating
 need_remove_previous_same_chat_activity
 need_zip
-network_fee_amount
+network_mcc_mnc
 new_algo
 new_banned_rights
 new_chats
@@ -1807,6 +1829,9 @@ newcommand_macro
 newenvironment_macro
 news_expanded
 news_feed
+news_for_you_offset
+news_for_you_post
+news_for_you_viewed
 news_interests_cache
 news_pinch
 news_pinch_done
@@ -1816,6 +1841,7 @@ news_src_archive_answered
 news_src_folders_answered
 news_tr_answered
 news_translate
+next_check
 next_level_boosts
 next_level_stars
 next_media_on_tap
@@ -1839,6 +1865,7 @@ no_muted
 no_otp
 no_otp_paid
 no_pending_since
+no_subscription
 no_webpage
 noforwards_my_enabled
 noforwards_peer_enabled
@@ -1849,6 +1876,7 @@ noncontact_peers_paid_stars
 nopaid_messages_exception
 normal_macro
 nosound_video
+not_started
 notification_data
 notification_type
 notifications_disabled
@@ -1863,6 +1891,8 @@ num_positive_pics
 num_reorder_frames
 num_short_term_ref_pic_sets
 num_units_in_tick
+number_matches
+number_readable
 oauth_request
 oauth_result_confirmed
 oauth_result_failed
@@ -2016,11 +2046,13 @@ pending_reset_date
 pending_suggestions
 pending_tasks
 pending_ton
-pending_updates_count
 per_user_remains
 per_user_stars
 per_user_total
 period_options
+permission_missing
+permission_prompted
+permission_result
 personal_channel_id
 personal_channel_message
 personal_details
@@ -2137,7 +2169,6 @@ prepared_message_sent
 preparing_results
 prescript_macro
 presentation_paused
-prev_app_version
 prev_banned_rights
 prev_invite
 prev_message
@@ -2148,6 +2179,8 @@ prev_stake
 prev_stickerset
 prev_topic
 prev_value
+price_asc
+price_desc
 priority_channel
 priority_group
 priority_messages
@@ -2193,6 +2226,7 @@ psa_message
 psa_type
 pt_br
 pts_count
+pts_limit
 pts_total_limit
 public_data
 public_data_hash
@@ -2214,6 +2248,7 @@ qr_brush_light
 qr_emoji
 qr_login_camera
 qr_text_received
+qts_limit
 quad_macro
 quality_options
 queries_json
@@ -2252,6 +2287,7 @@ raw_id
 reaction_mentions
 reaction_mentions_topics
 reaction_on_double_tap
+reaction_peer
 reactions_are_possible
 reactions_as_tags
 reactions_by_emotion_graph
@@ -2302,7 +2338,6 @@ recoveryview_code
 recoveryview_params
 recoveryview_word
 recurring_init
-recurring_init_charge
 recurring_used
 reflectbox_macro
 refract_index
@@ -2426,6 +2461,7 @@ round_end_close
 round_message
 round_video_camera_resolution
 round_video_composition
+round_video_effects_enabled
 round_video_frame_rate
 round_video_last_camera
 round_video_output_resolution
@@ -2615,11 +2651,29 @@ signature_profiles
 signatures_enabled
 silent_local
 silent_remote
+sim_bind
 sim_bind_diagnostics
+sim_bind_enabled
+sim_bind_native
+sim_bind_phone_prefixes
 sim_bind_primary
+sim_bind_prompt_interval
 sim_changed
+sim_check_required
 sim_present
 sim_state
+sim_status
+simb_anchor
+simb_corr
+simb_frozen
+simb_last_report
+simb_next_check_done
+simb_outbox
+simb_outcome
+simb_prompted
+simb_seq
+simb_state
+simb_state_time
 simbind_diag
 simcolon_macro
 simcoloncolon_macro
@@ -2687,6 +2741,7 @@ stackbin_macro
 stackrel_macro
 stake_all
 stake_ton_amount
+staked_balance
 stargift_auction_bid
 stargift_drop_original_details
 stargift_prepaid_upgrade
@@ -2703,6 +2758,7 @@ stargifts_craft_minted_first_source
 stargifts_fixed_sale_enabled
 stargifts_fragment_resale_enabled
 stargifts_merged_resale_collections_limit
+stargifts_merged_resale_enabled
 stargifts_message_length_max
 stargifts_pinned_to_top_limit
 stargifts_stars_resale
@@ -2807,6 +2863,7 @@ stories_other_sound
 stories_pinned_available
 stories_pinned_to_top_count_max
 stories_posting
+stories_preload
 stories_sent_monthly_limit_default
 stories_sent_monthly_limit_premium
 stories_sent_weekly_limit_default
@@ -2843,6 +2900,7 @@ street_line2
 strings_count
 stripped_thumb
 strong_intra_smoothing_enabled_flag
+strong_primary
 sub_chain_id
 sub_extend
 subscribers_only
@@ -2875,7 +2933,6 @@ suggested_name
 suggested_post
 suggested_tip_amounts
 suggested_username
-suggestions_allowed
 summarize_limit
 summary_from_language
 support_context_feature_id
@@ -2948,7 +3005,6 @@ telephony_subscription_service
 temperature_c
 temporary_registration
 terms_of_service
-terms_of_use
 terms_url
 test_mode
 tex_mat
@@ -2977,6 +3033,7 @@ theme_settings
 thing_proto
 third_background_color
 this_dc
+this_port_only
 thousands_sep
 thumb_dc_id
 thumb_document_id
@@ -3071,9 +3128,11 @@ transcribe_audio_trial_cooldown_until
 transcribe_audio_trial_duration_max
 transcribe_audio_trial_weekly_number
 transcription_id
+transcription_timestamps
 transfer_and_upgrade_gifts
 transfer_characteristics
 transfer_stars
+transformer_surface_asset
 translate_button
 translate_button_restricted_languages
 translate_button_restricted_languages_changed
@@ -3121,6 +3180,7 @@ underset_macro
 undertilde_macro
 undo_background
 unknown_number
+unlisted_count
 unmuted_video_count
 unmuted_video_limit
 unofficial_security_risk
@@ -3157,7 +3217,6 @@ upload_max_fileparts_premium
 upload_premium_speedup_download
 upload_premium_speedup_notify_period
 upload_premium_speedup_upload
-upload_speed
 uptime_ms
 url_auth_domains
 url_encoded_fmt_stream_map
@@ -3183,6 +3242,7 @@ user_phones_v7
 user_query
 user_settings
 user_state
+username_bot_payments
 username_requested
 users_data
 users_only
@@ -3197,6 +3257,7 @@ value_currency
 value_hashes
 value_is_average
 value_usd_amount
+value_week_ago_usd_amount
 vcard_first_name
 vcard_last_name
 vcard_phone
@@ -3209,6 +3270,7 @@ verifier_settings
 verify_age_bot_username
 verify_age_country
 verify_age_min
+verify_shown
 vertical_accuracy
 via_bot_id
 via_bot_name
@@ -3263,6 +3325,9 @@ views_graph
 views_per_post
 views_per_story
 visibility_changed
+vm_flash_level
+vm_last_shape
+voice_field_save_text
 voice_messages_forbidden
 voice_msg_ids
 voice_to_text
