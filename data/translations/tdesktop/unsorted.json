@@ -1094,6 +1094,100 @@
  "lng_age_verify_title": [
   "Age Verification"
  ],
+ "lng_agent_add_another": [
+  "Add Another Provider"
+ ],
+ "lng_agent_add_key": [
+  "Add Your AI API key"
+ ],
+ "lng_agent_add_key_about": [
+  "This chatbot works only if you have an active subscription for an AI service."
+ ],
+ "lng_agent_choose_model": [
+  "Choose model"
+ ],
+ "lng_agent_connect_button": [
+  "Connect {title}"
+ ],
+ "lng_agent_connect_title": [
+  "Connect API Key"
+ ],
+ "lng_agent_connected_text": [
+  "You can now use {bot}."
+ ],
+ "lng_agent_connected_title": [
+  "{title} connected!"
+ ],
+ "lng_agent_connecting": [
+  "Connecting…"
+ ],
+ "lng_agent_delete_hint": [
+  "Right-click a provider to delete it."
+ ],
+ "lng_agent_effort_expert": [
+  "Expert"
+ ],
+ "lng_agent_effort_fast": [
+  "Fast"
+ ],
+ "lng_agent_effort_invalid": [
+  "This effort is not available for the model."
+ ],
+ "lng_agent_effort_medium": [
+  "Medium"
+ ],
+ "lng_agent_effort_title": [
+  "Effort"
+ ],
+ "lng_agent_effort_ultra": [
+  "Ultra"
+ ],
+ "lng_agent_key_about": [
+  "Get your API key or API token in {link}."
+ ],
+ "lng_agent_key_about_link": [
+  "your AI provider's settings"
+ ],
+ "lng_agent_key_invalid": [
+  "Invalid API key"
+ ],
+ "lng_agent_key_label": [
+  "API key"
+ ],
+ "lng_agent_key_missing": [
+  "Connect an API key for this provider first."
+ ],
+ "lng_agent_key_placeholder": [
+  "Paste your {vendor} API key"
+ ],
+ "lng_agent_key_title": [
+  "API Key"
+ ],
+ "lng_agent_model_invalid": [
+  "This model is not available. Choose another one."
+ ],
+ "lng_agent_model_status": [
+  "{model} · {effort}"
+ ],
+ "lng_agent_models_search": [
+  "Search models"
+ ],
+ "lng_agent_models_search_count": [
+  "Search {count} model",
+  "Search {count} models"
+ ],
+ "lng_agent_provider_about": [
+  "Select the AI provider you have an account with."
+ ],
+ "lng_agent_provider_invalid": [
+  "This AI provider is not available."
+ ],
+ "lng_agent_provider_title": [
+  "Provider"
+ ],
+ "lng_agent_provider_unavailable": [
+  "{title} did not respond. Try again later."
+ ],
  "lng_ai_compose_auto_rewrite_off": [
   "Auto-Rewrite is OFF"
  ],
@@ -1238,6 +1332,9 @@
  "lng_attach": [
   "Add attachment"
  ],
+ "lng_attach_replace_gif": [
+  "Replace with GIF"
+ ],
  "lng_auction_bar_active_many": [
   "{count} Active Auction",
   "{count} Active Auctions"
@@ -1352,6 +1449,9 @@
  ],
  "lng_audio_transcribe_long": [
   "This voice message is too long."
+ ],
+ "lng_audio_transcribe_show": [
+  "Show transcript"
  ],
  "lng_away_limit_reached": [
   "You have too many quick replies. Remove one to add an away message."
@@ -1493,6 +1593,9 @@
  "lng_bot_commands_start": [
   "Bot commands start"
  ],
+ "lng_bot_continue_thread": [
+  "Continue last thread"
+ ],
  "lng_bot_copy_text_tooltip": [
   "Copy to Clipboard: {text}"
  ],
@@ -1528,6 +1631,9 @@
  ],
  "lng_bot_earn_total": [
   "Total lifetime proceeds"
+ ],
+ "lng_bot_emoji_status_access_granted": [
+  "{bot} can now change your emoji status."
  ],
  "lng_bot_info_about": [
   "About"
@@ -1770,6 +1876,9 @@
  ],
  "lng_bot_menu_not_supported": [
   "This bot can't be added to the attachment menu."
+ ],
+ "lng_bot_off_thread_messages": [
+  "Off-thread messages"
  ],
  "lng_bot_remove_from_menu_sure": [
   "Remove {bot} from the attachment menu?"
@@ -2728,6 +2837,9 @@
   "Clear the history of {count} selected chat for yourself? This cannot be undone.",
   "Clear the history of {count} selected chats for yourself? This cannot be undone."
  ],
+ "lng_dialogs_delete_for_all": [
+  "Delete for everyone where possible"
+ ],
  "lng_dialogs_delete_leave_sure": [
   "Delete and leave {count} selected chat? This cannot be undone.",
   "Delete {count} selected chats and leave the selected groups and channels? This cannot be undone."
@@ -2742,6 +2854,9 @@
  "lng_dialogs_selected": [
   "{count} chat selected",
   "{count} chats selected"
+ ],
+ "lng_dialogs_stop_bots": [
+  "Stop and block selected bots"
  ],
  "lng_dialogs_suggestions_credits_sub_low_about": [
   "Insufficient funds to cover your subscription."
@@ -2925,6 +3040,9 @@
  "lng_edit_privacy_voices_never_title": [
   "Never Allow"
  ],
+ "lng_edit_video_editor_hint": [
+  "Left-click on the video to edit."
+ ],
  "lng_edited_at": [
   "edited at {time}"
  ],
@@ -2981,6 +3099,9 @@
  ],
  "lng_enable_sharing_toast": [
   "Sharing enabled for this chat."
+ ],
+ "lng_ephemeral_command_single_message": [
+  "You can send only one file with this command."
  ],
  "lng_ephemeral_reply_single_message": [
   "You can send only one message in reply to this message."
@@ -3322,8 +3443,14 @@
  "lng_gift_craft_failed": [
   "Crafting failed. Gifts consumed :("
  ],
+ "lng_gift_craft_prepare_failed": [
+  "Could not prepare the gifts from your wallet. Nothing was crafted."
+ ],
  "lng_gift_craft_purchasing": [
   "Purchase in progress..."
+ ],
+ "lng_gift_craft_return_failed": [
+  "Could not move the crafted gift to your wallet."
  ],
  "lng_gift_craft_search_none": [
   "Could not find other gifts from this collection."
@@ -3336,6 +3463,13 @@
  ],
  "lng_gift_craft_unavailable": [
   "Crafting unavailable"
+ ],
+ "lng_gift_craft_wallet_move": [
+  "{count} gift from your wallet will move to My Gifts.",
+  "{count} gifts from your wallet will move to My Gifts."
+ ],
+ "lng_gift_craft_wallet_return": [
+  "We'll try to move the crafted gift back to your wallet."
  ],
  "lng_gift_craft_when": [
   "This gift will become available for crafting on {date} at {time}."
@@ -3366,6 +3500,101 @@
  ],
  "lng_gift_link_pending_toast": [
   "Only the recipient can see the link."
+ ],
+ "lng_gift_market_backdrops_title": [
+  "Backdrops"
+ ],
+ "lng_gift_market_choose_recipient": [
+  "Choose Recipient"
+ ],
+ "lng_gift_market_collection": [
+  "Collection"
+ ],
+ "lng_gift_market_collections": [
+  "{count} Collection",
+  "{count} Collections"
+ ],
+ "lng_gift_market_collections_limit": [
+  "You can select up to {count} collection.",
+  "You can select up to {count} collections."
+ ],
+ "lng_gift_market_collections_title": [
+  "Collections"
+ ],
+ "lng_gift_market_crafted_count": [
+  "{count} model",
+  "{count} models"
+ ],
+ "lng_gift_market_filter_by": [
+  "Filter Gift Market by {name}"
+ ],
+ "lng_gift_market_filter_reset": [
+  "Reset"
+ ],
+ "lng_gift_market_filter_show": [
+  "Show Results"
+ ],
+ "lng_gift_market_models_title": [
+  "Models"
+ ],
+ "lng_gift_market_my_money": [
+  "My Money"
+ ],
+ "lng_gift_market_no_matches": [
+  "No Matching Gifts"
+ ],
+ "lng_gift_market_search": [
+  "Search collectibles"
+ ],
+ "lng_gift_market_search_backdrops": [
+  "Search backdrops"
+ ],
+ "lng_gift_market_search_models": [
+  "Search models"
+ ],
+ "lng_gift_market_search_symbols": [
+  "Search symbols"
+ ],
+ "lng_gift_market_select_crafted": [
+  "Select all crafted models"
+ ],
+ "lng_gift_market_send_as_gift": [
+  "Send as a Gift"
+ ],
+ "lng_gift_market_sent_text": [
+  "{gift} is on its way to {user}."
+ ],
+ "lng_gift_market_sent_title": [
+  "Gift sent"
+ ],
+ "lng_gift_market_stars_only": [
+  "Show listings for stars only"
+ ],
+ "lng_gift_market_symbols_title": [
+  "Symbols"
+ ],
+ "lng_gift_market_unlisted": [
+  "{count} such gift exists, but it’s not for sale.",
+  "{count} such gifts exist, but they’re not for sale."
+ ],
+ "lng_gift_market_unlisted_more": [
+  "{count} more such gift exists, but it’s not for sale.",
+  "{count} more such gifts exist, but they’re not for sale."
+ ],
+ "lng_gift_market_unlisted_no_offers": [
+  "Not available for offers"
+ ],
+ "lng_gift_market_unlisted_offers": [
+  "Available for offers"
+ ],
+ "lng_gift_market_unlisted_title": [
+  "Not for Sale"
+ ],
+ "lng_gift_market_unlisted_unavailable": [
+  "Can’t show matching gifts for this search."
+ ],
+ "lng_gift_market_unlisted_view": [
+  "View Anyway {arrow}"
  ],
  "lng_gift_offer_higher": [
   "The price of this offer is {percent} higher than the average price for {name}."
@@ -4185,11 +4414,20 @@
  "lng_manage_peer_make_private_hide_link": [
   "Your channel's public link {link} will be deactivated. Continue?"
  ],
+ "lng_manage_peer_make_private_hide_link_group": [
+  "Your group's public link {link} will be deactivated. Continue?"
+ ],
  "lng_manage_peer_make_private_text": [
   "Your channel's public link {link} will be removed, and this username will become available to anyone. Continue?"
  ],
+ "lng_manage_peer_make_private_text_group": [
+  "Your group's public link {link} will be removed, and this username will become available to anyone. Continue?"
+ ],
  "lng_manage_peer_make_private_title": [
   "Make Channel Private?"
+ ],
+ "lng_manage_peer_make_private_title_group": [
+  "Make Group Private?"
  ],
  "lng_manage_peer_reactions_all": [
   "All reactions"
@@ -4448,6 +4686,9 @@
  ],
  "lng_news_interests_saved": [
   "Interests saved."
+ ],
+ "lng_news_new_posts": [
+  "New posts"
  ],
  "lng_news_now": [
   "now"
@@ -5414,6 +5655,24 @@
  "lng_record_lock_resume": [
   "Resume recording"
  ],
+ "lng_record_shape_circle": [
+  "Circle"
+ ],
+ "lng_record_shape_heart": [
+  "Heart"
+ ],
+ "lng_record_shape_hexagon": [
+  "Hexagon"
+ ],
+ "lng_record_shape_premium": [
+  "Subscribe to {link} to record video messages in other shapes."
+ ],
+ "lng_record_shape_premium_link": [
+  "Telegram Premium"
+ ],
+ "lng_record_shape_squircle": [
+  "Squircle"
+ ],
  "lng_record_video_problem": [
   "Could not start video recording. Please check your camera."
  ],
@@ -5881,6 +6140,12 @@
  "lng_settings_calls_privacy": [
   "Phone calls privacy"
  ],
+ "lng_settings_chat_style_bubbles": [
+  "Bubbles"
+ ],
+ "lng_settings_chat_style_plain": [
+  "Plain"
+ ],
  "lng_settings_clear_recent_stickers": [
   "Clear recent stickers"
  ],
@@ -5950,6 +6215,9 @@
  "lng_settings_faq_subtitle": [
   "FAQ"
  ],
+ "lng_settings_gift_market": [
+  "Gift Market"
+ ],
  "lng_settings_groups_invite_privacy": [
   "Groups and Channels invite settings"
  ],
@@ -5992,6 +6260,9 @@
  ],
  "lng_settings_peer_to_peer": [
   "Peer-to-Peer"
+ ],
+ "lng_settings_plain_mode": [
+  "Plain mode"
  ],
  "lng_settings_power_chat_userpics": [
   "Animated profile photos"
@@ -6086,6 +6357,12 @@
  "lng_shortcuts_add_another": [
   "Add another"
  ],
+ "lng_shortcuts_call_camera": [
+  "Turn camera on or off"
+ ],
+ "lng_shortcuts_call_microphone": [
+  "Mute or unmute microphone"
+ ],
  "lng_shortcuts_highlighted_message_menu": [
   "Open highlighted message menu"
  ],
@@ -6094,6 +6371,15 @@
  ],
  "lng_signed_author": [
   "Author: {user}"
+ ],
+ "lng_sim_lock_about": [
+  "Telegram is paused on this account until its SIM card is confirmed. Open Telegram on a phone with the SIM card for {phone} to continue."
+ ],
+ "lng_sim_lock_switch": [
+  "Switch account"
+ ],
+ "lng_sim_lock_title": [
+  "Confirm Your SIM"
  ],
  "lng_similar_channels_more": [
   "More Channels"
@@ -7260,6 +7546,122 @@
  "lng_unconfirmed_auth_title_bot": [
   "A bot just got access to your messages!"
  ],
+ "lng_undo_action": [
+  "Undo"
+ ],
+ "lng_undo_archived": [
+  "Chat archived"
+ ],
+ "lng_undo_archived_many": [
+  "{count} chat archived",
+  "{count} chats archived"
+ ],
+ "lng_undo_ban": [
+  "Ban applied"
+ ],
+ "lng_undo_channel_deleted": [
+  "Channel deleted"
+ ],
+ "lng_undo_channel_left": [
+  "You left the channel"
+ ],
+ "lng_undo_chat_deleted": [
+  "Chat deleted"
+ ],
+ "lng_undo_chat_link_deleted": [
+  "Chat link deleted"
+ ],
+ "lng_undo_chats_deleted": [
+  "{count} chat deleted",
+  "{count} chats deleted"
+ ],
+ "lng_undo_community_deleted": [
+  "Community deleted"
+ ],
+ "lng_undo_contacts_deleted": [
+  "{count} contact deleted",
+  "{count} contacts deleted"
+ ],
+ "lng_undo_dates_deleted": [
+  "Messages from {count} day deleted",
+  "Messages from {count} days deleted"
+ ],
+ "lng_undo_file_removed": [
+  "File removed"
+ ],
+ "lng_undo_folder_removed": [
+  "Folder {folder} removed"
+ ],
+ "lng_undo_group_deleted": [
+  "Group deleted"
+ ],
+ "lng_undo_group_left": [
+  "You left the group"
+ ],
+ "lng_undo_histories_cleared": [
+  "History cleared in {count} chat",
+  "History cleared in {count} chats"
+ ],
+ "lng_undo_history_cleared": [
+  "History cleared"
+ ],
+ "lng_undo_messages_deleted": [
+  "{count} message deleted",
+  "{count} messages deleted"
+ ],
+ "lng_undo_pack_archived": [
+  "**{name}** archived"
+ ],
+ "lng_undo_pack_removed": [
+  "**{name}** removed"
+ ],
+ "lng_undo_packs_archived": [
+  "{count} pack archived",
+  "{count} packs archived"
+ ],
+ "lng_undo_packs_removed": [
+  "{count} pack removed",
+  "{count} packs removed"
+ ],
+ "lng_undo_paid_messages": [
+  "Sending {count} message for {amount}",
+  "Sending {count} messages for {amount}"
+ ],
+ "lng_undo_photo_removed": [
+  "Photo removed"
+ ],
+ "lng_undo_pinned_hidden": [
+  "Pinned messages hidden"
+ ],
+ "lng_undo_restrictions": [
+  "Member permissions restricted"
+ ],
+ "lng_undo_restrictions_changed": [
+  "Permissions have changed and could not be restored."
+ ],
+ "lng_undo_stories_album": [
+  "{count} story removed from album",
+  "{count} stories removed from album"
+ ],
+ "lng_undo_sublist_deleted": [
+  "Chat deleted"
+ ],
+ "lng_undo_topic_deleted": [
+  "Topic deleted"
+ ],
+ "lng_undo_unpinned": [
+  "Message unpinned"
+ ],
+ "lng_undo_unpinned_all": [
+  "All messages unpinned"
+ ],
+ "lng_undo_unpinned_many": [
+  "{count} message unpinned",
+  "{count} messages unpinned"
+ ],
+ "lng_undo_video_removed": [
+  "Video removed"
+ ],
  "lng_unlock_tags": [
   "Unlock"
  ],
@@ -7496,8 +7898,47 @@
  "lng_wallet_chip_username": [
   "Collectible username"
  ],
+ "lng_wallet_collectible_also_linked_to": [
+  "Also linked to {name}"
+ ],
+ "lng_wallet_collectible_bot_pending": [
+  "Waiting for permission to use {username} with bots. Check again later."
+ ],
+ "lng_wallet_collectible_bought_for": [
+  "Bought for"
+ ],
  "lng_wallet_collectible_gift_attributes": [
   "{model} on {backdrop}"
+ ],
+ "lng_wallet_collectible_link_bot_retry": [
+  "Only continue if Your Wallet shows that the payment for {username} failed. Otherwise you could pay twice."
+ ],
+ "lng_wallet_collectible_link_bot_text": [
+  "Pay {amount} once to link {username} to {name}? The fee covers all your bots. The username stays in Your Wallet."
+ ],
+ "lng_wallet_collectible_link_button": [
+  "Link"
+ ],
+ "lng_wallet_collectible_link_pending": [
+  "Transaction pending. Check again later."
+ ],
+ "lng_wallet_collectible_link_to": [
+  "Link to…"
+ ],
+ "lng_wallet_collectible_link_username_to": [
+  "Link Username to"
+ ],
+ "lng_wallet_collectible_link_wallet_text": [
+  "Link {username} to Your Wallet through TON DNS? You'll send {amount} to the username's contract. You keep the username and any existing link on Telegram."
+ ],
+ "lng_wallet_collectible_link_wallet_title": [
+  "Link to Your Wallet"
+ ],
+ "lng_wallet_collectible_linked": [
+  "linked"
+ ],
+ "lng_wallet_collectible_linked_to": [
+  "Linked to {name}"
  ],
  "lng_wallet_collectible_nft_about": [
   "A collectible stored on The Open Network (TON) blockchain."
@@ -7511,6 +7952,27 @@
  "lng_wallet_collectible_own_wallet": [
   "This collectible is already in your wallet."
  ],
+ "lng_wallet_collectible_purchased": [
+  "Purchased"
+ ],
+ "lng_wallet_collectible_reassign_proceed": [
+  "Proceed"
+ ],
+ "lng_wallet_collectible_relink_both": [
+  "{username} is linked to {from} and Your Wallet.Link it to {name} instead? Your Wallet will stay linked."
+ ],
+ "lng_wallet_collectible_relink_none": [
+  "{username} is not linked yet.Link it to {name}?"
+ ],
+ "lng_wallet_collectible_relink_peer": [
+  "{username} is linked to {from}.Link it to {name} instead?"
+ ],
+ "lng_wallet_collectible_relink_title": [
+  "Relink username"
+ ],
+ "lng_wallet_collectible_relink_wallet": [
+  "{username} is linked to Your Wallet.Link it to {name} as well?"
+ ],
  "lng_wallet_collectible_send": [
   "Send {name}"
  ],
@@ -7520,8 +7982,17 @@
  "lng_wallet_collectible_transfer_on_sale": [
   "Unlist this gift from sale before transferring it."
  ],
+ "lng_wallet_collectible_username": [
+  "Telegram username"
+ ],
  "lng_wallet_collectible_username_about": [
   "The {username} username on Telegram."
+ ],
+ "lng_wallet_collectible_your_profile": [
+  "Your Profile"
+ ],
+ "lng_wallet_collectible_your_wallet": [
+  "Your Wallet"
  ],
  "lng_wallet_comment_add": [
   "Add"
@@ -7827,6 +8298,9 @@
  "lng_wallet_profile_balance_none": [
   "{name} doesn't haveany Grams yet."
  ],
+ "lng_wallet_profile_balance_owns_staked": [
+  "{name} owns {total},including {amount} staked."
+ ],
  "lng_wallet_profile_how_works": [
   "How does it work?"
  ],
@@ -8069,6 +8543,9 @@
  ],
  "lng_wallet_staking_gas_minimum": [
   "Stake more than 1 Gram. 1 Gram covers the gas, and what it doesn't use comes back."
+ ],
+ "lng_wallet_staking_monthly": [
+  "+{amount} / month"
  ],
  "lng_wallet_staking_pending": [
   "{amount} unlocks in {time}"
