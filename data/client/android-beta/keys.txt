@@ -196,7 +196,6 @@ audio_id
 audio_preload_next
 audio_recorder_noise_suppression
 audio_source
-audio_unused
 auth_api_credentials_authorize
 auth_api_credentials_begin_sign_in
 auth_api_credentials_get_phone_number_hint_intent
@@ -232,7 +231,6 @@ availability_total
 available_balance
 available_min_id
 available_reactions
-available_reactions_legacy
 avatar_constructor
 avatar_text
 average_price
@@ -506,7 +504,7 @@ caption_length_limit_default
 caption_length_limit_premium
 caption_length_max
 caption_limit
-card_layer239
+caption_text
 carrier_auth
 cast_media_notification
 category_ids
@@ -685,7 +683,6 @@ cong_macro
 connected_bots
 connection_id
 connectionless_client_record_id
-constructor_layer238
 consumer_package
 contact_id
 contact_note_length_limit
@@ -1003,7 +1000,6 @@ event_timestamps
 event_type
 events_dropped_count
 events_filter
-events_mask
 example_english
 except_ids
 exchange_id
@@ -1206,7 +1202,6 @@ from_admin
 from_auth_key_id
 from_boosts_applied
 from_bot_menu
-from_date
 from_dc_id
 from_ephemeral
 from_id
@@ -1948,10 +1943,12 @@ new_secure_settings
 new_settings
 new_sticker
 new_stickerset
+new_text
 new_topic
 new_value
 newcommand_macro
 newenvironment_macro
+newest_first
 news_expanded
 news_feed
 news_for_you_offset
@@ -2132,10 +2129,13 @@ paid_message
 paid_message_stars
 paid_messages
 paid_messages_available
+paid_reaction_count
 paid_reactions_available
 paid_stars_total
 paid_suggested_post_stars
 paid_suggested_post_ton
+paid_unlocked
+paid_unlocks_count
 palette_colors
 panell_d
 panell_dl
@@ -2287,7 +2287,6 @@ premium_gift
 premium_gift_attach_menu_icon
 premium_gift_months
 premium_gift_text_field_icon
-premium_gifts
 premium_invoice_slug
 premium_manage_subscription_url
 premium_playmarket_direct_currency_list
@@ -2545,7 +2544,6 @@ require_premium
 required_types
 requires_password
 resale_amount
-resale_stars
 resale_ton_only
 resell_amount
 resell_min_stars
@@ -2737,6 +2735,7 @@ sent_code
 sent_files_v2
 sent_messages
 sent_paid_reaction_count
+sent_paid_reaction_privacy
 sent_reaction
 seq_in
 seq_out
@@ -3176,6 +3175,7 @@ text_color
 text_comment
 text_length_max
 text_macro
+text_plain
 text_size
 text_type
 textcircled_macro
@@ -3230,7 +3230,6 @@ tme_getpremium
 tmessages_passcode
 tmp_password
 tmp_sessions
-to_date
 to_id
 to_lang
 to_peer
@@ -3356,6 +3355,7 @@ undertilde_macro
 undo_background
 unknown_number
 unlisted_count
+unlocks_first
 unmuted_video_count
 unmuted_video_limit
 unofficial_security_risk
@@ -3494,7 +3494,6 @@ video_start_ts
 video_stopped
 video_thumbs
 video_timestamp
-video_unused
 video_upload_maxbitrate
 view_animations
 view_forum_as_messages

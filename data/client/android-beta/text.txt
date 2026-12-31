@@ -3485,7 +3485,7 @@ Failed to call newCastContextImpl
 Failed to call observer method
 Failed to check device credential. Client FragmentActivity not found.
 Failed to check feature availability
-Failed to check for beta update at https://telegram.org/dl/android/apk-public-beta.json received:
+Failed to check for beta update at null received:
 Failed to check if camera2 is supported
 Failed to close file output stream
 Failed to close key/value metadata file.
@@ -8711,9 +8711,7 @@ https://maps.googleapis.com/maps/api/staticmap?center=%.6f,%.6f&zoom=%d&size=%dx
 https://maps.googleapis.com/maps/api/staticmap?center=%.6f,%.6f&zoom=%d&size=%dx%d&maptype=roadmap&scale=%d&markers=color:red%%7Csize:mid%%7C%.6f,%.6f&sensor=false&key=%s
 https://messenger.telegram.org/
 https://mozilla.cloudflare-dns.com/dns-query?name=
-https://nft.fragment.com/gift/
-https://nft.fragment.com/number/
-https://nft.fragment.com/username/
+https://nft.fragment.com/
 https://play.google.com/store/account/subscriptions?sku=telegram_premium&package=org.telegram.messenger
 https://play.google.com/store/apps/details?id=com.google.android.webview
 https://play.google.com/store/apps/details?id=org.telegram.messenger
@@ -8751,7 +8749,6 @@ https://telegram.org/
 https://telegram.org/blog/telegram-stars
 https://telegram.org/deactivate?phone=
 https://telegram.org/dl
-https://telegram.org/dl/android/apk-public-beta.json
 https://telegram.org/embed
 https://tgb-playground.smart-glocal.com/cds/v1/tokenize/card
 https://tgb.smart-glocal.com/cds/v1/tokenize/card
@@ -8847,6 +8844,7 @@ input is infinite or NaN
 input is too large to fit in a byte array
 input must not be null
 inputHeight must be positive
+inputMessageEntityMentionName has no JSON
 inputStream cannot be null
 inputStream does not contain a valid media presentation description
 inputWidth must be positive
@@ -9656,7 +9654,6 @@ output format:
 output generation invalidated: id=
 output generation started: id=
 overflow:
-overflow: checkedAdd(
 overflowCount
 overlay consumed (handle)
 overwrite stories
