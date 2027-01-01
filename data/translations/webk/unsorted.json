@@ -192,6 +192,15 @@
  "AddDate": [
   "Add Date"
  ],
+ "AddMembersError.MutualContactsOnly": [
+  "Sorry, you can only add mutual contacts to groups at the moment."
+ ],
+ "AddToFolder.Added": [
+  "**%1$s** added to **%2$s** folder"
+ ],
+ "AddToFolder.Removed": [
+  "**%1$s** removed from **%2$s** folder"
+ ],
  "AddToFolderEmptySearchResult": [
   "Tip: Use **Escape** to clear the search"
  ],
@@ -236,6 +245,9 @@
  ],
  "AdminRecentActionMessage.TopicUnpinned": [
   "Unpinned a topic"
+ ],
+ "AdminRecentActions.EmptyText": [
+  "Empty"
  ],
  "AdminRecentActions.ViewStopped": [
   "View Stopped"
@@ -294,6 +306,9 @@
  ],
  "AskAQuestion.SearchKeywords": [
   "help, support, contact, feedback"
+ ],
+ "AttachAudioFile": [
+  "Audio file"
  ],
  "AttachDocument": [
   "File"
@@ -362,6 +377,66 @@
  "BotAddToGroupAbout": [
   "This bot is able to manage a group."
  ],
+ "BotAuthAccount": [
+  "Account"
+ ],
+ "BotAuthAllowMessages": [
+  "Allow Messages"
+ ],
+ "BotAuthAllowMessagesInfo": [
+  "This will allow %s to message you."
+ ],
+ "BotAuthAppSubtitle": [
+  "This app will receive your **name**, **username** and **profile photo**."
+ ],
+ "BotAuthIPAddress": [
+  "IP Address"
+ ],
+ "BotAuthInfo": [
+  "This login attempt came from the device above."
+ ],
+ "BotAuthLoggedInFailNoDomain": [
+  "Link has expired."
+ ],
+ "BotAuthLoggedInSuccessWithoutPhoneNumber": [
+  "You're now logged in to %1$s, but you didn't grant access to your phone number."
+ ],
+ "BotAuthLogin": [
+  "Log In"
+ ],
+ "BotAuthLoginRequestFrom": [
+  "Login request from %s"
+ ],
+ "BotAuthNotificationTitle": [
+  "Login Request"
+ ],
+ "BotAuthPhoneNumberDeny": [
+  "Deny"
+ ],
+ "BotAuthPhoneNumberText": [
+  "%1$s wants to access your phone number **%2$s**.Allow access?"
+ ],
+ "BotAuthSelectCode": [
+  "Tap the code shown on your login screen"
+ ],
+ "BotAuthSelectEmoji": [
+  "Tap the emoji shown on your login screen"
+ ],
+ "BotAuthSiteSubtitle": [
+  "This site will receive your **name**, **username** and **profile photo**."
+ ],
+ "BotAuthTitle": [
+  "Log in to %s"
+ ],
+ "BotAuthUnverifiedApp": [
+  "Unverified App"
+ ],
+ "BotButtonPassword.Check": [
+  "You can complete this action only if you have:"
+ ],
+ "BotButtonPassword.Text": [
+  "Please enter your password to confirm this action."
+ ],
  "BotCantReadChatTooltip": [
   "This bot can't read the chat — only the message where it was mentioned."
  ],
@@ -382,6 +457,9 @@
  ],
  "BotMediaAccess.CameraRevoked": [
   "Camera access is turned off, the app was restarted."
+ ],
+ "BotMediaAccess.LocationRevoked": [
+  "Location access is turned off, the app was restarted."
  ],
  "BotMediaAccess.Microphone": [
   "**%1$s** requests access to your **microphone**. You will be able to revoke this access in the profile page of **%2$s**."
@@ -521,6 +599,12 @@
  "BusinessIntroReset": [
   "Reset to Default"
  ],
+ "BusinessLinkDiscardChangesMessage": [
+  "You have unsaved changes to preset message, do you want to discard it?"
+ ],
+ "BusinessLinkDiscardChangesTitle": [
+  "Discard changes"
+ ],
  "BusinessLocation.SearchKeywords": [
   "address, map, place, business location"
  ],
@@ -581,6 +665,9 @@
  "CallSettings.CameraOff": [
   "Off"
  ],
+ "CallSettings.EnableMessages": [
+  "Enable messages"
+ ],
  "CallSettings.EndVideoChat": [
   "End Video Chat"
  ],
@@ -589,6 +676,12 @@
  ],
  "CallSettings.NoDevices": [
   "No devices available"
+ ],
+ "CancelTodoAlertText": [
+  "Are you sure you want to discard this checklist?"
+ ],
+ "CancelTodoAlertTitle": [
+  "Discard checklist?"
  ],
  "CaptionsLimitSubtitle": [
   "Use longer descriptions for your photos and videos"
@@ -623,8 +716,20 @@
  "ChannelJoin": [
   "JOIN"
  ],
+ "ChannelNotifyMembersInfoOff": [
+  "Subscribers will receive a silent notification."
+ ],
+ "ChannelNotifyMembersInfoOn": [
+  "Subscribers will be notified when you post."
+ ],
  "ChannelSilentBroadcast": [
   "Silent Broadcast"
+ ],
+ "ChannelUserAddLimit": [
+  "Sorry, you can only add the first 200 members to a channel. Note that an unlimited number of people may join via the channel's link."
+ ],
+ "ChannelUserLeftError": [
+  "Sorry, if a person is no longer part of a channel, you need to be in their Telegram contacts in order to add them back.Note that they could still join via the channel's invite link as long as they are not in the Removed users list."
  ],
  "ChannelsOnly": [
   "Channels"
@@ -750,6 +855,12 @@
  "Chat.Message.ViewGroup": [
   "VIEW GROUP"
  ],
+ "Chat.Poll.OptionClosed": [
+  "This poll has been closed."
+ ],
+ "Chat.Poll.OptionDuplicate": [
+  "This option already exists."
+ ],
  "Chat.Poll.TotalVotes1": [
   "%d vote",
   "%d votes"
@@ -799,6 +910,9 @@
  ],
  "Chat.Service.ConferenceCall.Ended": [
   "Group call ended (%1$@)"
+ ],
+ "ChatArchived": [
+  "Chat archived."
  ],
  "ChatAutomation.Add": [
   "Add"
@@ -865,6 +979,9 @@
  ],
  "ChatTitle.ReportMessages": [
   "Report Messages"
+ ],
+ "ChatsArchived": [
+  "Chats archived."
  ],
  "ChatsNearbyHeader": [
   "Groups nearby"
@@ -1012,11 +1129,29 @@
  "ConferenceCall.Controls.Toolbar": [
   "Call controls"
  ],
+ "ConferenceCall.End.Text": [
+  "Are you sure you want to leave this group call?"
+ ],
+ "ConferenceCall.End.Third": [
+  "End group call"
+ ],
+ "ConferenceCall.End.Title": [
+  "Leave group call"
+ ],
  "ConferenceCall.Fingerprint.Pending": [
   "Verifying encryption…"
  ],
  "ConferenceCall.Fingerprint.Verified": [
   "Compare these emoji with the other participants"
+ ],
+ "ConferenceCall.Full": [
+  "This call has reached the participants limit."
+ ],
+ "ConferenceCall.Inactive.Text": [
+  "This call is no longer active. You can start a new one."
+ ],
+ "ConferenceCall.Inactive.Title": [
+  "Start Group Call"
  ],
  "ConferenceCall.Migrating": [
   "Switching to encrypted group call…"
@@ -1035,6 +1170,18 @@
  ],
  "ConferenceEncryptedInfo": [
   "These four emojis represent the call's encryption key. They must match for all participants and change when someone joins or leaves."
+ ],
+ "ConfirmPhone.LinkInvalid": [
+  "This link is broken or expired."
+ ],
+ "ConfirmPhone.Success": [
+  "The deletion process was canceled for your account **%s**."
+ ],
+ "ConfirmPhone.Text": [
+  "Somebody with access to your phone number **%s** has requested to delete your Telegram account and reset your 2-Step Verification password.If this wasn't you, please enter the code we've just sent you via SMS to your number. You can also cancel this by changing your phone number to a number you control."
+ ],
+ "ConfirmPhone.Title": [
+  "Cancel account reset"
  ],
  "ConnectedAccountsLimitSubtitle": [
   "Connect %d accounts with different phone numbers"
@@ -1094,6 +1241,9 @@
  "DeleteToggleRestrictUsers": [
   "Partially restrict users"
  ],
+ "Dice.Stake": [
+  "Stake: %s ([change]()) [Send]()"
+ ],
  "Dictation.ChangeLanguage": [
   "Change Language, %s"
  ],
@@ -1111,6 +1261,12 @@
  ],
  "Dictation.Stop": [
   "Stop Dictation"
+ ],
+ "DiscardVideoMessageDescription": [
+  "Are you sure you want to stop recording and discard your video message?"
+ ],
+ "DiscardVideoMessageTitle": [
+  "Discard Video Message"
  ],
  "DistanceUnitsKilometers": [
   "Kilometers"
@@ -1130,6 +1286,9 @@
  "EditAdminRankInfo": [
   "A title that members will see instead of '%1$s'."
  ],
+ "EditMedia.NotForAlbum": [
+  "This file cannot be saved as a part of an album."
+ ],
  "EditProfile.PersonalChannel.Remove": [
   "Remove Channel"
  ],
@@ -1138,6 +1297,27 @@
  ],
  "Effect.Remove": [
   "Remove Effect"
+ ],
+ "EmojiStake.About": [
+  "A limited play-test of the upcoming emoji mini-game platform for a small group of users."
+ ],
+ "EmojiStake.Beta": [
+  "Beta"
+ ],
+ "EmojiStake.Resets": [
+  "A streak resets after 3 %s or a stake change."
+ ],
+ "EmojiStake.Results": [
+  "Results and Returns"
+ ],
+ "EmojiStake.SaveAndRoll": [
+  "Save and Roll"
+ ],
+ "EmojiStake.Title": [
+  "Emoji Stake"
+ ],
+ "EmojiStake.YourStake": [
+  "Your stake"
  ],
  "EmptyPeer.Description": [
   "Select a chat to start messaging"
@@ -1159,6 +1339,21 @@
  ],
  "Ephemeral.ReplySingleMessage": [
   "You can send only one message in reply to this message."
+ ],
+ "EventLogInfoDetail": [
+  "This is a list of all service actions taken by the group's members and admins in the last 48 hours."
+ ],
+ "EventLogInfoDetailChannel": [
+  "This is a list of all service actions taken by the channel's admins in the last 48 hours."
+ ],
+ "EventLogInfoTitle": [
+  "What is the Recent Actions?"
+ ],
+ "Experimental.A11y.SearchKeywords": [
+  "accessibility, a11y, screen reader, keyboard navigation, focus, nvda, jaws, voiceover, talkback"
+ ],
+ "Experimental.A11y.TurnOn": [
+  "Turn on keyboard and screen reader support"
  ],
  "Experimental.BubbleMode": [
   "Bubble Mode"
@@ -1340,6 +1535,12 @@
  "GroupStickers.Remove": [
   "Remove Group Sticker Set"
  ],
+ "GroupUserAddLimit": [
+  "Sorry, this group is full."
+ ],
+ "GroupUserLeftError": [
+  "Sorry, if a person is no longer part of a group, you need to be in their Telegram contacts in order to add them back.Note that they can still join via the group's invite link as long as they are not in the Removed Users list."
+ ],
  "GroupsAndChannelsLimitSubtitle": [
   "Join up to %d channels and large groups"
  ],
@@ -1370,8 +1571,53 @@
  "InstantView.WrongLayout": [
   "Wrong layout?"
  ],
+ "InvalidFirstName": [
+  "Invalid first name"
+ ],
+ "InvalidLastName": [
+  "Sorry, this last name can't be used"
+ ],
+ "InviteLink.AdminApproval.PublicChannel": [
+  "This option is unavailable because anyone can join the channel through the public channel link."
+ ],
+ "InviteLink.AdminApproval.PublicGroup": [
+  "This option is unavailable because anyone can join and send messages through the public group link."
+ ],
  "InviteLink.Sticker.TimeLeft": [
   "expires in %@"
+ ],
+ "InviteViaLink.CantShare": [
+  "**%2$s** can only be invited via link, but you don't have permission to share invite links to this group.",
+  "**%d users** can only be invited via link, but you don't have permission to share invite links to this group."
+ ],
+ "InviteViaLink.CantShare.Title": [
+  "You can't create a link"
+ ],
+ "InviteViaLink.CantShareChannel": [
+  "**%2$s** can only be invited via link. However admin of this channel restricts you from sharing invite links.",
+  "**%d users** can only be invited via link. However admin of this channel restricts you from sharing invite links."
+ ],
+ "JoinRequest.ApplyToInvites.DisableChannel": [
+  "Also disable **Approve New Subscribers** for **%d existing invite link** in this channel?",
+  "Also disable **Approve New Subscribers** for **%d existing invite links** in this channel?"
+ ],
+ "JoinRequest.ApplyToInvites.DisableGroup": [
+  "Also disable **Approve New Members** for **%d existing invite link** in this group?",
+  "Also disable **Approve New Members** for **%d existing invite links** in this group?"
+ ],
+ "JoinRequest.ApplyToInvites.EnableChannel": [
+  "Also enable **Approve New Subscribers** for **%d existing invite link** in this channel?",
+  "Also enable **Approve New Subscribers** for **%d existing invite links** in this channel?"
+ ],
+ "JoinRequest.ApplyToInvites.EnableGroup": [
+  "Also enable **Approve New Members** for **%d existing invite link** in this group?",
+  "Also enable **Approve New Members** for **%d existing invite links** in this group?"
+ ],
+ "JoinRequest.ApplyToInvites.Skip": [
+  "Don't Apply"
+ ],
+ "JoinRequest.ApplyToInvites.Title": [
+  "Apply to existing invite links"
  ],
  "KMetersAway2": [
   "%1$s km away"
@@ -1391,8 +1637,53 @@
  "Language.ckb": [
   "Kurdish (Sorani)"
  ],
+ "LeaveAsOwner.Appoint": [
+  "Appoint Another Owner"
+ ],
+ "LeaveAsOwner.AppointAndLeaveChannel": [
+  "Appoint and Leave Channel"
+ ],
+ "LeaveAsOwner.AppointAndLeaveGroup": [
+  "Appoint and Leave Group"
+ ],
+ "LeaveAsOwner.AppointTitle": [
+  "Appoint New Owner"
+ ],
+ "LeaveAsOwner.Text": [
+  "If you leave, **%1$s** will become the new owner of **%2$s** in **1 week**."
+ ],
+ "LeaveAsOwner.TextNow": [
+  "If you leave, **%1$s** will immediately become the new owner of **%2$s**."
+ ],
  "LimitByPeriod": [
   "Limit by time period"
+ ],
+ "LimitReachedFileSize": [
+  "The document can't be sent, because it is larger than **%1$s**. You can double this limit to **%2$s** per document by subscribing to **Telegram Premium**."
+ ],
+ "LimitReachedFileSizeLocked": [
+  "The document can't be sent, because it is larger than **%1$s**. We are working to let you increase this limit in the future."
+ ],
+ "LimitReachedFileSizePremium": [
+  "The document can't be sent, because it is larger than **%1$s**."
+ ],
+ "LimitReachedPublicLinks": [
+  "You have reserved too many public links. Try revoking the link from an older group or channel, or upgrade to **Telegram Premium** to double the limit to **%2$d** public links."
+ ],
+ "LimitReachedPublicLinksLocked": [
+  "You have reserved too many public links. Try revoking the link from an older group or channel. We are working to let you increase this limit in the future."
+ ],
+ "LimitReachedPublicLinksPremium": [
+  "You have reserved too many public links. Try revoking the link from an older group or channel."
+ ],
+ "LimitReachedSharedFolders": [
+  "You can only have %1$d shareable folders.Upgrade to **Telegram Premium** to increase this limit to **%2$d**."
+ ],
+ "LimitReachedSharedFoldersLocked": [
+  "You can only have %1$d shareable folders. We are working to let you increase this limit in the future."
+ ],
+ "LimitReachedSharedFoldersPremium": [
+  "You can only have %1$d shareable folders. Try deleting one of your shareable folders."
  ],
  "Links": [
   "%d link",
@@ -1419,8 +1710,20 @@
  "LoadingStatsDescription": [
   "Please wait a few moments whilewe generate your stats."
  ],
+ "Login.App.GooglePlay": [
+  "Google Play or [APK](https://telegram.org/android)"
+ ],
+ "Login.App.Install": [
+  "Install"
+ ],
  "Login.ContinueOnLanguage": [
   "Continue in English"
+ ],
+ "Login.PhoneNumberBanned": [
+  "This phone number is banned."
+ ],
+ "Login.PhoneNumberFlood": [
+  "Sorry, you have deleted and re-created your account too many times recently. Please wait for a few days before signing up again."
  ],
  "Login.ResetPassword.TroubleEmailText": [
   "If you can't restore access to your email, your remaining options are either to remember your password or to reset your account."
@@ -1470,6 +1773,9 @@
  ],
  "MediaEditor.DeselectLayer": [
   "Deselect current layer"
+ ],
+ "MediaEditor.EditFailed": [
+  "Couldn't process the video. Your changes were not applied."
  ],
  "MediaEditor.FineRotation": [
   "Fine rotation"
@@ -1587,8 +1893,35 @@
  "MyNotesShort": [
   "Notes"
  ],
+ "NewContact.InviteText": [
+  "Hey, I'm using Telegram to chat. Join me! Download it here: %1$s"
+ ],
+ "NewContact.Phone.InContacts": [
+  "This phone number is already in your contacts. [View >]()"
+ ],
+ "NewContact.Phone.NotOnTelegram": [
+  "This phone number is not on Telegram. [Invite >]()"
+ ],
+ "NewContact.Phone.OnTelegram": [
+  "This phone number is on Telegram."
+ ],
+ "NewPoll.CorrectOptionNeeded": [
+  "Please choose the correct answer."
+ ],
  "NewPoll.CouldNotCreate": [
   "Could not create poll"
+ ],
+ "NewPoll.MediaUploading": [
+  "Poll media is still uploading..."
+ ],
+ "NewPoll.OptionTextNeeded": [
+  "Please enter a text for every option."
+ ],
+ "NewPoll.OptionsNeeded": [
+  "Please enter at least two options."
+ ],
+ "NewPoll.QuestionNeeded": [
+  "Please enter a question."
  ],
  "News.AddToNews": [
   "ADD TO NEWS"
@@ -1604,6 +1937,9 @@
  ],
  "Next": [
   "Next"
+ ],
+ "NoCameraMicrophoneAccess": [
+  "Camera or microphone is unavailable. Check access to both and try again."
  ],
  "NotSpamMovedText": [
   "The chat was moved to your main list."
@@ -1628,11 +1964,17 @@
  "Notifications.New": [
   "New notification"
  ],
+ "Notifications.Reminder": [
+  "Reminder"
+ ],
  "NotificationsChannels.SearchKeywords": [
   "channels, broadcast"
  ],
  "NotificationsGroups.SearchKeywords": [
   "groups, supergroups"
+ ],
+ "NotificationsOffUntil": [
+  "Off until %1$s"
  ],
  "NotificationsPrivateChats.SearchKeywords": [
   "private, direct messages, dm"
@@ -1640,11 +1982,74 @@
  "NotificationsUnmuted": [
   "Unmuted"
  ],
+ "NumberNotOnTelegram": [
+  "This number is not on Telegram"
+ ],
  "OpenChannelPost": [
   "VIEW POST"
  ],
  "OpenChat": [
   "Open Chat"
+ ],
+ "OwnershipTransfer.ChangeOwner": [
+  "Change Owner"
+ ],
+ "OwnershipTransfer.Channel": [
+  "Transfer Channel Ownership"
+ ],
+ "OwnershipTransfer.Check.Channel": [
+  "You can transfer this channel to **%1$s** only if you have:"
+ ],
+ "OwnershipTransfer.Check.Group": [
+  "You can transfer this group to **%1$s** only if you have:"
+ ],
+ "OwnershipTransfer.Check.Later": [
+  "Please come back later."
+ ],
+ "OwnershipTransfer.Check.Password": [
+  "Enabled **Two-Step Verification** more than **7 days** ago."
+ ],
+ "OwnershipTransfer.Check.Session": [
+  "Logged in on this device more than **24 hours** ago."
+ ],
+ "OwnershipTransfer.Check.Title": [
+  "Security Check"
+ ],
+ "OwnershipTransfer.DoneChannel": [
+  "**%1$s** is now the owner of the channel."
+ ],
+ "OwnershipTransfer.DoneGroup": [
+  "**%1$s** is now the owner of the group."
+ ],
+ "OwnershipTransfer.EnterPassword": [
+  "Please enter your password to complete the transfer."
+ ],
+ "OwnershipTransfer.Error.AdminsChannel": [
+  "Sorry, too many admins in this channel."
+ ],
+ "OwnershipTransfer.Error.AdminsGroup": [
+  "Sorry, too many administrators in this group."
+ ],
+ "OwnershipTransfer.Error.NotMember": [
+  "This user is no longer a member. Only a member can become the owner."
+ ],
+ "OwnershipTransfer.Error.NotOwner": [
+  "You are no longer the owner, so you can't transfer the ownership."
+ ],
+ "OwnershipTransfer.Error.UserChats": [
+  "Sorry, the target user is a member of too many groups and channels. Please ask them to leave some first."
+ ],
+ "OwnershipTransfer.Error.UserLocatedChats": [
+  "Sorry, the target user has too many location-based groups already. Please ask them to delete or transfer one of their existing ones first."
+ ],
+ "OwnershipTransfer.Error.UserPublicChats": [
+  "Sorry, the target user has too many public groups or channels already. Please ask them to make one of their existing groups or channels private first."
+ ],
+ "OwnershipTransfer.Group": [
+  "Transfer Group Ownership"
+ ],
+ "OwnershipTransfer.Text": [
+  "This will transfer the full **owner rights** for **%1$s** to **%2$s**. The new owner will be free to remove any of your admin privileges or even ban you."
  ],
  "PaidMedia.PriceRemoved": [
   "Only photos and videos, up to %d in a post, can be paid. The price was removed."
@@ -1657,6 +2062,14 @@
  ],
  "PaidMessage.UserPaysForMessagesNotice": [
   "%s must pay %d for each message to you."
+ ],
+ "PaidMessages.ChatsChargeForMessagesWarning": [
+  "You selected **%1$d chat** where you pay Stars for messages. Would you like to pay **%2$s** to send **%3$s**?",
+  "You selected **%1$d chats** where you pay Stars for messages. Would you like to pay **%2$s** to send **%3$s**?"
+ ],
+ "PaidMessages.UsersChargeForMessagesWarning": [
+  "You selected **%1$d user** who charges Stars for messages. Would you like to pay **%2$s** to send **%3$s**?",
+  "You selected **%1$d users** who charge Stars for messages. Would you like to pay **%2$s** to send **%3$s**?"
  ],
  "PaidReaction.Sent.Anonymously": [
   "Star sent anonymously!",
@@ -1686,8 +2099,20 @@
  "Pause": [
   "Pause"
  ],
+ "PaymentAlreadyPaid": [
+  "You have already paid for this item."
+ ],
+ "PaymentAlreadySubscribed": [
+  "Already subscribed!"
+ ],
  "PaymentCancelled": [
   "The payment was canceled."
+ ],
+ "PaymentPrecheckoutTimeout": [
+  "The bot didn't respond in time."
+ ],
+ "PaymentPrecheckoutTimeoutCard": [
+  "The bot didn't respond in time. Your card has not been billed."
  ],
  "PaymentShippingCountry": [
   "Country"
@@ -1882,6 +2307,9 @@
  "PublicLinksLimitTitle": [
   "Public Links"
  ],
+ "PublicPollCantForward": [
+  "Sorry, polls with visible votes can't be forwarded to channels."
+ ],
  "PushNotification.Action.Mute1d": [
   "Mute background alerts for 1 day"
  ],
@@ -1960,6 +2388,22 @@
  "RequestJoin.List.SearchEmpty": [
   "There were no results for \"%@\".Try a new search."
  ],
+ "RevokeLinkAlert": [
+  "Are you sure you want to revoke the link **%1$s**?The group \"**%2$s**\" will become private."
+ ],
+ "RevokeLinkAlertChannel": [
+  "Are you sure you want to revoke the link **%1$s**?The channel \"**%2$s**\" will become private."
+ ],
+ "RevokeLinks": [
+  "Revoke link",
+  "Revoke %d links"
+ ],
+ "RevokeLinksAlert": [
+  "Are you sure you want to revoke these links?The groups will become private."
+ ],
+ "RevokeLinksAlertChannel": [
+  "Are you sure you want to revoke these links?The channels will become private."
+ ],
  "RichMessage.SendWithoutFormatting": [
   "Send Without Formatting"
  ],
@@ -1983,6 +2427,54 @@
  ],
  "RichPaste.Premium": [
   "%s to preserve formatting when pasting."
+ ],
+ "Ringtones.About": [
+  "Open the menu of any short voice message or MP3 file in a chat and choose \"Save for Notifications\". It will appear here."
+ ],
+ "Ringtones.Added": [
+  "Sound added!"
+ ],
+ "Ringtones.AudioFile": [
+  "Audio file"
+ ],
+ "Ringtones.Default": [
+  "Default"
+ ],
+ "Ringtones.Delete": [
+  "Delete Sound"
+ ],
+ "Ringtones.DeleteText": [
+  "Do you want to delete this notification sound?"
+ ],
+ "Ringtones.ErrorDuration": [
+  "Sorry, but your file is too long. The maximum duration for notification sounds is %s."
+ ],
+ "Ringtones.ErrorFormat": [
+  "Sorry, this file can't be used as a notification sound. Please choose an MP3 file."
+ ],
+ "Ringtones.ErrorSize": [
+  "Sorry, but your file is too big. The maximum size for notification sounds is %s."
+ ],
+ "Ringtones.NoSound": [
+  "No sound"
+ ],
+ "Ringtones.SaveForNotifications": [
+  "Save for Notifications"
+ ],
+ "Ringtones.SelectTone": [
+  "Select tone"
+ ],
+ "Ringtones.Subtitle": [
+  "Choose your tone"
+ ],
+ "Ringtones.Tone": [
+  "Notification tone"
+ ],
+ "Ringtones.Tone.SearchKeywords": [
+  "sound, ringtone, tone, melody, custom sound"
+ ],
+ "Ringtones.Upload": [
+  "Upload Sound"
  ],
  "RoundVideoTranscription.PremiumAlert": [
   "Subscribe to Telegram Premium to unlock video and audio transcription. [Read More]()"
@@ -2030,6 +2522,9 @@
  "ScheduledMessages.PollUnavailable": [
   "Voting will become available after the message is published."
  ],
+ "ScheduledVideoProcessing": [
+  "The video will be published after it’s optimized for the best viewing experience."
+ ],
  "Search.Empty": [
   "There were no results for \"**%@**\". Try a new search."
  ],
@@ -2042,6 +2537,15 @@
  "SelectAll2": [
   "Select All"
  ],
+ "SendError.MutualContactsOnly": [
+  "Sorry, you can only send messages to mutual contacts at the moment."
+ ],
+ "SendError.PublicGroups": [
+  "Sorry, you are currently restricted from posting to public groups."
+ ],
+ "SendError.ScheduledLimit": [
+  "Sorry, you can't schedule more than 100 messages."
+ ],
  "SendReactionAsTitle": [
   "Send reaction as..."
  ],
@@ -2050,6 +2554,9 @@
  ],
  "SessionsTitle.SearchKeywords": [
   "devices, sessions, log out, terminate"
+ ],
+ "SharedFolder.Link.OtherAdminLimit": [
+  "One of the groups in this folder can't be added because one of its admins has too many groups and channels."
  ],
  "SharedGIFsTab2": [
   "GIFs"
@@ -2214,11 +2721,30 @@
  "Stars.Subscription.ReviewTerms": [
   "Renews"
  ],
+ "Stars.Subscription.Terms": [
+  "By subscribing you agree to the [Terms of Service](https://telegram.org/tos/stars)."
+ ],
  "Stars.Subscriptions.PerMonth": [
   "per month"
  ],
  "Stars.Subscriptions.Renews": [
   "renews on %s"
+ ],
+ "Stars.TopUp.Acquired": [
+  "**%d Star** added to your balance.",
+  "**%d Stars** added to your balance."
+ ],
+ "Stars.TopUp.Label_media": [
+  "Buy Stars to unlock media and use them on miniapps."
+ ],
+ "Stars.TopUp.Label_paid_message": [
+  "Buy **Stars** to send messages to **%s**."
+ ],
+ "Stars.TopUp.Label_paid_messages": [
+  "Buy **Stars** to send messages."
+ ],
+ "Stars.TopUp.Label_search": [
+  "Buy **Stars** to search through public posts."
  ],
  "Stars.Unlock.Photos": [
   "**%d photo**",
@@ -2275,6 +2801,9 @@
  ],
  "StarsSentUndo": [
   "Undo"
+ ],
+ "StatisticSearchUserHistory": [
+  "View Messages"
  ],
  "Stickers.Trending": [
   "Trending Stickers"
@@ -2386,6 +2915,9 @@
  "TimezoneTitle.SearchKeywords": [
   "timezone, time zone, utc, gmt, offset"
  ],
+ "TodoCantForward": [
+  "Sorry, checklists can't be forwarded to channels."
+ ],
  "Topic": [
   "Topic"
  ],
@@ -2409,6 +2941,9 @@
  ],
  "TopicsSidebar": [
   "Sidebar"
+ ],
+ "TwoStepAuth.CodeResent": [
+  "Code was resent."
  ],
  "TwoStepVerification.SearchKeywords": [
   "2fa, two step, cloud password, security"
@@ -2437,6 +2972,12 @@
  ],
  "UserInfo.SuggestedPhotoUpdate": [
   "Update Profile Photo"
+ ],
+ "UserRestricted": [
+  "Sorry, you are not allowed to do this."
+ ],
+ "UserRestrictions.RestrictAdminConfirm": [
+  "This user is an admin. Are you sure you want to go ahead and restrict them?"
  ],
  "UserRestrictionsNoCreateTopics": [
   "can't create topics"
@@ -2467,6 +3008,9 @@
  ],
  "Verified.User": [
   "This user was verified by Telegram."
+ ],
+ "Video.NetworkError": [
+  "The video couldn't be loaded. Check your connection and try again."
  ],
  "Video.Subtitles": [
   "Automatic subtitles"
@@ -2515,6 +3059,18 @@
  "VoiceChat.Invite.InviteMembers": [
   "Invite members"
  ],
+ "VoiceChat.Message.Error": [
+  "Couldn't send the message. Please try again."
+ ],
+ "VoiceChat.Message.NotSent": [
+  "Not sent"
+ ],
+ "VoiceChat.Message.Placeholder": [
+  "Write a message..."
+ ],
+ "VoiceChat.Messages": [
+  "Call messages"
+ ],
  "VoiceChat.Participants.Hide": [
   "Hide participants"
  ],
@@ -2523,6 +3079,21 @@
  ],
  "VoiceChat.RaiseHand": [
   "Raise hand"
+ ],
+ "VoiceChat.Recording.Active": [
+  "The audio stream is being recorded."
+ ],
+ "VoiceChat.Recording.ActiveVideo": [
+  "The video stream is being recorded."
+ ],
+ "VoiceChat.Recording.Started": [
+  "Audio recording started."
+ ],
+ "VoiceChat.Recording.StartedVideo": [
+  "Video recording started."
+ ],
+ "VoiceChat.Recording.Stopped": [
+  "Recording stopped."
  ],
  "VoiceChat.Status.Muted": [
   "muted"
@@ -2640,6 +3211,9 @@
  ],
  "YouBoostedChannel2": [
   "You boosted %s!"
+ ],
+ "YourPublicCommunities": [
+  "Your public communities"
  ],
  "ZoomOut": [
   "Zoom out"
