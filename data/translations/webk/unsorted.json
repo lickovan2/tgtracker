@@ -12,6 +12,12 @@
  "AccDescr.CameraAccess": [
   "Camera access"
  ],
+ "AccDescr.CancelDocumentDownload": [
+  "Cancel download of %s"
+ ],
+ "AccDescr.CancelDocumentUpload": [
+  "Cancel upload of %s"
+ ],
  "AccDescr.ChangeTopicColor": [
   "Change topic color"
  ],
@@ -174,6 +180,39 @@
  "ActionGiftPremiumTitle": [
   "Telegram Premium"
  ],
+ "ActionPinnedContact": [
+  "un1 pinned [a contact]()"
+ ],
+ "ActionPinnedFile": [
+  "un1 pinned [a file]()"
+ ],
+ "ActionPinnedGeo": [
+  "un1 pinned [a map]()"
+ ],
+ "ActionPinnedGeoLive": [
+  "un1 pinned [a live location]()"
+ ],
+ "ActionPinnedGif": [
+  "un1 pinned [a GIF]()"
+ ],
+ "ActionPinnedMusic": [
+  "un1 pinned [an audio file]()"
+ ],
+ "ActionPinnedPhoto": [
+  "un1 pinned [a photo]()"
+ ],
+ "ActionPinnedRound": [
+  "un1 pinned [a video message]()"
+ ],
+ "ActionPinnedSticker": [
+  "un1 pinned [a sticker]()"
+ ],
+ "ActionPinnedVideo": [
+  "un1 pinned [a video]()"
+ ],
+ "ActionPinnedVoice": [
+  "un1 pinned [a voice message]()"
+ ],
  "ActionTakeScreenshoot": [
   "%s took a screenshot!"
  ],
@@ -298,8 +337,15 @@
  "Animations": [
   "Animations"
  ],
+ "Archive.NewStoriesCount": [
+  "%1$d new story",
+  "%1$d new stories"
+ ],
  "ArchiveAndMute.SearchKeywords": [
   "archive, mute, new chats, spam"
+ ],
+ "ArchiveFeatureDetails.SubtitleUnmutedMove": [
+  "When you receive a new message, muted chats will remain in the Archive, while unmuted chats will be moved to Chats. [Click to change]()"
  ],
  "ArchivedStickers.SearchKeywords": [
   "archive, archived, old stickers, unarchive, restore stickers"
@@ -324,6 +370,9 @@
  ],
  "AutoDeleteMessages.SectionCaption": [
   "If enabled, all new messages in chats you start will be automatically deleted for everyone at some point after they have been sent. This will not affect your existing chats."
+ ],
+ "AutoNightSystemModeOff": [
+  "System Default theme is disabled. [Settings]()"
  ],
  "AutoplayMedia": [
   "Auto-play media"
@@ -505,6 +554,12 @@
  ],
  "BotStatus.Gay": [
   "non-binary"
+ ],
+ "BotStatusCantRead": [
+  "has no access to messages"
+ ],
+ "BotStatusRead": [
+  "has access to messages"
  ],
  "BotStop": [
   "Block bot"
@@ -861,12 +916,27 @@
  "Chat.Poll.OptionDuplicate": [
   "This option already exists."
  ],
+ "Chat.Poll.Stop.Confirm.Header": [
+  "Stop Poll?"
+ ],
+ "Chat.Poll.Stop.Confirm.Text": [
+  "If you stop this poll now, nobody will be able to vote in it anymore. This action cannot be undone."
+ ],
  "Chat.Poll.TotalVotes1": [
   "%d vote",
   "%d votes"
  ],
  "Chat.Poll.ViewResults": [
   "View Results"
+ ],
+ "Chat.Quiz.Stop": [
+  "Stop Quiz"
+ ],
+ "Chat.Quiz.Stop.Confirm.Header": [
+  "Stop Quiz?"
+ ],
+ "Chat.Quiz.Stop.Confirm.Text": [
+  "If you stop this quiz now, nobody will be able to answer in it anymore. This action cannot be undone."
  ],
  "Chat.Quiz.TotalVotes": [
   "%d answer",
@@ -1238,6 +1308,12 @@
  "DeleteCalls": [
   "Delete calls"
  ],
+ "DeleteChat.AllSavedMessages": [
+  "Are you sure you want to delete all your saved messages?This action cannot be undone."
+ ],
+ "DeleteChat.HistoryWithUser": [
+  "Are you sure you want to delete all message history with %1$s?This action cannot be undone."
+ ],
  "DeleteToggleRestrictUsers": [
   "Partially restrict users"
  ],
@@ -1583,6 +1659,9 @@
  "InviteLink.AdminApproval.PublicGroup": [
   "This option is unavailable because anyone can join and send messages through the public group link."
  ],
+ "InviteLink.CreatePrivateLinkHelp": [
+  "Anyone who has Telegram installed will be able to join your group by following this link."
+ ],
  "InviteLink.Sticker.TimeLeft": [
   "expires in %@"
  ],
@@ -1853,6 +1932,9 @@
  "MediaZoomOut": [
   "Zoom Out"
  ],
+ "MegaLeaveAlertWithName": [
+  "Are you sure you want to leave **%1$s**?"
+ ],
  "Message.Context.Goto": [
   "Show in chat"
  ],
@@ -1940,6 +2022,9 @@
  ],
  "NoCameraMicrophoneAccess": [
   "Camera or microphone is unavailable. Check access to both and try again."
+ ],
+ "NoComments": [
+  "No comments here yet..."
  ],
  "NotSpamMovedText": [
   "The chat was moved to your main list."
@@ -2095,6 +2180,12 @@
  ],
  "Passkey.Unsupported": [
   "UNSUPPORTED"
+ ],
+ "PasswordRecovery.Change": [
+  "Change cloud password"
+ ],
+ "PasswordRecovery.Mismatch": [
+  "Passwords do not match"
  ],
  "Pause": [
   "Pause"
@@ -2274,6 +2365,9 @@
  "Privacy.VoiceMessagesPremiumCaption": [
   "Subscribe to Telegram Premium to restrict who can send you voice or video messages.**[What is Telegram Premium?]()**"
  ],
+ "PrivacyGifts.SearchKeywords": [
+  "Who can send me gifts?"
+ ],
  "PrivacyLastSeenPremiumForPremium": [
   "Subscribed to Telegram Premium"
  ],
@@ -2403,6 +2497,9 @@
  ],
  "RevokeLinksAlertChannel": [
   "Are you sure you want to revoke these links?The channels will become private."
+ ],
+ "RichMessage.Error.MediaInvalidFile": [
+  "Sorry, this file can only be added as a file here."
  ],
  "RichMessage.SendWithoutFormatting": [
   "Send Without Formatting"
@@ -3217,5 +3314,8 @@
  ],
  "ZoomOut": [
   "Zoom out"
+ ],
+ "lng_profile_block_bot": [
+  "Stop and block bot"
  ]
 }
